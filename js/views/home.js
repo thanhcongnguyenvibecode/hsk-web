@@ -45,13 +45,14 @@ function ensureGrammarIndex() {
   }).catch(() => {}).finally(() => { indexRequest = null; });
 }
 
-function row(target, label, parts) {
-  return `<button type="button" class="home-row" data-go="${target}">
-    <span class="home-row-label">${label}</span>
-    <span class="home-row-nums">${parts.map(([n, text, hot]) =>
-      `<span${hot && n ? ' class="hot"' : ''}><b>${n ?? '…'}</b> ${text}</span>`).join('')}</span>
-    <span class="home-row-arrow" aria-hidden="true">›</span>
-  </button>`;
+function nums(parts) {
+  return parts.map(([n, text, hot]) =>
+    `<div class="home-num${hot && n ? ' hot' : ''}"><b>${n ?? '…'}</b><span>${text}</span></div>`).join('');
+}
+
+function setButton(button, work, label, doneLabel) {
+  button.textContent = work ? label : doneLabel;
+  button.classList.toggle('pri', Boolean(work));
 }
 
 function heatmap() {
@@ -115,28 +116,34 @@ export function renderHome() {
   const grammar = grammarCounts();
   const days = streak();
 
-  const wordWork = wordDue + words.newLeft + bookDue;
+  const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
-  let main;
-  if (wordWork) main = '<button type="button" class="btn pri home-start" data-go="learn">Bắt đầu học</button>';
-  else if (grammarWork) main = '<button type="button" class="btn pri home-start" data-go="grammar-review">Ôn ngữ pháp</button>';
-  else if (grammar.fresh === null) main = '<button type="button" class="btn pri home-start" data-go="learn">Bắt đầu học</button>';
-  else main = `<p class="home-done">Xong hết việc hôm nay 🎉</p>
-    <button type="button" class="btn home-start" data-go="practice">Luyện câu thêm</button>`;
+  const allDone = !wordWork && !bookDue && grammar.fresh !== null && !grammarWork;
+  const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
-  $('#home-greeting').innerHTML = `<p class="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</p>
-    <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p>`;
+  $('#home-greeting').innerHTML = `<div><p class="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</p>
+    <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>
+    ${allDone ? '<p class="home-done">Xong hết việc hôm nay 🎉</p>' : ''}`;
 
-  $('#home-today').innerHTML = `<h2>Hôm nay</h2>
-    ${row('learn', 'Từ vựng', [[wordDue, 'cần ôn', true], [words.newLeft, 'từ mới còn lại'], [words.done, 'đã làm']])}
-    ${row('grammar', 'Ngữ pháp', [[grammar.due, 'cần ôn', true], [grammar.fresh, 'điểm mới còn lại']])}
-    ${Object.keys(X.words).length ? row('wordbook', 'Sổ từ', [[bookDue, 'cần ôn', true]]) : ''}
-    <div class="home-main">${main}</div>`;
+  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'từ mới còn lại'], [words.done, 'đã làm hôm nay']]);
+  setButton($('#home-words-go'), wordWork, 'Học từ', 'Học thêm từ mới');
 
-  $('#home-activity').innerHTML = `<h2>30 ngày gần nhất</h2>${heatmap()}`;
+  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'cần ôn', true], [grammar.fresh, 'điểm mới còn lại']]);
+  setButton($('#home-grammar-go'), grammarWork, 'Ôn ngữ pháp', 'Mở danh sách');
+  $('#home-grammar-go').dataset.go = grammarWork ? 'grammar-review' : 'grammar';
+
+  $('#home-book-nums').innerHTML = nums([[bookDue, 'cần ôn', true], [bookSize, 'từ đã lưu']]);
+  $('#home-book-hint').textContent = bookSize
+    ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
+    : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
+
+  $('#home-practice').classList.toggle('home-suggest', allDone);
+  $('#home-practice button').classList.toggle('pri', allDone);
+
+  $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 
   $('#home-grammar-progress').innerHTML = grammar.levels.map(({ level, learned, size }) =>
-    `<div class="lv"><span>HSK ${esc(level)}</span><div class="track"><i class="m" style="width:${learned / size * 100}%"></i></div><span>${learned} / ${size} điểm</span></div>`
+    `<div class="lv"><span>HSK ${esc(level)}</span><div class="track"><i class="m" style="width:${learned / size * 100}%"></i></div><span>${learned} / ${size}</span></div>`
   ).join('') || '<p class="count">Đang tải ngữ pháp…</p>';
 
   $('#home-nudges').innerHTML = nudges();
