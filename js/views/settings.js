@@ -1,6 +1,9 @@
 import { $ } from '../ui.js';
 import { LEVELS, levelOf } from '../data.js';
-import { S, cfg, meta, markDirty, mergeCards, mergeMeta, autoplayExamples, setAutoplayExamples } from '../store.js';
+import {
+  S, G, cfg, meta, grammarDay, grammarLimit, setGrammarLimit, markDirty,
+  mergeCards, mergeMeta, mergeGrammarDay, autoplayExamples, setAutoplayExamples
+} from '../store.js';
 import { MODES } from '../srs.js';
 import { speak } from '../audio.js';
 
@@ -10,11 +13,13 @@ export function renderSettings() {
   $('#cMode').innerHTML = Object.entries(MODES).map(([key, label]) =>
     `<label><input type="checkbox" value="${key}" ${cfg.modes[key] ? 'checked' : ''}>${label}</label>`).join('');
   $('#cNew').value = String(cfg.newPerDay);
+  $('#cGrammarNew').value = String(grammarLimit());
   $('#cRate').value = String(cfg.rate);
   $('#cAutoplay').checked = autoplayExamples();
 }
 
 export function initSettings(onChange) {
+  for (let n = 0; n <= 10; n++) $('#cGrammarNew').add(new Option(n, n));
   function cfgChanged() {
     meta.t = Date.now();
     markDirty('meta');
@@ -38,6 +43,10 @@ export function initSettings(onChange) {
     cfg.newPerDay = +event.target.value;
     cfgChanged();
   };
+  $('#cGrammarNew').onchange = event => {
+    setGrammarLimit(+event.target.value);
+    onChange({ grammarOnly: true });
+  };
   $('#cRate').onchange = event => {
     cfg.rate = +event.target.value;
     cfgChanged();
@@ -46,10 +55,10 @@ export function initSettings(onChange) {
   $('#cAutoplay').onchange = event => setAutoplayExamples(event.target.checked);
 
   $('#bCopy').onclick = async () => {
-    const text = JSON.stringify({ S, cfg, meta });
+    const text = JSON.stringify({ S, G, cfg, meta, grammarDay, grammarNewPerDay: grammarLimit() });
     try {
       await navigator.clipboard.writeText(text);
-      $('#impMsg').textContent = 'Đã chép ' + Object.keys(S).length + ' thẻ vào bộ nhớ tạm.';
+      $('#impMsg').textContent = 'Đã chép ' + (Object.keys(S).length + Object.keys(G).length) + ' thẻ vào bộ nhớ tạm.';
     } catch {
       $('#tImp').value = text;
       $('#impMsg').textContent = 'Không chép tự động được — bản sao lưu đã nằm trong ô trên, bạn tự chép nhé.';
@@ -59,9 +68,16 @@ export function initSettings(onChange) {
     try {
       const backup = JSON.parse($('#tImp').value);
       const words = Object.keys(backup.S || {});
-      if (!words.length) throw new Error();
+      const grammar = Object.entries(backup.G || {});
+      if ((!backup.S || typeof backup.S !== 'object' || Array.isArray(backup.S)) && !Object.hasOwn(backup, 'G')) throw new Error();
+      if (Object.hasOwn(backup, 'G') && (!backup.G || typeof backup.G !== 'object' || Array.isArray(backup.G)
+          || grammar.some(([id, card]) => !/^(?:[1-6]-\d+|x-[a-z]+)$/.test(id) || !Array.isArray(card)
+            || card.length !== 6 || !card.every(Number.isFinite)))) throw new Error();
       mergeCards(backup.S);
       const keys = new Set(words.map(levelOf).filter(Boolean).map(level => 'L' + level));
+      if (mergeCards(backup.G, G)) keys.add('G');
+      mergeGrammarDay(backup.grammarDay);
+      setGrammarLimit(backup.grammarNewPerDay);
       if (backup.meta) {
         mergeMeta({ meta: backup.meta, cfg: backup.cfg, t: Date.now() });
         keys.add('meta');
@@ -69,7 +85,7 @@ export function initSettings(onChange) {
       markDirty(...keys);
       renderSettings();
       onChange();
-      $('#impMsg').textContent = 'Đã nhập ' + words.length + ' thẻ.';
+      $('#impMsg').textContent = 'Đã nhập ' + (words.length + grammar.length) + ' thẻ.';
     } catch {
       $('#impMsg').textContent = 'Nội dung dán vào không đúng định dạng sao lưu.';
     }

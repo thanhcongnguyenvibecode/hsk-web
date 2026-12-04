@@ -2,12 +2,12 @@ import { $ } from './ui.js';
 import { LEVELS, levelOf } from './data.js';
 import { today } from './srs.js';
 import {
-  S, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
+  S, G, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
   mergeCards, mergeMeta, newerCard, hasNewerMeta
 } from './store.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
-const KEYS = ['meta', ...LEVELS.map(level => 'L' + level)];
+const KEYS = ['meta', ...LEVELS.map(level => 'L' + level), 'G'];
 const LOCAL = 'Chỉ lưu trên máy này';
 let connection;
 let timer;
@@ -63,6 +63,8 @@ async function pull(active) {
     const remoteMeta = snaps[0].exists ? snaps[0].data() : null;
     const cfgChanged = mergeMeta(remoteMeta);
     const remoteShards = snaps.map(snap => snap.exists ? snap.data().cards : undefined);
+    const remoteGrammar = remoteShards.at(-1);
+    const grammarChanged = mergeCards(remoteGrammar, G);
     let cardsChanged = false;
     for (const level of LEVELS) {
       if (mergeCards(remoteShards[level])) cardsChanged = true;
@@ -72,9 +74,10 @@ async function pull(active) {
       const level = levelOf(word);
       if (level && newerCard(card, remoteShards[level]?.[word])) dirty.add('L' + level);
     }
+    if (Object.entries(G).some(([id, card]) => newerCard(card, remoteGrammar?.[id]))) dirty.add('G');
     if (hasNewerMeta(remoteMeta)) dirty.add('meta');
     saveLocal();
-    active.onUpdate({ cfgChanged, cardsChanged });
+    active.onUpdate({ cfgChanged, cardsChanged, grammarChanged });
   } finally {
     clearTimeout(timeout);
   }
@@ -90,6 +93,8 @@ async function flush(active) {
       if (key === 'meta') {
         await active.db.doc('srs/meta').set({ cfg, meta: pruneMeta(), t: meta.t || Date.now() });
         if (active === connection) saveLocal();
+      } else if (key === 'G') {
+        await active.db.doc('srs/G').set({ cards: { ...G } });
       } else {
         const level = +key.slice(1);
         const cards = Object.fromEntries(Object.entries(S).filter(([word]) => levelOf(word) === level));

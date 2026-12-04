@@ -13,7 +13,7 @@ export const levelOf = word => index.get(word);
 export const levelSize = level => hanziByLevel[level - 1].length;
 export const loadedLevel = (level, program) => loaded.get(program + '/' + level);
 export const hasLevel = (level, program) => loaded.has(program + '/' + level);
-export const strip = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+export const strip = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/đ/g, 'd');
 
 export async function fetchData(path) {
   const url = new URL('../data/' + path, import.meta.url);

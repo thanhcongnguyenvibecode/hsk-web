@@ -21,8 +21,20 @@ export function stateOf(word) {
 }
 
 export function grade(word, g, isNew) {
+  const card = gradedCard(S[word], g, isNew);
+  S[word] = card;
   const d = today();
-  let [, ivl, ease, reps, lap] = S[word] || [d, 0, 250, 0, 0, 0];
+  const day = meta.days[d] || (meta.days[d] = { r: 0, n: 0, ok: 0 });
+  if (isNew) day.n++;
+  else day.r++;
+  if (g > 0) day.ok++;
+  meta.t = Date.now();
+  markDirty('L' + levelOf(word), 'meta');
+}
+
+export function gradedCard(card, g, isNew = !card) {
+  const d = today();
+  let [, ivl, ease, reps, lap, ts] = card || [d, 0, 250, 0, 0, 0];
   if (isNew || !reps) {
     ivl = [0, 1, 3, 30][g];
   } else if (g === 0) {
@@ -41,13 +53,7 @@ export function grade(word, g, isNew) {
 
   ivl = Math.min(ivl, 365);
   const due = d + (g === 0 ? 0 : ivl);
-  S[word] = [due, ivl, ease, reps + 1, lap, Date.now()];
-  const day = meta.days[d] || (meta.days[d] = { r: 0, n: 0, ok: 0 });
-  if (isNew) day.n++;
-  else day.r++;
-  if (g > 0) day.ok++;
-  meta.t = Date.now();
-  markDirty('L' + levelOf(word), 'meta');
+  return [due, ivl, ease, reps + 1, lap, Math.max(Date.now(), (ts || 0) + 1)];
 }
 
 export function counts() {

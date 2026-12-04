@@ -7,6 +7,7 @@ import { renderDict } from './views/dict.js';
 import { initSettings, renderSettings } from './views/settings.js';
 import { initRestore, openRestore, resetRestore } from './views/restore.js';
 import { resetPractice, resumePractice } from './views/practice.js';
+import { initGrammar, refreshGrammar, resetGrammar } from './views/grammar.js';
 
 function showTab(tab) {
   const changed = $('#v-' + tab).hidden;
@@ -15,9 +16,13 @@ function showTab(tab) {
     const active = button.dataset.tab === (tab === 'restore' ? 'learn' : tab);
     button.setAttribute('aria-selected', active);
   });
-  for (const view of ['learn', 'dict', 'practice', 'set', 'restore']) $('#v-' + view).hidden = view !== tab;
+  for (const view of ['learn', 'dict', 'grammar', 'practice', 'set', 'restore']) $('#v-' + view).hidden = view !== tab;
   if (tab === 'dict') renderDict();
-  if (tab === 'learn') renderStats();
+  if (tab === 'learn') {
+    renderStats();
+    refreshGrammar();
+  }
+  if (tab === 'grammar') refreshGrammar();
   if (tab === 'restore') openRestore();
   if (tab === 'practice' && changed) resumePractice();
 }
@@ -34,6 +39,11 @@ $('#close-restore').onclick = () => {
   showTab('learn');
   $('#open-restore').focus();
 };
+$('#grammar-link').onclick = event => {
+  event.preventDefault();
+  showTab('grammar');
+  $('#grammar-start').focus();
+};
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js', { type: 'module', updateViaCache: 'none' }).catch(() => {});
@@ -41,7 +51,10 @@ if ('serviceWorker' in navigator) {
 
 loadLocal();
 initAudio();
-initSettings(() => {
+initGrammar();
+initSettings(({ grammarOnly } = {}) => {
+  resetGrammar();
+  if (grammarOnly) return;
   resetPractice();
   startSession();
 });
@@ -52,17 +65,19 @@ startSession();
 
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
-    initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged }) => {
+    initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged }) => {
       if (accountChanged) resetRestore();
       if (accountChanged || cfgChanged) {
         if (!$('#v-practice').hidden) stopAudio();
         resetPractice();
+        resetGrammar();
         $('#tImp').value = '';
         $('#impMsg').textContent = '';
         renderSettings();
         startSession();
       } else {
         refreshLearn(cardsChanged);
+        if (grammarChanged) refreshGrammar();
       }
       if (!$('#v-dict').hidden) renderDict();
     });

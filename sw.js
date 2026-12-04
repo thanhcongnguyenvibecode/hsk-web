@@ -10,6 +10,7 @@ const shell = new Set([
   'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/main.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
   'js/sentences.js', 'js/views/practice.js',
+  'js/grammar.js', 'js/order.js', 'js/views/grammar.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
   'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'

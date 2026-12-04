@@ -4,6 +4,7 @@ import { cfg, S } from '../store.js';
 import { reviewToday } from '../srs.js';
 import { playSentence, stopAudio } from '../audio.js';
 import { audioButtons, loadSentences, meaning, sentenceDetails } from '../sentences.js';
+import { makeOrder, orderMatches, orderChips, moveChip } from '../order.js';
 
 const TYPES = { listen: 'Nghe chọn nghĩa', order: 'Sắp xếp câu', fill: 'Điền từ' };
 const view = $('#practice-card');
@@ -24,14 +25,8 @@ function makeItem(type, word, sentence, pool, peers) {
     return options && { ...item, ...options };
   }
   if (type === 'order') {
-    const tokens = sentence.tokens.map(([token]) => token);
-    if (tokens.length < 3 || tokens.length > 9 || new Set(tokens).size < 2) return null;
-    const chips = shuffle(tokens.map((_, i) => i));
-    if (chips.every((i, j) => tokens[i] === tokens[j])) {
-      const swap = chips.findIndex(i => tokens[i] !== tokens[chips[0]]);
-      [chips[0], chips[swap]] = [chips[swap], chips[0]];
-    }
-    return { ...item, tokens, chips, placed: [] };
+    const order = makeOrder(sentence.tokens.map(([token]) => token));
+    return order && { ...item, ...order };
   }
   const decoys = shuffle(peers.filter(w => w !== word.w && !sentence.chinese.includes(w))).slice(0, 3);
   if (decoys.length < 3) return null;
@@ -143,10 +138,7 @@ function render(advance = false) {
   }
   if (type !== 'listen' && !answered) prompt += `<p>${esc(meaning(sentence))}</p>`;
   if (type === 'order' && !answered) {
-    const chip = i => `<button class="btn hz" lang="zh-CN" data-chip="${i}">${esc(item.tokens[i])}</button>`;
-    prompt += `<p class="qlabel">Chạm vào từng từ để xếp câu. Chạm lại để trả từ về.</p>
-      <div class="sentence-chips placed" role="group" aria-label="Các từ đã xếp">${item.placed.map(chip).join('')}</div>
-      <div class="sentence-chips" role="group" aria-label="Các từ để chọn">${item.chips.filter(i => !item.placed.includes(i)).map(chip).join('')}</div>`;
+    prompt += orderChips(item);
   }
   if (item.options) {
     prompt += `<div class="opts ${type === 'fill' ? 'hzs' : ''}">${item.options.map((option, i) => {
@@ -174,7 +166,7 @@ function check(item) {
   if (item.correct != null) return;
   if (item.type === 'order') {
     if (!item.placed.length) return;
-    item.correct = item.placed.map(i => item.tokens[i]).join('') === item.sentence.chinese.replace(/[\p{P}\s]/gu, '');
+    item.correct = orderMatches(item, item.sentence.chinese);
   } else {
     if (item.pick == null) return;
     item.correct = item.options[item.pick] === item.answer;
@@ -208,9 +200,7 @@ view.addEventListener('click', event => {
   if (button.dataset.choice != null) choose(item, +button.dataset.choice);
   if (button.dataset.chip != null && item.correct == null) {
     const i = +button.dataset.chip;
-    const index = item.placed.indexOf(i);
-    if (index < 0) item.placed.push(i);
-    else item.placed.splice(index, 1);
+    moveChip(item, i);
     render();
     if (event.detail === 0) view.querySelector('[data-chip="' + i + '"]').focus();
   }

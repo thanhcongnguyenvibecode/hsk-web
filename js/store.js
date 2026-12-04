@@ -10,6 +10,9 @@ const defaults = () => ({
 });
 
 export let S = Object.create(null);
+export let G = Object.create(null);
+export let grammarDay = { day: 0, n: 0 };
+let grammarNewPerDay;
 export let cfg = defaults();
 export let meta = { days: {} };
 export const dirty = new Set();
@@ -17,6 +20,15 @@ let uid = null;
 let onChange = () => {};
 
 const storageKey = () => uid ? LOCAL_KEY + ':' + uid : LOCAL_KEY;
+const validGrammarLimit = n => Number.isInteger(n) && n >= 0 && n <= 10;
+
+export const grammarLimit = () => grammarNewPerDay ?? 3;
+
+export function setGrammarLimit(n) {
+  if (!validGrammarLimit(n)) return;
+  grammarNewPerDay = n;
+  saveLocal();
+}
 
 export function autoplayExamples() {
   try { return localStorage.getItem(storageKey() + ':example-autoplay') === 'true'; }
@@ -34,6 +46,9 @@ function readLocal() {
     saved = JSON.parse(localStorage.getItem(storageKey()) || 'null');
   } catch {}
   S = Object.assign(Object.create(null), saved?.S);
+  G = Object.assign(Object.create(null), saved?.G);
+  grammarDay = saved?.grammarDay ?? { day: 0, n: 0 };
+  grammarNewPerDay = validGrammarLimit(saved?.grammarNewPerDay) ? saved.grammarNewPerDay : undefined;
   cfg = Object.assign(defaults(), saved?.cfg);
   meta = { days: {}, ...saved?.meta };
 }
@@ -47,7 +62,7 @@ export function loadLocal() {
 
 export function saveLocal() {
   try {
-    localStorage.setItem(storageKey(), JSON.stringify({ S, cfg, meta }));
+    localStorage.setItem(storageKey(), JSON.stringify({ S, G, cfg, meta, grammarDay, grammarNewPerDay }));
     return true;
   } catch {
     return false;
@@ -56,13 +71,16 @@ export function saveLocal() {
 
 export function useAccount(nextUid) {
   if (uid === nextUid) return false;
-  const guest = uid ? null : { S, cfg, meta };
+  const guest = uid ? null : { S, G, cfg, meta, grammarDay, grammarNewPerDay };
   uid = nextUid;
   dirty.clear();
   readLocal();
 
   if (guest && uid) {
     mergeCards(guest.S);
+    mergeCards(guest.G, G);
+    mergeGrammarDay(guest.grammarDay);
+    grammarNewPerDay ??= guest.grammarNewPerDay;
     mergeMeta({ cfg: guest.cfg, meta: guest.meta, t: guest.meta.t });
   }
   const saved = saveLocal();
@@ -91,15 +109,22 @@ export function newerCard(card, other) {
   return !Array.isArray(other) || card[5] > other[5] || (card[5] === other[5] && card[3] > other[3]);
 }
 
-export function mergeCards(remote) {
+export function mergeCards(remote, cards = S) {
   let changed = false;
-  for (const [word, card] of Object.entries(remote || {})) {
-    if (Array.isArray(card) && newerCard(card, S[word])) {
-      S[word] = card;
+  for (const [id, card] of Object.entries(remote || {})) {
+    if (Array.isArray(card) && newerCard(card, cards[id])) {
+      cards[id] = card;
       changed = true;
     }
   }
   return changed;
+}
+
+export function mergeGrammarDay(value) {
+  if (!Number.isInteger(value?.day) || !Number.isInteger(value?.n) || value.n < 0) return;
+  if (value.day > grammarDay.day || (value.day === grammarDay.day && value.n > grammarDay.n)) {
+    grammarDay = { day: value.day, n: value.n };
+  }
 }
 
 const dayTotal = day => day.r + day.n;

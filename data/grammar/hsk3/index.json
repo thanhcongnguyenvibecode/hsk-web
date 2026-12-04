@@ -1,0 +1,1390 @@
+{
+  "1": [
+    {
+      "id": "1-01",
+      "title": "Từ chỉ vị trí 上、下、里、外",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-02",
+      "title": "Biết làm và có thể làm 会、能",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-03",
+      "title": "Muốn làm và định làm 想、要",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-04",
+      "title": "Từ để hỏi 多、多少、几、哪、什么、谁、怎么",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-05",
+      "title": "Đại từ xưng hô 我、你、您、他、她、我们",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-06",
+      "title": "Chỉ gần và xa 这、那、这儿、那里",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-07",
+      "title": "Số đếm 一、二、两、十、百、半",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-08",
+      "title": "Lượng từ đếm đồ vật 杯、本、个、家、间",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-09",
+      "title": "Mức độ 很、非常、太、真、最",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-10",
+      "title": "Đều và cùng nhau 都、一起、一块儿",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-11",
+      "title": "Thời điểm làm việc 马上、先、有时、在、正、正在",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-12",
+      "title": "Tần suất và làm lại 常、常常、再",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-13",
+      "title": "Bổ sung việc hoặc người 还、也",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-14",
+      "title": "Phủ định 不、没、没有、别",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-15",
+      "title": "Điểm xuất phát 从",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-16",
+      "title": "Nơi làm việc 在",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-17",
+      "title": "Làm việc với ai 跟、和",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-18",
+      "title": "So sánh hơn với 比",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-19",
+      "title": "Nối từ bằng 跟、和 và hỏi bằng 还是",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-20",
+      "title": "Hai chữ de: 的 trước danh từ, 地 trước động từ",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-21",
+      "title": "Đánh dấu việc đã làm bằng 了",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-22",
+      "title": "Trợ từ cuối câu 吧、了、吗、呢",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "1-23",
+      "title": "Cụm chỉ số lượng 三本、两杯",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "1-24",
+      "title": "Chủ ngữ là danh từ hoặc đại từ 衣服、他",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "1-25",
+      "title": "Nói chủ ngữ làm gì hay thế nào 病了、学中文",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "1-26",
+      "title": "Tân ngữ là người hoặc vật 面包、我",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "1-27",
+      "title": "Từ bổ nghĩa trước danh từ 中文书、新书包",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "1-28",
+      "title": "Từ bổ nghĩa trước động từ hoặc tính từ 不、非常",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "1-29",
+      "title": "Câu kể hành động 买、去",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-30",
+      "title": "Câu miêu tả bằng tính từ 很干净、最认真",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-31",
+      "title": "Câu không cần nêu chủ ngữ 下雨了、车",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-32",
+      "title": "Câu kể khẳng định hay phủ định 做晚饭、不喜欢",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-33",
+      "title": "Câu hỏi có-không bằng 吗",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-34",
+      "title": "Câu yêu cầu và lời cấm 请、别",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-35",
+      "title": "Câu cảm thán 太⋯⋯了、真⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-36",
+      "title": "Giới thiệu và xác định bằng 是",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-37",
+      "title": "Sở hữu với 有 và 没有",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-38",
+      "title": "Câu so sánh tính chất A 比 B",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-39",
+      "title": "Đặt hai ý ngang hàng cạnh nhau 喜欢⋯⋯，喜欢⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "1-40",
+      "title": "Thay đổi tình trạng với 了",
+      "cat": "Trạng thái hành động"
+    },
+    {
+      "id": "1-41",
+      "title": "Việc đã thực hiện: động từ + 了",
+      "cat": "Trạng thái hành động"
+    },
+    {
+      "id": "1-42",
+      "title": "Việc đang diễn ra 在、正在",
+      "cat": "Trạng thái hành động"
+    },
+    {
+      "id": "1-43",
+      "title": "Nói giá tiền 元、块、角、毛、分",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "1-44",
+      "title": "Nói ngày, giờ và phút 月、日、点、分、半",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "1-45",
+      "title": "Biến câu kể thành câu hỏi với 吗",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "1-46",
+      "title": "Hỏi thông tin bằng 多、几、谁、哪、怎么",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "1-47",
+      "title": "Hỏi chọn giữa hai phương án với 还是",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "1-48",
+      "title": "Hỏi có hay không với dạng 贵不贵",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "x-erhua",
+      "title": "Âm cuốn lưỡi 儿 trong 哪儿、玩儿、一会儿",
+      "cat": "Khác"
+    }
+  ],
+  "2": [
+    {
+      "id": "2-01",
+      "title": "Khả năng xảy ra với 可能",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-02",
+      "title": "Nên hoặc đến lúc làm gì với 该、应该",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-03",
+      "title": "Sẵn lòng làm gì với 愿意",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-04",
+      "title": "Lặp động từ để làm thử hoặc làm một chút 想一想、看看",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-05",
+      "title": "Hỏi bao lâu, vì sao và thế nào 多久、为什么、怎么样",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-06",
+      "title": "Chỉ mọi người, người khác và bản thân 大家、别人、自己",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-07",
+      "title": "Chỉ cách làm hoặc mức độ 这么、那么、这样、那样",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-08",
+      "title": "Lặp tính từ để tả rõ hơn 高高的、干干净净的",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-09",
+      "title": "Số lớn theo 千、万、亿",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-10",
+      "title": "Lượng từ cho tầng, thư, đồ đạc, người 层、封、件、条、位",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-11",
+      "title": "Đếm số lần với 遍、次、场、回、下",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-12",
+      "title": "Đếm thời lượng 分钟、年、天、周",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-13",
+      "title": "Mức độ 多么、好、更、特别、挺、有点儿",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-14",
+      "title": "Toàn bộ, tổng cộng và chỉ 全、一共、只",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-15",
+      "title": "Vừa mới, vẫn, đột nhiên, suốt, đã 刚、还、忽然、一直、已经",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-16",
+      "title": "Thường xuyên, lặp lại hoặc làm lại 经常、老是、又、重新",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-17",
+      "title": "Nêu kết quả bằng 就",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-18",
+      "title": "Làm có chủ ý với 故意",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-19",
+      "title": "Phải, khoảng chừng, có lẽ 必须、差不多、好像、一定、也许",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-20",
+      "title": "Sắc thái thời điểm và số lượng 才、都、就、正好",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-21",
+      "title": "Lấy một việc làm mốc thời gian với 当⋯⋯的时候",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-22",
+      "title": "Chỉ hướng di chuyển với 往",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-23",
+      "title": "Hướng về đâu với 向",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-24",
+      "title": "Đi từ hoặc đi qua một chỗ với 从",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-25",
+      "title": "Thái độ hoặc lời nói hướng về ai với 对",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-26",
+      "title": "Làm gì cho ai với 给",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-27",
+      "title": "Khoảng cách đến nơi hoặc lúc nào với 离",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-28",
+      "title": "Vì ai hoặc vì việc gì với 为",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-29",
+      "title": "Nêu lựa chọn trong câu kể với 或、或者",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-30",
+      "title": "Nối hai ý với 但是、而且、如果、虽然、只要",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-31",
+      "title": "Tả cách làm bằng 得",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-32",
+      "title": "Từng làm gì với 过",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-33",
+      "title": "Trạng thái được giữ với 着",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-34",
+      "title": "Sắc thái cuối câu với 啊、吧、的",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-35",
+      "title": "Đặt điều kiện và kết thúc danh sách 的话、等",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-36",
+      "title": "Mở đầu cuộc điện thoại với 喂",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "2-37",
+      "title": "Năm cách ghép cụm từ cơ bản 新球鞋、听清楚",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-38",
+      "title": "Cụm với 的 thay danh từ và cụm nhiều động từ 我的、去买菜",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-39",
+      "title": "Cụm có vai trò như danh từ 我的朋友、三本书",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-40",
+      "title": "Cụm có vai trò như động từ 看电视、写完",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-41",
+      "title": "Cụm có vai trò như tính từ 很干净、不太贵",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-42",
+      "title": "Chẳng mấy chốc với 不一会儿",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-43",
+      "title": "Kể ví dụ không hết với 什么的",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-44",
+      "title": "Càng ngày càng với 越来越",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "2-45",
+      "title": "Khuyên nên làm một việc với 还是⋯⋯吧",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "2-46",
+      "title": "Vừa thế này vừa thế kia với 又⋯⋯又⋯⋯",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "2-47",
+      "title": "Trước và sau một mốc 以前、以后、前、后",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "2-48",
+      "title": "Nói ngày, thời tiết hay số lượng trực tiếp 晴天、星期五",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-49",
+      "title": "Nêu kết quả bằng 错、懂、好、清楚、完",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-50",
+      "title": "Hướng của hành động 来、去、上、下、进、出、回",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-51",
+      "title": "Nói làm nhanh hay vui thế nào với 得",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-52",
+      "title": "Nói làm bao nhiêu lần hoặc làm một chút 一次、一下儿",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-53",
+      "title": "Nêu mức chênh sau tính từ 两岁、一点儿",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "2-54",
+      "title": "Câu về tuổi, ngày và thời tiết không cần 是 阴天、二十岁",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-55",
+      "title": "Nói ai cao đến mức nào hoặc cao bằng ai với 有",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-56",
+      "title": "Nói ở đâu có gì với 放着、站着",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-57",
+      "title": "Xếp hai hành động nối tiếp 开门出去、吃完饭去⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-58",
+      "title": "So sánh hơn, kém hoặc ngang mức với 比、不如、有",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-59",
+      "title": "So sánh sự giống nhau với 跟⋯⋯一样、相同",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-60",
+      "title": "Nhấn mạnh chi tiết việc đã rồi với 是⋯⋯的",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-61",
+      "title": "Động từ có hai tân ngữ 给妹妹一本书",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-62",
+      "title": "Hai vế kể việc nối tiếp 先⋯⋯再/然后⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-63",
+      "title": "Vế sau nói thêm một bước 去过，去过两次",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-64",
+      "title": "Nêu hai lựa chọn 坐火车，还是坐飞机？",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-65",
+      "title": "Hai vế trái chiều không cần 但是",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-66",
+      "title": "Nêu giả thiết mà không dùng 如果",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-67",
+      "title": "Chỉ cần điều kiện đủ với 只要⋯⋯就⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-68",
+      "title": "Nói nguyên nhân và kết quả không cần 因为",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-69",
+      "title": "Vừa làm A là B xảy ra 一⋯⋯就⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "2-70",
+      "title": "Giữ nguyên trạng thái với 动词 + 着",
+      "cat": "Trạng thái hành động"
+    },
+    {
+      "id": "2-71",
+      "title": "Kể trải nghiệm đã có với ⋯⋯过",
+      "cat": "Trạng thái hành động"
+    },
+    {
+      "id": "2-72",
+      "title": "Nói thứ tự với 第",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "2-73",
+      "title": "Số ước chừng bằng 两三个、十几",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "2-74",
+      "title": "Chỉ chính xác người, vật hoặc chỗ với 就",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "2-75",
+      "title": "Hỏi người nghe có đồng ý với 好吗、可以吗、行吗、怎么样",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "2-76",
+      "title": "Hỏi lúc nào, kiểu gì và lý do 什么时候、什么样、为什么",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "2-77",
+      "title": "Hỏi tiếp “còn…?” bằng 呢",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "2-78",
+      "title": "Hỏi xác nhận bằng 是不是",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "2-79",
+      "title": "Hỏi để xác nhận điều mình đoán bằng 吧",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "2-80",
+      "title": "Đến lúc làm rồi với 该⋯⋯了",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "2-81",
+      "title": "Báo chuyện sắp xảy ra 要、快要、就要⋯⋯了",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "x-yibian",
+      "title": "Làm hai việc cùng lúc với 一边⋯⋯一边⋯⋯",
+      "cat": "Khác"
+    }
+  ],
+  "3": [
+    {
+      "id": "3-01",
+      "title": "Tiền tố trước tên gọi và số thứ tự 第、老、小",
+      "cat": "Thành phần của từ"
+    },
+    {
+      "id": "3-02",
+      "title": "Hậu tố trong từ quen thuộc 儿、家、们、头、子",
+      "cat": "Thành phần của từ"
+    },
+    {
+      "id": "3-03",
+      "title": "Dám làm việc gì với 敢",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-04",
+      "title": "Cần người, vật hoặc hành động với 需要",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-05",
+      "title": "Từ chỉ hành động có thể tách 帮忙、点头、见面",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-07",
+      "title": "Dùng từ hỏi để chỉ bất cứ ai hay gì với 谁都、什么都",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-08",
+      "title": "Chỉ mỗi, các và bất kỳ với 各、各位、各种、每、任何",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-09",
+      "title": "Đếm theo hình dạng và loại 把、架、群、双、台、张、只、种",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-10",
+      "title": "Đếm bữa, ngụm và cái nhìn với 顿、口、眼",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-11",
+      "title": "Lặp lượng từ để nói từng người, từng việc 个个、件件",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-12",
+      "title": "Nói mức độ hoặc so thêm 比较、更加、还、相当",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-13",
+      "title": "Giới hạn và mức tối thiểu 光、仅、仅仅、就、至少",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-14",
+      "title": "Mốc và diễn biến theo thời gian 本来、才、曾经、从来、赶紧、立刻",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-15",
+      "title": "Thói quen và xu hướng 通常、往往、总是",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-16",
+      "title": "Làm xong việc trước rồi mới làm việc sau với 再",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-17",
+      "title": "Làm lẫn nhau, hết sức hoặc đích thân 互相、尽量、亲自、相互",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-18",
+      "title": "Đoán chừng với 大概 và 恐怕",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-19",
+      "title": "Thể hiện thái độ với 白、并、果然、难道、只好、终于",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-20",
+      "title": "Nêu nơi xuất phát hoặc lối vào với 由",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-21",
+      "title": "Kể thay đổi từ một mốc quá khứ với 自从",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-22",
+      "title": "Hướng mặt hoặc hành động với 朝",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-23",
+      "title": "Làm việc vì hoặc cho ai với 为",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-24",
+      "title": "Hướng việc học hay lời xin phép về ai với 向",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-25",
+      "title": "Nêu nguyên nhân với 由于 và 因为",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-26",
+      "title": "Nêu mục đích với 为了",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-27",
+      "title": "Đưa vật bị tác động lên trước với 把、被、叫、让",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-28",
+      "title": "Trừ ra hoặc thêm vào với 除了",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-29",
+      "title": "Làm theo quy tắc hay căn cứ với 按、按照",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-30",
+      "title": "Thêm ý, nêu điều kiện và kết quả với 并且、另外、要是、因此、只有",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "3-33",
+      "title": "Lặp cụm số lượng để nói từng nhóm 一排一排、两个两个",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "3-34",
+      "title": "Phủ định hai đặc điểm để chỉ mức vừa 不冷不热、不多不少",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "3-36",
+      "title": "Trông có vẻ với 看上去",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "3-37",
+      "title": "Có rất nhiều, chẳng thiếu với 有的是",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "3-38",
+      "title": "Ngoài điều đã nêu với 除了⋯⋯以外，还/也/都⋯⋯",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "3-39",
+      "title": "Bắt đầu tính từ một mốc với 从⋯⋯起",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "3-40",
+      "title": "Đặt nhận xét trong góc nhìn của ai với 对⋯⋯来说",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "3-41",
+      "title": "Không một chút nào với 一⋯⋯也/都不/没",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "3-43",
+      "title": "Lấy hành động hoặc đặc điểm làm chủ đề 哭、早一点儿来",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-45",
+      "title": "Mô tả danh từ bằng cả một hành động 跳舞的女孩儿",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-46",
+      "title": "Đạt được, giữ được hoặc mang đi với 到、住、走",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-47",
+      "title": "Nói hướng bằng hai phần 拿出来、走进去",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-48",
+      "title": "Làm được hay không với 得/不 đứng giữa động từ và kết quả",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-49",
+      "title": "Nhấn mức độ cao ở sau với 得很、极了、死了",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-50",
+      "title": "Đặt người hoặc nơi cạnh số lần 找了他两次",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-51",
+      "title": "Nói hành động kéo dài bao lâu 学了两年",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "3-53",
+      "title": "Nêu người hoặc vật rồi tả một mặt 身体好、颜色好看",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-54",
+      "title": "Đưa vật đang xử lý lên trước với 把",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-55",
+      "title": "Câu bị động có người gây ra 被、叫、让",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-56",
+      "title": "Nói cách đi hoặc đi để làm gì 坐飞机去、去超市买",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-57",
+      "title": "Bảo hoặc cử ai làm gì 叫他介绍、派我来",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-58",
+      "title": "So sánh cách thực hiện với 比⋯⋯得⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-59",
+      "title": "Lặp động từ để thêm nhận xét 打篮球打得好",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-60",
+      "title": "Nối hai điều cùng đúng với 也⋯⋯，也⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-61",
+      "title": "Lúc thế này, lúc thế kia với 一会儿⋯⋯一会儿⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-62",
+      "title": "Nhìn sự việc từ hai mặt 一方面⋯⋯另一方面⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-63",
+      "title": "Vừa làm việc này, vừa làm việc kia với 又⋯⋯，又⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-64",
+      "title": "Nói thứ tự các bước 首先⋯⋯然后⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-65",
+      "title": "Nối thêm một việc bằng 并且",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-66",
+      "title": "Không chỉ mà còn với 不仅/不光⋯⋯还/而且⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-67",
+      "title": "Hoặc thế này hoặc thế kia với 不是⋯⋯就是⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-69",
+      "title": "Nói nếu trong hội thoại với 要是⋯⋯就⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-70",
+      "title": "Chỉ khi có điều kiện này mới với 只有⋯⋯才⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-71",
+      "title": "Từ nguyên nhân đến kết quả với 由于⋯⋯所以/因此⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-73",
+      "title": "Vừa xong một việc thì làm tiếp ⋯⋯了⋯⋯就⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "3-76",
+      "title": "Hỏi để nhắc hoặc phản bác với 不是⋯⋯吗、难道⋯⋯吗",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "3-77",
+      "title": "Khẳng định mạnh hơn với 是 trước nhận xét",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "3-78",
+      "title": "Hỏi bằng giọng với 今天是星期六？",
+      "cat": "Cách đặt câu hỏi"
+    },
+    {
+      "id": "3-79",
+      "title": "Nhấn đã đến mức đó với 都⋯⋯了",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "3-80",
+      "title": "Chấp nhận tình hình với X 就 X 吧",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "3-81",
+      "title": "Bác lời vừa nói với X 什么（啊）",
+      "cat": "Mẫu khẩu ngữ"
+    }
+  ],
+  "4": [
+    {
+      "id": "4-01",
+      "title": "Phải làm gì với 得 (děi)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-02",
+      "title": "Nói về người khác hoặc làm nũng với 人家",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-03",
+      "title": "Đếm theo tá, túi, cuộn, cây và lô 打、袋、根、卷、棵、批",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-04",
+      "title": "Mượn danh từ để đếm 一碗饭、一车人",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-05",
+      "title": "Nhấn mức độ cao với 格外、极、极其",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-06",
+      "title": "Nêu tổng số với 共",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-07",
+      "title": "Đúng giờ, sắp tới, dần dần và nhanh nhất 按时、即将、急忙、渐渐、尽快",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-08",
+      "title": "Lặp đi lặp lại có chủ ý với 一再、再三",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-09",
+      "title": "Nhấn điều trái với mong đợi bằng 却",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-10",
+      "title": "Nói chưa chắc với 未必",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-11",
+      "title": "Gần như hoặc có vẻ với 几乎、似乎",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-12",
+      "title": "Xác nhận, đảo chiều, ngạc nhiên và hỏi cho rõ 的确、反而、竟然、究竟",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-13",
+      "title": "Nói mốc xuất phát trong văn viết với 自",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-14",
+      "title": "Đặt đối tượng nhận xét với 对于",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-15",
+      "title": "Giới thiệu chủ đề bằng 关于",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-16",
+      "title": "Làm thay hay lo cho ai với 替",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-17",
+      "title": "Nêu căn cứ để làm gì với 根据",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-18",
+      "title": "Nêu vai trò hoặc tư cách với 作为",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-19",
+      "title": "Nối thành phần với 并、以及",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-20",
+      "title": "Nối và chuyển ý với 此外、而、而是、既然、可见、甚至、假如、总之",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-21",
+      "title": "Ví như hoặc trông như với 似的",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-22",
+      "title": "Tiếng kêu cảm thán ở đầu câu 啊",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "4-23",
+      "title": "Cụm nhấn hành động quá mức 大吃大喝、大吵大闹",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-24",
+      "title": "Cụm quen thuộc lặp 一: 一针一线、一五一十",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-25",
+      "title": "Đưa ra suy đoán từ dấu hiệu với 看来",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-26",
+      "title": "Còn kịp hoặc không kịp 来得及、来不及",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-27",
+      "title": "Nói một khả năng chưa chắc với 说不定",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-28",
+      "title": "Nêu nhận xét chung với 一般来说",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-30",
+      "title": "Tính từ một mốc cho đến nay với 自⋯⋯以来",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-31",
+      "title": "Nêu các phần cấu thành với 由⋯⋯组成",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-32",
+      "title": "Giới hạn nhận xét về một mặt với 在⋯⋯方面",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-33",
+      "title": "Đặt sự việc trong điều kiện hoặc phạm vi 在⋯⋯上/下/中",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "4-34",
+      "title": "Lấy cả một ý có chủ ngữ làm chủ đề 他不去、身体健康",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "4-35",
+      "title": "Đưa vật nhận tác động lên đầu 饭吃光了、作业做完了",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "4-36",
+      "title": "Xếp nhiều phần mô tả trước danh từ 漂亮的红围巾",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "4-37",
+      "title": "Dùng 上、出 để nói kết quả như 关上、说出",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "4-38",
+      "title": "Dùng 把 với động từ lặp 擦一擦、检查检查",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-39",
+      "title": "Bị động với 被 khi không nêu người làm",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-40",
+      "title": "Nói có người hoặc vật xuất hiện ở đâu 开来、来了",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-41",
+      "title": "Khen hoặc chê ai vì việc họ làm 表扬他、批评我",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-42",
+      "title": "Dùng 是⋯⋯的 để nhấn mạnh nhận xét",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-43",
+      "title": "Bác một ý rồi sửa bằng 不是⋯⋯而是⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-44",
+      "title": "Nêu hai mặt cùng đúng với 既⋯⋯又/也⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-45",
+      "title": "Xếp các ý theo thứ tự với 首先、其次",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-46",
+      "title": "Kể hành động xảy ra do việc trước với 于是",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-47",
+      "title": "Đẩy ý đến mức đáng ngạc nhiên với 甚至",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-48",
+      "title": "Đặt song song hai phương án với 或者⋯⋯或者⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-49",
+      "title": "Chuyển sang ý đối lập với 然而",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-50",
+      "title": "Nếu không thì với 否则",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-51",
+      "title": "Đặt giả thiết với 假如",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-52",
+      "title": "Đề phòng một khả năng với 万一",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-53",
+      "title": "Dù thế nào kết quả cũng vậy với 不管⋯⋯都/也⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-54",
+      "title": "Bất kể ai hay thế nào với 无论⋯⋯都/也⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-55",
+      "title": "Đã thế thì với 既然⋯⋯就⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-56",
+      "title": "Rút kết luận từ dấu hiệu với 可见",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-57",
+      "title": "Dù đến mức nào vẫn với 哪怕⋯⋯也/还⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-58",
+      "title": "Nói mục đích ở vế sau với 好",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-59",
+      "title": "Đặt hai vế cạnh nhau không cần từ nối 你有事你先走",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-60",
+      "title": "Dù bỏ một việc vẫn quyết làm việc kia 不⋯⋯也⋯⋯",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "4-61",
+      "title": "Ước lượng quanh mốc tròn với 十来、二十来",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "4-62",
+      "title": "Đọc số thập phân, phân số, phần trăm và số lần 点、分之、倍",
+      "cat": "Cách diễn đạt đặc biệt"
+    },
+    {
+      "id": "4-63",
+      "title": "Hỏi để khẳng định hoặc phủ định với 谁不⋯⋯、怎么会⋯⋯",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-64",
+      "title": "Nhấn bằng hai lớp phủ định 没有⋯⋯不⋯⋯",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-65",
+      "title": "Nhấn mạnh chẳng một đơn vị nào 一⋯⋯也没/都不⋯⋯",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-66",
+      "title": "Nhấn bằng “đến cả… cũng” 连⋯⋯也/都⋯⋯",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-67",
+      "title": "Có cơ hội thì tranh thủ với 不X白不X",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-68",
+      "title": "Tính được phần nào hay phần đó với 一X是一X",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-69",
+      "title": "Chẳng có gì đáng để với 没有什么好⋯⋯的",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-70",
+      "title": "Tách bạch hai điều với X是X，Y是Y",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-71",
+      "title": "Đằng nào cũng phải làm với X也得X，不X也得X",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-72",
+      "title": "Chỉ cần làm thế là được với 就是了",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-73",
+      "title": "Nói mỉa hoặc hoài nghi với 还⋯⋯呢",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-74",
+      "title": "Bảo ai cứ làm việc của mình với 你X你的吧",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-75",
+      "title": "Bảo làm thì cứ làm với 让/叫你X你就X",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "4-76",
+      "title": "Dù sao cũng phải làm với 说什么/怎么也得X",
+      "cat": "Cách nhấn mạnh"
+    }
+  ]
+}
