@@ -73,6 +73,9 @@ initHome(target => {
   if (target === 'grammar-review') {
     showTab('grammar');
     $('#grammar-start').click();
+  } else if (target === 'grammar-quick') {
+    showTab('grammar');
+    if ($('#grammar-quick').getAttribute('aria-pressed') !== 'true') $('#grammar-quick').click();
   } else if (target === 'wordbook') {
     showTab('dict');
     if ($('#word-book-filter').getAttribute('aria-pressed') !== 'true') $('#word-book-filter').click();

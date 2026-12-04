@@ -270,7 +270,7 @@ function setQuickControls(enabled) {
   quick = enabled;
   if (quick && !filter.value) filter.value = filter.options[1]?.value ?? '';
   filter.options[0].disabled = quick;
-  $('#grammar-quick').textContent = quick ? 'Thoát đánh dấu' : 'Đánh dấu nhanh';
+  $('#grammar-quick').textContent = quick ? 'Thoát đánh dấu' : 'Đánh dấu điểm đã biết';
   $('#grammar-quick').setAttribute('aria-pressed', String(quick));
   $('#grammar-quick-save').hidden = !quick;
   $('#grammar-quick-hint').hidden = !quick;

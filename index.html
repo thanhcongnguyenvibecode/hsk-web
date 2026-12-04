@@ -38,17 +38,20 @@
       <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">字</span><h2 id="home-words-title">Từ vựng</h2></header>
       <div class="home-nums" id="home-words-nums"></div>
       <button type="button" class="btn pri" data-go="learn" id="home-words-go">Học từ</button>
+      <button type="button" class="btn restore-entry" id="open-restore" aria-describedby="restore-note">Đánh dấu từ đã biết</button>
+      <p class="home-hint restore-note" id="restore-note">Lướt nhanh danh sách, đánh dấu những từ bạn vẫn nhớ để không phải học lại từ đầu.</p>
       <details class="home-more">
         <summary>Tiến độ theo cấp</summary>
         <div class="levels"><div id="lvbars"></div>
           <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững</span><span><i style="background:var(--grid)"></i>Đang học</span></div></div>
-        <button type="button" class="btn restore-entry" id="open-restore">Khôi phục nhanh: đánh dấu từ còn nhớ</button>
       </details>
     </article>
     <article class="card home-card" id="home-grammar" aria-labelledby="home-grammar-title">
       <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">法</span><h2 id="home-grammar-title">Ngữ pháp</h2></header>
       <div class="home-nums" id="home-grammar-nums"></div>
       <button type="button" class="btn pri" data-go="grammar-review" id="home-grammar-go">Ôn ngữ pháp</button>
+      <button type="button" class="btn restore-entry" data-go="grammar-quick" aria-describedby="grammar-quick-note">Đánh dấu điểm đã biết</button>
+      <p class="home-hint restore-note" id="grammar-quick-note">Đánh dấu những điểm ngữ pháp bạn vẫn nắm chắc để chúng không vào lượt học mới.</p>
       <details class="home-more">
         <summary>Tiến độ theo cấp (HSK 3.0)</summary>
         <div class="levels" id="home-grammar-progress"></div>
@@ -86,7 +89,8 @@
 
 <section id="v-restore" class="card" hidden>
   <button class="btn" id="close-restore">Quay lại Tổng quan</button>
-  <h2>Khôi phục nhanh</h2>
+  <h2>Đánh dấu từ đã biết</h2>
+  <p class="note">Chạm 1 lần = <b>Nhớ</b> (ôn lại rải rác trong vài tuần để kiểm tra) · chạm 2 lần = <b>Không chắc</b> (ôn ngay hôm nay) · để nguyên = vẫn là từ mới.</p>
   <div class="tools">
     <select id="r-level" aria-label="Cấp HSK"><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option></select>
     <label><input id="r-meanings" type="checkbox"> Xem nghĩa</label>
@@ -126,7 +130,7 @@
     <div class="tools">
       <input id="grammar-query" type="search" placeholder="Tìm điểm ngữ pháp…" aria-label="Tìm điểm ngữ pháp">
       <select id="grammar-level" aria-label="Cấp ngữ pháp"><option value="">Mọi cấp</option></select>
-      <button class="btn" id="grammar-quick" aria-pressed="false">Đánh dấu nhanh</button>
+      <button class="btn" id="grammar-quick" aria-pressed="false">Đánh dấu điểm đã biết</button>
       <button class="btn pri" id="grammar-quick-save" hidden>Lưu dấu</button>
     </div>
     <p class="count" id="grammar-quick-hint" hidden>Chạm để đổi giữa Chưa đánh dấu, Đã biết và Chưa chắc. Lưu dấu trước khi đổi cấp.</p>

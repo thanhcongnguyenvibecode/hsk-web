@@ -45,7 +45,7 @@ button{cursor:pointer}
 .home-date{font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.01em}
 .home-streak{color:var(--mut)}.home-streak b{color:var(--red);font-size:18px}
 .home-done{margin:0;font-size:16px;font-weight:700;color:var(--jade);align-self:center}
-.home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
 .home-card{display:flex;flex-direction:column;gap:14px;padding:18px 18px 16px;box-shadow:none}
 .home-card.home-wide{grid-column:1/-1}
 .home-card.home-suggest{border-color:var(--red)}
@@ -66,6 +66,8 @@ button{cursor:pointer}
 .home-more .levels{margin-top:0}
 .home-more .lv{grid-template-columns:56px minmax(0,1fr) 88px;font-size:13px;padding:3px 0}
 .home-more .btn{margin-top:10px;width:100%;min-height:44px;font-size:14px}
+.home-card .restore-entry{margin-top:-4px}
+.home-card .restore-note{margin-top:-6px;font-size:13px;flex:none}
 .home-note{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border:1px dashed var(--grid);border-radius:14px}
 .home-note p{margin:0;font-size:14px;flex:1 1 220px}
 .home-note-actions{display:flex;gap:8px}
