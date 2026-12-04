@@ -9,7 +9,7 @@ let audioWrites = Promise.resolve();
 const shell = new Set([
   'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/main.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
-  'js/sentences.js', 'js/views/practice.js',
+  'js/sentences.js', 'js/word-popover.js', 'js/views/practice.js',
   'js/grammar.js', 'js/order.js', 'js/views/grammar.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
   'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js',

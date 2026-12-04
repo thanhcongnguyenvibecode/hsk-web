@@ -3,7 +3,7 @@ import { strip } from '../data.js';
 import { G } from '../store.js';
 import { today } from '../srs.js';
 import { playSentence, speak, stopAudio } from '../audio.js';
-import { audioButtons } from '../sentences.js';
+import { audioButtons, loadGrammarSentences, tokenText } from '../sentences.js';
 import { makeOrder, orderChips, orderMatches, moveChip } from '../order.js';
 import {
   loadGrammarIndex, loadGrammarLevel, loadGrammarReview, grammarDue, grammarNew,
@@ -123,6 +123,18 @@ function exampleText(example, reveal = true) {
     ${reveal ? `<div>${esc(example.vi)}</div>` : ''}`;
 }
 
+async function showTokens(examples) {
+  const lines = [...panel.querySelectorAll('.sentence-hanzi')];
+  if (!examples.some(example => example.sid)) return;
+  try {
+    const sentences = await loadGrammarSentences();
+    examples.forEach((example, i) => {
+      const sentence = sentences.get(example.sid);
+      if (sentence && lines[i]?.isConnected) lines[i].innerHTML = tokenText(sentence, { highlights: [example.hl].flat() });
+    });
+  } catch {}
+}
+
 function exampleAudio(example, i) {
   return example.sid ? audioButtons(example.sid) : `<div class="sentence-audio"><button type="button"
     class="spk" data-voice="${i}" aria-label="Nghe câu" title="Nghe câu">▶</button></div>`;
@@ -144,6 +156,7 @@ function renderDetail() {
     ${card ? `<p role="status">Lần ôn tới: ${new Intl.DateTimeFormat('vi-VN', { timeZone: 'UTC' })
       .format(card[0] * 86400000)}${card[0] === today() ? ' (hôm nay)' : ''}</p>`
     : '<div class="actions"><button class="btn pri" data-action="learn">Học điểm này</button><button class="btn" data-action="known">Đã biết</button></div>'}`;
+  showTokens(detail.examples);
 }
 
 async function openDetail(id, level) {
@@ -240,6 +253,7 @@ function renderReview() {
         ${item.placed.length ? '' : 'disabled'}>Kiểm tra</button></div>` : ''}
     <p class="kbd">${recognize ? (flipped ? 'Phím 1–4 để chấm' : 'Phím cách để lật')
       : graded ? 'Enter để sang điểm tiếp' : type === 'fill' ? 'Phím 1–4 để chọn' : 'Enter để kiểm tra'} · E để nghe câu</p>`;
+  if (recognize || graded) showTokens([example]);
 }
 
 function settle(correct) {
@@ -339,6 +353,7 @@ export function initGrammar() {
     if (!item || tab.hidden || panel.hidden || event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
     const { key, target } = event;
     if (target.closest('.tabs, input, select, textarea')) return;
+    if (target.closest('.sentence-token') && (key === 'Enter' || key === ' ')) return;
     let button;
     if (key.toLowerCase() === 'e') {
       event.preventDefault();

@@ -3,15 +3,19 @@ import { initAudio, stopAudio } from './audio.js';
 import { firebaseConfig } from './firebase-config.js';
 import { loadLocal } from './store.js';
 import { refreshLearn, renderStats, startSession } from './views/learn.js';
-import { renderDict } from './views/dict.js';
+import { renderDict, refreshWordBook } from './views/dict.js';
 import { initSettings, renderSettings } from './views/settings.js';
 import { initRestore, openRestore, resetRestore } from './views/restore.js';
 import { resetPractice, resumePractice } from './views/practice.js';
 import { initGrammar, refreshGrammar, resetGrammar } from './views/grammar.js';
+import { closeWord } from './word-popover.js';
 
 function showTab(tab) {
   const changed = $('#v-' + tab).hidden;
-  if (changed) stopAudio();
+  if (changed) {
+    closeWord();
+    stopAudio();
+  }
   document.querySelectorAll('.tabs button').forEach(button => {
     const active = button.dataset.tab === (tab === 'restore' ? 'learn' : tab);
     button.setAttribute('aria-selected', active);
@@ -60,13 +64,20 @@ initSettings(({ grammarOnly } = {}) => {
 });
 initRestore(startSession);
 $('#v-practice').addEventListener('review-today', () => startSession());
+document.addEventListener('word-review-changed', () => {
+  refreshLearn(true);
+  refreshWordBook();
+});
 renderSettings();
 startSession();
 
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
     initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged }) => {
-      if (accountChanged) resetRestore();
+      if (accountChanged) {
+        closeWord();
+        resetRestore();
+      }
       if (accountChanged || cfgChanged) {
         if (!$('#v-practice').hidden) stopAudio();
         resetPractice();

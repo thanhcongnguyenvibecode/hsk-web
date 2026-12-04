@@ -11,6 +11,8 @@ const defaults = () => ({
 
 export let S = Object.create(null);
 export let G = Object.create(null);
+export let X = { words: Object.create(null), cards: Object.create(null) };
+export let wordTaps = 0;
 export let grammarDay = { day: 0, n: 0 };
 let grammarNewPerDay;
 export let cfg = defaults();
@@ -47,6 +49,11 @@ function readLocal() {
   } catch {}
   S = Object.assign(Object.create(null), saved?.S);
   G = Object.assign(Object.create(null), saved?.G);
+  X = {
+    words: Object.assign(Object.create(null), saved?.X?.words),
+    cards: Object.assign(Object.create(null), saved?.X?.cards)
+  };
+  wordTaps = saved?.wordTaps ?? 0;
   grammarDay = saved?.grammarDay ?? { day: 0, n: 0 };
   grammarNewPerDay = validGrammarLimit(saved?.grammarNewPerDay) ? saved.grammarNewPerDay : undefined;
   cfg = Object.assign(defaults(), saved?.cfg);
@@ -62,7 +69,7 @@ export function loadLocal() {
 
 export function saveLocal() {
   try {
-    localStorage.setItem(storageKey(), JSON.stringify({ S, G, cfg, meta, grammarDay, grammarNewPerDay }));
+    localStorage.setItem(storageKey(), JSON.stringify({ S, G, X, cfg, meta, grammarDay, grammarNewPerDay, wordTaps }));
     return true;
   } catch {
     return false;
@@ -71,7 +78,7 @@ export function saveLocal() {
 
 export function useAccount(nextUid) {
   if (uid === nextUid) return false;
-  const guest = uid ? null : { S, G, cfg, meta, grammarDay, grammarNewPerDay };
+  const guest = uid ? null : { S, G, X, cfg, meta, grammarDay, grammarNewPerDay, wordTaps };
   uid = nextUid;
   dirty.clear();
   readLocal();
@@ -79,6 +86,8 @@ export function useAccount(nextUid) {
   if (guest && uid) {
     mergeCards(guest.S);
     mergeCards(guest.G, G);
+    mergeWordBook(guest.X);
+    wordTaps = Math.max(wordTaps, guest.wordTaps);
     mergeGrammarDay(guest.grammarDay);
     grammarNewPerDay ??= guest.grammarNewPerDay;
     mergeMeta({ cfg: guest.cfg, meta: guest.meta, t: guest.meta.t });
@@ -114,6 +123,29 @@ export function mergeCards(remote, cards = S) {
   for (const [id, card] of Object.entries(remote || {})) {
     if (Array.isArray(card) && newerCard(card, cards[id])) {
       cards[id] = card;
+      changed = true;
+    }
+  }
+  return changed;
+}
+
+export function countWordTap() {
+  if (wordTaps < 3) {
+    wordTaps++;
+    saveLocal();
+  }
+  return wordTaps;
+}
+
+export function newerWord(word, other) {
+  return !other || word.ts > other.ts || (word.ts === other.ts && word.del && !other.del);
+}
+
+export function mergeWordBook(remote, book = X) {
+  let changed = mergeCards(remote?.cards, book.cards);
+  for (const [id, word] of Object.entries(remote?.words || {})) {
+    if (newerWord(word, book.words[id])) {
+      book.words[id] = word;
       changed = true;
     }
   }

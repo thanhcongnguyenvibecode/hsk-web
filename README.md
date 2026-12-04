@@ -4,6 +4,8 @@
 
 Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc độ. Mục **Luyện câu** có các bài nghe chọn nghĩa, sắp xếp câu và điền từ. Âm thanh đã phát có thể dùng lại khi mất mạng nếu còn trong bộ nhớ đệm.
 
+Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 2.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn có trong bản sao lưu và được đồng bộ khi đăng nhập Google.
+
 Mục **Ngữ pháp** có các điểm HSK 3.0 cấp 1–4 với giải thích tiếng Việt, câu ví dụ và ba dạng bài ôn. Mỗi cấp được tải khi cần. Có thể đánh dấu nhanh những điểm còn nhớ và đặt số điểm mới mỗi ngày trong **Cài đặt**. Hạn mức và số điểm mới đã ôn trong ngày lưu theo tài khoản trên thiết bị, còn lịch ôn ngữ pháp được đồng bộ qua tài khoản Google.
 
 ## Chạy trên máy
@@ -25,6 +27,8 @@ Chạy `node tools/build-sentences.mjs` để tạo lại dữ liệu câu từ 
 
 Chạy `node tools/build-grammar.mjs` để đối chiếu dữ liệu ngữ pháp, chỉ mục và dữ liệu bài tập với các tệp nguồn trong `tools/.cache/`. Thêm `--sample` để in sáu điểm ngẫu nhiên. Tăng `DATA_VERSION` khi phát hành dữ liệu ngữ pháp mới.
 
+Chạy `node tools/build-gloss.mjs` để tạo lại `data/gloss/hsk2/` từ các câu ví dụ, `tools/.cache/CVDICT.u8` và `tools/.cache/sentences-v1.2.2.json`. Tăng `DATA_VERSION` khi cập nhật các tệp tra nghĩa đã phát hành.
+
 ## Bật đồng bộ Firebase
 
 1. Tạo hoặc chọn dự án Firebase và đăng ký một ứng dụng web trong **Project settings**.
@@ -43,6 +47,7 @@ Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pa
 
 - Danh sách từ HSK 2.0 theo [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), giấy phép [MIT](https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE).
 - Nghĩa tiếng Việt theo [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT), chuyển dịch từ CC-CEDICT và phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Phần nghĩa trong các tệp chia theo cấp giữ giấy phép này.
+- Nghĩa của từ ngoài HSK 2.0 trong `data/gloss/hsk2/` được trích, chọn và rút gọn từ [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT). Nghĩa tiếng Anh dự phòng lấy từ hsk-sentences-audio v1.2.2. Các tệp tra nghĩa giữ giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - Âm Hán Việt lấy từ từ điển Hán Việt mở. Bản gốc chỉ ghi tên nguồn chung, chưa ghi dự án hay giấy phép cụ thể.
 - Câu ví dụ và âm thanh từ [hsk-sentences-audio v1.2.2](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2), phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Âm thanh dùng giọng đọc tổng hợp CosyVoice2. Dữ liệu câu đã chọn và bản dịch tiếng Việt phái sinh giữ giấy phép CC BY-SA 4.0.
 - Danh mục điểm ngữ pháp HSK 3.0 theo tiêu chuẩn GF0025-2021, được số hóa trong `data/grammar_points.json` của hsk-sentences-audio. Tài liệu ghi công của nguồn ghi giấy phép CC BY-SA 4.0 cho bộ dữ liệu phát hành và không nêu giấy phép riêng cho tệp danh mục. Dữ liệu ngữ pháp phái sinh trong `data/grammar/hsk3/`, gồm tiêu đề, giải thích, pinyin tự ghi và bản dịch tiếng Việt, phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Nguồn hsk-sentences-audio](https://github.com/no7z/hsk-sentences-audio).

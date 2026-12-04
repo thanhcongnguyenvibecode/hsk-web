@@ -67,7 +67,7 @@ Cần xem lại trước khi mở web cho người khác dùng.
 | Nguồn | Dùng cho | Giấy phép |
 |---|---|---|
 | complete-hsk-vocabulary | Danh sách từ | MIT |
-| CVDICT | Nghĩa tiếng Việt | CC BY-SA, phải ghi nguồn và chia sẻ lại cùng giấy phép |
+| [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT) | Nghĩa tiếng Việt trong danh sách từ và cho từ ngoài HSK 2.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [hsk-sentences-audio](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2) | Câu ví dụ, âm thanh và bản dịch tiếng Việt phái sinh | CC BY-SA 4.0 |
 | hsk4-mock-exam | Đề HSK 4 | CC BY-NC-SA, không được dùng thương mại |
 | hsk-infinite | Kho câu hỏi | Không ghi giấy phép, chỉ dùng cá nhân |

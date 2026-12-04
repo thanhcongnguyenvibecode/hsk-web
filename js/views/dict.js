@@ -1,13 +1,40 @@
 import { $, esc, fmt, shortVi } from '../ui.js';
 import { LEVELS, hasLevel, loadLevels, strip } from '../data.js';
 import { S, cfg } from '../store.js';
-import { today, stateOf } from '../srs.js';
+import { today, stateOf, savedWords, deleteWord } from '../srs.js';
 import { canSpeak, speak } from '../audio.js';
-import { showExamples } from '../sentences.js';
+import { audioButtons, loadSourceSentence, sentenceDetails, showExamples } from '../sentences.js';
 
 const LABELS = { new: 'Chưa học', lrn: 'Đang học', mat: 'Đã vững', bad: 'Hay quên' };
 let request = 0;
 let searchTimer;
+const book = $('#word-book');
+const bookFilter = $('#word-book-filter');
+
+export function refreshWordBook() {
+  const words = savedWords();
+  bookFilter.textContent = `Sổ từ của tôi (${words.length})`;
+  if (!book.hidden && !$('#v-dict').hidden) renderDict();
+}
+
+function renderBook(words, entered, query) {
+  const rows = words.filter(word => !query || word.w.includes(entered) || strip(word.p + ' ' + word.v).includes(query));
+  $('#dcount').textContent = rows.length ? `${rows.length} từ` : query ? 'Không tìm thấy từ.' : 'Chưa lưu từ nào.';
+  book.innerHTML = rows.map(({ w, p, v }) => `<article class="word-book-entry">
+    <h3 class="hz" lang="zh-CN">${esc(w)}</h3><div class="sentence-pinyin">${esc(p)}</div><div>${esc(v)}</div>
+    <div class="word-source" hidden></div><button type="button" class="btn" data-delete="${esc(w)}">Xóa từ</button></article>`).join('');
+  const elements = book.querySelectorAll('.word-source');
+  rows.forEach(async ({ w, src }, i) => {
+    if (!src) return;
+    try {
+      const sentence = await loadSourceSentence(src);
+      const element = elements[i];
+      if (!sentence || !element.isConnected) return;
+      element.innerHTML = `<div class="sentence-example">${sentenceDetails(sentence, w)}${audioButtons(src)}</div>`;
+      element.hidden = false;
+    } catch {}
+  });
+}
 
 export async function renderDict() {
   const entered = $('#q').value.trim();
@@ -17,6 +44,13 @@ export async function renderDict() {
   const status = $('#fs').value;
   const levels = level ? [level] : LEVELS;
   const current = ++request;
+  const saved = savedWords();
+  bookFilter.textContent = `Sổ từ của tôi (${saved.length})`;
+  const bookActive = bookFilter.getAttribute('aria-pressed') === 'true';
+  book.hidden = !bookActive;
+  $('#dbody').closest('table').hidden = bookActive;
+  $('#fl').hidden = $('#fs').hidden = bookActive;
+  if (bookActive) return renderBook(saved, entered, query);
 
   if (!levels.every(level => hasLevel(level, cfg.program))) {
     $('#dcount').textContent = 'Đang tải danh sách từ…';
@@ -59,6 +93,17 @@ $('#q').addEventListener('input', () => {
 });
 $('#fl').onchange = renderDict;
 $('#fs').onchange = renderDict;
+bookFilter.onclick = () => {
+  bookFilter.setAttribute('aria-pressed', String(bookFilter.getAttribute('aria-pressed') !== 'true'));
+  renderDict();
+};
+book.addEventListener('click', event => {
+  const button = event.target.closest('[data-delete]');
+  if (!button || !window.confirm(`Xóa “${button.dataset.delete}” khỏi sổ từ?`)) return;
+  deleteWord(button.dataset.delete);
+  document.dispatchEvent(new Event('word-review-changed'));
+  bookFilter.focus();
+});
 $('#dbody').addEventListener('click', event => {
   const row = event.target.closest('tr[data-w]');
   if (!row) return;

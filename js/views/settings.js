@@ -1,11 +1,23 @@
 import { $ } from '../ui.js';
 import { LEVELS, levelOf } from '../data.js';
 import {
-  S, G, cfg, meta, grammarDay, grammarLimit, setGrammarLimit, markDirty,
-  mergeCards, mergeMeta, mergeGrammarDay, autoplayExamples, setAutoplayExamples
+  S, G, X, cfg, meta, grammarDay, grammarLimit, setGrammarLimit, markDirty,
+  mergeCards, mergeWordBook, mergeMeta, mergeGrammarDay, autoplayExamples, setAutoplayExamples
 } from '../store.js';
-import { MODES } from '../srs.js';
+import { MODES, savedWords } from '../srs.js';
 import { speak } from '../audio.js';
+
+const isMap = value => value && typeof value === 'object' && !Array.isArray(value);
+const isCard = card => Array.isArray(card) && card.length === 6 && card.every(Number.isFinite);
+const isCustom = id => /\p{Script=Han}/u.test(id) && !levelOf(id);
+
+function validBook(book) {
+  return isMap(book?.words) && isMap(book.cards)
+    && Object.entries(book.words).every(([id, word]) => isCustom(id) && isMap(word) && Number.isFinite(word.ts)
+      && (word.del === true || (word.del === undefined && typeof word.p === 'string'
+        && typeof word.v === 'string' && typeof word.src === 'string')))
+    && Object.entries(book.cards).every(([id, card]) => isCustom(id) && isCard(card));
+}
 
 export function renderSettings() {
   $('#cLv').innerHTML = LEVELS.map(level =>
@@ -55,10 +67,11 @@ export function initSettings(onChange) {
   $('#cAutoplay').onchange = event => setAutoplayExamples(event.target.checked);
 
   $('#bCopy').onclick = async () => {
-    const text = JSON.stringify({ S, G, cfg, meta, grammarDay, grammarNewPerDay: grammarLimit() });
+    const text = JSON.stringify({ S, G, X, cfg, meta, grammarDay, grammarNewPerDay: grammarLimit() });
     try {
       await navigator.clipboard.writeText(text);
-      $('#impMsg').textContent = 'Đã chép ' + (Object.keys(S).length + Object.keys(G).length) + ' thẻ vào bộ nhớ tạm.';
+      const custom = savedWords().filter(({ w }) => X.cards[w]).length;
+      $('#impMsg').textContent = 'Đã chép ' + (Object.keys(S).length + Object.keys(G).length + custom) + ' thẻ vào bộ nhớ tạm.';
     } catch {
       $('#tImp').value = text;
       $('#impMsg').textContent = 'Không chép tự động được — bản sao lưu đã nằm trong ô trên, bạn tự chép nhé.';
@@ -69,13 +82,14 @@ export function initSettings(onChange) {
       const backup = JSON.parse($('#tImp').value);
       const words = Object.keys(backup.S || {});
       const grammar = Object.entries(backup.G || {});
-      if ((!backup.S || typeof backup.S !== 'object' || Array.isArray(backup.S)) && !Object.hasOwn(backup, 'G')) throw new Error();
-      if (Object.hasOwn(backup, 'G') && (!backup.G || typeof backup.G !== 'object' || Array.isArray(backup.G)
-          || grammar.some(([id, card]) => !/^(?:[1-6]-\d+|x-[a-z]+)$/.test(id) || !Array.isArray(card)
-            || card.length !== 6 || !card.every(Number.isFinite)))) throw new Error();
+      if (!isMap(backup.S) && !Object.hasOwn(backup, 'G') && !Object.hasOwn(backup, 'X')) throw new Error();
+      if (Object.hasOwn(backup, 'G') && (!isMap(backup.G)
+          || grammar.some(([id, card]) => !/^(?:[1-6]-\d+|x-[a-z]+)$/.test(id) || !isCard(card)))) throw new Error();
+      if (Object.hasOwn(backup, 'X') && !validBook(backup.X)) throw new Error();
       mergeCards(backup.S);
       const keys = new Set(words.map(levelOf).filter(Boolean).map(level => 'L' + level));
       if (mergeCards(backup.G, G)) keys.add('G');
+      if (mergeWordBook(backup.X)) keys.add('X');
       mergeGrammarDay(backup.grammarDay);
       setGrammarLimit(backup.grammarNewPerDay);
       if (backup.meta) {
@@ -85,7 +99,8 @@ export function initSettings(onChange) {
       markDirty(...keys);
       renderSettings();
       onChange();
-      $('#impMsg').textContent = 'Đã nhập ' + (words.length + grammar.length) + ' thẻ.';
+      const custom = Object.keys(backup.X?.cards || {}).filter(id => backup.X.words[id] && !backup.X.words[id].del).length;
+      $('#impMsg').textContent = 'Đã nhập ' + (words.length + grammar.length + custom) + ' thẻ.';
     } catch {
       $('#impMsg').textContent = 'Nội dung dán vào không đúng định dạng sao lưu.';
     }

@@ -2,12 +2,12 @@ import { $ } from './ui.js';
 import { LEVELS, levelOf } from './data.js';
 import { today } from './srs.js';
 import {
-  S, G, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
-  mergeCards, mergeMeta, newerCard, hasNewerMeta
+  S, G, X, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
+  mergeCards, mergeWordBook, mergeMeta, newerCard, newerWord, hasNewerMeta
 } from './store.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
-const KEYS = ['meta', ...LEVELS.map(level => 'L' + level), 'G'];
+const KEYS = ['meta', ...LEVELS.map(level => 'L' + level), 'G', 'X'];
 const LOCAL = 'Chỉ lưu trên máy này';
 let connection;
 let timer;
@@ -40,6 +40,17 @@ function firestoreAdapter(sdk, app, uid) {
         },
         set: value => sdk.setDoc(doc, value)
       };
+    },
+    saveWordBook(book) {
+      const doc = sdk.doc(firestore, `users/${uid}/srs/X`);
+      // Merge again in the transaction in case another device wrote after our pull.
+      return sdk.runTransaction(firestore, async transaction => {
+        const snapshot = await transaction.get(doc);
+        const merged = { words: { ...book.words }, cards: { ...book.cards } };
+        mergeWordBook(snapshot.data(), merged);
+        transaction.set(doc, merged);
+        return merged;
+      });
     }
   };
 }
@@ -60,24 +71,27 @@ async function pull(active) {
   try {
     const snaps = await Promise.race([Promise.all(KEYS.map(key => db.doc('srs/' + key).get())), expired]);
     if (active !== connection) return;
-    const remoteMeta = snaps[0].exists ? snaps[0].data() : null;
+    const remote = Object.fromEntries(KEYS.map((key, i) => [key, snaps[i].exists ? snaps[i].data() : undefined]));
+    const { meta: remoteMeta, G: grammar, X: remoteBook } = remote;
     const cfgChanged = mergeMeta(remoteMeta);
-    const remoteShards = snaps.map(snap => snap.exists ? snap.data().cards : undefined);
-    const remoteGrammar = remoteShards.at(-1);
+    const remoteGrammar = grammar?.cards;
     const grammarChanged = mergeCards(remoteGrammar, G);
+    const wordBookChanged = mergeWordBook(remoteBook);
     let cardsChanged = false;
     for (const level of LEVELS) {
-      if (mergeCards(remoteShards[level])) cardsChanged = true;
+      if (mergeCards(remote['L' + level]?.cards)) cardsChanged = true;
     }
     // A remote shard may already exist without the cards learned on this device.
     for (const [word, card] of Object.entries(S)) {
       const level = levelOf(word);
-      if (level && newerCard(card, remoteShards[level]?.[word])) dirty.add('L' + level);
+      if (level && newerCard(card, remote['L' + level]?.cards?.[word])) dirty.add('L' + level);
     }
     if (Object.entries(G).some(([id, card]) => newerCard(card, remoteGrammar?.[id]))) dirty.add('G');
+    if (Object.entries(X.words).some(([id, word]) => newerWord(word, remoteBook?.words?.[id]))
+        || Object.entries(X.cards).some(([id, card]) => newerCard(card, remoteBook?.cards?.[id]))) dirty.add('X');
     if (hasNewerMeta(remoteMeta)) dirty.add('meta');
     saveLocal();
-    active.onUpdate({ cfgChanged, cardsChanged, grammarChanged });
+    active.onUpdate({ cfgChanged, cardsChanged: cardsChanged || wordBookChanged, grammarChanged });
   } finally {
     clearTimeout(timeout);
   }
@@ -95,6 +109,12 @@ async function flush(active) {
         if (active === connection) saveLocal();
       } else if (key === 'G') {
         await active.db.doc('srs/G').set({ cards: { ...G } });
+      } else if (key === 'X') {
+        const merged = await active.db.saveWordBook({ words: { ...X.words }, cards: { ...X.cards } });
+        if (active === connection && mergeWordBook(merged)) {
+          saveLocal();
+          active.onUpdate({ cardsChanged: true });
+        }
       } else {
         const level = +key.slice(1);
         const cards = Object.fromEntries(Object.entries(S).filter(([word]) => levelOf(word) === level));

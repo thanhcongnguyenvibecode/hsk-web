@@ -1,6 +1,6 @@
 import { $, esc, shuffle } from '../ui.js';
 import { loadLevels } from '../data.js';
-import { cfg, S } from '../store.js';
+import { cfg, S, wordTaps } from '../store.js';
 import { reviewToday } from '../srs.js';
 import { playSentence, stopAudio } from '../audio.js';
 import { audioButtons, loadSentences, meaning, sentenceDetails } from '../sentences.js';
@@ -152,7 +152,8 @@ function render(advance = false) {
     ${type === 'listen' ? audioButtons(sentence.id) : ''}
     ${prompt}
     ${answered ? `<div class="verdict ${correct ? 'ok' : 'no'}">${correct ? 'Chính xác' : 'Chưa đúng'}</div>
-      <div class="sentence-example">${sentenceDetails(sentence, word)}${type === 'listen' ? '' : audioButtons(sentence.id)}</div>` : ''}
+      <div class="sentence-example">${sentenceDetails(sentence, word)}${type === 'listen' ? '' : audioButtons(sentence.id)}
+      ${wordTaps < 3 ? '<p class="note word-tap-hint">Chạm vào từ để xem nghĩa và lưu lại</p>' : ''}</div>` : ''}
     <div class="actions"><button class="btn pri" data-action="${answered ? 'next' : 'check'}"
       ${!answered && (type === 'order' ? !item.placed.length : pick == null) ? 'disabled' : ''}>${answered ? 'Tiếp' : 'Kiểm tra'}</button></div>
     <p class="kbd">${item.options && !answered ? '1–4 để chọn · ' : ''}Phím cách để nghe lại · Enter để ${answered ? 'sang câu tiếp' : 'kiểm tra'}</p>`;
@@ -218,6 +219,7 @@ document.addEventListener('keydown', event => {
   const { key } = event;
   if (!/^[1-4]$/.test(key) && key !== ' ' && key !== 'Enter') return;
   if (event.target.closest('.tabs button')) return;
+  if (event.target.closest('.sentence-token') && (key === 'Enter' || key === ' ')) return;
   if (key === 'Enter' && event.target.closest('button[data-sentence]')) return;
   if (key === 'Enter' && event.target.closest('button[data-chip]') && item.placed.length < item.tokens.length) return;
   event.preventDefault();

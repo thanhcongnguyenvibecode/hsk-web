@@ -72,9 +72,11 @@
     <input id="q" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), nghĩa…" aria-label="Tìm từ">
     <select id="fl" aria-label="Cấp"><option value="0">Mọi cấp</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
     <select id="fs" aria-label="Trạng thái"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="lrn">Đang học</option><option value="mat">Đã vững</option><option value="bad">Hay quên</option></select>
+    <button type="button" id="word-book-filter" class="btn" aria-pressed="false">Sổ từ của tôi (0)</button>
   </div>
   <p class="count" id="dcount" role="status"></p>
   <table class="stack"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Cấp</th><th>Trạng thái</th></tr></thead><tbody id="dbody"></tbody></table>
+  <div id="word-book" hidden></div>
 </section>
 
 <section id="v-practice" hidden>
@@ -124,12 +126,24 @@
 </section>
 <footer class="note" style="margin-top:30px">
   <p>Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
+  <p>Nghĩa từ ngoài HSK 2.0 lấy từ <a href="https://github.com/ph0ngp/CVDICT">CVDICT của Phong Phan</a>, giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
   <p>Câu ví dụ và âm thanh từ <a href="https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2">hsk-sentences-audio</a> (giọng đọc tổng hợp). Dữ liệu câu và bản dịch tiếng Việt phái sinh cùng theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
   <p>Danh mục ngữ pháp GF0025-2021 qua <a href="https://github.com/no7z/hsk-sentences-audio">hsk-sentences-audio</a>. Nội dung ngữ pháp tiếng Việt phát hành theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 </footer>
 </main>
 
 <div id="audio-toast" role="status" hidden></div>
+<dialog id="word-popover" aria-labelledby="word-title">
+  <div class="word-heading">
+    <h2 id="word-title" class="hz" lang="zh-CN"></h2>
+    <button type="button" id="word-speak" class="spk" aria-label="Nghe từ">▶</button>
+    <button type="button" id="word-close" class="spk" aria-label="Đóng" autofocus>×</button>
+  </div>
+  <div id="word-pinyin" class="sentence-pinyin"></div>
+  <span id="word-level" class="tag"></span>
+  <div id="word-details" aria-live="polite"></div>
+  <button type="button" id="word-action" class="btn"></button>
+</dialog>
 <script type="module" src="./js/main.js"></script>
 </body>
 </html>

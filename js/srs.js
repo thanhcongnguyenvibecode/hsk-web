@@ -1,5 +1,5 @@
 import { levelOf } from './data.js';
-import { S, cfg, meta, markDirty } from './store.js';
+import { S, X, cfg, meta, markDirty } from './store.js';
 
 export const MODES = {
   see: 'Nhìn chữ, nhớ nghĩa',
@@ -21,15 +21,17 @@ export function stateOf(word) {
 }
 
 export function grade(word, g, isNew) {
-  const card = gradedCard(S[word], g, isNew);
-  S[word] = card;
+  const level = levelOf(word);
+  if (!level && !savedWord(word)) return;
+  const cards = level ? S : X.cards;
+  cards[word] = gradedCard(cards[word], g, isNew);
   const d = today();
   const day = meta.days[d] || (meta.days[d] = { r: 0, n: 0, ok: 0 });
   if (isNew) day.n++;
   else day.r++;
   if (g > 0) day.ok++;
   meta.t = Date.now();
-  markDirty('L' + levelOf(word), 'meta');
+  markDirty(level ? 'L' + level : 'X', 'meta');
 }
 
 export function gradedCard(card, g, isNew = !card) {
@@ -63,6 +65,9 @@ export function counts() {
   for (const [word, card] of Object.entries(S)) {
     if (enabled.has(levelOf(word)) && card[0] <= d) due++;
   }
+  for (const [word, card] of Object.entries(X.cards)) {
+    if (savedWord(word) && card[0] <= d) due++;
+  }
   const day = meta.days[d] || { r: 0, n: 0 };
   return { due, newLeft: Math.max(0, cfg.newPerDay - day.n), done: day.r + day.n };
 }
@@ -83,7 +88,10 @@ export function buildSession(words, extraNew) {
     if (!card) fresh.push(x);
     else if (card[0] <= d) due.push(x);
   }
-  due.sort((a, b) => S[a.w][0] - S[b.w][0] || S[b.w][4] - S[a.w][4]);
+  for (const word of savedWords()) {
+    if (X.cards[word.w]?.[0] <= d) due.push(word);
+  }
+  due.sort((a, b) => wordCard(a)[0] - wordCard(b)[0] || wordCard(b)[4] - wordCard(a)[4]);
 
   const newWords = fresh.slice(0, counts().newLeft + extraNew);
   const q = [];
@@ -95,6 +103,34 @@ export function buildSession(words, extraNew) {
   return { q, pos: 0, total: q.length };
 }
 
+export const wordCard = ({ w, l }) => l ? S[w] : X.cards[w];
+export function savedWord(word) {
+  const saved = X.words[word];
+  return saved?.del ? undefined : saved;
+}
+
+export function savedWords() {
+  return Object.entries(X.words).filter(([, word]) => !word.del)
+    .map(([w, { p, v, src }]) => ({ w, p, v, src }));
+}
+
+const unsureCard = ts => [today(), 1, 230, 1, 0, ts];
+
+export function saveWord(w, p, v, src) {
+  if (levelOf(w) || savedWord(w)) return;
+  const ts = Math.max(Date.now(), (X.words[w]?.ts ?? 0) + 1, (X.cards[w]?.[5] ?? 0) + 1);
+  X.words[w] = { p, v, src, ts };
+  X.cards[w] = unsureCard(ts);
+  markDirty('X');
+}
+
+export function deleteWord(w) {
+  const word = savedWord(w);
+  if (!word) return;
+  X.words[w] = { del: true, ts: Math.max(Date.now(), word.ts + 1) };
+  markDirty('X');
+}
+
 export function restoreCards(marks) {
   const d = today();
   const keys = new Set();
@@ -104,7 +140,7 @@ export function restoreCards(marks) {
     const ts = Date.now();
     S[word] = mark === 1
       ? [d + 4 + Math.floor(Math.random() * 18), 7, 250, 1, 0, ts]
-      : [d, 1, 230, 1, 0, ts];
+      : unsureCard(ts);
     keys.add('L' + levelOf(word));
     created[mark]++;
   }
