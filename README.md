@@ -1,0 +1,38 @@
+# Ôn chữ Hán HSK
+
+Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn, từ điển, sao lưu và khôi phục nhanh các từ còn nhớ. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
+
+## Chạy trên máy
+
+Mở thư mục dự án trong terminal và chạy một trong hai lệnh sau.
+
+    python -m http.server 5173
+    npx --yes http-server -p 5173 -c-1
+
+Mở [ứng dụng trên localhost](http://localhost:5173/). Ứng dụng dùng HTML, CSS và JavaScript thuần, chạy trực tiếp qua HTTP hoặc HTTPS. Trong mục **Cài đặt**, dùng **Cài vào màn hình chính** để mở ứng dụng như một PWA. Khi mất mạng, vẫn có thể dùng các cấp đã tải trên thiết bị đó.
+
+Để tạo lại dữ liệu theo cấp từ một tệp gốc, chạy lệnh sau. Công cụ giữ nguyên nội dung và thứ tự các từ trong từng cấp.
+
+    node tools/split-words.mjs đường-dẫn-tới/words.json
+
+Tệp gốc nằm trong lịch sử Git tại đường dẫn cũ `_from-artifact/words.json`.
+
+## Bật đồng bộ Firebase
+
+1. Tạo hoặc chọn dự án Firebase và đăng ký một ứng dụng web trong **Project settings**.
+2. Trong **Authentication → Sign-in method**, bật **Google**. Trong **Authentication → Settings → Authorized domains**, thêm `thanhcongnguyenvibecode.github.io` và `localhost` nếu bạn thử trên máy.
+3. Tạo cơ sở dữ liệu **Cloud Firestore**. Mở thẻ **Rules**, dán nguyên nội dung [firestore.rules](firestore.rules) rồi chọn **Publish**. Quy tắc giới hạn quyền đọc và ghi theo UID của tài khoản đang đăng nhập. [Hướng dẫn triển khai quy tắc Firebase](https://firebase.google.com/docs/firestore/security/get-started).
+4. Chép đối tượng cấu hình của ứng dụng web từ **Project settings** vào [js/firebase-config.js](js/firebase-config.js), thay giá trị `null`. Giữ cú pháp `export const firebaseConfig = { … };`.
+5. Mở ứng dụng và bấm **Đăng nhập Google** ở đầu trang. Lần đầu đăng nhập, ứng dụng gộp tiến độ học trên máy với tiến độ trên tài khoản.
+
+Ứng dụng ưu tiên cửa sổ đăng nhập và thử chuyển hướng nếu cửa sổ bật lên bị chặn hoặc gặp lỗi trên thiết bị di động. Trình duyệt chặn bộ nhớ bên thứ ba có thể cần cấu hình miền xác thực bổ sung để chuyển hướng hoạt động trên GitHub Pages. [Hướng dẫn chuyển hướng của Firebase](https://firebase.google.com/docs/auth/web/redirect-best-practices).
+
+## Đưa lên GitHub Pages
+
+Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pages** trong kho GitHub. Chọn **Deploy from a branch**, nhánh **main**, thư mục **/(root)**, rồi bấm **Save**. Trang chạy ở [Ôn chữ Hán HSK trên GitHub Pages](https://thanhcongnguyenvibecode.github.io/hsk-web/). Mỗi khi phát hành bản mới có thay đổi tệp ứng dụng hoặc cấu hình, tăng phiên bản bộ nhớ đệm trong [js/cache.js](js/cache.js). [Hướng dẫn cấu hình GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Nguồn và giấy phép dữ liệu
+
+- Danh sách từ HSK 2.0 theo [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), giấy phép [MIT](https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE).
+- Nghĩa tiếng Việt theo [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT), chuyển dịch từ CC-CEDICT và phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Phần nghĩa trong các tệp chia theo cấp giữ giấy phép này.
+- Âm Hán Việt lấy từ từ điển Hán Việt mở. Bản gốc chỉ ghi tên nguồn chung, chưa ghi dự án hay giấy phép cụ thể.

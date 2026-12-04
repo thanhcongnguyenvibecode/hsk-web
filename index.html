@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ôn chữ Hán HSK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#c8321f">
+  <link rel="stylesheet" href="./css/app.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+</head>
+<body>
+
+<header class="top">
+  <div class="row">
+    <div class="brand"><span class="seal hz">学</span>Ôn chữ Hán · HSK</div>
+    <div class="sync" id="sync"><i></i><span id="syncTx" role="status">Chỉ lưu trên máy này</span><button id="sign-in" hidden disabled>Đăng nhập Google</button></div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="learn" aria-selected="true">Học hôm nay</button>
+    <button role="tab" data-tab="dict" aria-selected="false">Từ điển</button>
+    <button role="tab" data-tab="set" aria-selected="false">Cài đặt</button>
+  </nav>
+</header>
+
+<main>
+<section id="v-learn">
+  <div class="strip">
+    <div class="stat hot"><b id="sDue">–</b><span>từ cần ôn</span></div>
+    <div class="stat"><b id="sNew">–</b><span>từ mới còn lại hôm nay</span></div>
+    <div class="stat"><b id="sDone">–</b><span>đã làm hôm nay</span></div>
+    <div class="stat"><b id="sStreak">–</b><span>ngày liên tiếp</span></div>
+  </div>
+
+  <div class="bar"><i id="pbar"></i></div>
+  <div class="card" id="card" aria-live="polite"><p class="sub">Đang tải ngân hàng từ HSK…</p></div>
+
+  <div class="levels">
+    <h3>Tiến độ theo cấp HSK</h3>
+    <div id="lvbars"></div>
+    <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững (nhớ ≥ 3 tuần)</span><span><i style="background:var(--grid)"></i>Đang học</span></div>
+  </div>
+  <button class="btn restore-entry" id="open-restore">Khôi phục nhanh: đánh dấu từ còn nhớ</button>
+</section>
+
+<section id="v-restore" class="card" hidden>
+  <button class="btn" id="close-restore">Quay lại học</button>
+  <h2>Khôi phục nhanh</h2>
+  <div class="tools">
+    <select id="r-level" aria-label="Cấp HSK"><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option></select>
+    <label><input id="r-meanings" type="checkbox"> Xem nghĩa</label>
+  </div>
+  <p class="count" id="r-total" role="status"></p>
+  <p class="count" id="r-status" role="status"></p>
+  <div class="legend"><span><i class="remembered"></i>Nhớ</span><span><i class="unsure"></i>Không chắc</span></div>
+  <div id="r-words" class="restore-grid"></div>
+  <div class="actions" id="r-actions" hidden>
+    <button class="btn pri" id="r-save">Lưu trang này</button>
+    <button class="btn" id="r-skip">Bỏ qua trang</button>
+  </div>
+</section>
+
+<section id="v-dict" hidden>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), nghĩa…" aria-label="Tìm từ">
+    <select id="fl" aria-label="Cấp"><option value="0">Mọi cấp</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+    <select id="fs" aria-label="Trạng thái"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="lrn">Đang học</option><option value="mat">Đã vững</option><option value="bad">Hay quên</option></select>
+  </div>
+  <p class="count" id="dcount" role="status"></p>
+  <table class="stack"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Cấp</th><th>Trạng thái</th></tr></thead><tbody id="dbody"></tbody></table>
+</section>
+
+<section id="v-set" hidden>
+  <div class="set">
+    <div><h3>Cấp HSK đang học</h3><p>Danh sách từ theo chương trình HSK 6 cấp (cũ). Nên ôn chắc 1–4 rồi mới bật 5, 6.</p>
+      <div class="chips" id="cLv"></div></div>
+    <div><h3>Số từ mới mỗi ngày</h3><p>Từ cần ôn luôn hiện đủ; giới hạn này chỉ áp dụng cho từ chưa học.</p>
+      <select id="cNew"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>50</option></select></div>
+    <div><h3>Dạng bài khi ôn</h3><p>Mỗi lần ôn, một dạng được chọn ngẫu nhiên trong các dạng đang bật.</p>
+      <div class="chips" id="cMode"></div></div>
+    <div><h3>Tốc độ đọc</h3>
+      <select id="cRate"><option value="0.7">Chậm</option><option value="0.9">Vừa</option><option value="1">Bình thường</option></select>
+      <p class="note" id="voiceNote" style="margin-top:8px"></p></div>
+    <div id="account" hidden><h3>Đồng bộ</h3><p id="account-name"></p><button class="btn" id="sign-out">Đăng xuất</button></div>
+    <div id="install"><h3>Cài vào màn hình chính</h3>
+      <button class="btn" id="install-button" hidden>Cài vào màn hình chính</button>
+      <p id="install-hint">Trên iPhone hoặc iPad, mở trang trong Safari, chạm Chia sẻ → Thêm vào MH chính.</p></div>
+    <div><h3>Sao lưu</h3><p>Tiến độ được lưu trên máy này và tự đồng bộ khi bạn đăng nhập Google. Phòng khi cần, bạn có thể chép bản sao lưu ở đây.</p>
+      <div class="actions" style="justify-content:flex-start;margin:0 0 8px"><button class="btn" id="bCopy">Chép bản sao lưu</button><button class="btn" id="bImp">Nhập từ ô dưới</button></div>
+      <textarea id="tImp" placeholder="Dán bản sao lưu vào đây rồi bấm “Nhập”"></textarea><p class="note" id="impMsg"></p></div>
+  </div>
+</section>
+<p class="note" style="margin-top:30px">Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
+</main>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+import { CACHE_NAME } from './js/cache.js';
+
+const root = new URL('./', self.location.href);
+const index = new URL('index.html', root);
+const dataPath = new URL('data/', root).href;
+const shell = new Set([
+  'index.html', 'css/app.css', 'manifest.webmanifest',
+  'js/main.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
+  'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
+  'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js',
+  'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
+].map(path => new URL(path, root).href));
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.addAll([...shell].map(url => new Request(url, { cache: 'reload' })));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith('hsk-web-') && key !== CACHE_NAME)
+      .map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
+});
+
+async function remember(cache, key, response) {
+  if (response.ok || response.type === 'opaque') {
+    try {
+      await cache.put(key, response.clone());
+    } catch {}
+  }
+  return response;
+}
+
+// App code and pages: always try the network so updates reach installed apps
+// without bumping CACHE_NAME; fall back to the cached copy when offline.
+async function networkFirst(request, key = request) {
+  const cache = await caches.open(CACHE_NAME);
+  try {
+    const response = await fetch(request, { cache: 'no-cache' });
+    if (response.ok) return remember(cache, key, response);
+    return (await cache.match(key)) || response;
+  } catch (error) {
+    const cached = await cache.match(key);
+    if (cached) return cached;
+    throw error;
+  }
+}
+
+async function cacheFirst(request) {
+  const cache = await caches.open(CACHE_NAME);
+  const cached = await cache.match(request);
+  return cached || remember(cache, request, await fetch(request));
+}
+
+self.addEventListener('fetch', event => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin === root.origin
+      && (url.pathname === index.pathname || (request.mode === 'navigate' && url.pathname === root.pathname))) {
+    event.respondWith(networkFirst(request, index));
+  } else if (shell.has(url.href)) {
+    event.respondWith(networkFirst(request));
+  } else if (url.href.startsWith(dataPath)
+      || url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
+    event.respondWith(cacheFirst(request));
+  }
+});
