@@ -22,6 +22,7 @@
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="learn" aria-selected="true">Học hôm nay</button>
+    <button role="tab" data-tab="practice" aria-selected="false">Luyện câu</button>
     <button role="tab" data-tab="dict" aria-selected="false">Từ điển</button>
     <button role="tab" data-tab="set" aria-selected="false">Cài đặt</button>
   </nav>
@@ -74,6 +75,10 @@
   <table class="stack"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Cấp</th><th>Trạng thái</th></tr></thead><tbody id="dbody"></tbody></table>
 </section>
 
+<section id="v-practice" hidden>
+  <div class="card" id="practice-card" aria-live="polite"></div>
+</section>
+
 <section id="v-set" hidden>
   <div class="set">
     <div><h3>Cấp HSK đang học</h3><p>Danh sách từ theo chương trình HSK 6 cấp (cũ). Nên ôn chắc 1–4 rồi mới bật 5, 6.</p>
@@ -85,6 +90,7 @@
     <div><h3>Tốc độ đọc</h3>
       <select id="cRate"><option value="0.7">Chậm</option><option value="0.9">Vừa</option><option value="1">Bình thường</option></select>
       <p class="note" id="voiceNote" style="margin-top:8px"></p></div>
+    <div class="chips"><label><input id="cAutoplay" type="checkbox"> Tự phát câu ví dụ khi lật thẻ</label></div>
     <div id="account" hidden><h3>Đồng bộ</h3><p id="account-name"></p><button class="btn" id="sign-out">Đăng xuất</button></div>
     <div id="install"><h3>Cài vào màn hình chính</h3>
       <button class="btn" id="install-button" hidden>Cài vào màn hình chính</button>
@@ -94,9 +100,13 @@
       <textarea id="tImp" placeholder="Dán bản sao lưu vào đây rồi bấm “Nhập”"></textarea><p class="note" id="impMsg"></p></div>
   </div>
 </section>
-<p class="note" style="margin-top:30px">Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
+<footer class="note" style="margin-top:30px">
+  <p>Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
+  <p>Câu ví dụ và âm thanh từ <a href="https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2">hsk-sentences-audio</a> (giọng đọc tổng hợp). Dữ liệu câu và bản dịch tiếng Việt phái sinh cùng theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+</footer>
 </main>
 
+<div id="audio-toast" role="status" hidden></div>
 <script type="module" src="./js/main.js"></script>
 </body>
 </html>

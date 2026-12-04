@@ -2,6 +2,8 @@
 
 Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn, từ điển, sao lưu và khôi phục nhanh các từ còn nhớ. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
 
+Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc độ. Mục **Luyện câu** có các bài nghe chọn nghĩa, sắp xếp câu và điền từ. Âm thanh đã phát có thể dùng lại khi mất mạng nếu còn trong bộ nhớ đệm.
+
 ## Chạy trên máy
 
 Mở thư mục dự án trong terminal và chạy một trong hai lệnh sau.
@@ -16,6 +18,8 @@ Mở [ứng dụng trên localhost](http://localhost:5173/). Ứng dụng dùng 
     node tools/split-words.mjs đường-dẫn-tới/words.json
 
 Tệp gốc nằm trong lịch sử Git tại đường dẫn cũ `_from-artifact/words.json`.
+
+Chạy `node tools/build-sentences.mjs` để tạo lại dữ liệu câu từ `tools/.cache/sentences-v1.2.2.json` và các bản dịch trong `data/sentences/vi-src/`. Khi cập nhật dữ liệu từ hoặc câu đã phát hành, tăng `DATA_VERSION` trong [js/cache.js](js/cache.js).
 
 ## Bật đồng bộ Firebase
 
@@ -36,3 +40,4 @@ Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pa
 - Danh sách từ HSK 2.0 theo [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), giấy phép [MIT](https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE).
 - Nghĩa tiếng Việt theo [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT), chuyển dịch từ CC-CEDICT và phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Phần nghĩa trong các tệp chia theo cấp giữ giấy phép này.
 - Âm Hán Việt lấy từ từ điển Hán Việt mở. Bản gốc chỉ ghi tên nguồn chung, chưa ghi dự án hay giấy phép cụ thể.
+- Câu ví dụ và âm thanh từ [hsk-sentences-audio v1.2.2](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2), phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Âm thanh dùng giọng đọc tổng hợp CosyVoice2. Dữ liệu câu đã chọn và bản dịch tiếng Việt phái sinh giữ giấy phép CC BY-SA 4.0.

@@ -1,4 +1,4 @@
-import { CACHE_NAME } from './cache.js';
+import { CACHE_NAME, DATA_VERSION } from './cache.js';
 import { hanziByLevel } from './word-levels.js';
 
 export const LEVELS = [1, 2, 3, 4, 5, 6];
@@ -15,11 +15,13 @@ export const loadedLevel = (level, program) => loaded.get(program + '/' + level)
 export const hasLevel = (level, program) => loaded.has(program + '/' + level);
 export const strip = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
 
-async function fetchLevel(url) {
+export async function fetchData(path) {
+  const url = new URL('../data/' + path, import.meta.url);
+  url.searchParams.set('v', DATA_VERSION);
   // On the first visit the worker may not yet control this page.
   const firstVisit = navigator.serviceWorker && !navigator.serviceWorker.controller && 'caches' in globalThis;
   const response = await fetch(url);
-  if (!response.ok) throw new Error('Không tải được danh sách từ.');
+  if (!response.ok) throw new Error('Không tải được dữ liệu.');
   const copy = firstVisit ? response.clone() : null;
   const rows = await response.json();
   if (copy) {
@@ -28,6 +30,11 @@ async function fetchLevel(url) {
       await cache.put(url, copy);
     }).catch(() => {});
   }
+  return rows;
+}
+
+async function fetchLevel(key) {
+  const rows = await fetchData(key + '.json');
   return rows.map(([w, p, l, v, h]) => ({
     w, p, l, v, h,
     k: strip(p).replace(/\s/g, ''),
@@ -39,8 +46,7 @@ function loadLevel(level, program) {
   const key = program + '/' + level;
   if (loaded.has(key)) return loaded.get(key);
   if (!pending.has(key)) {
-    const url = new URL('../data/' + key + '.json', import.meta.url);
-    const task = fetchLevel(url).then(words => {
+    const task = fetchLevel(key).then(words => {
       loaded.set(key, words);
       return words;
     }).finally(() => pending.delete(key));

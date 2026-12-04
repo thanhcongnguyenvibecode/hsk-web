@@ -1,10 +1,12 @@
-import { $, esc, fmt, shortVi } from '../ui.js';
+import { $, esc, fmt, shortVi, shuffle } from '../ui.js';
 import { LEVELS, levelSize, levelOf, loadedLevel, loadLevels, hasLevel } from '../data.js';
-import { S, cfg } from '../store.js';
+import { S, cfg, autoplayExamples } from '../store.js';
 import { MODES, buildSession, counts, grade, streak } from '../srs.js';
-import { SPK, canSpeak, speak } from '../audio.js';
+import { SPK, canSpeak, speak, playSentence, stopAudio } from '../audio.js';
+import { showExamples } from '../sentences.js';
 
 let sess = null, cur = null, lock = false, sessionRequest = 0;
+const exampleKeys = 'E để nghe câu · Shift+E để nghe chậm';
 
 export async function startSession(extraNew = 0) {
   const request = ++sessionRequest;
@@ -59,13 +61,13 @@ function grids(w,blank){const n=[...w].length;return `<div class="grids hz ${n>=
 function answer(x){return `<div class="ans"><div class="py">${esc(x.p)}</div>
  ${x.h?`<div class="hv">Hán Việt: <b>${esc(x.h)}</b></div>`:''}<div class="vi">${esc(x.v)}</div>
  <div style="margin-top:8px">${canSpeak()?`<button class="spk" data-say>${SPK}Nghe</button>`:''}</div>
- <div class="links"><a href="https://hanzii.net/search/word/${encodeURIComponent(x.w)}?hl=vi" target="_blank" rel="noopener">Tra thêm ví dụ trên Hanzii</a></div></div>`}
+ <div class="links"><a href="https://hanzii.net/search/word/${encodeURIComponent(x.w)}?hl=vi" target="_blank" rel="noopener">Tra thêm ví dụ trên Hanzii</a></div>
+ <div id="learn-examples" class="sentence-examples"></div></div>`}
 function metaLine(it,mode){const s=S[it.x.w];return `<div class="meta"><span class="tag ${it.n?'':'j'}">${it.n?'Từ mới':'Ôn tập'}</span><span>HSK ${it.x.l}</span><span>· ${esc(MODES[mode]||'Làm quen từ mới')}</span>${s&&s[4]>=3?'<span>· hay quên</span>':''}</div>`}
 function distract(x,key,n=3){const pool=loadedLevel(x.l,cfg.program).filter(y=>y.w!==x.w&&[...y.w].length===[...x.w].length&&y[key]!==x[key]);const out=[];
  while(out.length<n&&pool.length){const y=pool.splice(Math.floor(Math.random()*pool.length),1)[0];if(!out.some(o=>o[key]===y[key]))out.push(y)}return out}
-function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-
 function next(){const c=counts();renderStats();
+ if (!$('#v-learn').hidden) stopAudio();
  while (sess?.q[sess.pos]?.n && S[sess.q[sess.pos].x.w]) sess.pos++;
  if(!sess||sess.pos>=sess.q.length){cur=null;$('#pbar').style.width='100%';
   $('#card').innerHTML=`<div class="done">${grids('完成',false).replace('grids hz','grids hz sm')}<h2>Xong phần hôm nay</h2><p class="sub">${c.done?`Bạn đã làm ${c.done} thẻ hôm nay. Mai quay lại để giữ chuỗi ngày nhé.`:'Hôm nay chưa có từ nào cần ôn.'}</p>
@@ -76,7 +78,7 @@ function next(){const c=counts();renderStats();
 function render(){const {it,mode}=cur,x=it.x;let h=metaLine(it,it.n?'new':mode);
  if(mode==='see'){h+=`<p class="qlabel" style="text-align:center">${it.n?'Bạn còn nhớ từ này không? Thử đọc và nhớ nghĩa trước khi lật.':'Đọc to, nhớ nghĩa, rồi lật thẻ.'}</p>`+grids(x.w);
   if(!cur.shown)h+=`<div class="actions"><button class="btn pri" data-flip>Lật thẻ</button></div><p class="kbd">Phím cách để lật</p>`;
-  else{h+=answer(x)+`<div class="grade">${(it.n?['Chưa biết','Hơi nhớ','Nhớ','Biết rõ']:['Quên','Khó','Nhớ','Dễ']).map((l,g)=>`<button class="btn g${g}" data-g="${g}">${l}<small>${it.n?['ôn lại ngay','1 ngày','3 ngày','30 ngày'][g]:nextLabel(x.w,g)}</small></button>`).join('')}</div><p class="kbd">Phím 1–4 để chấm</p>`}}
+  else{h+=answer(x)+`<div class="grade">${(it.n?['Chưa biết','Hơi nhớ','Nhớ','Biết rõ']:['Quên','Khó','Nhớ','Dễ']).map((l,g)=>`<button class="btn g${g}" data-g="${g}">${l}<small>${it.n?['ôn lại ngay','1 ngày','3 ngày','30 ngày'][g]:nextLabel(x.w,g)}</small></button>`).join('')}</div><p class="kbd">Phím 1–4 để chấm · ${exampleKeys}</p>`}}
  else if(mode==='write'){h+=`<p class="qlabel" style="text-align:center">Gõ chữ Hán của từ này</p><div class="prompt">${esc(shortVi(x.v,3))}</div>
   <div class="sub">${[...x.w].length} chữ${cur.hint>=1&&x.h?` · Hán Việt: <b>${esc(x.h)}</b>`:''}${cur.hint>=2?` · ${esc(x.p)}`:''}</div>
   ${cur.answered?grids(x.w):''}
@@ -89,11 +91,30 @@ function render(){const {it,mode}=cur,x=it.x;let h=metaLine(it,it.n?'new':mode);
   h+=`<div class="opts ${L?'hzs':''}">${cur.opts.map((o,i)=>`<button class="opt ${L?'hzopt hz':''} ${cur.answered?(o===x?'right':(cur.pick===i?'wrong':'')):''}" data-o="${i}" ${cur.answered?'disabled':''}>${esc(L?o.w:shortVi(o.v))}</button>`).join('')}</div>`;
   if(cur.answered)h+=verdict()+(L?grids(x.w):'')+answer(x)+afterBtns();else h+=`<p class="kbd">Phím 1–4 để chọn${L?', R để nghe lại':''}</p>`}
  $('#card').innerHTML=h;
+ const examples = $('#learn-examples');
+ if (examples) {
+  const card = cur;
+  card.examples = showExamples(examples, x);
+  if (autoplayExamples()) playExample(card, false, mode === 'see' || mode === 'mean' || Boolean(card.typed));
+ }
  if(mode==='write'&&!cur.answered){const i=$('#wi');i&&setTimeout(()=>i.focus(),30)}
- if(mode==='listen'&&!cur.answered&&!cur.played){cur.played=true;setTimeout(()=>speak(x.w),150)}}
+ if(mode==='listen'&&!cur.answered&&!cur.played){const card=cur;cur.played=true;setTimeout(()=>{if(cur===card&&!card.answered&&!$('#v-learn').hidden)speak(x.w)},150)}}
+
+async function playExample(card, slow, fallback = false) {
+ const id = await card.examples;
+ if (cur !== card || $('#v-learn').hidden) return;
+ if (id) playSentence(id, { slow });
+ else if (fallback) speak(card.it.x.w);
+}
+
+function flip() {
+ cur.shown = true;
+ render();
+ if (!autoplayExamples() && canSpeak()) speak(cur.it.x.w);
+}
 function nextLabel(w,g){const s=S[w];if(!s)return '';const [,ivl,ease]=s;const v=g===0?0:g===1?Math.max(1,Math.round(ivl*1.2)):g===2?Math.max(ivl+1,Math.round(ivl*ease/100)):Math.max(ivl+2,Math.round(ivl*(ease+15)/100*1.3));return v?fmt(Math.min(v,365)):'ôn lại ngay'}
 function verdict(){return `<div class="verdict ${cur.g>0?'ok':'no'}">${cur.g>0?(cur.g===1?'Đúng, nhưng có dùng gợi ý':'Chính xác'):'Chưa đúng'}${cur.mode==='write'&&cur.g===0&&cur.typed?` — bạn gõ “${esc(cur.typed)}”`:''}</div>`}
-function afterBtns(){return `<div class="actions"><button class="btn pri" data-next>Tiếp</button>${cur.g===0&&cur.mode==='write'&&cur.typed?'<button class="btn" data-fix>Tôi gõ nhầm, tính là đúng</button>':''}</div><p class="kbd">Enter để sang thẻ tiếp</p>`}
+function afterBtns(){return `<div class="actions"><button class="btn pri" data-next>Tiếp</button>${cur.g===0&&cur.mode==='write'&&cur.typed?'<button class="btn" data-fix>Tôi gõ nhầm, tính là đúng</button>':''}</div><p class="kbd">Enter để sang thẻ tiếp · ${exampleKeys}</p>`}
 function commit(g){const {it}=cur;grade(it.x.w,g,it.n);if(g===0){const back={x:it.x,n:false,again:true};sess.q.splice(Math.min(sess.q.length,sess.pos+5),0,back);sess.total++}
  sess.pos++;next()}
 function settle(g){cur.answered=true;cur.g=g;render()}
@@ -102,20 +123,22 @@ function settle(g){cur.answered=true;cur.g=g;render()}
 $('#card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!cur&&!b.dataset.more)return;
  if(b.dataset.more){sessMore(+b.dataset.more);return}
  if(b.hasAttribute('data-say')){speak(cur.it.x.w);return}
- if(b.hasAttribute('data-flip')){cur.shown=true;render();if(canSpeak())speak(cur.it.x.w);return}
+ if(b.hasAttribute('data-flip')){flip();return}
  if(b.dataset.g){if(lock)return;lock=true;commit(+b.dataset.g);return}
  if(b.hasAttribute('data-hint')){cur.hint++;cur.typed=$('#wi').value;render();return}
  if(b.hasAttribute('data-giveup')){cur.typed='';settle(0);return}
- if(b.dataset.o!=null&&!cur.answered){const i=+b.dataset.o;cur.pick=i;settle(cur.opts[i]===cur.it.x?2:0);if(cur.mode==='mean'&&canSpeak())speak(cur.it.x.w);return}
+ if(b.dataset.o!=null&&!cur.answered){const i=+b.dataset.o;cur.pick=i;settle(cur.opts[i]===cur.it.x?2:0);if(cur.mode==='mean'&&!autoplayExamples()&&canSpeak())speak(cur.it.x.w);return}
  if(b.hasAttribute('data-fix')){cur.g=2;commit(2);return}
  if(b.hasAttribute('data-next')){if(lock)return;lock=true;commit(cur.g)}});
 $('#card').addEventListener('submit',e=>{e.preventDefault();const v=$('#wi').value.trim().replace(/\s/g,'');if(!v)return;cur.typed=v;
- const ok=v===cur.it.x.w;settle(ok?(cur.hint?1:2):0);if(canSpeak())speak(cur.it.x.w)});
+ const ok=v===cur.it.x.w;settle(ok?(cur.hint?1:2):0);if(!autoplayExamples()&&canSpeak())speak(cur.it.x.w)});
 function sessMore(n){startSession(n)}
 document.addEventListener('keydown',e=>{if(!cur||$('#v-learn').hidden)return;const t=e.target;if(t.closest('button, a')&&!t.closest('#card'))return;if(t.tagName==='INPUT'&&t.id!=='wi'||t.tagName==='TEXTAREA'||t.tagName==='SELECT')return;
  if(t.id==='wi')return;
  const k=e.key;
- if(cur.mode==='see'){if(!cur.shown&&(k===' '||k==='Enter')){e.preventDefault();cur.shown=true;render();if(canSpeak())speak(cur.it.x.w)}else if(cur.shown&&/^[1-4]$/.test(k)&&!lock){lock=true;commit(+k-1)}}
+ if(k==='Enter'&&t.closest('button[data-sentence]'))return;
+ if((k==='e'||k==='E')&&cur.examples&&!e.ctrlKey&&!e.altKey&&!e.metaKey){e.preventDefault();if(!e.repeat)playExample(cur,e.shiftKey);return}
+ if(cur.mode==='see'){if(!cur.shown&&(k===' '||k==='Enter')){e.preventDefault();flip()}else if(cur.shown&&/^[1-4]$/.test(k)&&!lock){lock=true;commit(+k-1)}}
  else if(cur.answered&&k==='Enter'&&!lock){e.preventDefault();lock=true;commit(cur.g)}
  else if(!cur.answered&&(cur.mode==='listen'||cur.mode==='mean')&&/^[1-4]$/.test(k)){const b=document.querySelector(`[data-o="${+k-1}"]`);b&&b.click()}
  if((k==='r'||k==='R')&&cur.mode!=='write')speak(cur.it.x.w)});

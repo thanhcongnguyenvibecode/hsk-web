@@ -2,6 +2,45 @@ import { $ } from './ui.js';
 import { cfg } from './store.js';
 
 let zhVoice = null;
+let player, playback, objectUrl, toastTimer;
+const sentenceBase = 'https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/dist/audio/';
+
+export function stopAudio() {
+  playback?.abort();
+  playback = null;
+  try { window.speechSynthesis?.cancel(); } catch {}
+  if (objectUrl) {
+    player.pause();
+    player.removeAttribute('src');
+    URL.revokeObjectURL(objectUrl);
+    objectUrl = null;
+  }
+}
+
+export async function playSentence(id, { slow = false } = {}) {
+  stopAudio();
+  const active = new AbortController();
+  playback = active;
+  try {
+    const response = await fetch(sentenceBase + encodeURIComponent(id) + (slow ? '_slow' : '') + '.mp3',
+      { mode: 'cors', signal: active.signal });
+    if (!response.ok) throw new Error();
+    const blob = await response.blob();
+    if (active.signal.aborted) return;
+    player ||= new Audio();
+    objectUrl = URL.createObjectURL(blob);
+    player.src = objectUrl;
+    await player.play();
+  } catch {
+    if (active.signal.aborted) return;
+    stopAudio();
+    const toast = $('#audio-toast');
+    toast.textContent = 'Không tải được âm thanh';
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 2800);
+  }
+}
 
 function voiceHint() {
   const ua = navigator.userAgent;
@@ -31,6 +70,10 @@ function pickVoice() {
 export function initAudio() {
   window.speechSynthesis?.addEventListener('voiceschanged', pickVoice);
   pickVoice();
+  document.addEventListener('click', event => {
+    const button = event.target.closest('button[data-sentence]');
+    if (button) playSentence(button.dataset.sentence, { slow: button.hasAttribute('data-slow') });
+  });
 }
 
 export function canSpeak() {
@@ -39,8 +82,8 @@ export function canSpeak() {
 
 export function speak(text) {
   if (!zhVoice) return;
+  stopAudio();
   try {
-    speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.voice = zhVoice;
     utterance.lang = zhVoice.lang;

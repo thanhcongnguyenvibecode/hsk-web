@@ -3,9 +3,13 @@ import { CACHE_NAME } from './js/cache.js';
 const root = new URL('./', self.location.href);
 const index = new URL('index.html', root);
 const dataPath = new URL('data/', root).href;
+const audioCache = 'hsk-audio-v1';
+const audioPath = 'https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/';
+let audioWrites = Promise.resolve();
 const shell = new Set([
   'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/main.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
+  'js/sentences.js', 'js/views/practice.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
   'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
@@ -58,6 +62,23 @@ async function cacheFirst(request) {
   return cached || remember(cache, request, await fetch(request));
 }
 
+async function cacheAudio(request) {
+  const cache = await caches.open(audioCache);
+  const cached = await cache.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response.ok) {
+    const copy = response.clone();
+    audioWrites = audioWrites.then(async () => {
+      await cache.put(request, copy);
+      const entries = await cache.keys();
+      await Promise.all(entries.slice(0, Math.max(0, entries.length - 400)).map(key => cache.delete(key)));
+    }).catch(() => {});
+    await audioWrites;
+  }
+  return response;
+}
+
 self.addEventListener('fetch', event => {
   const { request } = event;
   if (request.method !== 'GET') return;
@@ -67,6 +88,8 @@ self.addEventListener('fetch', event => {
     event.respondWith(networkFirst(request, index));
   } else if (shell.has(url.href)) {
     event.respondWith(networkFirst(request));
+  } else if (request.mode === 'cors' && url.href.startsWith(audioPath)) {
+    event.respondWith(cacheAudio(request));
   } else if (url.href.startsWith(dataPath)
       || url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
     event.respondWith(cacheFirst(request));

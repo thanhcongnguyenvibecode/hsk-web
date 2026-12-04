@@ -105,3 +105,22 @@ export function restoreCards(marks) {
   if (keys.size) markDirty(...keys);
   return created;
 }
+
+export function reviewToday(words) {
+  const d = today();
+  const keys = new Set();
+  const newMarks = [];
+  for (const word of new Set(words)) {
+    const level = levelOf(word);
+    if (!level) continue;
+    const card = S[word];
+    if (!card) {
+      newMarks.push([word, 2]);
+      continue;
+    }
+    S[word] = [d, ...card.slice(1, 5), Math.max(Date.now(), (card[5] || 0) + 1)];
+    keys.add('L' + level);
+  }
+  if (keys.size) markDirty(...keys);
+  restoreCards(newMarks);
+}

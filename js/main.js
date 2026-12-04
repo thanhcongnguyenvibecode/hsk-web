@@ -1,21 +1,25 @@
 import { $ } from './ui.js';
-import { initAudio } from './audio.js';
+import { initAudio, stopAudio } from './audio.js';
 import { firebaseConfig } from './firebase-config.js';
 import { loadLocal } from './store.js';
 import { refreshLearn, renderStats, startSession } from './views/learn.js';
 import { renderDict } from './views/dict.js';
 import { initSettings, renderSettings } from './views/settings.js';
 import { initRestore, openRestore, resetRestore } from './views/restore.js';
+import { resetPractice, resumePractice } from './views/practice.js';
 
 function showTab(tab) {
+  const changed = $('#v-' + tab).hidden;
+  if (changed) stopAudio();
   document.querySelectorAll('.tabs button').forEach(button => {
     const active = button.dataset.tab === (tab === 'restore' ? 'learn' : tab);
     button.setAttribute('aria-selected', active);
   });
-  for (const view of ['learn', 'dict', 'set', 'restore']) $('#v-' + view).hidden = view !== tab;
+  for (const view of ['learn', 'dict', 'practice', 'set', 'restore']) $('#v-' + view).hidden = view !== tab;
   if (tab === 'dict') renderDict();
   if (tab === 'learn') renderStats();
   if (tab === 'restore') openRestore();
+  if (tab === 'practice' && changed) resumePractice();
 }
 
 document.querySelector('.tabs').addEventListener('click', event => {
@@ -37,8 +41,12 @@ if ('serviceWorker' in navigator) {
 
 loadLocal();
 initAudio();
-initSettings(startSession);
+initSettings(() => {
+  resetPractice();
+  startSession();
+});
 initRestore(startSession);
+$('#v-practice').addEventListener('review-today', () => startSession());
 renderSettings();
 startSession();
 
@@ -47,6 +55,8 @@ if (firebaseConfig) {
     initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged }) => {
       if (accountChanged) resetRestore();
       if (accountChanged || cfgChanged) {
+        if (!$('#v-practice').hidden) stopAudio();
+        resetPractice();
         $('#tImp').value = '';
         $('#impMsg').textContent = '';
         renderSettings();

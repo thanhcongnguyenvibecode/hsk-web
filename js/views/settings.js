@@ -1,6 +1,6 @@
 import { $ } from '../ui.js';
 import { LEVELS, levelOf } from '../data.js';
-import { S, cfg, meta, markDirty, mergeCards, mergeMeta } from '../store.js';
+import { S, cfg, meta, markDirty, mergeCards, mergeMeta, autoplayExamples, setAutoplayExamples } from '../store.js';
 import { MODES } from '../srs.js';
 import { speak } from '../audio.js';
 
@@ -11,6 +11,7 @@ export function renderSettings() {
     `<label><input type="checkbox" value="${key}" ${cfg.modes[key] ? 'checked' : ''}>${label}</label>`).join('');
   $('#cNew').value = String(cfg.newPerDay);
   $('#cRate').value = String(cfg.rate);
+  $('#cAutoplay').checked = autoplayExamples();
 }
 
 export function initSettings(onChange) {
@@ -42,6 +43,7 @@ export function initSettings(onChange) {
     cfgChanged();
     speak('你好，我们开始吧');
   };
+  $('#cAutoplay').onchange = event => setAutoplayExamples(event.target.checked);
 
   $('#bCopy').onclick = async () => {
     const text = JSON.stringify({ S, cfg, meta });

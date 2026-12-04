@@ -18,6 +18,16 @@ let onChange = () => {};
 
 const storageKey = () => uid ? LOCAL_KEY + ':' + uid : LOCAL_KEY;
 
+export function autoplayExamples() {
+  try { return localStorage.getItem(storageKey() + ':example-autoplay') === 'true'; }
+  catch { return false; }
+}
+
+export function setAutoplayExamples(enabled) {
+  try { localStorage.setItem(storageKey() + ':example-autoplay', String(enabled)); }
+  catch {}
+}
+
 function readLocal() {
   let saved;
   try {
