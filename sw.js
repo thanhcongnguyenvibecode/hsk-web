@@ -12,7 +12,7 @@ const shell = new Set([
   'js/sentences.js', 'js/word-popover.js', 'js/views/practice.js',
   'js/grammar.js', 'js/order.js', 'js/views/grammar.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
-  'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js',
+  'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js', 'js/views/home.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
 ].map(path => new URL(path, root).href));
 

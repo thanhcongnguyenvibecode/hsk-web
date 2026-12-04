@@ -19,18 +19,35 @@
   <div class="row">
     <div class="brand"><span class="seal hz">学</span>Ôn chữ Hán · HSK</div>
     <div class="sync" id="sync"><i></i><span id="syncTx" role="status">Chỉ lưu trên máy này</span><button id="sign-in" hidden disabled>Đăng nhập Google</button></div>
+    <button type="button" class="gear" id="open-settings" aria-label="Cài đặt" title="Cài đặt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button>
   </div>
-  <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="learn" aria-selected="true">Học hôm nay</button>
-    <button role="tab" data-tab="grammar" aria-selected="false">Ngữ pháp</button>
-    <button role="tab" data-tab="practice" aria-selected="false">Luyện câu</button>
-    <button role="tab" data-tab="dict" aria-selected="false">Từ điển</button>
-    <button role="tab" data-tab="set" aria-selected="false">Cài đặt</button>
+  <nav class="tabs" role="tablist" aria-label="Mục chính">
+    <button role="tab" data-tab="home" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg><span>Tổng quan</span></button>
+    <button role="tab" data-tab="learn" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg><span>Học từ</span></button>
+    <button role="tab" data-tab="grammar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h10M4 19h13"/></svg><span>Ngữ pháp</span></button>
+    <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg><span>Luyện câu</span></button>
+    <button role="tab" data-tab="dict" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg><span>Từ điển</span></button>
   </nav>
 </header>
 
 <main>
-<section id="v-learn">
+<section id="v-home">
+  <div class="home-greeting" id="home-greeting"></div>
+  <div class="card home-today" id="home-today" aria-live="polite"></div>
+  <div id="home-nudges"></div>
+  <div class="home-block" id="home-activity"></div>
+  <div class="home-block levels">
+    <h2>Tiến độ HSK</h2>
+    <h3>Từ vựng</h3>
+    <div id="lvbars"></div>
+    <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững (nhớ ≥ 3 tuần)</span><span><i style="background:var(--grid)"></i>Đang học</span></div>
+    <button class="btn restore-entry" id="open-restore">Khôi phục nhanh: đánh dấu từ còn nhớ</button>
+    <h3>Ngữ pháp (HSK 3.0)</h3>
+    <div id="home-grammar-progress"></div>
+  </div>
+</section>
+
+<section id="v-learn" hidden>
   <div class="strip">
     <div class="stat hot"><b id="sDue">–</b><span>từ cần ôn</span></div>
     <div class="stat"><b id="sNew">–</b><span>từ mới còn lại hôm nay</span></div>
@@ -38,20 +55,13 @@
     <div class="stat"><b id="sStreak">–</b><span>ngày liên tiếp</span></div>
   </div>
 
-  <p class="count grammar-link"><a id="grammar-link" href="#v-grammar">Ngữ pháp</a></p>
+  <p class="count grammar-link"><a id="grammar-link" href="#ngu-phap">Ngữ pháp</a> · <a href="#tong-quan">Xem tiến độ</a></p>
   <div class="bar"><i id="pbar"></i></div>
   <div class="card" id="card" aria-live="polite"><p class="sub">Đang tải ngân hàng từ HSK…</p></div>
-
-  <div class="levels">
-    <h3>Tiến độ theo cấp HSK</h3>
-    <div id="lvbars"></div>
-    <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững (nhớ ≥ 3 tuần)</span><span><i style="background:var(--grid)"></i>Đang học</span></div>
-  </div>
-  <button class="btn restore-entry" id="open-restore">Khôi phục nhanh: đánh dấu từ còn nhớ</button>
 </section>
 
 <section id="v-restore" class="card" hidden>
-  <button class="btn" id="close-restore">Quay lại học</button>
+  <button class="btn" id="close-restore">Quay lại Tổng quan</button>
   <h2>Khôi phục nhanh</h2>
   <div class="tools">
     <select id="r-level" aria-label="Cấp HSK"><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option></select>
@@ -102,6 +112,7 @@
 </section>
 
 <section id="v-set" hidden>
+  <h2 class="set-title">Cài đặt</h2>
   <div class="set">
     <div><h3>Cấp HSK đang học</h3><p>Danh sách từ theo chương trình HSK 6 cấp (cũ). Nên ôn chắc 1–4 rồi mới bật 5, 6.</p>
       <div class="chips" id="cLv"></div></div>

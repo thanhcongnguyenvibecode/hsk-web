@@ -9,18 +9,32 @@ import { initRestore, openRestore, resetRestore } from './views/restore.js';
 import { resetPractice, resumePractice } from './views/practice.js';
 import { initGrammar, refreshGrammar, resetGrammar } from './views/grammar.js';
 import { closeWord } from './word-popover.js';
+import { initHome, renderHome } from './views/home.js';
 
-function showTab(tab) {
+const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set', 'restore'];
+const HASH = {
+  home: 'tong-quan', learn: 'hoc', grammar: 'ngu-phap', practice: 'luyen-cau',
+  dict: 'tu-dien', set: 'cai-dat', restore: 'khoi-phuc'
+};
+const TAB_OF = Object.fromEntries(Object.entries(HASH).map(([tab, hash]) => [hash, tab]));
+const PARENT = { restore: 'home', set: null };
+
+function showTab(tab, { push = true } = {}) {
+  if (!VIEWS.includes(tab)) tab = 'home';
   const changed = $('#v-' + tab).hidden;
   if (changed) {
     closeWord();
     stopAudio();
   }
+  const selected = tab in PARENT ? PARENT[tab] : tab;
   document.querySelectorAll('.tabs button').forEach(button => {
-    const active = button.dataset.tab === (tab === 'restore' ? 'learn' : tab);
-    button.setAttribute('aria-selected', active);
+    button.setAttribute('aria-selected', button.dataset.tab === selected);
   });
-  for (const view of ['learn', 'dict', 'grammar', 'practice', 'set', 'restore']) $('#v-' + view).hidden = view !== tab;
+  $('#open-settings').setAttribute('aria-pressed', tab === 'set');
+  for (const view of VIEWS) $('#v-' + view).hidden = view !== tab;
+  if (push && location.hash.slice(1) !== HASH[tab]) history.pushState(null, '', '#' + HASH[tab]);
+  if (changed) window.scrollTo(0, 0);
+  if (tab === 'home') renderHome();
   if (tab === 'dict') renderDict();
   if (tab === 'learn') {
     renderStats();
@@ -31,23 +45,39 @@ function showTab(tab) {
   if (tab === 'practice' && changed) resumePractice();
 }
 
+const tabFromHash = () => TAB_OF[decodeURIComponent(location.hash.slice(1))] ?? 'home';
+window.addEventListener('popstate', () => showTab(tabFromHash(), { push: false }));
+
 document.querySelector('.tabs').addEventListener('click', event => {
   const button = event.target.closest('button');
   if (button) showTab(button.dataset.tab);
 });
+$('#open-settings').onclick = () => showTab($('#v-set').hidden ? 'set' : 'home');
 $('#open-restore').onclick = () => {
   showTab('restore');
   $('#r-level').focus();
 };
 $('#close-restore').onclick = () => {
-  showTab('learn');
+  showTab('home');
   $('#open-restore').focus();
 };
-$('#grammar-link').onclick = event => {
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  const tab = link && TAB_OF[link.getAttribute('href').slice(1)];
+  if (!tab) return;
   event.preventDefault();
-  showTab('grammar');
-  $('#grammar-start').focus();
-};
+  showTab(tab);
+});
+
+initHome(target => {
+  if (target === 'grammar-review') {
+    showTab('grammar');
+    $('#grammar-start').click();
+  } else if (target === 'wordbook') {
+    showTab('dict');
+    if ($('#word-book-filter').getAttribute('aria-pressed') !== 'true') $('#word-book-filter').click();
+  } else showTab(target);
+});
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js', { type: 'module', updateViaCache: 'none' }).catch(() => {});
@@ -70,6 +100,7 @@ document.addEventListener('word-review-changed', () => {
 });
 renderSettings();
 startSession();
+showTab(tabFromHash(), { push: false });
 
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
@@ -91,6 +122,7 @@ if (firebaseConfig) {
         if (grammarChanged) refreshGrammar();
       }
       if (!$('#v-dict').hidden) renderDict();
+      renderHome();
     });
   });
 }
