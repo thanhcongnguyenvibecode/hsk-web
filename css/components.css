@@ -192,7 +192,7 @@
 .bar,.track{--surface-sheen:none;box-shadow:var(--glass-edge)}
 #audio-toast{color:var(--ink);border:1px solid var(--line);z-index:var(--z-menu)}
 @media(max-width:600px){
- .tabs{left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));width:auto;max-width:none;padding:5px;gap:2px}
+ .tabs{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));width:auto;max-width:none;padding:5px;gap:2px}
  .tabs button{min-height:54px;border-radius:var(--radius-pill)}
  #audio-toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 }

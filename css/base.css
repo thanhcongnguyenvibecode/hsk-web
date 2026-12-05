@@ -1,6 +1,7 @@
 [hidden]{display:none!important}
 main[aria-busy=true]:has(#v-home:empty)::before{content:"Đang tải giao diện…";color:var(--mut);font-size:var(--text-sm)}
 *{box-sizing:border-box;min-width:0}
+html{-webkit-tap-highlight-color:var(--transparent);touch-action:manipulation}
 body{position:relative;margin:0;background:var(--bg);color:var(--ink);font:var(--text-base)/1.55 var(--font-body);overflow-x:clip}
 .hz{font-family:var(--font-hanzi)}
 button,select,input{font:inherit;color:inherit}
