@@ -13,3 +13,14 @@
 :where(#v-grammar) .grammar-formula{border-inline-start:3px solid var(--red);background:var(--redsoft);padding:8px 12px;overflow-wrap:anywhere}
 
 :where(#v-grammar) .card{--surface-fill:var(--paper);--surface-solid:var(--paper);--surface-sheen:none}
+
+:where(#v-grammar) .grammar-detail-nav .btn,
+:where(#v-grammar) .grammar-detail-actions .btn,
+:where(#v-grammar) .grammar-complete-actions .btn{min-width:0;max-width:100%;overflow-wrap:anywhere}
+:where(#v-grammar) .grammar-detail-nav .btn{flex:1 1 200px}
+
+@media(max-width:600px){
+  :where(#v-grammar) .grammar-detail-nav .btn,
+  :where(#v-grammar) .grammar-detail-actions .btn,
+  :where(#v-grammar) .grammar-complete-actions .btn{min-height:44px;flex:1 1 140px}
+}

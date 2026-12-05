@@ -1,3 +1,12 @@
 :where(#v-practice) #practice-card h2{margin:0 0 10px}
 
 :where(#v-practice) .card{--surface-fill:var(--paper);--surface-solid:var(--paper);--surface-sheen:none}
+
+:where(#v-practice) .practice-actions .btn{min-width:8rem}
+
+:where(#v-practice) .practice-exercise{display:flow-root}
+
+@media(max-width:600px){
+  /* Leave room for the heading, action, verdict and floating phone tabs. */
+  :where(#v-practice) .practice-exercise{max-height:calc(100svh - 420px - env(safe-area-inset-bottom));overflow:auto}
+}

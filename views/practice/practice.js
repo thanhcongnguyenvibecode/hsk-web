@@ -116,6 +116,7 @@ async function start() {
 }
 
 function render(advance = false) {
+  const exerciseScroll = advance ? 0 : view.querySelector('.practice-exercise')?.scrollTop || 0;
   const { items, pos, missed, queued } = session;
   const item = items[pos];
   if (!item) {
@@ -133,11 +134,11 @@ function render(advance = false) {
   const { type, sentence, word, correct, pick } = item;
   const answered = correct != null;
   let prompt = '';
-  if (type === 'fill' && !answered) {
+  if (type === 'fill') {
     prompt += `<p class="sentence-hanzi hz" lang="zh-CN">${sentence.chinese.split(word).map(esc).join('<span aria-label="chỗ trống">＿</span>')}</p>`;
   }
-  if (type !== 'listen' && !answered) prompt += `<p>${esc(meaning(sentence))}</p>`;
-  if (type === 'order' && !answered) {
+  if (type !== 'listen') prompt += `<p>${esc(meaning(sentence))}</p>`;
+  if (type === 'order') {
     prompt += orderChips(item);
   }
   if (item.options) {
@@ -149,14 +150,18 @@ function render(advance = false) {
   }
   view.innerHTML = `<p class="meta">Câu ${pos + 1}/${items.length}</p>
     <h2 tabindex="-1">${TYPES[type]}</h2>
+    <div class="practice-exercise">
     ${type === 'listen' ? audioButtons(sentence.id) : ''}
     ${prompt}
+    </div>
+    <div class="actions practice-actions"><button class="btn pri" data-action="${answered ? 'next' : 'check'}"
+      ${!answered && (type === 'order' ? !item.placed.length : pick == null) ? 'disabled' : ''}>${answered ? 'Tiếp' : 'Kiểm tra'}</button></div>
     ${answered ? `<div class="verdict ${correct ? 'ok' : 'no'}">${correct ? 'Chính xác' : 'Chưa đúng'}</div>
       <div class="sentence-example">${sentenceDetails(sentence, word)}${type === 'listen' ? '' : audioButtons(sentence.id)}
       ${wordTaps < 3 ? '<p class="note word-tap-hint">Chạm vào từ để xem nghĩa và lưu lại</p>' : ''}</div>` : ''}
-    <div class="actions"><button class="btn pri" data-action="${answered ? 'next' : 'check'}"
-      ${!answered && (type === 'order' ? !item.placed.length : pick == null) ? 'disabled' : ''}>${answered ? 'Tiếp' : 'Kiểm tra'}</button></div>
     <p class="kbd">${item.options && !answered ? '1–4 để chọn · ' : ''}Phím cách để nghe lại · Enter để ${answered ? 'sang câu tiếp' : 'kiểm tra'}</p>`;
+  if (answered) view.querySelectorAll('[data-chip]').forEach(button => { button.disabled = true; });
+  view.querySelector('.practice-exercise').scrollTop = exerciseScroll;
   if (advance) {
     view.querySelector('h2').focus();
     if (type === 'listen' && !$('#v-practice').hidden) playSentence(sentence.id);

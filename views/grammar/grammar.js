@@ -19,6 +19,7 @@ const panel = $('#grammar-panel');
 const states = { new: 'Chưa học', lrn: 'Đang học', mat: 'Đã biết' };
 const marks = new Map();
 let index, detail, session, item, quick = false, listRequest = 0, panelRequest = 0;
+let detailOrder = [];
 
 const allPoints = () => Object.entries(index).flatMap(([level, points]) => points.map(point => ({ ...point, level })));
 const nextButton = () => panel.querySelector('[data-action="next"]');
@@ -41,6 +42,7 @@ export function resetGrammar() {
   if (!tab.hidden && !panel.hidden) stopAudio();
   panelRequest++;
   detail = session = item = null;
+  detailOrder = [];
   marks.clear();
   list.hidden = false;
   panel.hidden = true;
@@ -143,8 +145,18 @@ function exampleAudio(example, i) {
 const play = (example, slow) => example.sid ? playSentence(example.sid, { slow }) : speak(example.zh);
 
 function explanation(point, heading = 'h2') {
-  return `<${heading}>${esc(point.title)}</${heading}>
+  return `<${heading}${heading === 'h2' ? ' tabindex="-1"' : ''}>${esc(point.title)}</${heading}>
     <p class="grammar-formula">${esc(point.formula)}</p><p>${esc(point.explain)}</p>`;
+}
+
+function adjacentPoint(id, offset) {
+  const position = detailOrder.findIndex(point => point.id === id);
+  return position < 0 ? null : detailOrder[position + offset];
+}
+
+function detailButton(point, label, action) {
+  return point ? `<button class="btn" data-action="${action}" data-id="${esc(point.id)}"
+    data-level="${esc(point.level)}">${label}<small>${esc(point.title)}</small></button>` : '';
 }
 
 function renderDetail() {
@@ -153,21 +165,28 @@ function renderDetail() {
     <p class="meta">HSK ${detail.level} · ${esc(detail.cat)}</p>
     ${explanation(detail)}<div class="sentence-examples">${detail.examples.map((example, i) =>
     `<div class="sentence-example">${exampleText(example)}${exampleAudio(example, i)}</div>`).join('')}</div>
-    ${card ? `<p role="status">Lần ôn tới: ${new Intl.DateTimeFormat('vi-VN', { timeZone: 'UTC' })
+    ${card ? `<p role="status">${grammarState(detail.id) === 'mat' ? 'Đã biết điểm này. ' : ''}Lần ôn tới: ${new Intl.DateTimeFormat('vi-VN', { timeZone: 'UTC' })
       .format(card[0] * 86400000)}${card[0] === today() ? ' (hôm nay)' : ''}</p>`
-    : '<div class="actions"><button class="btn pri" data-action="learn">Học điểm này</button><button class="btn" data-action="known">Đã biết</button></div>'}`;
+    : '<div class="actions grammar-detail-actions"><button class="btn pri" data-action="learn">Học điểm này</button><button class="btn" data-action="known">Đã biết</button></div>'}
+    ${card ? '<div class="actions grammar-detail-actions"><button class="btn pri" data-action="practice">Luyện điểm này</button></div>' : ''}
+    <nav class="actions grammar-detail-nav" aria-label="Điểm ngữ pháp liền kề">
+      ${detailButton(adjacentPoint(detail.id, -1), '← Điểm trước', 'detail-prev')}
+      ${detailButton(adjacentPoint(detail.id, 1), 'Điểm tiếp →', 'detail-next')}
+    </nav>`;
   showTokens(detail.examples);
 }
 
 async function openDetail(id, level) {
   const request = openPanel();
+  detail = session = item = null;
   try {
     const points = await loadGrammarLevel(level);
     if (request !== panelRequest) return;
     detail = points.find(point => point.id === id);
     if (!detail) throw new Error();
     renderDetail();
-    panel.querySelector('button').focus();
+    panel.scrollIntoView({ block: 'start' });
+    panel.querySelector('h2').focus({ preventScroll: true });
   } catch {
     if (request === panelRequest) showError('Không tải được điểm ngữ pháp này.');
   }
@@ -177,8 +196,23 @@ function showError(message) {
   panel.innerHTML = `<p role="status">${message}</p><button class="btn" data-action="back">Quay lại danh sách</button>`;
 }
 
+async function practiceDetail() {
+  const point = detail;
+  const request = openPanel();
+  detail = session = item = null;
+  try {
+    const review = G[point.id]?.[3] >= 2 ? await loadGrammarReview().catch(() => null) : null;
+    if (request !== panelRequest) return;
+    session = { queue: [point], pos: 0, review, practiceId: point.id };
+    advance();
+  } catch {
+    if (request === panelRequest) showError('Không tải được bài ôn ngữ pháp.');
+  }
+}
+
 async function startReview() {
   const request = openPanel();
+  detail = session = item = null;
   try {
     await readIndex();
     if (request !== panelRequest) return;
@@ -204,7 +238,11 @@ function advance() {
     item = null;
     panel.innerHTML = `<h2>${session.pos ? 'Xong lượt ôn' : 'Hôm nay chưa có điểm cần ôn'}</h2>
       ${session.pos ? `<p>Bạn đã ôn ${session.pos} điểm.</p>` : ''}
-      <button class="btn" data-action="back">Quay lại danh sách</button>`;
+      <div class="actions grammar-complete-actions">
+        ${session.practiceId ? detailButton(adjacentPoint(session.practiceId, 1), 'Điểm tiếp →', 'detail-next')
+          : grammarDue() ? '<button class="btn pri" data-action="review-more">Ôn tiếp</button>' : ''}
+        <button class="btn" data-action="back">Quay lại danh sách</button>
+      </div>`;
     panel.querySelector('button').focus();
     return;
   }
@@ -303,7 +341,12 @@ export function initGrammar() {
     if (!button) return;
     const { id, level, action } = button.dataset;
     if (action === 'retry') return renderList();
-    if (!quick) return openDetail(id, level);
+    if (!quick) {
+      detailOrder = [...rows.querySelectorAll('.grammar-row[data-id]')].map(row => ({
+        id: row.dataset.id, level: row.dataset.level, title: row.querySelector('span').textContent
+      }));
+      return openDetail(id, level);
+    }
     if (G[id]) return refreshGrammar();
     const mark = ((marks.get(id) || 0) + 1) % 3;
     if (mark) marks.set(id, mark);
@@ -316,11 +359,16 @@ export function initGrammar() {
     const button = event.target.closest('button');
     if (!button) return;
     const { action, voice, grade, pick, chip } = button.dataset;
-    if (action === 'back') return closePanel(detail?.id);
+    if (action === 'back') return closePanel(detail?.id ?? session?.practiceId);
+    if (action === 'detail-prev' || action === 'detail-next') return openDetail(button.dataset.id, button.dataset.level);
+    if (action === 'review-more') return startReview();
+    if (detail && action === 'practice' && G[detail.id]) return practiceDetail();
     if (voice != null) return play(detail?.examples[voice] ?? item.example);
     if (detail && (action === 'learn' || action === 'known')) {
       markGrammar([[detail.id, action === 'known' ? 1 : 0]]);
-      return refreshGrammar();
+      refreshGrammar();
+      panel.querySelector('[data-action="practice"]').focus({ preventScroll: true });
+      return;
     }
     if (!item) return;
     if (action === 'flip') {

@@ -41,13 +41,30 @@
 :where(#v-home) .home-heat.l4{background:var(--red)}
 :where(#v-home) .home-heat.today{outline:2px solid var(--ink);outline-offset:1px}
 :where(#v-home) .home-heat-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px}
-@media(max-width:600px){
-  :where(#v-home) .home-grid{grid-template-columns:minmax(0,1fr);gap:12px}
-  :where(#v-home) .home-card{grid-row:auto;display:flex;flex-direction:column;gap:12px}
-  :where(#v-home) .home-card>.home-actions{margin-top:0;align-self:stretch}
-  :where(#v-home) .home-card>.drawer{align-self:stretch}
-  :where(#v-home) .home-heatmap{gap:2px}
-}
 :where(#v-home) .home-restore-entry{margin-top:14px}
 
 :where(#v-home) .home-done{background:var(--jadesoft);padding:4px 10px;border-radius:var(--radius-pill)}
+@media(max-width:600px){
+  :where(#v-home) .home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  /* Shared rows keep actions aligned; an open drawer grows only the last row. */
+  :where(#v-home) .home-card{grid-row:span 4;display:grid;grid-template-rows:subgrid;gap:8px;padding:10px}
+  :where(#v-home) #home-book,:where(#v-home) #home-practice{grid-row:span 3}
+  :where(#v-home) .home-card.home-wide{grid-row:span 1;display:flex}
+  :where(#v-home) .home-card-head{gap:6px}
+  :where(#v-home) .home-card-head h2{font-size:var(--text-body)}
+  :where(#v-home) .home-icon{width:24px;height:24px;font-size:var(--text-base)}
+  :where(#v-home) .home-nums{grid-template-columns:minmax(0,1fr);gap:6px;align-self:start}
+  :where(#v-home) .home-nums .num-box{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;padding:6px 8px}
+  :where(#v-home) .home-nums .num-box b{font-size:var(--text-title);overflow-wrap:anywhere}
+  :where(#v-home) .home-nums .num-box span{font-size:var(--text-xs);overflow-wrap:anywhere}
+  :where(#v-home) .home-hint{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  :where(#v-home) .home-card>.home-actions{grid-row:3;margin-top:0;align-self:end;gap:8px}
+  :where(#v-home) .home-card>.drawer{grid-row:4;align-self:stretch}
+  :where(#v-home) .home-card .btn{width:100%;min-height:44px;padding:6px 8px;font-size:var(--text-caption);line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+  :where(#v-home) .drawer summary{min-height:44px;font-size:var(--text-xs);line-height:1.4;overflow-wrap:anywhere}
+  :where(#v-home) .drawer .lv{grid-template-columns:auto minmax(0,1fr);gap:4px 6px;font-size:var(--text-xs);padding:4px 0}
+  :where(#v-home) .drawer .lv .track{grid-column:1/-1;grid-row:2}
+  :where(#v-home) .drawer .lv span:last-child{grid-column:2;grid-row:1;white-space:normal;overflow-wrap:anywhere}
+  :where(#v-home) .drawer .legend{gap:4px 8px;font-size:var(--text-xs)}
+  :where(#v-home) .home-heatmap{gap:2px}
+}
