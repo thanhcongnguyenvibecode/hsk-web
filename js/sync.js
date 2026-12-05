@@ -1,4 +1,5 @@
 import { $ } from './ui.js';
+import { updateAccountMenu } from './account-menu.js';
 import { LEVELS, levelOf } from './data.js';
 import { today } from './srs.js';
 import {
@@ -15,6 +16,7 @@ let timer;
 function setSync(state, text) {
   $('#sync').className = 'sync ' + state;
   $('#syncTx').textContent = text;
+  $('#account-button').dataset.syncState = state || 'local';
 }
 
 function schedule(delay) {
@@ -189,9 +191,7 @@ export function initSync(config, onUpdate) {
     connection = undefined;
     signedIn = Boolean(user);
     const accountChanged = useAccount(user?.uid ?? null);
-    signInButton.hidden = signedIn;
-    $('#account').hidden = !signedIn;
-    $('#account-name').textContent = user?.displayName || user?.email || '';
+    updateAccountMenu(user);
     if (accountChanged) onUpdate({ accountChanged });
     if (!user) {
       setSync('', LOCAL);

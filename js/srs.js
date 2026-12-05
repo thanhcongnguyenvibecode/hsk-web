@@ -75,7 +75,8 @@ export function counts() {
 export function streak() {
   const d = today();
   let n = 0;
-  for (let day = meta.days[d] ? d : d - 1; meta.days[day] && meta.days[day].r + meta.days[day].n > 0; day--) n++;
+  const studiedToday = meta.days[d] && meta.days[d].r + meta.days[d].n > 0;
+  for (let day = studiedToday ? d : d - 1; meta.days[day] && meta.days[day].r + meta.days[day].n > 0; day--) n++;
   return n;
 }
 

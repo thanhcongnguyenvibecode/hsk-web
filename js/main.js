@@ -10,6 +10,7 @@ import { resetPractice, resumePractice } from './views/practice.js';
 import { initGrammar, refreshGrammar, resetGrammar } from './views/grammar.js';
 import { closeWord } from './word-popover.js';
 import { initHome, renderHome } from './views/home.js';
+import { initAccountMenu } from './account-menu.js';
 
 const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set', 'restore'];
 const HASH = {
@@ -30,7 +31,7 @@ function showTab(tab, { push = true } = {}) {
   document.querySelectorAll('.tabs button').forEach(button => {
     button.setAttribute('aria-selected', button.dataset.tab === selected);
   });
-  $('#open-settings').setAttribute('aria-pressed', tab === 'set');
+  $('#account-button').classList.toggle('active', tab === 'set');
   for (const view of VIEWS) $('#v-' + view).hidden = view !== tab;
   if (push && location.hash.slice(1) !== HASH[tab]) history.pushState(null, '', '#' + HASH[tab]);
   if (changed) window.scrollTo(0, 0);
@@ -52,7 +53,7 @@ document.querySelector('.tabs').addEventListener('click', event => {
   const button = event.target.closest('button');
   if (button) showTab(button.dataset.tab);
 });
-$('#open-settings').onclick = () => showTab($('#v-set').hidden ? 'set' : 'home');
+initAccountMenu(Boolean(firebaseConfig), () => showTab('set'));
 $('#open-restore').onclick = () => {
   showTab('restore');
   $('#r-level').focus();

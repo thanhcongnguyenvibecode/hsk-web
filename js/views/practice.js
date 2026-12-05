@@ -1,7 +1,7 @@
 import { $, esc, shuffle } from '../ui.js';
 import { loadLevels } from '../data.js';
-import { cfg, S, wordTaps } from '../store.js';
-import { reviewToday } from '../srs.js';
+import { cfg, S, wordTaps, meta, markDirty } from '../store.js';
+import { reviewToday, today } from '../srs.js';
 import { playSentence, stopAudio } from '../audio.js';
 import { audioButtons, loadSentences, meaning, sentenceDetails } from '../sentences.js';
 import { makeOrder, orderMatches, orderChips, moveChip } from '../order.js';
@@ -173,6 +173,11 @@ function check(item) {
     item.correct = item.options[item.pick] === item.answer;
   }
   if (!item.correct) session.missed.push(item);
+  const d = today();
+  const day = meta.days[d] || (meta.days[d] = { r: 0, n: 0, ok: 0 });
+  day.p = (day.p || 0) + 1;
+  meta.t = Date.now();
+  markDirty('meta');
   render();
   view.querySelector('[data-action="next"]').focus();
   if (item.type !== 'listen') playSentence(item.sentence.id);

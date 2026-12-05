@@ -172,7 +172,9 @@ export function mergeMeta(remote) {
   }
   for (const [day, value] of Object.entries(remote.meta?.days || {})) {
     const local = meta.days[day];
-    if (!local || dayTotal(value) > dayTotal(local)) meta.days[day] = value;
+    const practice = Math.max(local?.p || 0, value.p || 0);
+    if (!local || dayTotal(value) > dayTotal(local)) meta.days[day] = { ...value };
+    if (practice) meta.days[day].p = practice;
   }
   return cfgChanged;
 }
@@ -181,6 +183,6 @@ export function hasNewerMeta(remote) {
   if ((meta.t || 0) > (remote?.t || 0)) return true;
   return Object.entries(meta.days).some(([day, value]) => {
     const other = remote?.meta?.days?.[day];
-    return !other || dayTotal(value) > dayTotal(other);
+    return !other || dayTotal(value) > dayTotal(other) || (value.p || 0) > (other.p || 0);
   });
 }

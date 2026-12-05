@@ -81,7 +81,7 @@ function heatmap() {
 }
 
 function signedIn() {
-  return !$('#account').hidden;
+  return $('#account-button').dataset.signedIn === 'true';
 }
 
 function nudges() {
@@ -137,6 +137,7 @@ export function renderHome() {
     ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
     : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
 
+  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu đã luyện hôm nay']]);
   $('#home-practice').classList.toggle('home-suggest', allDone);
   $('#home-practice button').classList.toggle('pri', allDone);
 
@@ -177,5 +178,5 @@ export function initHome(go) {
     renderHome();
   });
   // Sign-in state lives in the header; re-render the nudge when it flips.
-  new MutationObserver(() => renderHome()).observe($('#account'), { attributes: true, attributeFilter: ['hidden'] });
+  new MutationObserver(() => renderHome()).observe($('#account-button'), { attributes: true, attributeFilter: ['data-signed-in'] });
 }
