@@ -1,0 +1,116 @@
+# CLAUDE.md: bối cảnh để Claude làm tiếp dự án ở bất kỳ máy nào
+
+Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, để một phiên Claude mới, kể cả trên máy khác, làm tiếp được ngay. Đọc hết tệp này trước khi sửa code.
+
+## Dự án
+- **Ôn chữ Hán · HSK:** web học tiếng Trung cá nhân của chủ repo. Sau này có thể mở cho nhiều người dùng.
+- **Web thật:** https://easyhanyu.io.vn, chạy trên GitHub Pages với tên miền riêng mua ở iNET. Địa chỉ cũ `thanhcongnguyenvibecode.github.io/hsk-web/` tự chuyển về đây.
+- **Repo:** `thanhcongnguyenvibecode/hsk-web`, nhánh `main`. Đẩy lên `main` là GitHub Pages tự deploy trong khoảng 1 phút.
+- **Kế hoạch tổng và các giai đoạn:** [PLAN.md](PLAN.md).
+- **Quy tắc giao diện:** [docs/design-system.md](docs/design-system.md). Đọc tệp này trước khi sửa CSS hoặc HTML.
+- **Lịch sử từng phần việc:** [docs/briefs/](docs/briefs/). Mỗi phần có `*.md` là đề bài và `*.result.md` là kết quả.
+
+## Người học, cũng là người dùng chính
+- Học chuyên Trung hồi cấp 3, từng đạt khoảng HSK 4 (chương trình 6 cấp cũ). Sau 6–7 năm không dùng nên quên nhiều mặt chữ và từ.
+- Vẫn giao tiếp du lịch cơ bản được. Gặp hội thoại phức tạp thì nghe không kịp.
+- Từng học Duolingo hết lộ trình mà thấy không hiệu quả. Vì vậy web **không** làm kiểu lộ trình có huy hiệu.
+- Ưu tiên theo thứ tự:
+  1. Không quên từ (ôn lặp lại ngắt quãng, SRS).
+  2. Ngữ pháp, học dần.
+  3. Câu giao tiếp đời sống.
+  4. Nghe hiểu.
+  5. Thi HSK, để sau.
+
+## Cách làm việc với chủ repo
+- **Ngôn ngữ:** trả lời bằng **tiếng Việt**. Mọi chữ trên giao diện đều là tiếng Việt.
+- **Kiểm tra trước:** sửa xong phải xem thử trên trình duyệt (bản localhost). Lưu bằng commit, rồi **hỏi trước khi deploy**, tức là trước khi `git push`. Khi chủ repo nói "deploy" thì push, đợi web thật cập nhật và kiểm tra lại trên https://easyhanyu.io.vn.
+- **Đăng nhập và tài khoản:** chủ repo tự đăng nhập Google, GitHub và Firebase. Claude không nhập mật khẩu, thông tin thanh toán hay giấy tờ cá nhân.
+- **Giao việc cho Codex:** chỉ khi chủ repo yêu cầu. Lúc đó Claude viết brief vào `docs/briefs/`, chạy `codex exec ...`, rồi kiểm tra kết quả. Mặc định Claude tự sửa code.
+  - Các brief đụng chung tệp phải chạy lần lượt, không chạy song song.
+  - Lần gần nhất dùng `-m gpt-6.1-sol -c model_reasoning_effort="high" -s workspace-write`.
+
+## Công nghệ
+- **Web tĩnh, không bước build:** HTML, CSS và JavaScript ES modules viết tay, không có package runtime. Cài được như app (PWA), dùng offline nhờ `sw.js`.
+- **Cấu trúc thư mục:**
+
+  ```
+  index.html            khung chung: header, menu tài khoản, thanh tab, các <section id="v-…"> rỗng
+  css/tokens.css        màu theo theme, bo góc, bóng, chuyển động (mọi giá trị thiết kế)
+  css/base.css          nền, chữ, bố cục main
+  css/components.css    thẻ, nút, ô nhập, chip, thanh tab, menu… dùng chung
+  views/<tab>/          mỗi tab có <tab>.html, <tab>.css, <tab>.js riêng
+                        home, learn, grammar, practice, dict, settings, restore
+  js/main.js            tải HTML của các view rồi import app.js
+  js/app.js             chuyển tab, hash (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #tu-dien, #cai-dat, #khoi-phuc)
+  js/*.js               dùng chung: srs, store, sync (Firebase), audio, data, theme, glass, tab-indicator, account-menu…
+  data/                 dữ liệu tĩnh: hsk2/1..6.json, câu ví dụ, ngữ pháp, gloss
+  __/auth/              bản sao trang đăng nhập của Firebase (xem mục Đăng nhập Google)
+  tools/                script tạo dữ liệu và script kiểm tra (Node)
+  ```
+- **Quy tắc tách tệp:**
+  - Sửa một tab thì chỉ đụng thư mục `views/<tab>/` của tab đó.
+  - CSS của một view không được ghi mã màu trực tiếp; cần màu mới thì thêm token vào `tokens.css`.
+  - Chi tiết trong design-system.md.
+- **Giao diện:**
+  - Phong cách liquid glass.
+  - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
+  - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v12`. Nếu không, service worker sẽ giữ bản cũ.
+  - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
+  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
+- **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
+  - Project `hsk-web-99383`, gói Spark miễn phí.
+  - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X}`. Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
+  - Mỗi thẻ SRS là `[due, ivl, ease, reps, lap, ts]`. Khi gộp dữ liệu giữa hai máy, bản có `ts` mới hơn được giữ.
+- **Âm thanh câu:** lấy từ jsDelivr `no7z/hsk-sentences-audio@v1.2.2`.
+
+## Đăng nhập Google trên tên miền riêng (đừng phá)
+- **Trang đăng nhập tự host:** trang đăng nhập của Firebase được chép vào `__/auth/handler/index.html` và `__/auth/iframe/index.html`.
+  - Phải để dạng `index.html` trong thư mục. GitHub Pages gửi tệp không có đuôi dưới dạng tải về, khi đó bấm đăng nhập sẽ hiện hộp thoại lưu tệp.
+  - `.nojekyll` phải còn, để GitHub Pages phục vụ thư mục bắt đầu bằng `_`.
+- **`authDomain`:** trong `js/firebase-config.js`, `authDomain` là `easyhanyu.io.vn` khi chạy trên tên miền đó, ở nơi khác thì là `hsk-web-99383.firebaseapp.com`.
+- **Google Cloud:** OAuth client trong Google Cloud có các redirect URI sau. Bản có dấu `/` ở cuối là bản đang được dùng.
+  - `https://easyhanyu.io.vn/__/auth/handler`
+  - `https://easyhanyu.io.vn/__/auth/handler/`
+  - `https://hsk-web-99383.firebaseapp.com/__/auth/handler`
+- **Firebase Auth:** danh sách tên miền được phép có `localhost`, `easyhanyu.io.vn` và `thanhcongnguyenvibecode.github.io`.
+- **Thông báo "SSL sắp hết hạn" trên iNET:** đó là chứng chỉ dùng thử kèm gói Email, web không dùng nên bỏ qua. HTTPS của web do GitHub (Let's Encrypt) tự cấp và tự gia hạn.
+
+## Chạy bản xem thử trên máy
+Đứng ở thư mục gốc của repo:
+```bash
+python -m http.server 5173 --bind 127.0.0.1
+```
+Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạy được ở thư mục gốc.
+- **Thấy bản cũ:** service worker có thể giữ code cũ. Trong console chạy:
+
+  ```js
+  for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+  for (const k of await caches.keys()) await caches.delete(k);
+  ```
+
+  rồi mở lại trang với query mới, ví dụ `?r=2`.
+- **Kiểm tra cú pháp:** chạy `node --check` cho mỗi tệp JS đã sửa.
+- **Kiểm tra giao diện:** các script `tools/check-*.mjs` cần Playwright, không bắt buộc.
+
+## Dữ liệu nguồn (chỉ cần khi tạo lại dữ liệu)
+- **Thư mục cache:** `tools/.cache/` được gitignore nên không có trên máy mới. Các script `tools/build-*.mjs` cần:
+  - `CVDICT.u8`, từ điển Trung–Việt của Phong Phan: https://github.com/ph0ngp/CVDICT, giấy phép CC BY-SA 4.0;
+  - `sentences-v1.2.2.json` và `grammar_points.json` từ https://github.com/no7z/hsk-sentences-audio (bản v1.2.2), CC BY-SA 4.0.
+- **Sửa giao diện hoặc tính năng:** không cần các tệp này.
+- **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
+
+## Trạng thái hiện tại (cập nhật 2026-12-05)
+- **Đã xong:**
+  - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
+  - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
+  - Tab Tổng quan dạng thẻ.
+  - Menu tài khoản (avatar và tên).
+  - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab.
+  - Tên miền riêng.
+- **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.
+- **Ý kiến chưa xử lý:** chủ repo chưa nhận xét về ô số màu nâu cam (giống nhau ở mọi theme). Có thể đổi sang màu theo theme nếu chủ repo muốn.
+- **Việc tiếp theo, cần chủ repo đồng ý:**
+  - Phase 4: hội thoại đời sống theo chủ đề.
+  - Phase 5: thi thử HSK 3.0 và ngữ pháp cấp 5–6.
+  - Nút "Cập nhật hồ sơ" trong menu tài khoản, hiện đang gắn nhãn "Sắp có".
