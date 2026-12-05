@@ -3,7 +3,9 @@
 // Đặt về null để tắt đồng bộ và chỉ lưu trên máy.
 export const firebaseConfig = {
   apiKey: 'AIzaSyAKYliapfPxLpjJlFNmRTc0F0WvfI0iJNo',
-  authDomain: 'hsk-web-99383.firebaseapp.com',
+  // Trên tên miền chính, trang đăng nhập chạy ngay tại /__/auth/ (bản sao trong thư mục __/auth)
+  // để đăng nhập kiểu chuyển trang không bị trình duyệt chặn vì khác tên miền.
+  authDomain: location.hostname === 'easyhanyu.io.vn' ? 'easyhanyu.io.vn' : 'hsk-web-99383.firebaseapp.com',
   projectId: 'hsk-web-99383',
   storageBucket: 'hsk-web-99383.firebasestorage.app',
   messagingSenderId: '713011640170',
