@@ -1,9 +1,9 @@
-import { $, esc, fmt, shortVi } from '../ui.js';
-import { LEVELS, hasLevel, loadLevels, strip } from '../data.js';
-import { S, cfg } from '../store.js';
-import { today, stateOf, savedWords, deleteWord } from '../srs.js';
-import { canSpeak, speak } from '../audio.js';
-import { audioButtons, loadSourceSentence, sentenceDetails, showExamples } from '../sentences.js';
+import { $, esc, fmt, shortVi } from '../../js/ui.js';
+import { LEVELS, hasLevel, loadLevels, strip } from '../../js/data.js';
+import { S, cfg } from '../../js/store.js';
+import { today, stateOf, savedWords, deleteWord } from '../../js/srs.js';
+import { canSpeak, speak } from '../../js/audio.js';
+import { audioButtons, loadSourceSentence, sentenceDetails, showExamples } from '../../js/sentences.js';
 
 const LABELS = { new: 'Chưa học', lrn: 'Đang học', mat: 'Đã vững', bad: 'Hay quên' };
 let request = 0;
@@ -20,10 +20,10 @@ export function refreshWordBook() {
 function renderBook(words, entered, query) {
   const rows = words.filter(word => !query || word.w.includes(entered) || strip(word.p + ' ' + word.v).includes(query));
   $('#dcount').textContent = rows.length ? `${rows.length} từ` : query ? 'Không tìm thấy từ.' : 'Chưa lưu từ nào.';
-  book.innerHTML = rows.map(({ w, p, v }) => `<article class="word-book-entry">
+  book.innerHTML = rows.map(({ w, p, v }) => `<article class="dict-book-entry">
     <h3 class="hz" lang="zh-CN">${esc(w)}</h3><div class="sentence-pinyin">${esc(p)}</div><div>${esc(v)}</div>
-    <div class="word-source" hidden></div><button type="button" class="btn" data-delete="${esc(w)}">Xóa từ</button></article>`).join('');
-  const elements = book.querySelectorAll('.word-source');
+    <div class="dict-word-source" hidden></div><button type="button" class="btn" data-delete="${esc(w)}">Xóa từ</button></article>`).join('');
+  const elements = book.querySelectorAll('.dict-word-source');
   rows.forEach(async ({ w, src }, i) => {
     if (!src) return;
     try {
@@ -79,9 +79,9 @@ export async function renderDict() {
     const card = S[x.w];
     let label = LABELS[state];
     if (card) label += ' · ' + (card[4] ? 'quên ' + card[4] + ' lần' : 'ôn sau ' + fmt(Math.max(0, card[0] - day)));
-    return `<tr class="click" data-w="${esc(x.w)}" data-level="${x.l}">
-      <td class="w"><button type="button" class="dict-word hz" lang="zh-CN" aria-expanded="false">${esc(x.w)}</button></td><td>${esc(x.p)}</td><td>${esc(x.h)}</td>
-      <td>${esc(shortVi(x.v, 3))}</td><td>${x.l}</td><td><span class="st ${state}">${esc(label)}</span></td>
+    return `<tr class="dict-row" data-w="${esc(x.w)}" data-level="${x.l}">
+      <td class="dict-word-cell"><button type="button" class="word-link hz" lang="zh-CN" aria-expanded="false">${esc(x.w)}</button></td><td>${esc(x.p)}</td><td>${esc(x.h)}</td>
+      <td>${esc(shortVi(x.v, 3))}</td><td>${x.l}</td><td><span class="dict-status ${state}">${esc(label)}</span></td>
     </tr>`;
   }).join('');
 }

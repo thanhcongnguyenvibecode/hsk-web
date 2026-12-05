@@ -1,0 +1,15 @@
+  <button class="btn" id="close-restore">Quay lại Tổng quan</button>
+  <h2>Đánh dấu từ đã biết</h2>
+  <p class="note">Chạm 1 lần = <b>Nhớ</b> (ôn lại rải rác trong vài tuần để kiểm tra) · chạm 2 lần = <b>Không chắc</b> (ôn ngay hôm nay) · để nguyên = vẫn là từ mới.</p>
+  <div class="tools">
+    <select id="r-level" aria-label="Cấp HSK"><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option></select>
+    <label><input id="r-meanings" type="checkbox"> Xem nghĩa</label>
+  </div>
+  <p class="count" id="r-total" role="status"></p>
+  <p class="count" id="r-status" role="status"></p>
+  <div class="legend"><span><i class="restore-remembered"></i>Nhớ</span><span><i class="restore-unsure"></i>Không chắc</span></div>
+  <div id="r-words" class="restore-grid"></div>
+  <div class="actions" id="r-actions" hidden>
+    <button class="btn pri" id="r-save">Lưu trang này</button>
+    <button class="btn" id="r-skip">Bỏ qua trang</button>
+  </div>

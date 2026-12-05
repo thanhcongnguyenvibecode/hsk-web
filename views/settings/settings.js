@@ -1,11 +1,12 @@
-import { $ } from '../ui.js';
-import { LEVELS, levelOf } from '../data.js';
+import { applyTheme } from '../../js/theme.js';
+import { $ } from '../../js/ui.js';
+import { LEVELS, levelOf } from '../../js/data.js';
 import {
   S, G, X, cfg, meta, grammarDay, grammarLimit, setGrammarLimit, markDirty,
   mergeCards, mergeWordBook, mergeMeta, mergeGrammarDay, autoplayExamples, setAutoplayExamples
-} from '../store.js';
-import { MODES, savedWords } from '../srs.js';
-import { speak } from '../audio.js';
+} from '../../js/store.js';
+import { MODES, savedWords } from '../../js/srs.js';
+import { speak } from '../../js/audio.js';
 
 const isMap = value => value && typeof value === 'object' && !Array.isArray(value);
 const isCard = card => Array.isArray(card) && card.length === 6 && card.every(Number.isFinite);
@@ -20,6 +21,7 @@ function validBook(book) {
 }
 
 export function renderSettings() {
+  applyTheme(cfg.theme);
   $('#cLv').innerHTML = LEVELS.map(level =>
     `<label><input type="checkbox" value="${level}" ${cfg.levels.includes(level) ? 'checked' : ''}>HSK ${level}</label>`).join('');
   $('#cMode').innerHTML = Object.entries(MODES).map(([key, label]) =>
@@ -37,6 +39,15 @@ export function initSettings(onChange) {
     markDirty('meta');
     onChange();
   }
+
+  document.querySelector('.set-themes').addEventListener('change', event => {
+    const input = event.target.closest('input[name="hsk-theme"]');
+    if (!input) return;
+    cfg.theme = input.value;
+    applyTheme(cfg.theme);
+    meta.t = Date.now();
+    markDirty('meta');
+  });
 
   $('#cLv').addEventListener('change', () => {
     const levels = [...document.querySelectorAll('#cLv input:checked')].map(input => +input.value);

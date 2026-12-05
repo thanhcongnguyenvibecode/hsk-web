@@ -1,0 +1,24 @@
+[hidden]{display:none!important}
+main[aria-busy=true]:has(#v-home:empty)::before{content:"Đang tải giao diện…";color:var(--mut);font-size:var(--text-sm)}
+*{box-sizing:border-box;min-width:0}
+body{position:relative;margin:0;background:var(--bg);color:var(--ink);font:var(--text-base)/1.55 var(--font-body);overflow-x:clip}
+.hz{font-family:var(--font-hanzi)}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+main{max-width:880px;margin:0 auto;padding:20px max(4vw,14px) 48px}
+@media(max-width:600px){
+  main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+textarea{font:inherit;color:inherit}
+input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
+@media(prefers-reduced-transparency:reduce){body::before{display:none}}
+
+body{isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 8%,var(--field-coral),var(--transparent) 60%),radial-gradient(ellipse at 95% 45%,var(--field-jade),var(--transparent) 65%),radial-gradient(ellipse at 30% 100%,var(--field-gold),var(--transparent) 60%),var(--bg)}
+
+h1,h2,h3{color:var(--heading)}
+body,body::before{transition:background-color var(--motion-theme),color var(--motion-theme)}

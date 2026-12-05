@@ -1,0 +1,9 @@
+  <div class="tools">
+    <input id="q" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), nghĩa…" aria-label="Tìm từ">
+    <select id="fl" aria-label="Cấp"><option value="0">Mọi cấp</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+    <select id="fs" aria-label="Trạng thái"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="lrn">Đang học</option><option value="mat">Đã vững</option><option value="bad">Hay quên</option></select>
+    <button type="button" id="word-book-filter" class="btn" aria-pressed="false">Sổ từ của tôi (0)</button>
+  </div>
+  <p class="count" id="dcount" role="status"></p>
+  <table class="dict-table"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Cấp</th><th>Trạng thái</th></tr></thead><tbody id="dbody"></tbody></table>
+  <div id="word-book" hidden></div>

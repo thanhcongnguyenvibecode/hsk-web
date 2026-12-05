@@ -1,9 +1,9 @@
-import { $, esc, fmt, shortVi, shuffle } from '../ui.js';
-import { LEVELS, levelSize, levelOf, loadedLevel, loadLevels, hasLevel } from '../data.js';
-import { S, cfg, autoplayExamples } from '../store.js';
-import { MODES, buildSession, counts, grade, streak, savedWord, savedWords, wordCard } from '../srs.js';
-import { SPK, canSpeak, speak, playSentence, stopAudio } from '../audio.js';
-import { showExamples } from '../sentences.js';
+import { $, esc, fmt, shortVi, shuffle } from '../../js/ui.js';
+import { LEVELS, levelSize, levelOf, loadedLevel, loadLevels, hasLevel } from '../../js/data.js';
+import { S, cfg, autoplayExamples } from '../../js/store.js';
+import { MODES, buildSession, counts, grade, streak, savedWord, savedWords, wordCard } from '../../js/srs.js';
+import { SPK, canSpeak, speak, playSentence, stopAudio } from '../../js/audio.js';
+import { showExamples } from '../../js/sentences.js';
 
 let sess = null, cur = null, lock = false, sessionRequest = 0;
 const exampleKeys = 'E để nghe câu · Shift+E để nghe chậm';
@@ -72,11 +72,11 @@ export function refreshLearn(cardsChanged) {
   }
 }
 
-function grids(w,blank){const n=[...w].length;return `<div class="grids hz ${n>=4?'n4':n===3?'n3':''}">${[...w].map(c=>`<span class="sq ${blank?'blank':''}">${esc(c)}</span>`).join('')}</div>`}
-function answer(x){return `<div class="ans"><div class="py">${esc(x.p)}</div>
- ${x.h?`<div class="hv">Hán Việt: <b>${esc(x.h)}</b></div>`:''}<div class="vi">${esc(x.v)}</div>
+function grids(w,blank){const n=[...w].length;return `<div class="learn-grids hz ${n>=4?'n4':n===3?'n3':''}">${[...w].map(c=>`<span class="learn-sq ${blank?'blank':''}">${esc(c)}</span>`).join('')}</div>`}
+function answer(x){return `<div class="learn-answer"><div class="learn-pinyin">${esc(x.p)}</div>
+ ${x.h?`<div class="learn-hanviet">Hán Việt: <b>${esc(x.h)}</b></div>`:''}<div class="learn-meaning">${esc(x.v)}</div>
  <div style="margin-top:8px">${canSpeak()?`<button class="spk" data-say>${SPK}Nghe</button>`:''}</div>
- <div class="links"><a href="https://hanzii.net/search/word/${encodeURIComponent(x.w)}?hl=vi" target="_blank" rel="noopener">Tra thêm ví dụ trên Hanzii</a></div>
+ <div class="learn-links"><a href="https://hanzii.net/search/word/${encodeURIComponent(x.w)}?hl=vi" target="_blank" rel="noopener">Tra thêm ví dụ trên Hanzii</a></div>
  <div id="learn-examples" class="sentence-examples"></div></div>`}
 function metaLine(it,mode){const s=wordCard(it.x);return `<div class="meta"><span class="tag ${it.n?'':'j'}">${it.n?'Từ mới':'Ôn tập'}</span><span>${it.x.l?'HSK '+it.x.l:'Sổ từ'}</span><span>· ${esc(MODES[mode]||'Làm quen từ mới')}</span>${s&&s[4]>=3?'<span>· hay quên</span>':''}</div>`}
 function distract(x, key, n = 3) {
@@ -100,7 +100,7 @@ function next(){const c=counts();renderStats();
  if (!$('#v-learn').hidden) stopAudio();
  while (sess?.q[sess.pos] && skip(sess.q[sess.pos])) sess.pos++;
  if(!sess||sess.pos>=sess.q.length){cur=null;$('#pbar').style.width='100%';
-  $('#card').innerHTML=`<div class="done">${grids('完成',false).replace('grids hz','grids hz sm')}<h2>Xong phần hôm nay</h2><p class="sub">${c.done?`Bạn đã làm ${c.done} thẻ hôm nay. Mai quay lại để giữ chuỗi ngày nhé.`:'Hôm nay chưa có từ nào cần ôn.'}</p>
+  $('#card').innerHTML=`<div class="done">${grids('完成',false).replace('learn-grids hz','learn-grids hz sm')}<h2>Xong phần hôm nay</h2><p class="sub">${c.done?`Bạn đã làm ${c.done} thẻ hôm nay. Mai quay lại để giữ chuỗi ngày nhé.`:'Hôm nay chưa có từ nào cần ôn.'}</p>
   <div class="actions"><button class="btn pri" data-more="10">Học thêm 10 từ mới</button><button class="btn" data-more="5">Thêm 5 từ</button></div></div>`;return}
  const it=sess.q[sess.pos];$('#pbar').style.width=(sess.pos/sess.total*100)+'%';
  let mode='see';if(!it.n){const on=Object.keys(MODES).filter(m=>cfg.modes[m]&&(m!=='listen'||canSpeak()));if(on.length)mode=on[Math.floor(Math.random()*on.length)]}
@@ -113,7 +113,7 @@ function render(){const {it,mode}=cur,x=it.x;let h=metaLine(it,it.n?'new':mode);
  else if(mode==='write'){h+=`<p class="qlabel" style="text-align:center">Gõ chữ Hán của từ này</p><div class="prompt">${esc(shortVi(x.v,3))}</div>
   <div class="sub">${[...x.w].length} chữ${cur.hint>=1&&x.h?` · Hán Việt: <b>${esc(x.h)}</b>`:''}${cur.hint>=2?` · ${esc(x.p)}`:''}</div>
   ${cur.answered?grids(x.w):''}
-  <form class="write" id="wf"><input id="wi" lang="zh-CN" autocomplete="off" aria-label="Chữ Hán" ${cur.answered?'disabled':''} value="${esc(cur.typed||'')}"><button class="btn pri" ${cur.answered?'disabled':''}>Kiểm tra</button></form>`;
+  <form class="learn-write" id="wf"><input id="wi" lang="zh-CN" autocomplete="off" aria-label="Chữ Hán" ${cur.answered?'disabled':''} value="${esc(cur.typed||'')}"><button class="btn pri" ${cur.answered?'disabled':''}>Kiểm tra</button></form>`;
   if(!cur.answered)h+=`<div class="actions">${cur.hint<2?`<button class="btn" data-hint>${cur.hint||!x.h?'Gợi ý pinyin':'Gợi ý Hán Việt'}</button>`:''}<button class="btn" data-giveup>Chịu, xem đáp án</button></div><p class="kbd">Gõ bằng bộ gõ pinyin, Enter để kiểm tra. Dùng gợi ý sẽ được chấm “Khó”.</p>`;
   else h+=verdict()+answer(x)+afterBtns()}
  else if(mode==='listen'||mode==='mean'){const L=mode==='listen';

@@ -1,0 +1,45 @@
+  <div class="home-greeting" id="home-greeting"></div>
+  <div class="home-grid">
+    <article class="card home-card" id="home-words" aria-labelledby="home-words-title">
+      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">字</span><h2 id="home-words-title">Từ vựng</h2></header>
+      <div class="home-nums" id="home-words-nums"></div>
+      <p class="home-hint home-restore-note" id="restore-note">Lướt nhanh danh sách, đánh dấu những từ bạn vẫn nhớ để không phải học lại từ đầu.</p>
+      <div class="home-actions">
+        <button type="button" class="btn pri" data-go="learn" id="home-words-go">Học từ</button>
+        <button type="button" class="btn home-restore-entry" id="open-restore" aria-describedby="restore-note">Đánh dấu từ đã biết</button>
+      </div>
+      <details class="drawer">
+        <summary>Tiến độ theo cấp</summary>
+        <div class="levels"><div id="lvbars"></div>
+          <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững</span><span><i style="background:var(--grid)"></i>Đang học</span></div></div>
+      </details>
+    </article>
+    <article class="card home-card" id="home-grammar" aria-labelledby="home-grammar-title">
+      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">法</span><h2 id="home-grammar-title">Ngữ pháp</h2></header>
+      <div class="home-nums" id="home-grammar-nums"></div>
+      <p class="home-hint home-restore-note" id="grammar-quick-note">Đánh dấu những điểm ngữ pháp bạn vẫn nắm chắc để chúng không vào lượt học mới.</p>
+      <div class="home-actions">
+        <button type="button" class="btn pri" data-go="grammar-review" id="home-grammar-go">Ôn ngữ pháp</button>
+        <button type="button" class="btn home-restore-entry" data-go="grammar-quick" aria-describedby="grammar-quick-note">Đánh dấu điểm đã biết</button>
+      </div>
+      <details class="drawer">
+        <summary>Tiến độ theo cấp (HSK 3.0)</summary>
+        <div class="levels" id="home-grammar-progress"></div>
+        <button type="button" class="btn" data-go="grammar">Xem danh sách điểm ngữ pháp</button>
+      </details>
+    </article>
+    <article class="card home-card" id="home-book" aria-labelledby="home-book-title">
+      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">本</span><h2 id="home-book-title">Sổ từ</h2></header>
+      <div class="home-nums" id="home-book-nums"></div>
+      <p class="home-hint" id="home-book-hint"></p>
+      <div class="home-actions"><button type="button" class="btn" data-go="wordbook">Mở sổ từ</button></div>
+    </article>
+    <article class="card home-card" id="home-practice" aria-labelledby="home-practice-title">
+      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">听</span><h2 id="home-practice-title">Luyện câu</h2></header>
+      <div class="home-nums" id="home-practice-nums"></div>
+      <p class="home-hint">Nghe câu, sắp xếp câu, điền từ — 10 câu mỗi lượt, lấy từ những từ bạn đã học.</p>
+      <div class="home-actions"><button type="button" class="btn" data-go="practice">Luyện 10 câu</button></div>
+    </article>
+    <article class="card home-card home-wide" id="home-activity" aria-labelledby="home-activity-title"></article>
+  </div>
+  <div id="home-nudges"></div>

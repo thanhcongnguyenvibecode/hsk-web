@@ -7,12 +7,18 @@ const audioCache = 'hsk-audio-v1';
 const audioPath = 'https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/';
 let audioWrites = Promise.resolve();
 const shell = new Set([
-  'index.html', 'css/app.css', 'manifest.webmanifest',
-  'js/main.js', 'js/account-menu.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
-  'js/sentences.js', 'js/word-popover.js', 'js/views/practice.js',
-  'js/grammar.js', 'js/order.js', 'js/views/grammar.js',
+  'index.html', 'css/tokens.css', 'css/base.css', 'css/components.css', 'manifest.webmanifest',
+  'js/main.js', 'js/theme.js', 'js/glass.js', 'js/app.js', 'js/account-menu.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
+  'js/sentences.js', 'js/word-popover.js',
+  'js/grammar.js', 'js/order.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
-  'js/views/learn.js', 'js/views/dict.js', 'js/views/settings.js', 'js/views/restore.js', 'js/views/home.js',
+  'views/home/home.html', 'views/home/home.css', 'views/home/home.js',
+  'views/learn/learn.html', 'views/learn/learn.css', 'views/learn/learn.js',
+  'views/grammar/grammar.html', 'views/grammar/grammar.css', 'views/grammar/grammar.js',
+  'views/practice/practice.html', 'views/practice/practice.css', 'views/practice/practice.js',
+  'views/dict/dict.html', 'views/dict/dict.css', 'views/dict/dict.js',
+  'views/settings/settings.html', 'views/settings/settings.css', 'views/settings/settings.js',
+  'views/restore/restore.html', 'views/restore/restore.css', 'views/restore/restore.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
 ].map(path => new URL(path, root).href));
 
@@ -84,11 +90,14 @@ self.addEventListener('fetch', event => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
+  const shellURL = new URL(url);
+  shellURL.search = '';
   if (url.origin === root.origin
       && (url.pathname === index.pathname || (request.mode === 'navigate' && url.pathname === root.pathname))) {
     event.respondWith(networkFirst(request, index));
-  } else if (shell.has(url.href)) {
-    event.respondWith(networkFirst(request));
+  } else if (shell.has(shellURL.href)) {
+    // Versioned markup fetches share the precached, unversioned shell entry offline.
+    event.respondWith(networkFirst(request, shellURL.href));
   } else if (request.mode === 'cors' && url.href.startsWith(audioPath)) {
     event.respondWith(cacheAudio(request));
   } else if (url.href.startsWith(dataPath)

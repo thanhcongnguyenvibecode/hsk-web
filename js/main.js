@@ -1,132 +1,37 @@
-import { $ } from './ui.js';
-import { initAudio, stopAudio } from './audio.js';
-import { firebaseConfig } from './firebase-config.js';
-import { loadLocal } from './store.js';
-import { refreshLearn, renderStats, startSession } from './views/learn.js';
-import { renderDict, refreshWordBook } from './views/dict.js';
-import { initSettings, renderSettings } from './views/settings.js';
-import { initRestore, openRestore, resetRestore } from './views/restore.js';
-import { resetPractice, resumePractice } from './views/practice.js';
-import { initGrammar, refreshGrammar, resetGrammar } from './views/grammar.js';
-import { closeWord } from './word-popover.js';
-import { initHome, renderHome } from './views/home.js';
-import { initAccountMenu } from './account-menu.js';
+import { CACHE_NAME } from './cache.js';
 
-const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set', 'restore'];
-const HASH = {
-  home: 'tong-quan', learn: 'hoc', grammar: 'ngu-phap', practice: 'luyen-cau',
-  dict: 'tu-dien', set: 'cai-dat', restore: 'khoi-phuc'
-};
-const TAB_OF = Object.fromEntries(Object.entries(HASH).map(([tab, hash]) => [hash, tab]));
-const PARENT = { restore: 'home', set: null };
+const views = ['home', 'learn', 'grammar', 'practice', 'dict', 'settings', 'restore'];
+const message = 'Không tải được giao diện. Kiểm tra kết nối rồi tải lại trang.';
 
-function showTab(tab, { push = true } = {}) {
-  if (!VIEWS.includes(tab)) tab = 'home';
-  const changed = $('#v-' + tab).hidden;
-  if (changed) {
-    closeWord();
-    stopAudio();
-  }
-  const selected = tab in PARENT ? PARENT[tab] : tab;
-  document.querySelectorAll('.tabs button').forEach(button => {
-    button.setAttribute('aria-selected', button.dataset.tab === selected);
-  });
-  $('#account-button').classList.toggle('active', tab === 'set');
-  for (const view of VIEWS) $('#v-' + view).hidden = view !== tab;
-  if (push && location.hash.slice(1) !== HASH[tab]) history.pushState(null, '', '#' + HASH[tab]);
-  if (changed) window.scrollTo(0, 0);
-  if (tab === 'home') renderHome();
-  if (tab === 'dict') renderDict();
-  if (tab === 'learn') {
-    renderStats();
-    refreshGrammar();
-  }
-  if (tab === 'grammar') refreshGrammar();
-  if (tab === 'restore') openRestore();
-  if (tab === 'practice' && changed) resumePractice();
+function showError(section) {
+  const error = document.createElement('p');
+  error.className = 'note';
+  error.setAttribute('role', 'alert');
+  error.textContent = message;
+  section.replaceChildren(error);
 }
 
-const tabFromHash = () => TAB_OF[decodeURIComponent(location.hash.slice(1))] ?? 'home';
-window.addEventListener('popstate', () => showTab(tabFromHash(), { push: false }));
+const loaded = await Promise.all(views.map(async name => {
+  const section = document.querySelector('#v-' + (name === 'settings' ? 'set' : name));
+  const url = new URL('../views/' + name + '/' + name + '.html', import.meta.url);
+  url.searchParams.set('v', CACHE_NAME);
+  try {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error();
+    section.innerHTML = await response.text();
+    return true;
+  } catch {
+    showError(section);
+    return false;
+  }
+}));
 
-document.querySelector('.tabs').addEventListener('click', event => {
-  const button = event.target.closest('button');
-  if (button) showTab(button.dataset.tab);
-});
-initAccountMenu(Boolean(firebaseConfig), () => showTab('set'));
-$('#open-restore').onclick = () => {
-  showTab('restore');
-  $('#r-level').focus();
-};
-$('#close-restore').onclick = () => {
-  showTab('home');
-  $('#open-restore').focus();
-};
-document.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#"]');
-  const tab = link && TAB_OF[link.getAttribute('href').slice(1)];
-  if (!tab) return;
-  event.preventDefault();
-  showTab(tab);
-});
-
-initHome(target => {
-  if (target === 'grammar-review') {
-    showTab('grammar');
-    $('#grammar-start').click();
-  } else if (target === 'grammar-quick') {
-    showTab('grammar');
-    if ($('#grammar-quick').getAttribute('aria-pressed') !== 'true') $('#grammar-quick').click();
-  } else if (target === 'wordbook') {
-    showTab('dict');
-    if ($('#word-book-filter').getAttribute('aria-pressed') !== 'true') $('#word-book-filter').click();
-  } else showTab(target);
-});
-
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js', { type: 'module', updateViaCache: 'none' }).catch(() => {});
-}
-
-loadLocal();
-initAudio();
-initGrammar();
-initSettings(({ grammarOnly } = {}) => {
-  resetGrammar();
-  if (grammarOnly) return;
-  resetPractice();
-  startSession();
-});
-initRestore(startSession);
-$('#v-practice').addEventListener('review-today', () => startSession());
-document.addEventListener('word-review-changed', () => {
-  refreshLearn(true);
-  refreshWordBook();
-});
-renderSettings();
-startSession();
-showTab(tabFromHash(), { push: false });
-
-if (firebaseConfig) {
-  import('./sync.js').then(({ initSync }) => {
-    initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged }) => {
-      if (accountChanged) {
-        closeWord();
-        resetRestore();
-      }
-      if (accountChanged || cfgChanged) {
-        if (!$('#v-practice').hidden) stopAudio();
-        resetPractice();
-        resetGrammar();
-        $('#tImp').value = '';
-        $('#impMsg').textContent = '';
-        renderSettings();
-        startSession();
-      } else {
-        refreshLearn(cardsChanged);
-        if (grammarChanged) refreshGrammar();
-      }
-      if (!$('#v-dict').hidden) renderDict();
-      renderHome();
-    });
-  });
+document.querySelector('main').removeAttribute('aria-busy');
+if (loaded.every(Boolean)) {
+  await import('./app.js');
+  // Glass is optional; a failed enhancement must not affect the app.
+  import('./glass.js').catch(() => {});
+} else {
+  // View modules read elements on evaluation; do not start with incomplete markup.
+  showError(document.querySelector('main section:not([hidden])'));
 }

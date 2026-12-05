@@ -7,8 +7,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
-  <meta name="theme-color" content="#c8321f">
-  <link rel="stylesheet" href="./css/app.css">
+  <meta name="theme-color" content="#f8f5ef">
+  <script>
+  (() => {
+    let theme = 'son';
+    try {
+      const saved = localStorage.getItem('hsk-theme');
+      if (['son','toi','hong','bac-ha','tu-dong'].includes(saved)) theme = saved;
+    } catch {}
+    const resolved = theme === 'tu-dong' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'toi' : 'son') : theme;
+    document.documentElement.dataset.themePreference = theme;
+    document.documentElement.dataset.theme = resolved;
+    document.querySelector('meta[name="theme-color"]').content = { son:'#f8f5ef', toi:'#000000', hong:'#f9e1e8', 'bac-ha':'#dff4f1' }[resolved];
+  })();
+  </script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./views/home/home.css">
+  <link rel="stylesheet" href="./views/learn/learn.css">
+  <link rel="stylesheet" href="./views/grammar/grammar.css">
+  <link rel="stylesheet" href="./views/practice/practice.css">
+  <link rel="stylesheet" href="./views/dict/dict.css">
+  <link rel="stylesheet" href="./views/settings/settings.css">
+  <link rel="stylesheet" href="./views/restore/restore.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./icons/icon-192.png">
@@ -37,6 +59,7 @@
     </div>
     <template id="account-person-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></template>
   </div>
+</header>
   <nav class="tabs" role="tablist" aria-label="Mục chính">
     <button role="tab" data-tab="home" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg><span>Tổng quan</span></button>
     <button role="tab" data-tab="learn" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg><span>Học từ</span></button>
@@ -44,151 +67,21 @@
     <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg><span>Luyện câu</span></button>
     <button role="tab" data-tab="dict" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg><span>Từ điển</span></button>
   </nav>
-</header>
 
-<main>
-<section id="v-home">
-  <div class="home-greeting" id="home-greeting"></div>
-  <div class="home-grid">
-    <article class="card home-card" id="home-words" aria-labelledby="home-words-title">
-      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">字</span><h2 id="home-words-title">Từ vựng</h2></header>
-      <div class="home-nums" id="home-words-nums"></div>
-      <p class="home-hint restore-note" id="restore-note">Lướt nhanh danh sách, đánh dấu những từ bạn vẫn nhớ để không phải học lại từ đầu.</p>
-      <div class="home-actions">
-        <button type="button" class="btn pri" data-go="learn" id="home-words-go">Học từ</button>
-        <button type="button" class="btn restore-entry" id="open-restore" aria-describedby="restore-note">Đánh dấu từ đã biết</button>
-      </div>
-      <details class="home-more">
-        <summary>Tiến độ theo cấp</summary>
-        <div class="levels"><div id="lvbars"></div>
-          <div class="legend"><span><i style="background:var(--jade)"></i>Đã vững</span><span><i style="background:var(--grid)"></i>Đang học</span></div></div>
-      </details>
-    </article>
-    <article class="card home-card" id="home-grammar" aria-labelledby="home-grammar-title">
-      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">法</span><h2 id="home-grammar-title">Ngữ pháp</h2></header>
-      <div class="home-nums" id="home-grammar-nums"></div>
-      <p class="home-hint restore-note" id="grammar-quick-note">Đánh dấu những điểm ngữ pháp bạn vẫn nắm chắc để chúng không vào lượt học mới.</p>
-      <div class="home-actions">
-        <button type="button" class="btn pri" data-go="grammar-review" id="home-grammar-go">Ôn ngữ pháp</button>
-        <button type="button" class="btn restore-entry" data-go="grammar-quick" aria-describedby="grammar-quick-note">Đánh dấu điểm đã biết</button>
-      </div>
-      <details class="home-more">
-        <summary>Tiến độ theo cấp (HSK 3.0)</summary>
-        <div class="levels" id="home-grammar-progress"></div>
-        <button type="button" class="btn" data-go="grammar">Xem danh sách điểm ngữ pháp</button>
-      </details>
-    </article>
-    <article class="card home-card" id="home-book" aria-labelledby="home-book-title">
-      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">本</span><h2 id="home-book-title">Sổ từ</h2></header>
-      <div class="home-nums" id="home-book-nums"></div>
-      <p class="home-hint" id="home-book-hint"></p>
-      <div class="home-actions"><button type="button" class="btn" data-go="wordbook">Mở sổ từ</button></div>
-    </article>
-    <article class="card home-card" id="home-practice" aria-labelledby="home-practice-title">
-      <header class="home-card-head"><span class="home-icon hz" aria-hidden="true">听</span><h2 id="home-practice-title">Luyện câu</h2></header>
-      <div class="home-nums" id="home-practice-nums"></div>
-      <p class="home-hint">Nghe câu, sắp xếp câu, điền từ — 10 câu mỗi lượt, lấy từ những từ bạn đã học.</p>
-      <div class="home-actions"><button type="button" class="btn" data-go="practice">Luyện 10 câu</button></div>
-    </article>
-    <article class="card home-card home-wide" id="home-activity" aria-labelledby="home-activity-title"></article>
-  </div>
-  <div id="home-nudges"></div>
-</section>
+<main aria-busy="true">
+<section id="v-home"></section>
 
-<section id="v-learn" hidden>
-  <div class="strip">
-    <div class="stat hot"><b id="sDue">–</b><span>từ cần ôn</span></div>
-    <div class="stat"><b id="sNew">–</b><span>từ mới còn lại hôm nay</span></div>
-    <div class="stat"><b id="sDone">–</b><span>đã làm hôm nay</span></div>
-    <div class="stat"><b id="sStreak">–</b><span>ngày liên tiếp</span></div>
-  </div>
+<section id="v-learn" hidden></section>
 
-  <p class="count grammar-link"><a id="grammar-link" href="#ngu-phap">Ngữ pháp</a> · <a href="#tong-quan">Xem tiến độ</a></p>
-  <div class="bar"><i id="pbar"></i></div>
-  <div class="card" id="card" aria-live="polite"><p class="sub">Đang tải ngân hàng từ HSK…</p></div>
-</section>
+<section id="v-restore" class="card" hidden></section>
 
-<section id="v-restore" class="card" hidden>
-  <button class="btn" id="close-restore">Quay lại Tổng quan</button>
-  <h2>Đánh dấu từ đã biết</h2>
-  <p class="note">Chạm 1 lần = <b>Nhớ</b> (ôn lại rải rác trong vài tuần để kiểm tra) · chạm 2 lần = <b>Không chắc</b> (ôn ngay hôm nay) · để nguyên = vẫn là từ mới.</p>
-  <div class="tools">
-    <select id="r-level" aria-label="Cấp HSK"><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option></select>
-    <label><input id="r-meanings" type="checkbox"> Xem nghĩa</label>
-  </div>
-  <p class="count" id="r-total" role="status"></p>
-  <p class="count" id="r-status" role="status"></p>
-  <div class="legend"><span><i class="remembered"></i>Nhớ</span><span><i class="unsure"></i>Không chắc</span></div>
-  <div id="r-words" class="restore-grid"></div>
-  <div class="actions" id="r-actions" hidden>
-    <button class="btn pri" id="r-save">Lưu trang này</button>
-    <button class="btn" id="r-skip">Bỏ qua trang</button>
-  </div>
-</section>
+<section id="v-dict" hidden></section>
 
-<section id="v-dict" hidden>
-  <div class="tools">
-    <input id="q" type="search" placeholder="Tìm chữ Hán, pinyin (không dấu cũng được), nghĩa…" aria-label="Tìm từ">
-    <select id="fl" aria-label="Cấp"><option value="0">Mọi cấp</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
-    <select id="fs" aria-label="Trạng thái"><option value="all">Mọi trạng thái</option><option value="new">Chưa học</option><option value="lrn">Đang học</option><option value="mat">Đã vững</option><option value="bad">Hay quên</option></select>
-    <button type="button" id="word-book-filter" class="btn" aria-pressed="false">Sổ từ của tôi (0)</button>
-  </div>
-  <p class="count" id="dcount" role="status"></p>
-  <table class="stack"><thead><tr><th>Chữ</th><th>Pinyin</th><th>Hán Việt</th><th>Nghĩa</th><th>Cấp</th><th>Trạng thái</th></tr></thead><tbody id="dbody"></tbody></table>
-  <div id="word-book" hidden></div>
-</section>
+<section id="v-practice" hidden></section>
 
-<section id="v-practice" hidden>
-  <div class="card" id="practice-card" aria-live="polite"></div>
-</section>
+<section id="v-grammar" hidden></section>
 
-<section id="v-grammar" hidden>
-  <div id="grammar-list">
-    <div class="grammar-tools">
-      <p class="count" id="grammar-count" role="status">Đang tải số điểm ngữ pháp…</p>
-      <button class="btn pri" id="grammar-start">Bắt đầu ôn</button>
-    </div>
-    <div class="tools">
-      <input id="grammar-query" type="search" placeholder="Tìm điểm ngữ pháp…" aria-label="Tìm điểm ngữ pháp">
-      <select id="grammar-level" aria-label="Cấp ngữ pháp"><option value="">Mọi cấp</option></select>
-      <button class="btn" id="grammar-quick" aria-pressed="false">Đánh dấu điểm đã biết</button>
-      <button class="btn pri" id="grammar-quick-save" hidden>Lưu dấu</button>
-    </div>
-    <p class="count" id="grammar-quick-hint" hidden>Chạm để đổi giữa Chưa đánh dấu, Đã biết và Chưa chắc. Lưu dấu trước khi đổi cấp.</p>
-    <div id="grammar-rows"></div>
-  </div>
-  <div id="grammar-panel" class="card" hidden></div>
-</section>
-
-<section id="v-set" hidden>
-  <h2 class="set-title">Cài đặt</h2>
-  <div class="set">
-    <div><h3>Cấp HSK đang học</h3><p>Danh sách từ theo chương trình HSK 6 cấp (cũ). Nên ôn chắc 1–4 rồi mới bật 5, 6.</p>
-      <div class="chips" id="cLv"></div></div>
-    <div><h3>Số từ mới mỗi ngày</h3><p>Từ cần ôn luôn hiện đủ; giới hạn này chỉ áp dụng cho từ chưa học.</p>
-      <select id="cNew"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>50</option></select></div>
-    <div><h3><label for="cGrammarNew">Điểm ngữ pháp mới mỗi ngày</label></h3>
-      <select id="cGrammarNew"></select></div>
-    <div><h3>Dạng bài khi ôn</h3><p>Mỗi lần ôn, một dạng được chọn ngẫu nhiên trong các dạng đang bật.</p>
-      <div class="chips" id="cMode"></div></div>
-    <div><h3>Tốc độ đọc</h3>
-      <select id="cRate"><option value="0.7">Chậm</option><option value="0.9">Vừa</option><option value="1">Bình thường</option></select>
-      <p class="note" id="voiceNote" style="margin-top:8px"></p></div>
-    <div class="chips"><label><input id="cAutoplay" type="checkbox"> Tự phát câu ví dụ khi lật thẻ</label></div>
-    <div id="install"><h3>Cài vào màn hình chính</h3>
-      <button class="btn" id="install-button" hidden>Cài vào màn hình chính</button>
-      <p id="install-hint">Trên iPhone hoặc iPad, mở trang trong Safari, chạm Chia sẻ → Thêm vào MH chính.</p></div>
-    <div><h3>Sao lưu</h3><p>Tiến độ được lưu trên máy này và tự đồng bộ khi bạn đăng nhập Google. Phòng khi cần, bạn có thể chép bản sao lưu ở đây.</p>
-      <div class="actions" style="justify-content:flex-start;margin:0 0 8px"><button class="btn" id="bCopy">Chép bản sao lưu</button><button class="btn" id="bImp">Nhập từ ô dưới</button></div>
-      <textarea id="tImp" placeholder="Dán bản sao lưu vào đây rồi bấm “Nhập”"></textarea><p class="note" id="impMsg"></p></div>
-    <div><h3>Nguồn dữ liệu và giấy phép</h3>
-  <p>Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
-  <p>Nghĩa từ ngoài HSK 2.0 lấy từ <a href="https://github.com/ph0ngp/CVDICT">CVDICT của Phong Phan</a>, giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-  <p>Câu ví dụ và âm thanh từ <a href="https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2">hsk-sentences-audio</a> (giọng đọc tổng hợp). Dữ liệu câu và bản dịch tiếng Việt phái sinh cùng theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-  <p>Danh mục ngữ pháp GF0025-2021 qua <a href="https://github.com/no7z/hsk-sentences-audio">hsk-sentences-audio</a>. Nội dung ngữ pháp tiếng Việt phát hành theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-    </div>
-  </div>
-</section>
+<section id="v-set" hidden></section>
 </main>
 
 <div id="audio-toast" role="status" hidden></div>

@@ -1,10 +1,10 @@
-import { $, esc, shuffle } from '../ui.js';
-import { loadLevels } from '../data.js';
-import { cfg, S, wordTaps, meta, markDirty } from '../store.js';
-import { reviewToday, today } from '../srs.js';
-import { playSentence, stopAudio } from '../audio.js';
-import { audioButtons, loadSentences, meaning, sentenceDetails } from '../sentences.js';
-import { makeOrder, orderMatches, orderChips, moveChip } from '../order.js';
+import { $, esc, shuffle } from '../../js/ui.js';
+import { loadLevels } from '../../js/data.js';
+import { cfg, S, wordTaps, meta, markDirty } from '../../js/store.js';
+import { reviewToday, today } from '../../js/srs.js';
+import { playSentence, stopAudio } from '../../js/audio.js';
+import { audioButtons, loadSentences, meaning, sentenceDetails } from '../../js/sentences.js';
+import { makeOrder, orderMatches, orderChips, moveChip } from '../../js/order.js';
 
 const TYPES = { listen: 'Nghe chọn nghĩa', order: 'Sắp xếp câu', fill: 'Điền từ' };
 const view = $('#practice-card');

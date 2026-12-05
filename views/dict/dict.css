@@ -1,0 +1,31 @@
+:where(#v-dict) table{width:100%;border-collapse:collapse;font-size:15px}
+:where(#v-dict) th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:1px solid var(--line);padding:6px 8px}
+:where(#v-dict) td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+:where(#v-dict) td.dict-word-cell{font-size:22px;white-space:nowrap}
+:where(#v-dict) tr.dict-row{cursor:pointer}
+:where(#v-dict) tr.dict-row:hover{background:var(--redsoft)}
+:where(#v-dict) .dict-status{font-size:12px;border-radius:var(--radius-pill);padding:1px 8px;white-space:nowrap}
+:where(#v-dict) .dict-status.new{color:var(--mut);border:1px solid var(--line)}
+:where(#v-dict) .dict-status.lrn{background:var(--redsoft);color:var(--red)}
+:where(#v-dict) .dict-status.mat{background:var(--jadesoft);color:var(--jade)}
+:where(#v-dict) .dict-status.bad{background:var(--dangersoft);color:var(--danger)}
+@media(max-width:600px){
+  :where(#v-dict) table{font-size:13px}
+  :where(#v-dict) .dict-table thead{display:none}
+  :where(#v-dict) .dict-table tr{display:grid;padding-block:10px}
+  :where(#v-dict) .dict-table td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
+  :where(#v-dict) .dict-table td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mut)}
+  :where(#v-dict) .dict-table td:empty{display:none}
+  :where(#v-dict) .dict-table tr{border-bottom:1px solid var(--line)}
+}
+@media(max-width:600px){
+  :where(#v-dict) .dict-table .dict-examples td{padding-inline-start:0}
+}
+:where(#v-dict) #word-book-filter{border-radius:var(--radius-pill);min-height:44px}
+:where(#v-dict) #word-book-filter[aria-pressed="true"]{border-color:var(--red);color:var(--red);background:var(--redsoft)}
+:where(#v-dict) .dict-book-entry{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+:where(#v-dict) .dict-book-entry h3{font-size:24px;margin:0}
+:where(#v-dict) .dict-book-entry .btn{margin-top:8px}
+:where(#v-dict) .dict-book-entry .sentence-example{margin-top:8px}
+
+:where(#v-dict) .dict-row,:where(#v-dict) .dict-examples,:where(#v-dict) .dict-book-entry{background:var(--glass-row)}

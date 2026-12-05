@@ -1,0 +1,3 @@
+:where(#v-practice) #practice-card h2{margin:0 0 10px}
+
+:where(#v-practice) .card{--surface-fill:var(--paper);--surface-solid:var(--paper);--surface-sheen:none}

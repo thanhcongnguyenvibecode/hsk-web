@@ -21,7 +21,7 @@ const server = createServer(async (req, res) => {
 await new Promise(done => server.listen(0, '127.0.0.1', done));
 let browser;
 try {
-  browser = await chromium.launch({ channel: 'chrome', headless: true });
+  browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
   const context = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 360, height: 800 } });
   const page = await context.newPage();
   const screenshots = resolve(root, 'tools/.cache/ui-3-account-menu');

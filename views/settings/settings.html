@@ -1,0 +1,36 @@
+  <h2 class="set-title">Cài đặt</h2>
+  <div class="set-layout">
+    <fieldset class="set-themes"><legend>Giao diện</legend>
+      <div class="set-theme-list">
+        <label class="set-theme set-theme-son"><input type="radio" name="hsk-theme" value="son"><span class="set-theme-dot" aria-hidden="true"></span><span>Đỏ son</span><span class="set-theme-check" aria-hidden="true">✓</span></label>
+        <label class="set-theme set-theme-toi"><input type="radio" name="hsk-theme" value="toi"><span class="set-theme-dot" aria-hidden="true"></span><span>Tối</span><span class="set-theme-check" aria-hidden="true">✓</span></label>
+        <label class="set-theme set-theme-hong"><input type="radio" name="hsk-theme" value="hong"><span class="set-theme-dot" aria-hidden="true"></span><span>Hồng</span><span class="set-theme-check" aria-hidden="true">✓</span></label>
+        <label class="set-theme set-theme-bac-ha"><input type="radio" name="hsk-theme" value="bac-ha"><span class="set-theme-dot" aria-hidden="true"></span><span>Bạc hà</span><span class="set-theme-check" aria-hidden="true">✓</span></label>
+        <label class="set-theme set-theme-tu-dong"><input type="radio" name="hsk-theme" value="tu-dong"><span class="set-theme-dot" aria-hidden="true"></span><span>Theo máy</span><span class="set-theme-check" aria-hidden="true">✓</span></label>
+      </div>
+    </fieldset>
+    <div><h3>Cấp HSK đang học</h3><p>Danh sách từ theo chương trình HSK 6 cấp (cũ). Nên ôn chắc 1–4 rồi mới bật 5, 6.</p>
+      <div class="chips" id="cLv"></div></div>
+    <div><h3>Số từ mới mỗi ngày</h3><p>Từ cần ôn luôn hiện đủ; giới hạn này chỉ áp dụng cho từ chưa học.</p>
+      <select class="field" id="cNew"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>50</option></select></div>
+    <div><h3><label for="cGrammarNew">Điểm ngữ pháp mới mỗi ngày</label></h3>
+      <select class="field" id="cGrammarNew"></select></div>
+    <div><h3>Dạng bài khi ôn</h3><p>Mỗi lần ôn, một dạng được chọn ngẫu nhiên trong các dạng đang bật.</p>
+      <div class="chips" id="cMode"></div></div>
+    <div><h3>Tốc độ đọc</h3>
+      <select class="field" id="cRate"><option value="0.7">Chậm</option><option value="0.9">Vừa</option><option value="1">Bình thường</option></select>
+      <p class="note" id="voiceNote" style="margin-top:8px"></p></div>
+    <div class="chips"><label><input id="cAutoplay" type="checkbox"> Tự phát câu ví dụ khi lật thẻ</label></div>
+    <div id="install"><h3>Cài vào màn hình chính</h3>
+      <button class="btn" id="install-button" hidden>Cài vào màn hình chính</button>
+      <p id="install-hint">Trên iPhone hoặc iPad, mở trang trong Safari, chạm Chia sẻ → Thêm vào MH chính.</p></div>
+    <div><h3>Sao lưu</h3><p>Tiến độ được lưu trên máy này và tự đồng bộ khi bạn đăng nhập Google. Phòng khi cần, bạn có thể chép bản sao lưu ở đây.</p>
+      <div class="actions" style="justify-content:flex-start;margin:0 0 8px"><button class="btn" id="bCopy">Chép bản sao lưu</button><button class="btn" id="bImp">Nhập từ ô dưới</button></div>
+      <textarea class="field-area" id="tImp" placeholder="Dán bản sao lưu vào đây rồi bấm “Nhập”"></textarea><p class="note" id="impMsg"></p></div>
+    <div><h3>Nguồn dữ liệu và giấy phép</h3>
+  <p>Danh sách từ: HSK 2.0 qua complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt: CVDICT (CC BY-SA). Âm Hán Việt: từ điển Hán Việt mở. Nghĩa là bản dịch tự động từ CC-CEDICT nên đôi chỗ còn vụng.</p>
+  <p>Nghĩa từ ngoài HSK 2.0 lấy từ <a href="https://github.com/ph0ngp/CVDICT">CVDICT của Phong Phan</a>, giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  <p>Câu ví dụ và âm thanh từ <a href="https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2">hsk-sentences-audio</a> (giọng đọc tổng hợp). Dữ liệu câu và bản dịch tiếng Việt phái sinh cùng theo giấy phép <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  <p>Danh mục ngữ pháp GF0025-2021 qua <a href="https://github.com/no7z/hsk-sentences-audio">hsk-sentences-audio</a>. Nội dung ngữ pháp tiếng Việt phát hành theo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    </div>
+  </div>

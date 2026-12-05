@@ -1,0 +1,10 @@
+#v-restore .tools{align-items:center}
+#v-restore .tools input{min-height:0;accent-color:var(--red)}
+:where(#v-restore) .restore-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;margin-top:12px}
+:where(#v-restore) .restore-tile{display:grid;align-content:start;gap:3px;min-height:64px;padding:6px 4px;border:1px solid var(--line);border-radius:var(--radius-control);background:var(--glass-row);overflow-wrap:anywhere}
+:where(#v-restore) .restore-tile .hz{font-size:30px;line-height:1.15}
+:where(#v-restore) .restore-pinyin{font-size:13px;font-weight:700}
+:where(#v-restore) .restore-meaning{font-size:12px}
+:where(#v-restore) .restore-remembered,:where(#v-restore) .restore-tile[data-mark="1"]{background:var(--jadesoft);border-color:var(--jade);color:var(--jade)}
+:where(#v-restore) .restore-unsure,:where(#v-restore) .restore-tile[data-mark="2"]{background:var(--ambersoft);border-color:var(--amber);color:var(--amber)}
+:where(#v-restore) .legend i.restore-remembered,:where(#v-restore) .legend i.restore-unsure{background:currentColor}

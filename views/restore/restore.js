@@ -1,7 +1,7 @@
-import { $, esc } from '../ui.js';
-import { loadLevels } from '../data.js';
-import { S, cfg } from '../store.js';
-import { restoreCards } from '../srs.js';
+import { $, esc } from '../../js/ui.js';
+import { loadLevels } from '../../js/data.js';
+import { S, cfg } from '../../js/store.js';
+import { restoreCards } from '../../js/srs.js';
 
 const PAGE_SIZE = 40;
 const LABELS = ['Chưa đánh dấu', 'Nhớ', 'Không chắc'];

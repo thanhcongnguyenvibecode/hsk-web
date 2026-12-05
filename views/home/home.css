@@ -1,0 +1,53 @@
+:where(#v-home) .home-greeting{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+:where(#v-home) .home-greeting p{margin:0}
+:where(#v-home) .home-date{font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.01em}
+:where(#v-home) .home-streak{color:var(--mut)}
+:where(#v-home) .home-streak b{color:var(--red);font-size:18px}
+:where(#v-home) .home-done{margin:0;font-size:16px;font-weight:700;color:var(--jade);align-self:center}
+:where(#v-home) .home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+:where(#v-home) .home-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;gap:14px;}
+:where(#v-home) .home-card>.home-card-head{grid-row:1}
+:where(#v-home) .home-card>.home-nums{grid-row:2}
+:where(#v-home) .home-card>.home-hint{grid-row:3;align-self:start}
+:where(#v-home) .home-card>.home-actions{grid-row:4;align-self:start}
+:where(#v-home) .home-card>.drawer{grid-row:5;align-self:start}
+:where(#v-home) .home-card.home-wide{grid-column:1/-1;grid-row:span 1;display:flex;flex-direction:column}
+:where(#v-home) .home-card.home-suggest{border-color:var(--red)}
+:where(#v-home) .home-card-head{display:flex;align-items:center;gap:10px}
+:where(#v-home) .home-card-head h2{font-size:18px;margin:0}
+:where(#v-home) .home-icon{width:34px;height:34px;flex:none;display:grid;place-items:center;border:1.5px solid var(--red);border-radius:var(--radius-md);color:var(--red);font-size:19px;font-weight:700;
+  background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat}
+:where(#v-home) .home-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+:where(#v-home) .home-actions{display:flex;flex-direction:column;gap:10px}
+:where(#v-home) .home-hint{margin:0;font-size:14px;color:var(--mut)}
+:where(#v-home) .drawer .levels{margin-top:0}
+:where(#v-home) .drawer .lv{grid-template-columns:56px minmax(0,1fr) 88px;font-size:13px;padding:3px 0}
+:where(#v-home) .drawer .btn{margin-top:10px;width:100%;min-height:44px;font-size:14px}
+:where(#v-home) .home-card .home-restore-entry{margin-top:0}
+:where(#v-home) .home-card .home-restore-note{font-size:13px}
+@supports not (grid-template-rows:subgrid){
+  :where(#v-home) .home-card{grid-row:auto;display:flex;flex-direction:column}
+  :where(#v-home) .home-card>.home-actions{margin-top:auto;align-self:stretch}
+  :where(#v-home) .home-card>.drawer{align-self:stretch}
+}
+:where(#v-home) .home-note{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border:1px dashed var(--grid);border-radius:var(--radius-panel)}
+:where(#v-home) .home-note p{margin:0;font-size:14px;flex:1 1 220px}
+:where(#v-home) .home-note-actions{display:flex;gap:8px}
+:where(#v-home) .home-heatmap{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
+:where(#v-home) .home-heat{display:block;aspect-ratio:1;border-radius:var(--radius-xs);background:var(--line)}
+:where(#v-home) .home-heat.l1{background:color-mix(in srgb,var(--red) 28%,var(--line))}
+:where(#v-home) .home-heat.l2{background:color-mix(in srgb,var(--red) 50%,var(--line))}
+:where(#v-home) .home-heat.l3{background:color-mix(in srgb,var(--red) 75%,var(--line))}
+:where(#v-home) .home-heat.l4{background:var(--red)}
+:where(#v-home) .home-heat.today{outline:2px solid var(--ink);outline-offset:1px}
+:where(#v-home) .home-heat-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px}
+@media(max-width:600px){
+  :where(#v-home) .home-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  :where(#v-home) .home-card{grid-row:auto;display:flex;flex-direction:column;gap:12px}
+  :where(#v-home) .home-card>.home-actions{margin-top:0;align-self:stretch}
+  :where(#v-home) .home-card>.drawer{align-self:stretch}
+  :where(#v-home) .home-heatmap{gap:2px}
+}
+:where(#v-home) .home-restore-entry{margin-top:14px}
+
+:where(#v-home) .home-done{background:var(--jadesoft);padding:4px 10px;border-radius:var(--radius-pill)}

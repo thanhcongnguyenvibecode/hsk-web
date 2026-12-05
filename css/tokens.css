@@ -1,0 +1,98 @@
+/* Themes own colour; views consume tokens only. */
+:root{
+  --card:var(--paper);
+  --on-accent:#fff;
+  --transparent:transparent;
+  --account-hover:rgba(255,255,255,.16);
+  --account-hover-line:rgba(255,255,255,.4);
+  --backdrop:#0002;
+  --radius-xs:3px;
+  --radius-sm:6px;
+  --radius-md:8px;
+  --radius-control:16px;
+  --radius-lg:18px;
+  --radius-panel:24px;
+  --radius-popover:28px;
+  --radius-card:28px;
+  --radius-progress:9px;
+  --radius-pill:99px;
+  --radius-circle:50%;
+  --shadow-card:0 1px 0 var(--line),0 14px 40px -24px rgba(0,0,0,.35);
+  --shadow-menu:0 12px 36px rgba(0,0,0,.22);
+  --shadow-tabs:0 -6px 20px -14px rgba(0,0,0,.45);
+  --shadow-popover:0 12px 40px #0003;
+  --shadow-sync:0 0 0 2px var(--red);
+  --shadow-picked:inset 0 0 0 1px var(--red);
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:24px;
+  --font-body:"Be Vietnam Pro",system-ui,sans-serif;
+  --font-hanzi:"Noto Serif SC","Songti SC","SimSun",serif;
+  --font-mono:ui-monospace,monospace;
+  --text-xs:12px;
+  --text-sm:14px;
+  --text-base:16px;
+  --text-lg:18px;
+  --text-section:17px;
+  --text-brand:19px;
+  --text-num-caption:12.5px;
+  --text-2xs:11px;
+  --text-caption:13px;
+  --text-body:15px;
+  --text-title:20px;
+  --text-title-lg:22px;
+  --text-xl:24px;
+  --text-stat:26px;
+  --text-display:30px;
+  --text-word:32px;
+  --z-toast:1;
+  --z-tabs:5;
+  --z-menu:10;
+  --motion-progress:.3s;
+  --motion-pulse:1s;
+}
+
+/* R2 optical parameters: control/list surfaces intentionally do not blur. */
+:root{
+ --glass-radius:28px;--glass-blur:3px;--glass-frost:.06;--glass-saturate:150%;
+ --glass-refract:72;--glass-bezel:26px;--glass-dispersion:.12;--glass-angle:150deg;
+ --glass-rim:.95;--glass-sheen:.35;--glass-shadow:.35;
+ --glass-chrome-refract:32;--glass-control-refract:12;--glass-popover-refract:24;
+ --glass-chrome-blur:12px;--glass-popover-blur:14px;
+ --glass-tint:255 255 255;--glass-rim-color:255 255 255;--glass-shadow-color:rgb(40 22 16 / .12);
+ --glass-card:rgb(var(--glass-tint) / var(--glass-card-frost));
+ --glass-chrome:rgb(var(--glass-tint) / .94);--glass-control:rgb(var(--glass-tint) / .88);
+ --glass-popover:rgb(var(--glass-tint) / .96);--glass-row:rgb(var(--glass-tint) / .28);
+ --glass-accent:rgb(174 37 22 / .97);--accent-solid:#ae2516;
+ --glass-highlight:rgb(var(--glass-rim-color) / var(--glass-sheen));
+ --glass-rim-near:rgb(var(--glass-rim-color) / var(--glass-rim));
+ --glass-rim-far:rgb(var(--glass-rim-color) / .18);
+ --glass-edge:inset 0 1px 0 var(--glass-rim-near),inset 1px 0 0 var(--glass-rim-far);
+ --glass-lift:0 12px 38px -18px var(--glass-shadow-color);
+ --glass-pressed-shadow:inset 0 2px 5px var(--glass-shadow-color);
+ --glass-sheen-fill:linear-gradient(var(--glass-angle),var(--glass-highlight),var(--transparent) 42%);
+ --field-coral:rgb(232 111 88 / .12);--field-jade:rgb(91 166 137 / .10);--field-gold:rgb(221 175 80 / .09);
+ --motion-press:140ms;--ease-press:cubic-bezier(.2,.8,.2,1.2);
+ --seal:#c8321f;--seal-ink:#fff;
+}
+
+:root,:root[data-theme="son"]{
+color-scheme:light;--bg:#f8f5ef;--paper:#fffcf8;--ink:#211b18;--mut:#62564e;--line:#ded2c8;--accent:#b52b1b;--accent-soft:#fbe6e2;--red:var(--accent);--redsoft:var(--accent-soft);--focus:var(--accent);--heading:#211b18;--grid:#e6a69a;--glass-tint:255 252 248;--glass-rim-color:255 255 255;--glass-shadow-color:rgb(65 35 20 / .16);--glass-card-frost:.06;--glass-accent:#ae2516;--accent-solid:#ae2516;--glass-highlight:rgb(var(--glass-rim-color) / .35);--glass-rim-near:rgb(var(--glass-rim-color) / .95);--glass-rim-far:rgb(var(--glass-rim-color) / .18);--field-coral:rgb(232 111 88 / .10);--field-jade:rgb(91 166 137 / .08);--field-gold:rgb(221 175 80 / .07);
+}
+:root[data-theme="toi"]{
+color-scheme:dark;--bg:#000000;--paper:#16161a;--ink:#f5f2f6;--mut:#b7b4bf;--line:#45434d;--accent:#ff9d8c;--accent-soft:#391e22;--red:var(--accent);--redsoft:var(--accent-soft);--focus:var(--accent);--heading:#f5f2f6;--grid:#8a514b;--glass-tint:22 22 26;--glass-rim-color:255 255 255;--glass-shadow-color:rgb(0 0 0 / .35);--glass-card-frost:.72;--glass-accent:#9d291d;--accent-solid:#9d291d;--glass-highlight:rgb(var(--glass-rim-color) / .025);--glass-rim-near:rgb(var(--glass-rim-color) / .16);--glass-rim-far:rgb(var(--glass-rim-color) / .05);--field-coral:rgb(86 35 41 / .12);--field-jade:rgb(20 63 55 / .10);--field-gold:rgb(63 48 25 / .08);
+}
+:root[data-theme="hong"]{
+color-scheme:light;--bg:#f9e1e8;--paper:#fff7fa;--ink:#351e2a;--mut:#72515c;--line:#ddbdca;--accent:#a52556;--accent-soft:#f7d5e2;--red:var(--accent);--redsoft:var(--accent-soft);--focus:var(--accent);--heading:#681d3d;--grid:#d49aad;--glass-tint:255 247 250;--glass-rim-color:255 247 250;--glass-shadow-color:rgb(95 25 55 / .14);--glass-card-frost:.32;--glass-accent:#a52556;--accent-solid:#a52556;--glass-highlight:rgb(var(--glass-rim-color) / .26);--glass-rim-near:rgb(var(--glass-rim-color) / .9);--glass-rim-far:rgb(var(--glass-rim-color) / .18);--field-coral:rgb(210 91 137 / .08);--field-jade:rgb(211 156 198 / .06);--field-gold:rgb(240 197 154 / .05);
+}
+:root[data-theme="bac-ha"]{
+color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--line:#accfc6;--accent:#12695f;--accent-soft:#c6eae2;--red:var(--accent);--redsoft:var(--accent-soft);--focus:var(--accent);--heading:#164a40;--grid:#88bdb0;--glass-tint:245 255 252;--glass-rim-color:245 255 252;--glass-shadow-color:rgb(20 85 69 / .14);--glass-card-frost:.32;--glass-accent:#12695f;--accent-solid:#12695f;--glass-highlight:rgb(var(--glass-rim-color) / .26);--glass-rim-near:rgb(var(--glass-rim-color) / .9);--glass-rim-far:rgb(var(--glass-rim-color) / .18);--field-coral:rgb(79 209 197 / .09);--field-jade:rgb(75 159 122 / .06);--field-gold:rgb(220 204 133 / .05);
+}
+:root{
+ --jade:#11795a;--jadesoft:#e1f3ec;--danger:#b52b1b;--dangersoft:#fbe6e2;--amber:#925000;--ambersoft:#fff0d5;
+ --stat-red:linear-gradient(135deg,#9f221c,#bf4233);--stat-gold:linear-gradient(135deg,#88410b,#a9600c);--stat-ink:#fff;
+ --theme-son:#b52b1b;--theme-toi:#16161a;--theme-hong:#c8346a;--theme-bac-ha:#4fd1c5;--theme-tu-dong:var(--accent);
+ --motion-theme:160ms;
+}

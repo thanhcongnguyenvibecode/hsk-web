@@ -1,14 +1,14 @@
-import { $, esc } from '../ui.js';
-import { strip } from '../data.js';
-import { G } from '../store.js';
-import { today } from '../srs.js';
-import { playSentence, speak, stopAudio } from '../audio.js';
-import { audioButtons, loadGrammarSentences, tokenText } from '../sentences.js';
-import { makeOrder, orderChips, orderMatches, moveChip } from '../order.js';
+import { $, esc } from '../../js/ui.js';
+import { strip } from '../../js/data.js';
+import { G } from '../../js/store.js';
+import { today } from '../../js/srs.js';
+import { playSentence, speak, stopAudio } from '../../js/audio.js';
+import { audioButtons, loadGrammarSentences, tokenText } from '../../js/sentences.js';
+import { makeOrder, orderChips, orderMatches, moveChip } from '../../js/order.js';
 import {
   loadGrammarIndex, loadGrammarLevel, loadGrammarReview, grammarDue, grammarNew,
   grammarQueue, grammarState, markGrammar, gradeGrammar, grammarFill
-} from '../grammar.js';
+} from '../../js/grammar.js';
 
 const tab = $('#v-grammar');
 const list = $('#grammar-list');

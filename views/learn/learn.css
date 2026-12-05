@@ -1,0 +1,38 @@
+:where(#v-learn) .learn-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+:where(#v-learn) .learn-stat{border:1px solid var(--line);border-radius:var(--radius-lg);padding:10px 14px}
+:where(#v-learn) .learn-stat b{display:block;font-size:26px;line-height:1.1;font-weight:800}
+:where(#v-learn) .learn-stat span{font-size:13px;color:var(--mut)}
+:where(#v-learn) .learn-stat.hot b{color:var(--red)}
+@media(max-width:600px){
+  :where(#v-learn) .learn-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+:where(#v-learn) .learn-grids{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:6px 0 16px}
+:where(#v-learn) .learn-sq{--s:clamp(70px,19vw,128px);width:var(--s);height:var(--s);border:2px solid var(--red);position:relative;display:grid;place-items:center;font-size:calc(var(--s)*.7);line-height:1;font-weight:500;
+ background:linear-gradient(var(--grid),var(--grid)) center/100% 1px no-repeat,linear-gradient(var(--grid),var(--grid)) center/1px 100% no-repeat,
+ linear-gradient(45deg,var(--transparent) calc(50% - .5px),var(--grid) 50%,var(--transparent) calc(50% + .5px)),linear-gradient(-45deg,var(--transparent) calc(50% - .5px),var(--grid) 50%,var(--transparent) calc(50% + .5px));color:var(--ink)}
+:where(#v-learn) .learn-grids.n3 .learn-sq{--s:clamp(62px,17vw,112px)}
+:where(#v-learn) .learn-grids.n4 .learn-sq{--s:clamp(56px,15vw,96px)}
+:where(#v-learn) .learn-grids.sm .learn-sq{--s:clamp(54px,12vw,76px)}
+:where(#v-learn) .learn-sq.blank{color:var(--transparent)}
+:where(#v-learn) .learn-answer{border-top:1px dashed var(--grid);margin-top:16px;padding-top:16px;display:grid;gap:4px;text-align:center}
+:where(#v-learn) .learn-pinyin{font-size:24px;font-weight:700;color:var(--red)}
+:where(#v-learn) .learn-hanviet{font-size:15px;color:var(--mut)}
+:where(#v-learn) .learn-hanviet b{color:var(--ink);font-weight:600}
+:where(#v-learn) .learn-meaning{font-size:17px;max-width:60ch;margin:4px auto 0}
+:where(#v-learn) .learn-links{font-size:13px;margin-top:4px}
+:where(#v-learn) .learn-links a{color:var(--mut)}
+:where(#v-learn) .learn-write{display:flex;gap:8px;max-width:420px;margin:12px auto 0}
+:where(#v-learn) .learn-write input{flex:1;font-size:26px;min-height:54px;border:2px solid var(--line);border-radius:var(--radius-lg);padding:4px 14px;background:var(--bg);text-align:center}
+:where(#v-learn) .learn-write input:focus{border-color:var(--red);outline:none}
+:where(#v-learn) .learn-grammar-link{margin:-6px 0 14px}
+:where(#v-learn) .learn-grammar-link a{color:var(--red)}
+
+:where(#v-learn) .learn-write input{background:var(--paper)}
+
+:where(#v-learn) .card{--surface-fill:var(--paper);--surface-solid:var(--paper);--surface-sheen:none}
+
+:where(#v-learn) .learn-stat{background:var(--stat-gold)}
+:where(#v-learn) .learn-stat.hot{background:var(--stat-red)}
+:where(#v-learn) .learn-stat b,:where(#v-learn) .learn-stat.hot b,:where(#v-learn) .learn-stat span{color:var(--stat-ink)}
+:where(#v-learn) .learn-write input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(forced-colors:active){:where(#v-learn) .learn-stat,:where(#v-learn) .learn-stat.hot{background:Canvas}:where(#v-learn) .learn-stat b,:where(#v-learn) .learn-stat.hot b,:where(#v-learn) .learn-stat span{color:CanvasText}}

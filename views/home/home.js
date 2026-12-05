@@ -1,9 +1,9 @@
-import { $, esc } from '../ui.js';
-import { firebaseConfig } from '../firebase-config.js';
-import { G, X, meta } from '../store.js';
-import { counts, streak, today, savedWord } from '../srs.js';
-import { loadGrammarIndex, grammarDue, grammarNew } from '../grammar.js';
-import { renderStats } from './learn.js';
+import { $, esc } from '../../js/ui.js';
+import { firebaseConfig } from '../../js/firebase-config.js';
+import { G, X, meta } from '../../js/store.js';
+import { counts, streak, today, savedWord } from '../../js/srs.js';
+import { loadGrammarIndex, grammarDue, grammarNew } from '../../js/grammar.js';
+import { renderStats } from '../learn/learn.js';
 
 const view = $('#v-home');
 const DAY_MS = 86400000;
@@ -47,7 +47,7 @@ function ensureGrammarIndex() {
 
 function nums(parts) {
   return parts.map(([n, text, hot]) =>
-    `<div class="home-num${hot && n ? ' hot' : ''}"><b>${n ?? '…'}</b><span>${text}</span></div>`).join('');
+    `<div class="num-box${hot && n ? ' hot' : ''}"><b>${n ?? '…'}</b><span>${text}</span></div>`).join('');
 }
 
 function setButton(button, work, label, doneLabel) {
@@ -65,7 +65,7 @@ function heatmap() {
     const level = n === 0 ? 0 : Math.min(4, Math.ceil(n / max * 4));
     const date = dayDate(day);
     const title = `${weekdays[date.getUTCDay()]}, ${dayLabel(day)}: ${n ? n + ' thẻ' : 'chưa học'}`;
-    return `<i class="heat l${level}${day === d ? ' today' : ''}" title="${title}" aria-label="${title}"></i>`;
+    return `<i class="home-heat l${level}${day === d ? ' today' : ''}" title="${title}" aria-label="${title}"></i>`;
   }).join('');
   let reviews = 0, fresh = 0, active = 0;
   for (let day = d - 6; day <= d; day++) {
@@ -75,8 +75,8 @@ function heatmap() {
     fresh += value.n || 0;
     if (total(value)) active++;
   }
-  return `<div class="heatmap" role="img" aria-label="Số thẻ đã làm trong 30 ngày gần nhất">${cells}</div>
-    <div class="heat-axis"><span>${dayLabel(d - 29)}</span><span>Hôm nay</span></div>
+  return `<div class="home-heatmap" role="img" aria-label="Số thẻ đã làm trong 30 ngày gần nhất">${cells}</div>
+    <div class="home-heat-axis"><span>${dayLabel(d - 29)}</span><span>Hôm nay</span></div>
     <p class="count">7 ngày qua: <b>${reviews}</b> lượt ôn · <b>${fresh}</b> từ mới · học <b>${active}</b>/7 ngày</p>`;
 }
 

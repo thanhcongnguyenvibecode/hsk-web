@@ -1,8 +1,11 @@
+import { readTheme, validTheme } from './theme.js';
+
 const LOCAL_KEY = 'hsk-srs-v1';
 const ACCOUNT_KEY = LOCAL_KEY + ':account';
 
 const defaults = () => ({
   program: 'hsk2',
+  theme: readTheme(),
   levels: [1, 2, 3, 4],
   newPerDay: 15,
   modes: { see: true, write: true, listen: true, mean: true },
@@ -57,6 +60,7 @@ function readLocal() {
   grammarDay = saved?.grammarDay ?? { day: 0, n: 0 };
   grammarNewPerDay = validGrammarLimit(saved?.grammarNewPerDay) ? saved.grammarNewPerDay : undefined;
   cfg = Object.assign(defaults(), saved?.cfg);
+  if (!validTheme(cfg.theme)) cfg.theme = readTheme();
   meta = { days: {}, ...saved?.meta };
 }
 
@@ -166,7 +170,9 @@ export function mergeMeta(remote) {
   let cfgChanged = false;
   if (remote.cfg && remote.t > (meta.t || 0)) {
     const previous = JSON.stringify(cfg);
+    const theme = cfg.theme;
     Object.assign(cfg, remote.cfg);
+    if (!validTheme(cfg.theme)) cfg.theme = theme;
     meta.t = remote.t;
     cfgChanged = JSON.stringify(cfg) !== previous;
   }
