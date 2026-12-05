@@ -47,16 +47,24 @@ function ensureGrammarIndex() {
   }).catch(() => {}).finally(() => { indexRequest = null; });
 }
 
-// One bar per program: a segment per level, filled by that level's progress; the first unfinished level is "current".
+// Each level ends at a milestone; the pointer locates progress within the current stretch.
 function levelBar(title, note, segments) {
   const learned = segments.reduce((sum, s) => sum + s.learned, 0);
   const size = segments.reduce((sum, s) => sum + s.size, 0);
   const current = segments.find(s => !s.off && s.learned < s.size) ?? segments.findLast(s => !s.off);
-  const pct = (n, s) => s ? n / s * 100 : 0;
+  const complete = segments.length > 0 && segments.every(s => s.learned >= s.size);
+  const pos = complete ? 1 : current ? Math.max(0, Math.min(1,
+    (segments.indexOf(current) + (current.size ? current.learned / current.size : 1)) / segments.length)) : 0;
+  const label = `${title}: ${learned} trên ${size}${current ? `, đang ở HSK ${current.level} (${current.learned}/${current.size})` : ''}`;
   return `<section class="home-levelbar-group"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
-    <div class="home-levelbar" style="--n:${segments.length}">${segments.map(s => `<div class="home-seg${s === current ? ' now' : ''}${s.off ? ' off' : ''}"
-      title="HSK ${s.level}: ${s.learned} / ${s.size}"><div class="home-seg-track"><i class="m" style="width:${pct(s.mature, s.size)}%"></i><i class="s" style="width:${pct(s.learned - s.mature, s.size)}%"></i></div>
-      <span>${s.level}</span></div>`).join('')}</div>
+    <div class="home-stepper" role="img" aria-label="${esc(label)}" style="--pos:${pos * 100}%">
+      <div class="home-stepper-line" aria-hidden="true"><i></i></div>
+      <span class="home-stepper-start" aria-hidden="true"></span>
+      <svg class="home-stepper-pointer" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 0h12L6 8z" fill="currentColor"/></svg>
+      ${segments.map((s, index) => `<div class="home-stepper-milestone${s.off ? ' off' : s.learned >= s.size ? ' complete' : s === current ? ' now' : ''}"
+        style="left:${(index + 1) / segments.length * 100}%" aria-hidden="true">
+        <span class="home-stepper-dot" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">${esc(s.level)}</span>
+        <span class="home-stepper-label">HSK ${esc(s.level)}</span></div>`).join('')}</div>
     <p class="home-levelbar-note">${current ? `Đang ở <b>HSK ${current.level}</b>: ${current.learned} / ${current.size}` : ''}${note ? ` · ${note}` : ''}</p></section>`;
 }
 

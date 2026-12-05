@@ -25,9 +25,13 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
 - **Ngôn ngữ:** trả lời bằng **tiếng Việt**. Mọi chữ trên giao diện đều là tiếng Việt.
 - **Kiểm tra trước:** sửa xong phải xem thử trên trình duyệt (bản localhost). Lưu bằng commit, rồi **hỏi trước khi deploy**, tức là trước khi `git push`. Khi chủ repo nói "deploy" thì push, đợi web thật cập nhật và kiểm tra lại trên https://easyhanyu.io.vn.
 - **Đăng nhập và tài khoản:** chủ repo tự đăng nhập Google, GitHub và Firebase. Claude không nhập mật khẩu, thông tin thanh toán hay giấy tờ cá nhân.
-- **Giao việc cho Codex:** chỉ khi chủ repo yêu cầu. Lúc đó Claude viết brief vào `docs/briefs/`, chạy `codex exec ...`, rồi kiểm tra kết quả. Mặc định Claude tự sửa code.
-  - Các brief đụng chung tệp phải chạy lần lượt, không chạy song song.
-  - Lần gần nhất dùng `-m gpt-6.1-sol -c model_reasoning_effort="high" -s workspace-write`.
+- **Quy trình Claude + Codex (mặc định từ 2026-12-05):**
+  - Claude điều phối: rà soát yêu cầu, chia việc, viết brief vào `docs/briefs/<tên>.md`, rồi duyệt kết quả. Claude là người kiểm tra chính (localhost, khung Mobile 375×812, thêm máy tính nếu cần).
+  - Codex làm các phần ít phức tạp; nhiều việc độc lập (không đụng chung tệp) thì chạy song song. Các brief đụng chung tệp phải chạy lần lượt.
+  - Claude tự code phần phức tạp, hoặc làm đỡ Codex vài việc nhỏ khi nhanh hơn.
+  - Codex chỉ code, không cần tự kiểm tra. Claude không duyệt thì gửi Codex sửa lại; **tối đa 2 lần Codex cho mỗi brief**, sau đó Claude tự sửa nốt.
+  - Lệnh: `codex exec -m gpt-6.1-sol -c model_reasoning_effort="high" -s workspace-write "Read docs/briefs/<tên>.md and implement it exactly. Only code; Claude reviews. Do not commit."`
+  - Brief yêu cầu Codex chỉ sửa trong phạm vi được giao và không tăng `CACHE_NAME`; Claude tăng cache, commit, và chỉ push khi chủ repo đồng ý.
 
 ## Công nghệ
 - **Web tĩnh, không bước build:** HTML, CSS và JavaScript ES modules viết tay, không có package runtime. Cài được như app (PWA), dùng offline nhờ `sw.js`.
@@ -59,7 +63,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v19`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v20`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
