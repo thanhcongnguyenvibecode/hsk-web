@@ -26,5 +26,7 @@ export function orderChips(item) {
   const chip = i => `<button class="btn hz" lang="zh-CN" data-chip="${i}">${esc(item.tokens[i])}</button>`;
   return `<p class="qlabel">Chạm vào từng từ để xếp câu. Chạm lại để trả từ về.</p>
     <div class="sentence-chips placed" role="group" aria-label="Các từ đã xếp">${item.placed.map(chip).join('')}</div>
-    <div class="sentence-chips" role="group" aria-label="Các từ để chọn">${item.chips.filter(i => !item.placed.includes(i)).map(chip).join('')}</div>`;
+    <div class="sentence-chips" role="group" aria-label="Các từ để chọn">${item.chips.map(i => item.placed.includes(i)
+      // Placed words leave an invisible gap so the remaining chips keep their positions.
+      ? `<span class="btn hz sentence-chip-gap" aria-hidden="true">${esc(item.tokens[i])}</span>` : chip(i)).join('')}</div>`;
 }
