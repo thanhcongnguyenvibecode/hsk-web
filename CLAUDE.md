@@ -33,6 +33,12 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Lệnh: `codex exec -m gpt-6.1-sol -c model_reasoning_effort="high" -s workspace-write "Read docs/briefs/<tên>.md and implement it exactly. Only code; Claude reviews. Do not commit."`
   - Brief yêu cầu Codex chỉ sửa trong phạm vi được giao và không tăng `CACHE_NAME`; Claude tăng cache, commit, và chỉ push khi chủ repo đồng ý.
 
+## Bản đồ dự án (graphify)
+- `graphify-out/` chứa graph liên kết code ↔ tài liệu (549 node, 34 cụm, dựng 2026-12-05). Đọc `graphify-out/GRAPH_REPORT.md` để nắm nhanh các cụm; mở `graphify-out/graph.html` để xem trực quan.
+- Tra cứu: `graphify query "<câu hỏi>"`, `graphify path "A" "B"`, `graphify explain "<node>"`.
+- Đã loại khỏi graph: `data/`, `__/` (trang đăng nhập Firebase sao chép), `icons/` (cấu hình ở `graphify-out/.graphify_build.json`).
+- Sau khi sửa nhiều tệp, chạy `/graphify . --update` để cập nhật.
+
 ## Công nghệ
 - **Web tĩnh, không bước build:** HTML, CSS và JavaScript ES modules viết tay, không có package runtime. Cài được như app (PWA), dùng offline nhờ `sw.js`.
 - **Cấu trúc thư mục:**
