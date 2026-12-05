@@ -6,7 +6,6 @@ import { loadLocal } from './store.js';
 import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js';
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
-import { initRestore, openRestore, resetRestore } from '../views/restore/restore.js';
 import { resetPractice, resumePractice } from '../views/practice/practice.js';
 import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/grammar.js';
 import { closeWord } from './word-popover.js';
@@ -16,13 +15,13 @@ import { initTabIndicator, updateTabIndicator } from './tab-indicator.js';
 
 initTabIndicator();
 
-const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set', 'restore'];
+const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set'];
 const HASH = {
   home: 'tong-quan', learn: 'hoc', grammar: 'ngu-phap', practice: 'luyen-cau',
-  dict: 'tu-dien', set: 'cai-dat', restore: 'khoi-phuc'
+  dict: 'tu-dien', set: 'cai-dat'
 };
 const TAB_OF = Object.fromEntries(Object.entries(HASH).map(([tab, hash]) => [hash, tab]));
-const PARENT = { restore: 'home', set: null };
+const PARENT = { set: null };
 
 function showTab(tab, { push = true } = {}) {
   if (!VIEWS.includes(tab)) tab = 'home';
@@ -47,7 +46,6 @@ function showTab(tab, { push = true } = {}) {
     refreshGrammar();
   }
   if (tab === 'grammar') refreshGrammar();
-  if (tab === 'restore') openRestore();
   if (tab === 'practice' && changed) resumePractice();
 }
 
@@ -59,14 +57,6 @@ document.querySelector('.tabs').addEventListener('click', event => {
   if (button) showTab(button.dataset.tab);
 });
 initAccountMenu(Boolean(firebaseConfig), () => showTab('set'));
-$('#open-restore').onclick = () => {
-  showTab('restore');
-  $('#r-level').focus();
-};
-$('#close-restore').onclick = () => {
-  showTab('home');
-  $('#open-restore').focus();
-};
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');
   const tab = link && TAB_OF[link.getAttribute('href').slice(1)];
@@ -79,9 +69,6 @@ initHome(target => {
   if (target === 'grammar-review') {
     showTab('grammar');
     $('#grammar-start').click();
-  } else if (target === 'grammar-quick') {
-    showTab('grammar');
-    if ($('#grammar-quick').getAttribute('aria-pressed') !== 'true') $('#grammar-quick').click();
   } else if (target === 'wordbook') {
     showTab('dict');
     if ($('#word-book-filter').getAttribute('aria-pressed') !== 'true') $('#word-book-filter').click();
@@ -102,7 +89,6 @@ initSettings(({ grammarOnly } = {}) => {
   resetPractice();
   startSession();
 });
-initRestore(startSession);
 $('#v-practice').addEventListener('review-today', () => startSession());
 document.addEventListener('word-review-changed', () => {
   refreshLearn(true);
@@ -115,10 +101,7 @@ showTab(tabFromHash(), { push: false });
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
     initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged }) => {
-      if (accountChanged) {
-        closeWord();
-        resetRestore();
-      }
+      if (accountChanged) closeWord();
       if (accountChanged || cfgChanged) {
         if (!$('#v-practice').hidden) stopAudio();
         resetPractice();

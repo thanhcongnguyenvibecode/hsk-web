@@ -40,9 +40,9 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   css/components.css    thẻ, nút, ô nhập, chip, thanh tab, menu… dùng chung
   css/phone.css         mọi quy tắc ≤600px của phần dùng chung (thanh tab dưới đáy, toast, hộp thoại từ…)
   views/<tab>/          mỗi tab có <tab>.html, <tab>.css, <tab>.js riêng
-                        home, learn, grammar, practice, dict, settings, restore
+                        home, learn, grammar, practice, dict, settings
   js/main.js            tải HTML của các view rồi import app.js
-  js/app.js             chuyển tab, hash (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #tu-dien, #cai-dat, #khoi-phuc)
+  js/app.js             chuyển tab, hash (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #tu-dien, #cai-dat)
   js/*.js               dùng chung: srs, store, sync (Firebase), audio, data, theme, glass, tab-indicator, account-menu…
   data/                 dữ liệu tĩnh: hsk2/1..6.json, câu ví dụ, ngữ pháp, gloss
   __/auth/              bản sao trang đăng nhập của Firebase (xem mục Đăng nhập Google)
@@ -59,7 +59,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v18`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v19`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -113,6 +113,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab.
   - Tên miền riêng.
 - **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.
+- **Đã bỏ (2026-12-05):** tính năng "Đánh dấu từ/điểm đã biết" (view `restore`, chế độ đánh dấu nhanh ở Ngữ pháp). Chủ repo không cần. `restoreCards` trong `srs.js` vẫn giữ vì Luyện câu dùng.
 - **Ý kiến chưa xử lý:** chủ repo chưa nhận xét về ô số màu nâu cam (giống nhau ở mọi theme). Có thể đổi sang màu theo theme nếu chủ repo muốn.
 - **Việc tiếp theo, cần chủ repo đồng ý:**
   - Phase 4: hội thoại đời sống theo chủ đề.

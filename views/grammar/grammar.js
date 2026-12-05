@@ -17,8 +17,7 @@ const search = $('#grammar-query');
 const rows = $('#grammar-rows');
 const panel = $('#grammar-panel');
 const states = { new: 'Chưa học', lrn: 'Đang học', mat: 'Đã biết' };
-const marks = new Map();
-let index, detail, session, item, quick = false, listRequest = 0, panelRequest = 0;
+let index, detail, session, item, listRequest = 0, panelRequest = 0;
 let detailOrder = [];
 
 const allPoints = () => Object.entries(index).flatMap(([level, points]) => points.map(point => ({ ...point, level })));
@@ -43,11 +42,9 @@ export function resetGrammar() {
   panelRequest++;
   detail = session = item = null;
   detailOrder = [];
-  marks.clear();
   list.hidden = false;
   panel.hidden = true;
   panel.replaceChildren();
-  setQuickControls(false);
   return refreshGrammar();
 }
 
@@ -72,7 +69,7 @@ async function renderList() {
     if (request !== listRequest || list.hidden) return;
     rows.innerHTML = levels.map((level, i) => {
       const matched = (content?.[i] ?? index[level]).filter(point =>
-        (!quick || !G[point.id]) && (!query || strip([point.title, point.formula, point.forms].join(' ')).includes(query)));
+        (!query || strip([point.title, point.formula, point.forms].join(' ')).includes(query)));
       if (!matched.length) return '';
       const groups = new Map();
       for (const point of matched) {
@@ -81,8 +78,7 @@ async function renderList() {
       }
       return `<section class="grammar-group"><h2>HSK ${level}</h2>${[...groups].map(([cat, points]) =>
         `<h3>${esc(cat)}</h3>${points.map(point => row(point, level)).join('')}`).join('')}</section>`;
-    }).join('') || `<p>${quick && !query ? 'Cấp này không còn điểm mới để đánh dấu.' : 'Không tìm thấy điểm ngữ pháp.'}</p>`;
-    $('#grammar-quick-save').disabled = !marks.size;
+    }).join('') || '<p>Không tìm thấy điểm ngữ pháp.</p>';
   } catch {
     if (request !== listRequest) return;
     rows.innerHTML = '<p>Không tải được danh sách ngữ pháp.</p><button class="btn" data-action="retry">Thử lại</button>';
@@ -90,12 +86,9 @@ async function renderList() {
 }
 
 function row({ id, title }, level) {
-  const mark = marks.get(id) || 0;
   const state = grammarState(id);
-  const label = quick ? ['Chưa đánh dấu', 'Đã biết', 'Chưa chắc'][mark] : states[state];
-  return `<button class="grammar-row" data-id="${esc(id)}" data-level="${level}"
-    data-mark="${mark}"><i class="grammar-dot ${state}" aria-hidden="true"></i><span>${esc(title)}</span>
-    <small>${label}</small></button>`;
+  return `<button class="grammar-row" data-id="${esc(id)}" data-level="${level}"><i class="grammar-dot ${state}" aria-hidden="true"></i><span>${esc(title)}</span>
+    <small>${states[state]}</small></button>`;
 }
 
 function openPanel() {
@@ -304,56 +297,19 @@ function settle(correct) {
   play(item.example);
 }
 
-function setQuickControls(enabled) {
-  quick = enabled;
-  if (quick && !filter.value) filter.value = filter.options[1]?.value ?? '';
-  filter.options[0].disabled = quick;
-  $('#grammar-quick').textContent = quick ? 'Thoát đánh dấu' : 'Đánh dấu điểm đã biết';
-  $('#grammar-quick').setAttribute('aria-pressed', String(quick));
-  $('#grammar-quick-save').hidden = !quick;
-  $('#grammar-quick-hint').hidden = !quick;
-}
-
 export function initGrammar() {
-  filter.onchange = () => {
-    if (quick) marks.clear();
-    renderList();
-  };
+  filter.onchange = renderList;
   search.oninput = renderList;
   $('#grammar-start').onclick = startReview;
-  $('#grammar-quick').onclick = async () => {
-    try {
-      await readIndex();
-      if (!tab.hidden && !list.hidden) {
-        marks.clear();
-        setQuickControls(!quick);
-        renderList();
-      }
-    } catch { renderList(); }
-  };
-  $('#grammar-quick-save').onclick = () => {
-    markGrammar(marks);
-    marks.clear();
-    refreshGrammar();
-  };
   rows.onclick = event => {
     const button = event.target.closest('button');
     if (!button) return;
     const { id, level, action } = button.dataset;
     if (action === 'retry') return renderList();
-    if (!quick) {
-      detailOrder = [...rows.querySelectorAll('.grammar-row[data-id]')].map(row => ({
-        id: row.dataset.id, level: row.dataset.level, title: row.querySelector('span').textContent
-      }));
-      return openDetail(id, level);
-    }
-    if (G[id]) return refreshGrammar();
-    const mark = ((marks.get(id) || 0) + 1) % 3;
-    if (mark) marks.set(id, mark);
-    else marks.delete(id);
-    button.dataset.mark = mark;
-    button.querySelector('small').textContent = ['Chưa đánh dấu', 'Đã biết', 'Chưa chắc'][mark];
-    $('#grammar-quick-save').disabled = !marks.size;
+    detailOrder = [...rows.querySelectorAll('.grammar-row[data-id]')].map(row => ({
+      id: row.dataset.id, level: row.dataset.level, title: row.querySelector('span').textContent
+    }));
+    openDetail(id, level);
   };
   panel.onclick = event => {
     const button = event.target.closest('button');

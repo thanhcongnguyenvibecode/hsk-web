@@ -26,7 +26,7 @@ Views use tokens and shared components; never add raw colours to a view. Add a n
 
 ## Naming
 
-View-specific classes use an owner prefix: `home-`, `learn-`, `grammar-`, `dict-`, `set-`, `restore-`; use `practice-` for new practice-only classes. Variants can be short (`hot`, `right`, `wrong`, `ok`, `no`, `placed`). Shared components have no view prefix; the shared `sentence-` and `word-` families describe content.
+View-specific classes use an owner prefix: `home-`, `learn-`, `grammar-`, `dict-`, `set-`; use `practice-` for new practice-only classes. Variants can be short (`hot`, `right`, `wrong`, `ok`, `no`, `placed`). Shared components have no view prefix; the shared `sentence-` and `word-` families describe content.
 
 R1 renames `home-num` to shared `num-box`, `home-more` to shared `drawer`, and `dict-word` to shared `word-link`. Extracted view-only classes include `learn-strip`, `learn-stat`, `learn-grids`, `learn-sq`, `learn-answer`, `learn-pinyin`, `learn-hanviet`, `learn-meaning`, `learn-links`, `learn-write`, `learn-grammar-link`, `home-heat*`, `home-restore-*`, `dict-table`, `dict-row`, `dict-word-cell`, `dict-status`, `dict-book-entry`, `restore-remembered` and `restore-unsure`. IDs and Vietnamese hashes remain compatible. The `settings` folder owns the existing `#v-set` section.
 

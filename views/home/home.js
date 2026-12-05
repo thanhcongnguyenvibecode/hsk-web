@@ -1,8 +1,9 @@
 import { $, esc } from '../../js/ui.js';
 import { firebaseConfig } from '../../js/firebase-config.js';
-import { G, X, meta } from '../../js/store.js';
+import { G, S, X, cfg, meta } from '../../js/store.js';
+import { LEVELS, levelOf, levelSize } from '../../js/data.js';
 import { counts, streak, today, savedWord } from '../../js/srs.js';
-import { loadGrammarIndex, grammarDue, grammarNew } from '../../js/grammar.js';
+import { loadGrammarIndex, grammarDue, grammarNew, grammarState } from '../../js/grammar.js';
 import { renderStats } from '../learn/learn.js';
 
 const view = $('#v-home');
@@ -32,6 +33,7 @@ function grammarCounts() {
   const levels = Object.entries(grammarIndex).map(([level, rows]) => ({
     level,
     learned: rows.filter(row => G[row.id]).length,
+    mature: rows.filter(row => grammarState(row.id) === 'mat').length,
     size: rows.length
   }));
   return { due, fresh: grammarNew(points).length, levels };
@@ -43,6 +45,30 @@ function ensureGrammarIndex() {
     grammarIndex = index;
     if (!view.hidden) renderHome();
   }).catch(() => {}).finally(() => { indexRequest = null; });
+}
+
+// One bar per program: a segment per level, filled by that level's progress; the first unfinished level is "current".
+function levelBar(title, note, segments) {
+  const learned = segments.reduce((sum, s) => sum + s.learned, 0);
+  const size = segments.reduce((sum, s) => sum + s.size, 0);
+  const current = segments.find(s => !s.off && s.learned < s.size) ?? segments.findLast(s => !s.off);
+  const pct = (n, s) => s ? n / s * 100 : 0;
+  return `<section class="home-levelbar-group"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
+    <div class="home-levelbar" style="--n:${segments.length}">${segments.map(s => `<div class="home-seg${s === current ? ' now' : ''}${s.off ? ' off' : ''}"
+      title="HSK ${s.level}: ${s.learned} / ${s.size}"><div class="home-seg-track"><i class="m" style="width:${pct(s.mature, s.size)}%"></i><i class="s" style="width:${pct(s.learned - s.mature, s.size)}%"></i></div>
+      <span>${s.level}</span></div>`).join('')}</div>
+    <p class="home-levelbar-note">${current ? `Đang ở <b>HSK ${current.level}</b>: ${current.learned} / ${current.size}` : ''}${note ? ` · ${note}` : ''}</p></section>`;
+}
+
+function wordLevels() {
+  const levels = LEVELS.map(level => ({ level, learned: 0, mature: 0, size: levelSize(level), off: !cfg.levels.includes(level) }));
+  for (const [word, card] of Object.entries(S)) {
+    const level = levelOf(word);
+    if (!level) continue;
+    levels[level - 1].learned++;
+    if (card[1] >= 21) levels[level - 1].mature++;
+  }
+  return levels;
 }
 
 function nums(parts) {
@@ -125,10 +151,10 @@ export function renderHome() {
     <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>
     ${allDone ? '<p class="home-done">Xong hết việc hôm nay 🎉</p>' : ''}`;
 
-  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'từ mới còn lại'], [words.done, 'đã làm hôm nay']]);
+  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'từ mới hôm nay'], [words.done, 'đã làm hôm nay']]);
   setButton($('#home-words-go'), wordWork, 'Học từ', 'Học thêm từ mới');
 
-  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'cần ôn', true], [grammar.fresh, 'điểm mới còn lại']]);
+  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'cần ôn', true], [grammar.fresh, 'điểm mới']]);
   setButton($('#home-grammar-go'), grammarWork, 'Ôn ngữ pháp', 'Mở danh sách');
   $('#home-grammar-go').dataset.go = grammarWork ? 'grammar-review' : 'grammar';
 
@@ -137,11 +163,14 @@ export function renderHome() {
     ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
     : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
 
-  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu đã luyện hôm nay']]);
+  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu hôm nay']]);
   $('#home-practice').classList.toggle('home-suggest', allDone);
   $('#home-practice button').classList.toggle('pri', allDone);
 
   $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
+
+  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 2.0', 'cấp tắt hiện mờ', wordLevels()) +
+    (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', 'dữ liệu hiện có cấp 1–4', grammar.levels) : '');
 
   $('#home-grammar-progress').innerHTML = grammar.levels.map(({ level, learned, size }) =>
     `<div class="lv"><span>HSK ${esc(level)}</span><div class="track"><i class="m" style="width:${learned / size * 100}%"></i></div><span>${learned} / ${size}</span></div>`

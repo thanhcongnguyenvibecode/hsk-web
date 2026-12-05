@@ -8,8 +8,7 @@
 :where(#v-grammar) .grammar-row small{color:var(--mut);font-size:11px}
 :where(#v-grammar) .grammar-dot{width:9px;height:9px;border-radius:var(--radius-circle);border:1px solid var(--mut)}
 :where(#v-grammar) .grammar-dot.lrn{background:var(--grid);border-color:var(--red)}
-:where(#v-grammar) .grammar-dot.mat,:where(#v-grammar) .grammar-row[data-mark="1"] .grammar-dot{background:var(--jade);border-color:var(--jade)}
-:where(#v-grammar) .grammar-row[data-mark="2"] .grammar-dot{background:var(--amber);border-color:var(--amber)}
+:where(#v-grammar) .grammar-dot.mat{background:var(--jade);border-color:var(--jade)}
 :where(#v-grammar) .grammar-formula{border-inline-start:3px solid var(--red);background:var(--redsoft);padding:8px 12px;overflow-wrap:anywhere}
 
 :where(#v-grammar) .card{--surface-fill:var(--paper);--surface-solid:var(--paper);--surface-sheen:none}
