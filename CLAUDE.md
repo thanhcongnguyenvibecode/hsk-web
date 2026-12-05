@@ -10,10 +10,9 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
 - **Quy tắc giao diện:** [docs/design-system.md](docs/design-system.md). Đọc tệp này trước khi sửa CSS hoặc HTML.
 - **Lịch sử từng phần việc:** [docs/briefs/](docs/briefs/). Mỗi phần có `*.md` là đề bài và `*.result.md` là kết quả.
 
-## Người học, cũng là người dùng chính
-- Học chuyên Trung hồi cấp 3, từng đạt khoảng HSK 4 (chương trình 6 cấp cũ). Sau 6–7 năm không dùng nên quên nhiều mặt chữ và từ.
-- Vẫn giao tiếp du lịch cơ bản được. Gặp hội thoại phức tạp thì nghe không kịp.
-- Từng học Duolingo hết lộ trình mà thấy không hiệu quả. Vì vậy web **không** làm kiểu lộ trình có huy hiệu.
+## Người dùng chính
+- Hồ sơ người học nằm ở `CLAUDE.local.md` (không commit, chỉ có trên máy của chủ repo).
+- Web **không** làm kiểu lộ trình có huy hiệu; tập trung nhớ lâu và nghe hiểu.
 - Ưu tiên theo thứ tự:
   1. Không quên từ (ôn lặp lại ngắt quãng, SRS).
   2. Ngữ pháp, học dần.

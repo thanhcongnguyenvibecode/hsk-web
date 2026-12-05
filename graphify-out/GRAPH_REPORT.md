@@ -151,7 +151,7 @@ Nodes (7): expected, levels, markers, points, seen, sentences, tokens
 
 ### Community 16 - "Tổng quan dự án & người học"
 Cohesion: 0.20
-Nodes (8): Easy Hanyu (project), Firestore users/{uid}/srs/{meta, L1..L6, G, X}, Learner profile (ex-HSK4, priorities SRS > grammar > daily phrases > listening > exam), SRS card [due, ivl, ease, reps, lap, ts], newest ts wins on merge, Design system and view ownership, HSK web learning plan, Static no-build PWA on GitHub Pages, per-level data, local-first + Firebase sync, Backup copy/import (bCopy, bImp, tImp)
+Nodes (8): Easy Hanyu (project), Firestore users/{uid}/srs/{meta, L1..L6, G, X}, Learner profile (private, CLAUDE.local.md), SRS card [due, ivl, ease, reps, lap, ts], newest ts wins on merge, Design system and view ownership, HSK web learning plan, Static no-build PWA on GitHub Pages, per-level data, local-first + Firebase sync, Backup copy/import (bCopy, bImp, tImp)
 
 ### Community 17 - "Nguồn dữ liệu & giấy phép"
 Cohesion: 0.31
@@ -182,7 +182,7 @@ Cohesion: 0.50
 Nodes (5): Brief UI-6: grammar next point / practise, Diem truoc / Diem tiep detail navigation, gradeGrammar / markGrammar, Luyen diem nay one-point review session, UI-6 result
 
 ## Knowledge Gaps
-- **37 isolated node(s):** `Learner profile (ex-HSK4, priorities SRS > grammar > daily phrases > listening > exam)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker`, `Phase 1: port artifact to web (modules, per-level words, Firebase, PWA)`, `Phase 3: grammar points HSK 1-4 with SRS` (+32 more)
+- **37 isolated node(s):** `Learner profile (private, CLAUDE.local.md)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker`, `Phase 1: port artifact to web (modules, per-level words, Firebase, PWA)`, `Phase 3: grammar points HSK 1-4 with SRS` (+32 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 179 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -191,7 +191,7 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `row()` connect `Ngữ pháp: dữ liệu & SRS` to `Build gloss từ CVDICT`?**
   _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **What connects `Learner profile (ex-HSK4, priorities SRS > grammar > daily phrases > listening > exam)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker` to the rest of the system?**
+- **What connects `Learner profile (private, CLAUDE.local.md)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker` to the rest of the system?**
   _37 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Lưu trữ & đồng bộ (store, sync)` be split into smaller, more focused modules?**
   _Cohesion score 0.08502939846223428 - nodes in this community are weakly interconnected._

@@ -1,10 +1,8 @@
 # Web học tiếng Trung HSK: kế hoạch
 
 ## Người học (người dùng đầu tiên)
-- Học chuyên Trung thời cấp 3, từng đạt khoảng HSK 4 theo chương trình 6 cấp cũ. Sau đó 6–7 năm học đại học và đi làm không dùng đến.
-- Vẫn giao tiếp cơ bản được khi đi du lịch: mua đồ, hỏi đường, xử lý chuyện trùng vé hay trùng ghế trên tàu cao tốc.
-- Ngày càng quên mặt chữ và quên từ, nên gặp tình huống phức tạp thì nghe không hiểu.
-- Từng học Duolingo liên tục vài tháng, hết cả lộ trình mà không thấy hiệu quả. Vì vậy web **không** đi theo kiểu lộ trình bài học có huy hiệu, mà tập trung vào nhớ lâu và nghe hiểu thật.
+- Hồ sơ chi tiết để trong `CLAUDE.local.md` (không commit).
+- Web **không** đi theo kiểu lộ trình bài học có huy hiệu, mà tập trung vào nhớ lâu và nghe hiểu thật.
 
 ## Mục tiêu, xếp theo mức ưu tiên
 1. **Không quên từ nữa.** Ôn lặp lại ngắt quãng (SRS) cho từ HSK 1–4 trước, rồi đến 5–6. Mỗi ngày làm ít nhưng đều.
