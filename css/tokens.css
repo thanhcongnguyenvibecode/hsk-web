@@ -72,6 +72,15 @@
  --glass-edge:inset 0 1px 0 var(--glass-rim-near),inset 1px 0 0 var(--glass-rim-far);
  --glass-lift:0 12px 38px -18px var(--glass-shadow-color);
  --glass-pressed-shadow:inset 0 2px 5px var(--glass-shadow-color);
+ --glass-lift-control:0 3px 10px -6px var(--glass-shadow-color);
+ --glass-lift-accent:0 4px 12px -8px color-mix(in srgb,var(--accent-solid) 55%,transparent);
+ --glass-accent-rim:rgb(255 255 255 / .22);
+ --glass-pill-fill:color-mix(in srgb,var(--accent-soft) 62%,transparent);
+ --glass-pill-sheen:rgb(var(--glass-rim-color) / .55);
+ --glass-pill-border:rgb(var(--glass-rim-color) / .7);
+ --glass-pill-inner-shadow:color-mix(in srgb,var(--accent-solid) 14%,transparent);
+ --glass-pill-lift:0 4px 14px -8px color-mix(in srgb,var(--accent-solid) 45%,transparent);
+ --ease-spring:cubic-bezier(.3,1.22,.5,1);
  --glass-sheen-fill:linear-gradient(var(--glass-angle),var(--glass-highlight),var(--transparent) 42%);
  --field-coral:rgb(232 111 88 / .12);--field-jade:rgb(91 166 137 / .10);--field-gold:rgb(221 175 80 / .09);
  --motion-press:140ms;--ease-press:cubic-bezier(.2,.8,.2,1.2);
@@ -96,3 +105,5 @@ color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--li
  --theme-son:#b52b1b;--theme-toi:#16161a;--theme-hong:#c8346a;--theme-bac-ha:#4fd1c5;--theme-tu-dong:var(--accent);
  --motion-theme:160ms;
 }
+/* On a black page a bright sheen reads as plastic: keep the tab pill's glass dim in the dark theme. */
+:root[data-theme="toi"]{--glass-pill-fill:color-mix(in srgb,var(--accent-soft) 80%,transparent);--glass-pill-sheen:rgb(255 255 255 / .10);--glass-pill-border:rgb(255 255 255 / .14);--glass-pill-inner-shadow:rgb(0 0 0 / .35);--glass-pill-lift:0 4px 14px -8px rgb(0 0 0 / .6);--glass-accent-rim:rgb(255 255 255 / .14)}

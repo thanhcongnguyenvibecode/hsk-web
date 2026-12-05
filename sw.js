@@ -8,7 +8,7 @@ const audioPath = 'https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/'
 let audioWrites = Promise.resolve();
 const shell = new Set([
   'index.html', 'css/tokens.css', 'css/base.css', 'css/components.css', 'manifest.webmanifest',
-  'js/main.js', 'js/theme.js', 'js/glass.js', 'js/app.js', 'js/account-menu.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
+  'js/main.js', 'js/theme.js', 'js/glass.js', 'js/tab-indicator.js', 'js/app.js', 'js/account-menu.js', 'js/ui.js', 'js/audio.js', 'js/cache.js', 'js/data.js',
   'js/sentences.js', 'js/word-popover.js',
   'js/grammar.js', 'js/order.js',
   'js/word-levels.js', 'js/firebase-config.js', 'js/srs.js', 'js/store.js', 'js/sync.js',

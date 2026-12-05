@@ -12,6 +12,9 @@ import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/gram
 import { closeWord } from './word-popover.js';
 import { initHome, renderHome } from '../views/home/home.js';
 import { initAccountMenu } from './account-menu.js';
+import { initTabIndicator, updateTabIndicator } from './tab-indicator.js';
+
+initTabIndicator();
 
 const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set', 'restore'];
 const HASH = {
@@ -32,6 +35,7 @@ function showTab(tab, { push = true } = {}) {
   document.querySelectorAll('.tabs button').forEach(button => {
     button.setAttribute('aria-selected', button.dataset.tab === selected);
   });
+  updateTabIndicator();
   $('#account-button').classList.toggle('active', tab === 'set');
   for (const view of VIEWS) $('#v-' + view).hidden = view !== tab;
   if (push && location.hash.slice(1) !== HASH[tab]) history.pushState(null, '', '#' + HASH[tab]);

@@ -167,8 +167,22 @@
 .account-button:hover,.account-button.active,.account-button[aria-expanded=true]{background:var(--redsoft);border-color:var(--red)}
 .tabs{padding:5px;border:1px solid var(--line);border-radius:var(--radius-pill);width:fit-content;max-width:calc(100% - 28px)}
 .tabs button{border-radius:var(--radius-pill);color:var(--mut);opacity:1}
-.tabs button[aria-selected=true]{background:var(--redsoft);color:var(--red)}
+.tabs button[aria-selected=true]{background:none;color:var(--red)}
+/* Sliding glass pill behind the selected tab (js/tab-indicator.js). */
+.tabs{position:relative;isolation:isolate}
+.tabs button{position:relative;z-index:1}
+.tab-pill{position:absolute;z-index:0;left:0;top:0;bottom:0;right:100%;border-radius:var(--radius-pill);pointer-events:none;opacity:0;
+ background:linear-gradient(var(--glass-angle),var(--glass-pill-sheen),var(--transparent) 55%),var(--glass-pill-fill);
+ border:1px solid var(--glass-pill-border);
+ box-shadow:inset 0 1px 0 var(--glass-rim-near),inset 0 -1px 0 var(--glass-pill-inner-shadow),var(--glass-pill-lift);
+ -webkit-backdrop-filter:blur(6px) saturate(170%);backdrop-filter:blur(6px) saturate(170%);
+ transition-property:left,right,top,bottom,opacity;transition-timing-function:var(--ease-spring),var(--ease-spring),var(--ease-spring),var(--ease-spring),ease}
+.tab-pill.on{opacity:1}
+.tabs button:active{box-shadow:none}
 .btn,.spk{border-radius:var(--radius-pill)}
+/* Controls float less than panels: a small, soft lift instead of the card shadow. */
+.btn,.spk,.chips label,.num-box,.field,.field-area,.tools input,.tools select{box-shadow:var(--glass-edge),var(--glass-lift-control)}
+.btn.pri,.account-menu>button.pri{box-shadow:inset 0 1px 0 var(--glass-accent-rim),var(--glass-lift-accent)}
 .btn,.spk,.account-button,.tabs button,.chips label{transition:transform var(--motion-press) var(--ease-press),background-color var(--motion-theme),color var(--motion-theme)}
 .btn:active,.spk:active,.account-button:active,.tabs button:active,.chips label:active{transform:scale(.97);box-shadow:var(--glass-pressed-shadow)}
 .btn.ghost{--surface-fill:var(--transparent);--surface-sheen:none;box-shadow:none}
