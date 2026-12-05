@@ -5,12 +5,11 @@
 :where(#v-home) .home-streak b{color:var(--red);font-size:18px}
 :where(#v-home) .home-done{margin:0;font-size:16px;font-weight:700;color:var(--jade);align-self:center}
 :where(#v-home) .home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
-:where(#v-home) .home-card{display:grid;grid-row:span 5;grid-template-rows:subgrid;gap:14px;}
+:where(#v-home) .home-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;gap:14px;}
 :where(#v-home) .home-card>.home-card-head{grid-row:1}
 :where(#v-home) .home-card>.home-nums{grid-row:2}
 :where(#v-home) .home-card>.home-hint{grid-row:3;align-self:start}
 :where(#v-home) .home-card>.home-actions{grid-row:4;align-self:start}
-:where(#v-home) .home-card>.drawer{grid-row:5;align-self:start}
 :where(#v-home) .home-card.home-wide{grid-column:1/-1;grid-row:span 1;display:flex;flex-direction:column}
 :where(#v-home) .home-card.home-suggest{border-color:var(--red)}
 :where(#v-home) .home-card-head{display:flex;align-items:center;gap:10px}
@@ -20,15 +19,17 @@
 :where(#v-home) .home-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 :where(#v-home) .home-actions{display:flex;flex-direction:column;gap:10px}
 :where(#v-home) .home-hint{margin:0;font-size:14px;color:var(--mut)}
+:where(#v-home) .home-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+:where(#v-home) .home-progress-group{min-width:0}
+:where(#v-home) .home-progress-group h3{margin:0 0 10px;font-size:var(--text-body)}
 :where(#v-home) .drawer .levels{margin-top:0}
-:where(#v-home) .drawer .lv{grid-template-columns:56px minmax(0,1fr) 88px;font-size:13px;padding:3px 0}
+:where(#v-home) .drawer .lv{grid-template-columns:6.5em minmax(0,1fr) 7.5em;font-size:13px;padding:3px 0}
 :where(#v-home) .drawer .btn{margin-top:10px;width:100%;min-height:44px;font-size:14px}
 :where(#v-home) .home-card .home-restore-entry{margin-top:0}
 :where(#v-home) .home-card .home-restore-note{font-size:13px}
 @supports not (grid-template-rows:subgrid){
   :where(#v-home) .home-card{grid-row:auto;display:flex;flex-direction:column}
   :where(#v-home) .home-card>.home-actions{margin-top:auto;align-self:stretch}
-  :where(#v-home) .home-card>.drawer{align-self:stretch}
 }
 :where(#v-home) .home-note{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border:1px dashed var(--grid);border-radius:var(--radius-panel)}
 :where(#v-home) .home-note p{margin:0;font-size:14px;flex:1 1 220px}
@@ -46,9 +47,8 @@
 :where(#v-home) .home-done{background:var(--jadesoft);padding:4px 10px;border-radius:var(--radius-pill)}
 @media(max-width:600px){
   :where(#v-home) .home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  /* Shared rows keep actions aligned; an open drawer grows only the last row. */
-  :where(#v-home) .home-card{grid-row:span 4;display:grid;grid-template-rows:subgrid;gap:8px;padding:10px}
-  :where(#v-home) #home-book,:where(#v-home) #home-practice{grid-row:span 3}
+  /* Shared rows keep headers, numbers and actions aligned within each pair. */
+  :where(#v-home) .home-card{grid-row:span 3;display:grid;grid-template-rows:subgrid;gap:8px;padding:10px}
   :where(#v-home) .home-card.home-wide{grid-row:span 1;display:flex}
   :where(#v-home) .home-card-head{gap:6px}
   :where(#v-home) .home-card-head h2{font-size:var(--text-body)}
@@ -59,12 +59,10 @@
   :where(#v-home) .home-nums .num-box span{font-size:var(--text-xs);overflow-wrap:anywhere}
   :where(#v-home) .home-hint{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   :where(#v-home) .home-card>.home-actions{grid-row:3;margin-top:0;align-self:end;gap:8px}
-  :where(#v-home) .home-card>.drawer{grid-row:4;align-self:stretch}
   :where(#v-home) .home-card .btn{width:100%;min-height:44px;padding:6px 8px;font-size:var(--text-caption);line-height:1.4;white-space:normal;overflow-wrap:anywhere}
-  :where(#v-home) .drawer summary{min-height:44px;font-size:var(--text-xs);line-height:1.4;overflow-wrap:anywhere}
-  :where(#v-home) .drawer .lv{grid-template-columns:auto minmax(0,1fr);gap:4px 6px;font-size:var(--text-xs);padding:4px 0}
-  :where(#v-home) .drawer .lv .track{grid-column:1/-1;grid-row:2}
-  :where(#v-home) .drawer .lv span:last-child{grid-column:2;grid-row:1;white-space:normal;overflow-wrap:anywhere}
+  :where(#v-home) .home-progress-grid{grid-template-columns:minmax(0,1fr)}
+  :where(#v-home) .drawer summary{min-height:44px;font-size:var(--text-body);line-height:1.4;overflow-wrap:anywhere}
+  :where(#v-home) .drawer .lv{gap:6px;font-size:var(--text-xs);padding:4px 0}
   :where(#v-home) .drawer .legend{gap:4px 8px;font-size:var(--text-xs)}
   :where(#v-home) .home-heatmap{gap:2px}
 }

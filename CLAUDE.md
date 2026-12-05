@@ -3,7 +3,7 @@
 Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, để một phiên Claude mới, kể cả trên máy khác, làm tiếp được ngay. Đọc hết tệp này trước khi sửa code.
 
 ## Dự án
-- **Ôn chữ Hán · HSK:** web học tiếng Trung cá nhân của chủ repo. Sau này có thể mở cho nhiều người dùng.
+- **Easy Hanyu** (tên cũ "Ôn chữ Hán · HSK"): web học tiếng Trung cá nhân của chủ repo. Sau này có thể mở cho nhiều người dùng.
 - **Web thật:** https://easyhanyu.io.vn, chạy trên GitHub Pages với tên miền riêng mua ở iNET. Địa chỉ cũ `thanhcongnguyenvibecode.github.io/hsk-web/` tự chuyển về đây.
 - **Repo:** `thanhcongnguyenvibecode/hsk-web`, nhánh `main`. Đẩy lên `main` là GitHub Pages tự deploy trong khoảng 1 phút.
 - **Kế hoạch tổng và các giai đoạn:** [PLAN.md](PLAN.md).
@@ -59,7 +59,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v17`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v18`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.

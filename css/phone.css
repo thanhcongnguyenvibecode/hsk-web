@@ -9,6 +9,9 @@
   .account-button{padding:6px}
 }
 .brand{font-size:var(--text-section)}
+/* Lower header on phones: less padding and a smaller seal. */
+.top{padding-block:8px}
+.seal{width:30px;height:30px;font-size:var(--text-section)}
 
 /* Floating tab bar pinned to the bottom; the glass pill (js/tab-indicator.js) slides inside it. */
 .tabs{position:fixed;z-index:var(--z-tabs);left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));

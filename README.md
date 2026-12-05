@@ -1,4 +1,4 @@
-# Ôn chữ Hán HSK
+# Easy Hanyu
 
 Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn, từ điển, sao lưu và khôi phục nhanh các từ còn nhớ. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
 
