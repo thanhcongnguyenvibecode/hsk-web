@@ -10,16 +10,27 @@
 :where(#v-dict) .dict-status.mat{background:var(--jadesoft);color:var(--jade)}
 :where(#v-dict) .dict-status.bad{background:var(--dangersoft);color:var(--danger)}
 @media(max-width:600px){
-  :where(#v-dict) table{font-size:13px}
+  /* Filters: search on its own line, then level · status · word book in one row. */
+  :where(#v-dict) .tools{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;margin-bottom:6px}
+  :where(#v-dict) .tools input{grid-column:1/-1}
+  :where(#v-dict) .tools input,:where(#v-dict) .tools select,:where(#v-dict) #word-book-filter{min-height:44px;font-size:var(--text-sm);padding:6px 10px}
+  :where(#v-dict) .dict-long{display:none}
+  :where(#v-dict) .count{margin:4px 0}
+  /* Each word is a two-line row: 字 | pinyin · Hán Việt · status / meaning · level. */
   :where(#v-dict) .dict-table thead{display:none}
-  :where(#v-dict) .dict-table tr{display:grid;padding-block:10px}
-  :where(#v-dict) .dict-table td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
-  :where(#v-dict) .dict-table td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mut)}
-  :where(#v-dict) .dict-table td:empty{display:none}
-  :where(#v-dict) .dict-table tr{border-bottom:1px solid var(--line)}
-}
-@media(max-width:600px){
-  :where(#v-dict) .dict-table .dict-examples td{padding-inline-start:0}
+  :where(#v-dict) .dict-table,:where(#v-dict) .dict-table tbody{display:block}
+  :where(#v-dict) .dict-table tr.dict-row{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-areas:"w p h s" "w v v l";gap:2px 8px;align-items:baseline;padding:8px 4px;border-bottom:1px solid var(--line)}
+  :where(#v-dict) .dict-table td{display:block;border:0;padding:0;font-size:var(--text-sm)}
+  :where(#v-dict) .dict-row td:nth-child(1){grid-area:w;align-self:center;font-size:24px;min-width:2.2em}
+  :where(#v-dict) .dict-row td:nth-child(2){grid-area:p;font-weight:600}
+  :where(#v-dict) .dict-row td:nth-child(3){grid-area:h;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  :where(#v-dict) .dict-row td:nth-child(4){grid-area:v;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  :where(#v-dict) .dict-row td:nth-child(5){grid-area:l;color:var(--mut);font-size:var(--text-xs);white-space:nowrap}
+  :where(#v-dict) .dict-row td:nth-child(5):not(:empty)::before{content:"HSK "}
+  :where(#v-dict) .dict-row td:nth-child(6){grid-area:s;justify-self:end}
+  :where(#v-dict) .dict-table tr.dict-examples{display:block}
+  :where(#v-dict) .dict-table tr.dict-examples[hidden]{display:none}
+  :where(#v-dict) .dict-table .dict-examples td{display:block;padding:4px 4px 10px}
 }
 :where(#v-dict) #word-book-filter{border-radius:var(--radius-pill);min-height:44px}
 :where(#v-dict) #word-book-filter[aria-pressed="true"]{border-color:var(--red);color:var(--red);background:var(--redsoft)}

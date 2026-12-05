@@ -13,7 +13,7 @@ const bookFilter = $('#word-book-filter');
 
 export function refreshWordBook() {
   const words = savedWords();
-  bookFilter.textContent = `Sổ từ của tôi (${words.length})`;
+  bookFilter.innerHTML = `Sổ từ<span class="dict-long"> của tôi</span> (${words.length})`;
   if (!book.hidden && !$('#v-dict').hidden) renderDict();
 }
 
@@ -45,7 +45,7 @@ export async function renderDict() {
   const levels = level ? [level] : LEVELS;
   const current = ++request;
   const saved = savedWords();
-  bookFilter.textContent = `Sổ từ của tôi (${saved.length})`;
+  bookFilter.innerHTML = `Sổ từ<span class="dict-long"> của tôi</span> (${saved.length})`;
   const bookActive = bookFilter.getAttribute('aria-pressed') === 'true';
   book.hidden = !bookActive;
   $('#dbody').closest('table').hidden = bookActive;
