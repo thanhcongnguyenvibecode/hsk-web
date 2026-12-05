@@ -41,7 +41,7 @@ Chạy `node tools/build-gloss.mjs` để tạo lại `data/gloss/hsk2/` từ c�
 
 ## Đưa lên GitHub Pages
 
-Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pages** trong kho GitHub. Chọn **Deploy from a branch**, nhánh **main**, thư mục **/(root)**, rồi bấm **Save**. Trang chạy ở [Ôn chữ Hán HSK trên GitHub Pages](https://thanhcongnguyenvibecode.github.io/hsk-web/). Mỗi khi phát hành bản mới có thay đổi tệp ứng dụng hoặc cấu hình, tăng phiên bản bộ nhớ đệm trong [js/cache.js](js/cache.js). [Hướng dẫn cấu hình GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pages** trong kho GitHub. Chọn **Deploy from a branch**, nhánh **main**, thư mục **/(root)**, rồi bấm **Save**. Trang chạy ở [easyhanyu.io.vn](https://easyhanyu.io.vn/) (tên miền riêng, khai báo trong tệp `CNAME`; địa chỉ cũ trên github.io tự chuyển hướng về đây). Mỗi khi phát hành bản mới có thay đổi tệp ứng dụng hoặc cấu hình, tăng phiên bản bộ nhớ đệm trong [js/cache.js](js/cache.js). [Hướng dẫn cấu hình GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
 ## Nguồn và giấy phép dữ liệu
 
