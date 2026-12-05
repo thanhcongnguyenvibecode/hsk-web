@@ -159,19 +159,19 @@ export function renderHome() {
     <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>
     ${allDone ? '<p class="home-done">Xong hết việc hôm nay 🎉</p>' : ''}`;
 
-  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'từ mới hôm nay'], [words.done, 'đã làm hôm nay']]);
+  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'cần học'], [words.done, 'đã học']]);
   setButton($('#home-words-go'), wordWork, 'Học từ', 'Học thêm từ mới');
 
-  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'cần ôn', true], [grammar.fresh, 'điểm mới']]);
+  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'điểm cần ôn', true], [grammar.fresh, 'điểm cần học']]);
   setButton($('#home-grammar-go'), grammarWork, 'Ôn ngữ pháp', 'Mở danh sách');
   $('#home-grammar-go').dataset.go = grammarWork ? 'grammar-review' : 'grammar';
 
-  $('#home-book-nums').innerHTML = nums([[bookDue, 'cần ôn', true], [bookSize, 'từ đã lưu']]);
+  $('#home-book-nums').innerHTML = nums([[bookDue, 'từ cần ôn', true], [bookSize, 'từ đã lưu']]);
   $('#home-book-hint').textContent = bookSize
     ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
     : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
 
-  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu hôm nay']]);
+  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu đã luyện']]);
   $('#home-practice').classList.toggle('home-suggest', allDone);
   $('#home-practice button').classList.toggle('pri', allDone);
 
