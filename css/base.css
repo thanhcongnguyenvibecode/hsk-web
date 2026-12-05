@@ -11,9 +11,6 @@ button{cursor:pointer}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 main{max-width:880px;margin:0 auto;padding:20px max(4vw,14px) 48px}
-@media(max-width:600px){
-  main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
-}
 textarea{font:inherit;color:inherit}
 input::placeholder,textarea::placeholder{color:var(--mut);opacity:1}
 @media(prefers-reduced-transparency:reduce){body::before{display:none}}

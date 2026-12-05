@@ -38,6 +38,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   css/tokens.css        màu theo theme, bo góc, bóng, chuyển động (mọi giá trị thiết kế)
   css/base.css          nền, chữ, bố cục main
   css/components.css    thẻ, nút, ô nhập, chip, thanh tab, menu… dùng chung
+  css/phone.css         mọi quy tắc ≤600px của phần dùng chung (thanh tab dưới đáy, toast, hộp thoại từ…)
   views/<tab>/          mỗi tab có <tab>.html, <tab>.css, <tab>.js riêng
                         home, learn, grammar, practice, dict, settings, restore
   js/main.js            tải HTML của các view rồi import app.js
@@ -51,11 +52,14 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Sửa một tab thì chỉ đụng thư mục `views/<tab>/` của tab đó.
   - CSS của một view không được ghi mã màu trực tiếp; cần màu mới thì thêm token vào `tokens.css`.
   - Chi tiết trong design-system.md.
+- **Giao diện điện thoại:** chủ repo dùng chủ yếu trên điện thoại (PWA Android), bản máy tính đã ổn. Sửa giao diện thì xem thử ở khung Mobile 375×812.
+  - Quy tắc điện thoại dùng chung chỉ nằm trong `css/phone.css`; không thêm `@media(max-width:600px)` vào `base.css`/`components.css`.
+  - Quy tắc điện thoại của một tab nằm trong `views/<tab>/<tab>.css`; quy tắc mới để ở khối `@media` cuối tệp.
 - **Giao diện:**
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v13`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v14`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.

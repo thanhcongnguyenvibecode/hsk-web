@@ -1,0 +1,28 @@
+/* Phone layout (≤600px) for shared chrome and components. Linked after components.css with
+   media="(max-width:600px)", so it always wins over shared rules of equal specificity.
+   Views keep their own phone rules at the end of views/<tab>/<tab>.css. */
+
+/* Header: icon-only account button. */
+@media(max-width:599px){
+  #account-button-name{display:none}
+  .account-area{max-width:none}
+  .account-button{padding:6px}
+}
+.brand{font-size:var(--text-section)}
+
+/* Floating tab bar pinned to the bottom; the glass pill (js/tab-indicator.js) slides inside it. */
+.tabs{position:fixed;z-index:var(--z-tabs);left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));
+  margin:0;width:auto;max-width:none;padding:5px;gap:2px}
+.tabs button{flex:1 1 0;flex-direction:column;gap:2px;padding:6px 2px;min-height:54px;font-size:var(--text-2xs);font-weight:600;line-height:1.2}
+.tabs svg{width:22px;height:22px}
+main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+#audio-toast{bottom:calc(90px + env(safe-area-inset-bottom))}
+
+/* Exercises: one column of answers; Hanzi choices and grades stay two-up. */
+.opts{grid-template-columns:minmax(0,1fr)}
+.opts.hzs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Word dialog becomes a bottom sheet. */
+#word-popover{inset:auto 0 0;width:100%;max-width:100%;max-height:calc(100% - 16px);
+  border-radius:var(--radius-card) var(--radius-card) 0 0;padding-bottom:max(16px,env(safe-area-inset-bottom))}

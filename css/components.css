@@ -30,11 +30,6 @@
 .account-menu>button.pri:hover{background:var(--accent-solid);filter:brightness(.94)}
 .account-menu>button:disabled{cursor:default;color:var(--mut)}
 .account-soon{flex:none;border:1px solid var(--line);border-radius:var(--radius-pill);padding:1px 7px;font-size:var(--text-2xs)}
-@media(max-width:599px){
-  #account-button-name{display:none}
-  .account-area{max-width:none}
-  .account-button{padding:6px}
-}
 @keyframes pulse{50%{opacity:.2}}
 .tabs{max-width:880px;margin:10px auto 0;display:flex;gap:var(--space-1)}
 .tabs button{background:none;border:0;color:var(--on-accent);opacity:.8;padding:10px 16px;min-height:44px;border-radius:var(--radius-control) var(--radius-control) 0 0;font-weight:600}
@@ -42,15 +37,6 @@
 .tabs button{display:inline-flex;align-items:center;gap:7px}
 .tabs svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .btn.ghost{border-color:var(--transparent);background:none;color:var(--mut)}
-@media(max-width:600px){
-  .top{padding-bottom:12px}
-  .tabs{position:fixed;z-index:var(--z-tabs);left:0;right:0;bottom:0;margin:0;gap:0;background:var(--paper);border-top:1px solid var(--line);
-    padding:4px 4px max(4px,env(safe-area-inset-bottom));box-shadow:var(--shadow-tabs)}
-  .tabs button{flex:1 1 0;flex-direction:column;gap:2px;padding:6px 2px;min-height:54px;border-radius:var(--radius-control);color:var(--mut);opacity:1;font-size:var(--text-2xs);font-weight:600;line-height:1.2}
-  .tabs svg{width:22px;height:22px}
-  .tabs button[aria-selected=true]{background:var(--redsoft);color:var(--red)}
-  .brand{font-size:var(--text-section)}
-}
 .card{border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper);padding:clamp(18px,3vw,30px);box-shadow:var(--shadow-card)}
 .meta{display:flex;gap:var(--space-2);align-items:center;flex-wrap:wrap;font-size:var(--text-caption);color:var(--mut);margin-bottom:14px}
 .tag{border-radius:var(--radius-pill);padding:2px 10px;background:var(--redsoft);color:var(--red);font-weight:600}
@@ -73,11 +59,6 @@
 .opt.hzopt{text-align:center;font-size:var(--text-display)}
 .opt.right{border-color:var(--jade);background:var(--jadesoft);color:var(--jade)}
 .opt.wrong{border-color:var(--danger);background:var(--dangersoft);color:var(--danger)}
-@media(max-width:600px){
-  .opts{grid-template-columns:minmax(0,1fr)}
-  .opts.hzs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
 .verdict{text-align:center;font-weight:700;margin-top:12px}
 .verdict.ok{color:var(--jade);background:var(--jadesoft);border-radius:var(--radius-lg);padding:8px}
 .verdict.no{color:var(--danger);background:var(--dangersoft);border-radius:var(--radius-lg);padding:8px}
@@ -131,10 +112,6 @@
 .word-heading .spk{flex:none;justify-content:center;min-width:40px;padding:4px 8px}
 #word-level{display:inline-block;font-size:var(--text-caption);margin-top:6px}
 #word-details{margin:8px 0 12px}
-@media(max-width:600px){
-  #word-popover{inset:auto 0 0;width:100%;max-width:100%;max-height:calc(100% - 16px);
-    border-radius:var(--radius-card) var(--radius-card) 0 0;padding-bottom:max(16px,env(safe-area-inset-bottom))}
-}
 .drawer{border-top:1px solid var(--line);padding-top:10px}
 .drawer summary{cursor:pointer;font-size:var(--text-sm);font-weight:600;color:var(--mut);min-height:32px;display:flex;align-items:center}
 .drawer[open] summary{color:var(--ink);margin-bottom:6px}
@@ -191,11 +168,6 @@
 .chips label:has(:checked){background-color:var(--redsoft);border-color:var(--red)}
 .bar,.track{--surface-sheen:none;box-shadow:var(--glass-edge)}
 #audio-toast{color:var(--ink);border:1px solid var(--line);z-index:var(--z-menu)}
-@media(max-width:600px){
- .tabs{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));width:auto;max-width:none;padding:5px;gap:2px}
- .tabs button{min-height:54px;border-radius:var(--radius-pill)}
- #audio-toast{bottom:calc(90px + env(safe-area-inset-bottom))}
-}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
  .glass,.card,.top,.tabs,.btn,.spk,.chips label,.num-box,.field,.field-area,.tools input,.tools select,.bar,.track,.account-menu,#word-popover,#audio-toast{background-color:var(--surface-solid);background-image:none}
 }

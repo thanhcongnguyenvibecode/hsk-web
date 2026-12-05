@@ -10,10 +10,13 @@ R1 split the notebook into isolated views; R2 supplies liquid glass and R3 suppl
 | Tokens | `css/tokens.css` | Theme colours, radii, spacing, type, shadows, stacking and motion; no layout/component rules. |
 | Base | `css/base.css` | Reset, body, typography utility, main layout, focus rings, reduced motion and startup status. |
 | Components | `css/components.css` | Reusable cards, buttons, controls, number boxes, progress, drawers, exercises, sentences, header/menu, tabs, toast and word dialog. |
+| Phone | `css/phone.css` | Every ≤600px rule for shared chrome and components (header, bottom tab bar, toast, exercise grids, word bottom sheet, main padding). |
 | A view | `views/<name>/<name>.html`, `.css`, `.js` | Only that view's inner markup, layout and behavior. |
 | Startup/navigation | `js/main.js`, `js/app.js` | Markup loading, navigation/HASH mapping, initialization and shared callbacks. |
 | Shared behavior | Other `js/*.js` | Storage, SRS, sync, audio, data, sentences, grammar, ordering, account menu, word popover and configuration. |
 | Offline release | `sw.js`, `js/cache.js` | Precache manifest and release version. |
+
+**Phone rules:** shared phone layout lives only in `css/phone.css`, linked right after `components.css` with `media="(max-width:600px)"`. Never add a `@media(max-width:600px)` block to `base.css` or `components.css`: a later shared rule of equal specificity would silently undo it (this hid the bottom tab bar once). Being linked after them, phone.css always wins over shared rules and still loses to view stylesheets, as before. A view's phone rules stay in its own stylesheet; put new ones in a `@media(max-width:600px)` block at the end of the file (dict and learn still have older blocks mid-file).
 
 Shared files change only for shared things. A task changing an existing tab edits only that tab's folder. Two tasks on different views must never need to touch the same file. Coordinate any new shared token/component as a separate shared change. Adding a tab and changing the shared design explicitly require shared-file edits.
 
