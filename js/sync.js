@@ -30,6 +30,10 @@ let signInWithIdToken = () => Promise.reject(new Error('sync not started'));
 // browser because Google refuses sign-in inside embedded web views).
 export const signInWithGoogleIdToken = idToken => signInWithIdToken(idToken);
 
+export function loadAuthSDK() {
+  return Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')]);
+}
+
 function schedule(delay) {
   clearTimeout(timer);
   if (connection) timer = setTimeout(() => synchronize(connection), delay);
@@ -179,10 +183,7 @@ export function initSync(config, onUpdate, pageUi = shellUi) {
 
   function startAuth() {
     setup ??= (async () => {
-      const [appSDK, sdk] = await Promise.all([
-        import(SDK + 'firebase-app.js'),
-        import(SDK + 'firebase-auth.js')
-      ]);
+      const [appSDK, sdk] = await loadAuthSDK();
       authSDK = sdk;
       app = appSDK.initializeApp(config);
       auth = sdk.getAuth(app);

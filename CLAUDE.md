@@ -68,7 +68,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v23`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v24`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -129,7 +129,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Ngữ pháp: chỉ mở cấp đang học (cấp đầu còn điểm chưa học), các cấp khác thu gọn; tìm kiếm/lọc thì mở hết.
   - Luyện câu: đáp án nhiễu trong `views/practice/distractors.js`; số đáp án "gần" theo cấp người học (≤HSK2: 1, HSK3: 2, ≥HSK4: 3).
   - Âm thanh có nguồn dự phòng (xem mục Công nghệ).
-- **Kết nối My Island (2026-12-07):** app đảo kiểu dynamic island của chủ repo (Rust + WebView2, Firebase project `mytask88`, mã nguồn ở máy khác). Phía web đã có `island.html` (quiz 1 thẻ, dùng chung SRS và đồng bộ). Hợp đồng tin nhắn, luồng hẹn giờ và cách đăng nhập bằng Google ID token nằm ở [docs/island-integration.md](docs/island-integration.md). Phần đảo chưa làm; làm trên máy có mã nguồn đảo.
+- **Kết nối My Island (2026-12-07):** app đảo của chủ repo (Rust + WebView2, repo MyTask `windows/island`, nhánh `island/hanyu-invite`). Phía web: `island.html` (quiz 1 thẻ) và `island-auth.html` (đăng nhập Google qua trình duyệt, chuyển token về đảo qua 127.0.0.1). WebView chỉ chạy khi đang ôn; lời mời chỉ hiện khi người dùng tự bật. Chi tiết: [docs/island-integration.md](docs/island-integration.md).
 - **Tạm gác (2026-12-07), chờ chủ repo xin tài liệu từ giáo viên tiếng Trung:**
   - Phase 4 (hội thoại): chưa chốt soạn theo giáo trình ôn HSK hay hội thoại tự do sát thực tế. Phương án đã đề xuất: bản thử 2 chủ đề × 3 bài (dễ/vừa/khó), âm thanh tạo sẵn bằng `edge-tts` lưu trong repo, chế độ nghe hiểu → lời thoại → shadowing → mẫu câu vào SRS; chuyển Từ điển lên header để nhường tab.
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) và ngữ pháp cấp 5–6 (đã có trong `grammar_points.json` của no7z: cấp 5 có 71 điểm, cấp 6 có 66 điểm); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).

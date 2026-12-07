@@ -21,6 +21,7 @@ const shell = new Set([
   'views/dict/dict.html', 'views/dict/dict.css', 'views/dict/dict.js',
   'views/settings/settings.html', 'views/settings/settings.css', 'views/settings/settings.js',
   'island.html', 'css/island.css', 'js/island.js',
+  'island-auth.html', 'js/island-auth.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
 ].map(path => new URL(path, root).href));
 

@@ -9,6 +9,7 @@ import { firebaseConfig } from './firebase-config.js';
 
 const VERSION = 1;
 const view = $('#island-card');
+const signInButton = $('#sign-in');
 const host = window.chrome?.webview;
 const forcedTheme = new URLSearchParams(location.search).get('theme');
 let words = [];
@@ -25,6 +26,11 @@ function send(type, data = {}) {
   else window.dispatchEvent(new CustomEvent('island-message', { detail: message }));
 }
 
+function setBrowserSignInWaiting(waiting) {
+  signInButton.disabled = waiting;
+  signInButton.textContent = waiting ? 'Đang chờ trình duyệt…' : 'Đăng nhập qua trình duyệt';
+}
+
 async function receive(message) {
   if (!message || typeof message !== 'object') return;
   if (message.type === 'auth' && typeof message.idToken === 'string') {
@@ -33,7 +39,11 @@ async function receive(message) {
       await signInWithGoogleIdToken(message.idToken);
     } catch (error) {
       send('auth-failed', { code: error?.code || 'unknown' });
+    } finally {
+      if (host) setBrowserSignInWaiting(false);
     }
+  } else if (host && (message.type === 'auth-failed' || message.type === 'auth-cancelled')) {
+    setBrowserSignInWaiting(false);
   } else if (message.type === 'refresh') {
     if (!card || card.done) await refresh(true);
     else report();
@@ -44,9 +54,14 @@ async function receive(message) {
 host?.addEventListener('message', event => receive(event.data));
 window.islandReceive = receive;
 
+function reviewCounts() {
+  const day = today();
+  const { due, newLeft } = counts(day);
+  return { day, due, dueTomorrow: counts(day + 1).due, fresh: newLeft };
+}
+
 function report() {
-  const { due, newLeft } = counts();
-  send('ready', { due, fresh: newLeft, signedIn, hasCard: Boolean(card && !card.done) });
+  send('ready', { ...reviewCounts(), signedIn, hasCard: Boolean(card && !card.done) });
 }
 
 let lastHeight = 0;
@@ -151,8 +166,7 @@ function finish(g) {
   grade(x.w, g, n && !wordCard(x));
   card.done = true;
   card.g = g;
-  const { due, newLeft } = counts();
-  send('done', { word: x.w, grade: g, correct: g > 0, due, fresh: newLeft });
+  send('done', { word: x.w, grade: g, correct: g > 0, ...reviewCounts() });
   render();
   if (canSpeak() && card.mode === 'mean') speak(x.w);
 }
@@ -190,6 +204,7 @@ document.addEventListener('keydown', event => {
   if (event.ctrlKey || event.altKey || event.metaKey) return;
   const key = event.key;
   if (key === 'Escape') return send('close');
+  if (event.target === signInButton && (key === ' ' || key === 'Enter')) return;
   if (!card) return;
   if (card.done) {
     if (key === 'Enter') { event.preventDefault(); refresh(true); }
@@ -233,10 +248,18 @@ if (firebaseConfig) {
         $('#island-account').textContent = signedIn
           ? 'Đồng bộ với ' + (user.email || 'tài khoản Google')
           : 'Chưa đăng nhập: tiến độ chỉ lưu trong đảo.';
-        $('#sign-in').hidden = signedIn;
+        if (host && signedIn) setBrowserSignInWaiting(false);
+        signInButton.hidden = signedIn;
         if (!signedIn) send('need-auth');
         report();
       }
     });
+    if (host) {
+      setBrowserSignInWaiting(false);
+      signInButton.onclick = () => {
+        setBrowserSignInWaiting(true);
+        send('sign-in');
+      };
+    }
   });
 }

@@ -58,8 +58,7 @@ export function gradedCard(card, g, isNew = !card) {
   return [due, ivl, ease, reps + 1, lap, Math.max(Date.now(), (ts || 0) + 1)];
 }
 
-export function counts() {
-  const d = today();
+export function counts(d = today()) {
   const enabled = new Set(cfg.levels);
   let due = 0;
   for (const [word, card] of Object.entries(S)) {
