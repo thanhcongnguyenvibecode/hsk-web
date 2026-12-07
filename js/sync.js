@@ -13,11 +13,22 @@ const LOCAL = 'Chỉ lưu trên máy này';
 let connection;
 let timer;
 
-function setSync(state, text) {
-  $('#sync').className = 'sync ' + state;
-  $('#syncTx').textContent = text;
-  $('#account-button').dataset.syncState = state || 'local';
-}
+// The main app shows sync state in its header and account menu; other pages (the island quiz) pass their own.
+const shellUi = {
+  setSync(state, text) {
+    $('#sync').className = 'sync ' + state;
+    $('#syncTx').textContent = text;
+    $('#account-button').dataset.syncState = state || 'local';
+  },
+  account: updateAccountMenu
+};
+let ui = shellUi;
+const setSync = (state, text) => ui.setSync(state, text);
+let signInWithIdToken = () => Promise.reject(new Error('sync not started'));
+
+// Signs in with a Google ID token obtained elsewhere (the desktop island signs in through the system
+// browser because Google refuses sign-in inside embedded web views).
+export const signInWithGoogleIdToken = idToken => signInWithIdToken(idToken);
 
 function schedule(delay) {
   clearTimeout(timer);
@@ -158,7 +169,8 @@ async function synchronize(active) {
   }
 }
 
-export function initSync(config, onUpdate) {
+export function initSync(config, onUpdate, pageUi = shellUi) {
+  ui = pageUi;
   const signInButton = $('#sign-in');
   const signOutButton = $('#sign-out');
   let setup, app, auth, authSDK;
@@ -191,7 +203,7 @@ export function initSync(config, onUpdate) {
     connection = undefined;
     signedIn = Boolean(user);
     const accountChanged = useAccount(user?.uid ?? null);
-    updateAccountMenu(user);
+    ui.account(user);
     if (accountChanged) onUpdate({ accountChanged });
     if (!user) {
       setSync('', LOCAL);
@@ -208,30 +220,38 @@ export function initSync(config, onUpdate) {
     }
   }
 
-  signInButton.hidden = false;
-  signInButton.disabled = false;
-  signInButton.onclick = async () => {
-    signInButton.disabled = true;
-    setSync('busy', 'Đang đăng nhập…');
-    try {
-      await startAuth();
-      const provider = new authSDK.GoogleAuthProvider();
-      try {
-        await authSDK.signInWithPopup(auth, provider);
-      } catch (error) {
-        const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
-          || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        if (error.code !== 'auth/popup-blocked' && !mobile) throw error;
-        await authSDK.signInWithRedirect(auth, provider);
-      }
-    } catch {
-      setSync('', 'Chưa đăng nhập được Google');
-    } finally {
-      signInButton.disabled = false;
-    }
+  signInWithIdToken = async idToken => {
+    await startAuth();
+    const credential = authSDK.GoogleAuthProvider.credential(idToken);
+    return authSDK.signInWithCredential(auth, credential);
   };
 
-  signOutButton.onclick = async () => {
+  if (signInButton) {
+    signInButton.hidden = false;
+    signInButton.disabled = false;
+    signInButton.onclick = async () => {
+      signInButton.disabled = true;
+      setSync('busy', 'Đang đăng nhập…');
+      try {
+        await startAuth();
+        const provider = new authSDK.GoogleAuthProvider();
+        try {
+          await authSDK.signInWithPopup(auth, provider);
+        } catch (error) {
+          const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+          if (error.code !== 'auth/popup-blocked' && !mobile) throw error;
+          await authSDK.signInWithRedirect(auth, provider);
+        }
+      } catch {
+        setSync('', 'Chưa đăng nhập được Google');
+      } finally {
+        signInButton.disabled = false;
+      }
+    };
+  }
+
+  if (signOutButton) signOutButton.onclick = async () => {
     signOutButton.disabled = true;
     try {
       await authSDK.signOut(auth);

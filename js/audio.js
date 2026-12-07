@@ -94,7 +94,8 @@ function pickVoice() {
   } catch {
     zhVoice = null;
   }
-  $('#voiceNote').textContent = zhVoice ? 'Giọng đọc: ' + zhVoice.name
+  const note = $('#voiceNote');
+  if (note) note.textContent = zhVoice ? 'Giọng đọc: ' + zhVoice.name
     : 'Máy này chưa có giọng đọc tiếng Trung. ' + voiceHint();
 }
 

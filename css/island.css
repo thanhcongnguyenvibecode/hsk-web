@@ -1,0 +1,34 @@
+/* Quiz page shown inside the My Island desktop panel (island.html). Tokens only, no raw colours. */
+html,body.island{height:100%}
+body.island{background:var(--paper);overflow:hidden;font-size:var(--text-sm)}
+#island{display:flex;flex-direction:column;gap:8px;min-height:100%;padding:10px 14px;box-sizing:border-box}
+.island-head{display:flex;align-items:center;gap:8px}
+.island-head .seal{width:26px;height:26px;font-size:15px;background:var(--red);color:var(--on-accent);border-color:var(--red)}
+.island-brand{font-weight:800;color:var(--heading)}
+.island-status{flex:1;min-width:0;color:var(--mut);font-size:var(--text-xs);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.island-close{width:32px;height:32px;border:0;border-radius:var(--radius-md);background:none;color:var(--mut);font-size:22px;line-height:1}
+.island-close:hover{background:var(--redsoft);color:var(--ink)}
+
+.island-card{display:flex;flex-direction:column;gap:8px}
+.island-note{margin:0;color:var(--mut);text-align:center}
+.island-meta{display:flex;gap:6px;align-items:center;font-size:var(--text-xs);color:var(--mut)}
+.island-meta b{color:var(--red);font-weight:700}
+.island-word{display:flex;align-items:center;justify-content:center;gap:12px}
+.island-hanzi{font-size:40px;line-height:1.1;font-weight:500;color:var(--ink)}
+.island-word .spk{min-height:36px;padding:4px 10px}
+.island-answer{text-align:center}
+.island-pinyin{font-size:17px;line-height:1.3;font-weight:700;color:var(--red)}
+.island-meaning{color:var(--ink)}
+.island-hv{color:var(--mut);font-size:var(--text-xs)}
+
+#island .opts{margin-top:0;gap:8px}
+#island .opt{min-height:44px;padding:6px 10px;font-size:var(--text-sm);line-height:1.3}
+#island .grade{margin-top:0;gap:6px}
+#island .grade .btn{min-height:44px;padding:4px 4px;font-size:var(--text-sm)}
+#island .actions{margin-top:0}
+#island .actions .btn{min-height:40px;flex:1}
+#island .verdict{text-align:center;font-weight:700}
+#island .kbd{margin-top:0}
+
+.island-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:var(--text-xs);color:var(--mut);margin-top:auto}
+.island-link{flex:none;white-space:nowrap;border:0;background:none;color:var(--red);font-weight:700;text-decoration:underline;padding:4px 0}

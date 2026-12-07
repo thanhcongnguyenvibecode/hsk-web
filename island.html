@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy Hanyu · Đảo</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<script>
+  // Quiz page for the My Island desktop app (docs/island-integration.md). ?theme= lets the island force a theme.
+  (() => {
+    let theme = 'son';
+    try {
+      const saved = localStorage.getItem('hsk-theme');
+      if (['son','toi','hong','bac-ha','tu-dong'].includes(saved)) theme = saved;
+    } catch {}
+    const forced = new URLSearchParams(location.search).get('theme');
+    if (['son','toi','hong','bac-ha','tu-dong'].includes(forced)) theme = forced;
+    const resolved = theme === 'tu-dong' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'toi' : 'son') : theme;
+    document.documentElement.dataset.themePreference = theme;
+    document.documentElement.dataset.theme = resolved;
+  })();
+</script>
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/island.css">
+<link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+</head>
+<body class="island">
+<main id="island" aria-live="polite" aria-busy="true">
+  <header class="island-head">
+    <span class="seal hz" aria-hidden="true">学</span>
+    <span class="island-brand">Easy Hanyu</span>
+    <span class="island-status" id="island-status"></span>
+    <button class="island-close" id="island-close" type="button" aria-label="Đóng" title="Đóng (Esc)">×</button>
+  </header>
+  <section id="island-card" class="island-card"><p class="island-note">Đang tải…</p></section>
+  <footer class="island-foot" id="island-foot" hidden>
+    <span id="island-account">Chưa đăng nhập: tiến độ chỉ lưu trong đảo.</span>
+    <button class="island-link" id="sign-in" type="button" hidden>Đăng nhập Google</button>
+  </footer>
+</main>
+<div id="audio-toast" role="status" hidden></div>
+<script type="module" src="./js/island.js"></script>
+</body>
+</html>
