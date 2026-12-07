@@ -1,14 +1,19 @@
-# Graph Report - EasyHanyu  (2026-12-05)
+# Graph Report - EasyHanyu  (2026-12-07)
 
 ## Corpus Check
-- 83 files · ~51,762 words
+- 87 files · ~59,331 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 14 file(s) not represented in the graph (top: .css 9, (none) 3, .rules 1)
+- Unclassified: 15 file(s) not represented in the graph (top: .css 10, (none) 3, .rules 1)
 
 ## Summary
-- 549 nodes · 1333 edges · 34 communities (24 shown, 10 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 48 edges (avg confidence: 0.89)
+- 634 nodes · 1534 edges · 42 communities (30 shown, 12 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 61 edges (avg confidence: 0.89)
 - Token cost: 320,048 input · 0 output
+
+## Graph Freshness
+- Built from commit: `44a7fe8b`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Lưu trữ & đồng bộ (store, sync)
@@ -45,73 +50,81 @@
 - Phase 4: hội thoại (kế hoạch)
 - Phase 5: thi thử (kế hoạch)
 - README
+- app.js
+- Easy Hanyu × My Island: tài liệu giao tiếp
+- glass.js
+- UI-10: Tổng quan — ô số ngắn gọn, xếp ngang; icon chữ Hán không kẻ ô
+- Brief UI-11: Tổng quan — one main number per card (phương án B)
+- UI-13 — Kết quả
+- ui-11-home-hero-number.result.md
+- ui-12-grammar-collapse-levels.result.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `$` - 45 edges
-2. `esc()` - 33 edges
-3. `today()` - 30 edges
-4. `renderHome()` - 21 edges
-5. `initSettings()` - 21 edges
-6. `levelOf()` - 19 edges
-7. `markDirty()` - 19 edges
-8. `initGrammar()` - 19 edges
-9. `render()` - 19 edges
-10. `renderDict()` - 15 edges
+1. `$` - 49 edges
+2. `esc()` - 37 edges
+3. `today()` - 32 edges
+4. `levelOf()` - 23 edges
+5. `renderHome()` - 21 edges
+6. `initSettings()` - 21 edges
+7. `initGrammar()` - 19 edges
+8. `render()` - 19 edges
+9. `markDirty()` - 19 edges
+10. `speak()` - 17 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Bump CACHE_NAME in js/cache.js on every app change; DATA_VERSION on data change` --semantically_similar_to--> `Adding a tab procedure (view files, shell section, main.js, app.js, sw.js, CACHE_NAME)`  [INFERRED] [semantically similar]
-  CLAUDE.md → docs/design-system.md
-- `Data sources and licenses attribution section` --semantically_similar_to--> `Data license table`  [INFERRED] [semantically similar]
-  views/settings/settings.html → PLAN.md
-- `initSettings()` --indirect_call--> `levelOf()`  [INFERRED]
-  views/settings/settings.js → js/data.js
-- `Tab bar (home, learn, grammar, practice, dict)` --references--> `Dictionary view markup (search, level/status filters, word-book toggle, dict-table)`  [INFERRED]
-  index.html → views/dict/dict.html
-- `Tab bar (home, learn, grammar, practice, dict)` --references--> `Practice view markup (#practice-card)`  [INFERRED]
-  index.html → views/practice/practice.html
+- `Trang → đảo` --references--> `signedIn()`  [INFERRED]
+  docs/island-integration.md → views/home/home.js
+- `The problem` --references--> `renderList()`  [INFERRED]
+  docs/briefs/ui-12-grammar-collapse-levels.md → views/grammar/grammar.js
+- `What to build` --references--> `setButton()`  [INFERRED]
+  docs/briefs/ui-11-home-hero-number.md → views/home/home.js
+- `Data you have` --references--> `loadLevels()`  [INFERRED]
+  docs/briefs/ui-13-practice-distractors.md → js/data.js
+- `What to build` --references--> `refreshGrammar()`  [INFERRED]
+  docs/briefs/ui-12-grammar-collapse-levels.md → views/grammar/grammar.js
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **Theme selection, persistence and boot** — index_theme_boot_script, views_settings_settings_theme_picker, docs_design_system_theme_persistence, docs_design_system_theme_tokens [EXTRACTED 1.00]
 - **Product roadmap phases 1-5** — plan_phase1_port, plan_phase2_sentences, plan_phase3_grammar, plan_phase4_dialogues, plan_phase5_mock_exam [EXTRACTED 1.00]
-- **CC BY-SA attribution obligation across docs and Settings** — plan_data_licenses, plan_cvdict, plan_hsk_sentences_audio, views_settings_settings_license_attribution [INFERRED 0.85]
-- **Synced Firestore SRS documents (meta/L1-L6, G, X, cfg.theme)** — docs_briefs_phase_1_firebase_sync, docs_briefs_phase_3_grammar_srs, docs_briefs_phase_2c_tap_word_so_tu, docs_briefs_r3_themes_theme_persistence [INFERRED 0.95]
-- **Sentence data pipeline (dataset, build-sentences, vi translations, gloss)** — docs_briefs_phase_2_hsk_sentences_audio, docs_briefs_phase_2_build_sentences, docs_briefs_phase_2_vi_translations, tools_build_gloss, docs_briefs_phase_2c_tap_word_cvdict [INFERRED 0.85]
+- **Theme selection, persistence and boot** — index_theme_boot_script, views_settings_settings_theme_picker, docs_design_system_theme_persistence, docs_design_system_theme_tokens [EXTRACTED 1.00]
 - **UI redesign series R1 split, R2 glass, R3 themes** — docs_briefs_r1_split_views_brief, docs_briefs_r2_liquid_glass_brief, docs_briefs_r3_themes_brief, docs_briefs_r1_split_views_design_system [EXTRACTED 1.00]
-- **Tong quan home layout evolution (UI-1, UI-4, UI-8, UI-9)** — docs_briefs_ui_1_home_align, docs_briefs_ui_4_home_phone_grid, docs_briefs_ui_8_home_progress, docs_briefs_ui_9_level_stepper [INFERRED 0.85]
 - **Keep primary actions reachable above the phone tab bar without scrolling** — docs_briefs_ui_5_learn_grade_first_actions_before_examples, docs_briefs_ui_7_practice_stable_stable_button, docs_briefs_phone_bottom_tabbar_clearance, docs_briefs_ui_2_credits_result_main_bottom_padding [INFERRED 0.75]
+- **CC BY-SA attribution obligation across docs and Settings** — plan_data_licenses, plan_cvdict, plan_hsk_sentences_audio, views_settings_settings_license_attribution [INFERRED 0.85]
+- **Tong quan home layout evolution (UI-1, UI-4, UI-8, UI-9)** — docs_briefs_ui_1_home_align, docs_briefs_ui_4_home_phone_grid, docs_briefs_ui_8_home_progress, docs_briefs_ui_9_level_stepper [INFERRED 0.85]
+- **Sentence data pipeline (dataset, build-sentences, vi translations, gloss)** — docs_briefs_phase_2_hsk_sentences_audio, docs_briefs_phase_2_build_sentences, docs_briefs_phase_2_vi_translations, tools_build_gloss, docs_briefs_phase_2c_tap_word_cvdict [INFERRED 0.85]
+- **Synced Firestore SRS documents (meta/L1-L6, G, X, cfg.theme)** — docs_briefs_phase_1_firebase_sync, docs_briefs_phase_3_grammar_srs, docs_briefs_phase_2c_tap_word_so_tu, docs_briefs_r3_themes_theme_persistence [INFERRED 0.95]
 
-## Communities (34 total, 10 thin omitted)
+## Communities (42 total, 12 thin omitted)
 
 ### Community 0 - "Lưu trữ & đồng bộ (store, sync)"
-Cohesion: 0.09
-Nodes (59): updateAccountMenu(), MODES, cfg, dayTotal(), defaults(), dirty, G, grammarDay (+51 more)
+Cohesion: 0.08
+Nodes (60): MODES, cfg, dayTotal(), defaults(), dirty, G, grammarLimit(), hasNewerMeta() (+52 more)
 
 ### Community 1 - "Khung app, chuyển tab, menu tài khoản"
-Cohesion: 0.08
-Nodes (54): initAccountMenu(), HASH, PARENT, showTab(), TAB_OF, VIEWS, canSpeak(), initAudio() (+46 more)
+Cohesion: 0.10
+Nodes (56): canSpeak(), fetchSentence(), initAudio(), pickVoice(), playSentence(), sentenceBases, showToast(), speak() (+48 more)
 
 ### Community 2 - "Ngữ pháp: dữ liệu & SRS"
-Cohesion: 0.10
-Nodes (52): data, gradeGrammar(), grammarDue(), grammarFill(), grammarNew(), grammarQueue(), grammarState(), load() (+44 more)
+Cohesion: 0.09
+Nodes (53): Brief UI-12: Ngữ pháp — collapse the levels you are not studying, Done when, The problem, What to build, grammarFill(), grammarState(), load(), loadGrammarLevel() (+45 more)
 
 ### Community 3 - "SRS từ vựng (srs.js)"
-Cohesion: 0.13
-Nodes (38): levelOf(), levelSize(), counts(), deleteWord(), grade(), gradedCard(), restoreCards(), reviewToday() (+30 more)
+Cohesion: 0.11
+Nodes (47): levelOf(), levelSize(), data, gradeGrammar(), grammarDue(), grammarNew(), grammarQueue(), loadGrammarIndex() (+39 more)
 
 ### Community 4 - "Brief UI-1..9: Tổng quan & bố cục điện thoại"
 Cohesion: 0.06
 Nodes (33): Floating bottom tab bar clearance (~90px), Brief UI-1: align home cards, UI-1 result: home card alignment, tools/check-practice-meta.mjs regression script, meta.days[day].p practice counter, Brief UI-2: data credits only in Cai dat, Nguon du lieu va giay phep (CC BY-SA 4.0, MIT attributions), UI-2 result: credits in Cai dat (+25 more)
 
 ### Community 5 - "Tải dữ liệu, cache, kính lỏng"
-Cohesion: 0.08
-Nodes (27): CACHE_NAME, DATA_VERSION, fetchLevel(), index, LEVELS, loaded, loadLevel(), pending (+19 more)
+Cohesion: 0.09
+Nodes (29): CACHE_NAME, DATA_VERSION, fetchLevel(), hasLevel(), index, LEVELS, loaded, loadLevel() (+21 more)
 
 ### Community 6 - "Câu ví dụ, âm thanh, sắp xếp câu"
-Cohesion: 0.15
-Nodes (30): playSentence(), stopAudio(), fetchData(), makeOrder(), moveChip(), orderChips(), orderMatches(), plain() (+22 more)
+Cohesion: 0.11
+Nodes (39): Brief UI-13: Luyện câu — tricky wrong answers, harder as the learner's level rises, Data you have, Done when, The problem, What to build — new module `views/practice/distractors.js` (pure functions, no DOM, importable in Node), fetchData(), audioButtons(), levels (+31 more)
 
 ### Community 7 - "Build gloss từ CVDICT"
 Cohesion: 0.12
@@ -181,25 +194,49 @@ Nodes (5): Liquid glass R2 (card/chrome/control/popover levels, glass.js SVG fil
 Cohesion: 0.50
 Nodes (5): Brief UI-6: grammar next point / practise, Diem truoc / Diem tiep detail navigation, gradeGrammar / markGrammar, Luyen diem nay one-point review session, UI-6 result
 
+### Community 34 - "app.js"
+Cohesion: 0.15
+Nodes (13): initAccountMenu(), updateAccountMenu(), HASH, PARENT, showTab(), TAB_OF, VIEWS, firebaseConfig (+5 more)
+
+### Community 35 - "Easy Hanyu × My Island: tài liệu giao tiếp"
+Cohesion: 0.17
+Nodes (11): Easy Hanyu × My Island: tài liệu giao tiếp, Luồng đề xuất phía đảo, Những gì My Island đang có (đọc từ bản cài 0.4.6), Thử nhanh không cần đảo, Tin nhắn, Trang quiz, Trang → đảo, Tệp liên quan bên Easy Hanyu (+3 more)
+
+### Community 36 - "glass.js"
+Cohesion: 0.25
+Nodes (10): buildFilter(), desktop, edgeMap(), element(), forced, levels, motion, refresh() (+2 more)
+
+### Community 37 - "UI-10: Tổng quan — ô số ngắn gọn, xếp ngang; icon chữ Hán không kẻ ô"
+Cohesion: 0.33
+Nodes (5): 1. Shorter labels (views/home/home.js, the `nums([...])` calls ~lines 162–174), 2. Boxes side by side, number above label (views/home/home.css), 3. Card icon without the exercise-book grid, Done when, UI-10: Tổng quan — ô số ngắn gọn, xếp ngang; icon chữ Hán không kẻ ô
+
+### Community 38 - "Brief UI-11: Tổng quan — one main number per card (phương án B)"
+Cohesion: 0.40
+Nodes (4): Brief UI-11: Tổng quan — one main number per card (phương án B), Done when, The problem, What to build
+
+### Community 39 - "UI-13 — Kết quả"
+Cohesion: 0.40
+Nodes (4): Claude cần duyệt, Mẫu đã chạy (seed 13), Tái tạo mẫu, UI-13 — Kết quả
+
 ## Knowledge Gaps
-- **37 isolated node(s):** `Learner profile (private, CLAUDE.local.md)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker`, `Phase 1: port artifact to web (modules, per-level words, Firebase, PWA)`, `Phase 3: grammar points HSK 1-4 with SRS` (+32 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 179 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **37 isolated node(s):** `firestore.rules (per-user access)`, `Hash navigation (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #tu-dien)`, `js/glass.js SVG feDisplacementMap refraction`, `Giao dien theme picker (radio group in Cai dat)`, `Backup copy/import (bCopy, bImp, tImp)` (+32 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 219 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **12 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `row()` connect `Ngữ pháp: dữ liệu & SRS` to `Build gloss từ CVDICT`?**
   _High betweenness centrality (0.068) - this node is a cross-community bridge._
-- **What connects `Learner profile (private, CLAUDE.local.md)`, `Self-hosted Firebase auth handler (__/auth/handler/index.html, .nojekyll, authDomain switch)`, `Local preview: python http.server 5173 + clear service worker` to the rest of the system?**
+- **Are the 2 inferred relationships involving `levelOf()` (e.g. with `makeSession()` and `initSettings()`) actually correct?**
+  _`levelOf()` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `firestore.rules (per-user access)`, `Hash navigation (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #tu-dien)`, `js/glass.js SVG feDisplacementMap refraction` to the rest of the system?**
   _37 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Lưu trữ & đồng bộ (store, sync)` be split into smaller, more focused modules?**
-  _Cohesion score 0.08502939846223428 - nodes in this community are weakly interconnected._
-- **Why does `Brief Phase 1: static PWA with Firebase sync` connect `Phase 1 & R1: PWA, tách view` to `Tách từ theo cấp (split-words)`, `Phase 2c/2d: chạm từ, sổ từ, Tổng quan`, `Phase 2/2b: câu & bản dịch`?**
+  _Cohesion score 0.08208955223880597 - nodes in this community are weakly interconnected._
+- **Why does `$` connect `Khung app, chuyển tab, menu tài khoản` to `Lưu trữ & đồng bộ (store, sync)`, `Ngữ pháp: dữ liệu & SRS`, `app.js`, `SRS từ vựng (srs.js)`, `Tải dữ liệu, cache, kính lỏng`, `Câu ví dụ, âm thanh, sắp xếp câu`?**
   _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Should `Khung app, chuyển tab, menu tài khoản` be split into smaller, more focused modules?**
-  _Cohesion score 0.08134920634920635 - nodes in this community are weakly interconnected._
-- **Why does `esc()` connect `Ngữ pháp: dữ liệu & SRS` to `Khung app, chuyển tab, menu tài khoản`, `SRS từ vựng (srs.js)`, `Câu ví dụ, âm thanh, sắp xếp câu`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
-- **Should `Ngữ pháp: dữ liệu & SRS` be split into smaller, more focused modules?**
-  _Cohesion score 0.10202655485674354 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0994535519125683 - nodes in this community are weakly interconnected._
+- **Why does `esc()` connect `Ngữ pháp: dữ liệu & SRS` to `Khung app, chuyển tab, menu tài khoản`, `SRS từ vựng (srs.js)`, `Tải dữ liệu, cache, kính lỏng`, `Câu ví dụ, âm thanh, sắp xếp câu`?**
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._

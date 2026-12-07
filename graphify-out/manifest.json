@@ -12,16 +12,16 @@
     "semantic_hash": "de8474bfc1b05f88062f9f6aea3aa40e"
   },
   "js/audio.js": {
-    "mtime": 1796477578.0454855,
-    "seen": 1796485612.3949556,
-    "ast_hash": "60ff06db2a94b08b58fd3576795d0634",
-    "semantic_hash": "60ff06db2a94b08b58fd3576795d0634"
+    "mtime": 1796642954.8260462,
+    "seen": 1796642976.8015618,
+    "ast_hash": "da237a8a04830559524da55737d10c1c",
+    "semantic_hash": ""
   },
   "js/cache.js": {
-    "mtime": 1796485094.4472692,
-    "seen": 1796485612.3949568,
-    "ast_hash": "b50ae739b1c39f434cb4cc9f8b6aa897",
-    "semantic_hash": "b50ae739b1c39f434cb4cc9f8b6aa897"
+    "mtime": 1796642954.8260462,
+    "seen": 1796642976.801564,
+    "ast_hash": "45ee36e31658ada89592af6157ec2d7d",
+    "semantic_hash": ""
   },
   "js/data.js": {
     "mtime": 1796477578.0454855,
@@ -78,10 +78,10 @@
     "semantic_hash": "bac578fad29bfe6fbceaeaf58dad2a31"
   },
   "js/sync.js": {
-    "mtime": 1796477578.0475173,
-    "seen": 1796485612.394967,
-    "ast_hash": "a88aab9c20a0a6c4a282cc99f156d77a",
-    "semantic_hash": "a88aab9c20a0a6c4a282cc99f156d77a"
+    "mtime": 1796642954.827047,
+    "seen": 1796642976.8015988,
+    "ast_hash": "0ded8c906d769d2a90fe15f5456f437e",
+    "semantic_hash": ""
   },
   "js/tab-indicator.js": {
     "mtime": 1796477578.0475173,
@@ -114,10 +114,10 @@
     "semantic_hash": "44a14e53680637531bf9a02892a0c233"
   },
   "sw.js": {
-    "mtime": 1796484364.9462762,
-    "seen": 1796485612.394973,
-    "ast_hash": "a0cb97b61bb69bdc587d24c1bc7e4d71",
-    "semantic_hash": "a0cb97b61bb69bdc587d24c1bc7e4d71"
+    "mtime": 1796642954.827047,
+    "seen": 1796642976.8016071,
+    "ast_hash": "5d9257265dcfd5dbf84c4bf139ea2ce7",
+    "semantic_hash": ""
   },
   "tools/build-gloss.mjs": {
     "mtime": 1796477578.0494854,
@@ -192,28 +192,28 @@
     "semantic_hash": "b5413951af34419bcd9eb63e8ecb5d2a"
   },
   "views/grammar/grammar.js": {
-    "mtime": 1796484385.7150936,
-    "seen": 1796485612.3949862,
-    "ast_hash": "d90b28800c16d8e8d29fda080b82ec5f",
-    "semantic_hash": "d90b28800c16d8e8d29fda080b82ec5f"
+    "mtime": 1796642954.8280468,
+    "seen": 1796642976.801628,
+    "ast_hash": "6f91f6c92ada39c14c2d1963396dd18d",
+    "semantic_hash": ""
   },
   "views/home/home.js": {
-    "mtime": 1796485033.1051583,
-    "seen": 1796485612.3949873,
-    "ast_hash": "268a9b5b6814acb6686388dab96fed98",
-    "semantic_hash": "268a9b5b6814acb6686388dab96fed98"
+    "mtime": 1796642954.8290472,
+    "seen": 1796642976.801629,
+    "ast_hash": "edb414a31033221e5299854c91d4bf9b",
+    "semantic_hash": ""
   },
   "views/learn/learn.js": {
-    "mtime": 1796481326.0547612,
-    "seen": 1796485612.3949883,
-    "ast_hash": "2d38a4b066139a6ea4bb84b0e1b3c722",
-    "semantic_hash": "2d38a4b066139a6ea4bb84b0e1b3c722"
+    "mtime": 1796642954.8300421,
+    "seen": 1796642976.8016307,
+    "ast_hash": "5d02e750dda0b95176b442f2b49fea9c",
+    "semantic_hash": ""
   },
   "views/practice/practice.js": {
-    "mtime": 1796481543.7470112,
-    "seen": 1796485612.3949893,
-    "ast_hash": "98bb2b0e1ac5ab45d958de0423298ac3",
-    "semantic_hash": "98bb2b0e1ac5ab45d958de0423298ac3"
+    "mtime": 1796642954.8300421,
+    "seen": 1796642976.8016343,
+    "ast_hash": "7b46541e7d75ecdbd7f7fdb41ae2ebea",
+    "semantic_hash": ""
   },
   "views/settings/settings.js": {
     "mtime": 1796477578.0574913,
@@ -222,16 +222,16 @@
     "semantic_hash": "314ddb689404fdb4e5e09dace0bc4d0c"
   },
   "CLAUDE.md": {
-    "mtime": 1796485094.456215,
-    "seen": 1796485612.3949912,
-    "ast_hash": "24528f595e8a1ea3f8d9d63cd7234152",
-    "semantic_hash": "24528f595e8a1ea3f8d9d63cd7234152"
+    "mtime": 1796642954.823036,
+    "seen": 1796642976.8016372,
+    "ast_hash": "4e7d72181ce4111edfe654622ba03576",
+    "semantic_hash": ""
   },
   "PLAN.md": {
-    "mtime": 1796477577.9894853,
-    "seen": 1796485612.394992,
-    "ast_hash": "29cebc51ee11926850d8a57c7f37fdfa",
-    "semantic_hash": "29cebc51ee11926850d8a57c7f37fdfa"
+    "mtime": 1796485842.4742985,
+    "seen": 1796642976.8016381,
+    "ast_hash": "8559cc3c7f034aa0a25d59b6263b7499",
+    "semantic_hash": ""
   },
   "README.md": {
     "mtime": 1796483602.5259032,
@@ -496,5 +496,77 @@
     "seen": 1796485612.3950372,
     "ast_hash": "5c2df8959f5c567fa12f9e40cbb5f39e",
     "semantic_hash": "5c2df8959f5c567fa12f9e40cbb5f39e"
+  },
+  ".claude/launch.json": {
+    "mtime": 1796486482.9871032,
+    "seen": 1796642976.8015263,
+    "ast_hash": "f25d11a3501c2259869ecab57b5f059a",
+    "semantic_hash": ""
+  },
+  "js/island.js": {
+    "mtime": 1796642954.8260462,
+    "seen": 1796642976.8015716,
+    "ast_hash": "5563ee203b5cb1803bfc000bfec3a2dc",
+    "semantic_hash": ""
+  },
+  "views/practice/distractors.js": {
+    "mtime": 1796642954.8300421,
+    "seen": 1796642976.801632,
+    "ast_hash": "89593ee9ee010b7aca37724f193d2283",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-10-home-stat-boxes.md": {
+    "mtime": 1796486421.783345,
+    "seen": 1796642976.801675,
+    "ast_hash": "707262b2358e4d64e33d68a1a527705b",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-11-home-hero-number.md": {
+    "mtime": 1796642954.8240476,
+    "seen": 1796642976.801678,
+    "ast_hash": "265a4e8bc89e1efe057681746acb5ac9",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-11-home-hero-number.result.md": {
+    "mtime": 1796642954.8240476,
+    "seen": 1796642976.8016791,
+    "ast_hash": "da547b0123ab95f4cf32c283ac1a0cac",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-12-grammar-collapse-levels.md": {
+    "mtime": 1796642954.8240476,
+    "seen": 1796642976.801698,
+    "ast_hash": "fa1ba3953424550b4aca2845d3707484",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-12-grammar-collapse-levels.result.md": {
+    "mtime": 1796642954.8250468,
+    "seen": 1796642976.8016994,
+    "ast_hash": "0ecfa820ed8fdcfe359fba2ad1d1abf5",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-13-practice-distractors.md": {
+    "mtime": 1796642954.8250468,
+    "seen": 1796642976.8017,
+    "ast_hash": "63ef22231187743532abb928673d6c46",
+    "semantic_hash": ""
+  },
+  "docs/briefs/ui-13-practice-distractors.result.md": {
+    "mtime": 1796642954.8250468,
+    "seen": 1796642976.801701,
+    "ast_hash": "fd7864779eee11d167b61c150f8bd86e",
+    "semantic_hash": ""
+  },
+  "docs/island-integration.md": {
+    "mtime": 1796642954.8250468,
+    "seen": 1796642976.801725,
+    "ast_hash": "8112ebcd9e15b24f71efbe0972d4f8c2",
+    "semantic_hash": ""
+  },
+  "island.html": {
+    "mtime": 1796642954.8250468,
+    "seen": 1796642976.8017278,
+    "ast_hash": "9019eaeb1f6178ef63436acde2a11033",
+    "semantic_hash": ""
   }
 }
