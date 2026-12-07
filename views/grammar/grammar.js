@@ -17,6 +17,7 @@ const search = $('#grammar-query');
 const rows = $('#grammar-rows');
 const panel = $('#grammar-panel');
 const states = { new: 'Chưa học', lrn: 'Đang học', mat: 'Đã biết' };
+const levelToggles = new Map();
 let index, detail, session, item, listRequest = 0, panelRequest = 0;
 let detailOrder = [];
 
@@ -64,7 +65,11 @@ async function renderList() {
   try {
     await readIndex();
     if (request !== listRequest || list.hidden) return;
-    const levels = filter.value ? [filter.value] : Object.keys(index);
+    const allLevels = Object.keys(index);
+    const currentLevel = allLevels.find(level => index[level].some(point => grammarState(point.id) === 'new'))
+      ?? allLevels[allLevels.length - 1];
+    const filtered = search.value.trim() !== '' || filter.value !== '';
+    const levels = filter.value ? [filter.value] : allLevels;
     const content = query ? await Promise.all(levels.map(loadGrammarLevel)) : null;
     if (request !== listRequest || list.hidden) return;
     rows.innerHTML = levels.map((level, i) => {
@@ -76,9 +81,21 @@ async function renderList() {
         if (!groups.has(point.cat)) groups.set(point.cat, []);
         groups.get(point.cat).push(point);
       }
-      return `<section class="grammar-group"><h2>HSK ${level}</h2>${[...groups].map(([cat, points]) =>
-        `<h3>${esc(cat)}</h3>${points.map(point => row(point, level)).join('')}`).join('')}</section>`;
+      const learned = index[level].filter(point => grammarState(point.id) !== 'new').length;
+      const open = filtered || (levelToggles.get(level) ?? level === currentLevel);
+      return `<details class="grammar-group" data-level="${level}"${open ? ' open' : ''}>
+        <summary><h2>HSK ${level}</h2><span class="grammar-progress">${learned} / ${index[level].length} đã học</span><span class="grammar-chevron" aria-hidden="true"></span></summary>${[...groups].map(([cat, points]) =>
+        `<h3>${esc(cat)}</h3>${points.map(point => row(point, level)).join('')}`).join('')}</details>`;
     }).join('') || '<p>Không tìm thấy điểm ngữ pháp.</p>';
+    for (const group of rows.querySelectorAll('.grammar-group')) {
+      let previousOpen = group.open;
+      group.addEventListener('toggle', () => {
+        // Initial open attributes also queue toggle events; only remember changes.
+        if (!group.isConnected || group.open === previousOpen) return;
+        previousOpen = group.open;
+        levelToggles.set(group.dataset.level, group.open);
+      });
+    }
   } catch {
     if (request !== listRequest) return;
     rows.innerHTML = '<p>Không tải được danh sách ngữ pháp.</p><button class="btn" data-action="retry">Thử lại</button>';
@@ -102,7 +119,12 @@ function openPanel() {
 function closePanel(focusId) {
   const rendered = resetGrammar();
   if (focusId) {
-    rendered?.then(() => rows.querySelector(`[data-id="${CSS.escape(focusId)}"]`)?.focus());
+    rendered?.then(() => {
+      const target = rows.querySelector(`[data-id="${CSS.escape(focusId)}"]`);
+      if (!target) return;
+      target.closest('.grammar-group').open = true;
+      target.focus();
+    });
   } else $('#grammar-start').focus();
 }
 

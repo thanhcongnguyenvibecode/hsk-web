@@ -68,14 +68,15 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v20`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v22`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
   - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X}`. Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
   - Mỗi thẻ SRS là `[due, ivl, ease, reps, lap, ts]`. Khi gộp dữ liệu giữa hai máy, bản có `ts` mới hơn được giữ.
-- **Âm thanh câu:** lấy từ jsDelivr `no7z/hsk-sentences-audio@v1.2.2`.
+- **Âm thanh câu:** `no7z/hsk-sentences-audio` bản v1.2.2. jsDelivr từ chối gói này vì quá 50MB (403 "Package size exceeded") với file chưa nằm sẵn trong cache của nó, nên `playSentence` (js/audio.js) thử lần lượt: jsDelivr → `raw.githubusercontent.com/no7z/hsk-sentences-audio/v1.2.2/` → tốc độ còn lại (thường/chậm) → giọng đọc của máy. `sw.js` cache âm thanh từ cả hai nguồn.
+- **Âm từ vựng:** chỉ có giọng đọc của máy (speechSynthesis). Máy không có giọng tiếng Trung thì lật thẻ phát câu ví dụ đầu tiên thay thế (`sayWord` trong learn.js); `speak()` báo toast thay vì im lặng.
 
 ## Đăng nhập Google trên tên miền riêng (đừng phá)
 - **Trang đăng nhập tự host:** trang đăng nhập của Firebase được chép vào `__/auth/handler/index.html` và `__/auth/iframe/index.html`.
@@ -113,7 +114,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
-## Trạng thái hiện tại (cập nhật 2026-12-05)
+## Trạng thái hiện tại (cập nhật 2026-12-07)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
@@ -123,7 +124,11 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Tên miền riêng.
 - **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.
 - **Đã bỏ (2026-12-05):** tính năng "Đánh dấu từ/điểm đã biết" (view `restore`, chế độ đánh dấu nhanh ở Ngữ pháp). Chủ repo không cần. `restoreCards` trong `srs.js` vẫn giữ vì Luyện câu dùng.
-- **Ý kiến chưa xử lý:** chủ repo chưa nhận xét về ô số màu nâu cam (giống nhau ở mọi theme). Có thể đổi sang màu theo theme nếu chủ repo muốn.
+- **Tối ưu trước Phase 4 (2026-12-07, brief UI-11..13):**
+  - Tổng quan: mỗi thẻ một số chính (việc cần làm ngay) + dòng phụ; ô số đổi màu theo theme (`--stat-*` trong tokens.css, `.hot` chỉ khi có việc đến hạn).
+  - Ngữ pháp: chỉ mở cấp đang học (cấp đầu còn điểm chưa học), các cấp khác thu gọn; tìm kiếm/lọc thì mở hết.
+  - Luyện câu: đáp án nhiễu trong `views/practice/distractors.js`; số đáp án "gần" theo cấp người học (≤HSK2: 1, HSK3: 2, ≥HSK4: 3).
+  - Âm thanh có nguồn dự phòng (xem mục Công nghệ).
 - **Việc tiếp theo, cần chủ repo đồng ý:**
   - Phase 4: hội thoại đời sống theo chủ đề.
   - Phase 5: thi thử HSK 3.0 và ngữ pháp cấp 5–6.

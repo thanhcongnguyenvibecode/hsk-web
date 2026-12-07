@@ -4,7 +4,9 @@ const root = new URL('./', self.location.href);
 const index = new URL('index.html', root);
 const dataPath = new URL('data/', root).href;
 const audioCache = 'hsk-audio-v1';
-const audioPath = 'https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/';
+// Sentence audio: jsDelivr first, GitHub raw (same tag) when jsDelivr refuses the oversized package.
+const audioPaths = ['https://cdn.jsdelivr.net/gh/no7z/hsk-sentences-audio@v1.2.2/',
+  'https://raw.githubusercontent.com/no7z/hsk-sentences-audio/v1.2.2/'];
 let audioWrites = Promise.resolve();
 const shell = new Set([
   'index.html', 'css/tokens.css', 'css/base.css', 'css/components.css', 'css/phone.css', 'manifest.webmanifest',
@@ -15,7 +17,7 @@ const shell = new Set([
   'views/home/home.html', 'views/home/home.css', 'views/home/home.js',
   'views/learn/learn.html', 'views/learn/learn.css', 'views/learn/learn.js',
   'views/grammar/grammar.html', 'views/grammar/grammar.css', 'views/grammar/grammar.js',
-  'views/practice/practice.html', 'views/practice/practice.css', 'views/practice/practice.js',
+  'views/practice/practice.html', 'views/practice/practice.css', 'views/practice/practice.js', 'views/practice/distractors.js',
   'views/dict/dict.html', 'views/dict/dict.css', 'views/dict/dict.js',
   'views/settings/settings.html', 'views/settings/settings.css', 'views/settings/settings.js',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
@@ -97,7 +99,7 @@ self.addEventListener('fetch', event => {
   } else if (shell.has(shellURL.href)) {
     // Versioned markup fetches share the precached, unversioned shell entry offline.
     event.respondWith(networkFirst(request, shellURL.href));
-  } else if (request.mode === 'cors' && url.href.startsWith(audioPath)) {
+  } else if (request.mode === 'cors' && audioPaths.some(path => url.href.startsWith(path))) {
     event.respondWith(cacheAudio(request));
   } else if (url.href.startsWith(dataPath)
       || url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {

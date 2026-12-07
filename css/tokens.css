@@ -101,9 +101,14 @@ color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--li
 }
 :root{
  --jade:#11795a;--jadesoft:#e1f3ec;--danger:#b52b1b;--dangersoft:#fbe6e2;--amber:#925000;--ambersoft:#fff0d5;
- --stat-red:linear-gradient(135deg,#9f221c,#bf4233);--stat-gold:linear-gradient(135deg,#88410b,#a9600c);--stat-ink:#fff;
+ /* Stat boxes follow the theme: .hot (something due) is a solid accent tile, the calm box a soft accent tint. */
+ --stat-red:linear-gradient(135deg,#9f221c,#bf4233);--stat-red-ink:#fff;
+ --stat-gold:linear-gradient(135deg,#fbe6e2,#f5d3ca);--stat-ink:#7a1d12;
  --theme-son:#b52b1b;--theme-toi:#16161a;--theme-hong:#c8346a;--theme-bac-ha:#4fd1c5;--theme-tu-dong:var(--accent);
  --motion-theme:160ms;
 }
+:root[data-theme="toi"]{--stat-red:linear-gradient(135deg,#9d291d,#c2412f);--stat-gold:linear-gradient(135deg,#391e22,#4a2429);--stat-ink:#ffd2c9}
+:root[data-theme="hong"]{--stat-red:linear-gradient(135deg,#8f1d4a,#b8336b);--stat-gold:linear-gradient(135deg,#f7d5e2,#f0c2d3);--stat-ink:#681d3d}
+:root[data-theme="bac-ha"]{--stat-red:linear-gradient(135deg,#0f5a51,#18806f);--stat-gold:linear-gradient(135deg,#c6eae2,#b2e0d6);--stat-ink:#164a40}
 /* On a black page a bright sheen reads as plastic: keep the tab pill's glass dim in the dark theme. */
 :root[data-theme="toi"]{--glass-pill-fill:color-mix(in srgb,var(--accent-soft) 80%,transparent);--glass-pill-sheen:rgb(255 255 255 / .10);--glass-pill-border:rgb(255 255 255 / .14);--glass-pill-inner-shadow:rgb(0 0 0 / .35);--glass-pill-lift:0 4px 14px -8px rgb(0 0 0 / .6);--glass-accent-rim:rgb(255 255 255 / .14)}

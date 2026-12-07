@@ -33,6 +33,8 @@ export async function startSession(extraNew = 0) {
 export function renderStats() {
   const stats = counts();
   $('#sDue').textContent = stats.due;
+  // Solid red only when something is due, like the boxes on Tổng quan.
+  $('#sDue').parentElement.classList.toggle('hot', stats.due > 0);
   $('#sNew').textContent = stats.newLeft;
   $('#sDone').textContent = stats.done;
   $('#sStreak').textContent = streak();
@@ -140,10 +142,15 @@ async function playExample(card, slow, fallback = false) {
  else if (fallback) speak(card.it.x.w);
 }
 
+// The word itself needs the device's Chinese voice; without one, the first example sentence stands in.
+function sayWord(card = cur) {
+ if (canSpeak()) speak(card.it.x.w);
+ else if (card.examples) playExample(card, false);
+}
 function flip() {
  cur.shown = true;
  render();
- if (!autoplayExamples() && canSpeak()) speak(cur.it.x.w);
+ if (!autoplayExamples()) sayWord();
 }
 function nextLabel(x,g){const s=wordCard(x);if(!s)return '';const [,ivl,ease]=s;const v=g===0?0:g===1?Math.max(1,Math.round(ivl*1.2)):g===2?Math.max(ivl+1,Math.round(ivl*ease/100)):Math.max(ivl+2,Math.round(ivl*(ease+15)/100*1.3));return v?fmt(Math.min(v,365)):'ôn lại ngay'}
 function verdict(){return `<div class="verdict ${cur.g>0?'ok':'no'}">${cur.g>0?(cur.g===1?'Đúng, nhưng có dùng gợi ý':'Chính xác'):'Chưa đúng'}${cur.mode==='write'&&cur.g===0&&cur.typed?` — bạn gõ “${esc(cur.typed)}”`:''}</div>`}
@@ -160,11 +167,11 @@ $('#card').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.g){if(lock)return;lock=true;commit(+b.dataset.g);return}
  if(b.hasAttribute('data-hint')){cur.hint=cur.it.x.h?cur.hint+1:2;cur.typed=$('#wi').value;render();return}
  if(b.hasAttribute('data-giveup')){cur.typed='';settle(0);return}
- if(b.dataset.o!=null&&!cur.answered){const i=+b.dataset.o;cur.pick=i;settle(cur.opts[i]===cur.it.x?2:0);if(cur.mode==='mean'&&!autoplayExamples()&&canSpeak())speak(cur.it.x.w);return}
+ if(b.dataset.o!=null&&!cur.answered){const i=+b.dataset.o;cur.pick=i;settle(cur.opts[i]===cur.it.x?2:0);if(cur.mode==='mean'&&!autoplayExamples())sayWord();return}
  if(b.hasAttribute('data-fix')){cur.g=2;commit(2);return}
  if(b.hasAttribute('data-next')){if(lock)return;lock=true;commit(cur.g)}});
 $('#card').addEventListener('submit',e=>{e.preventDefault();const v=$('#wi').value.trim().replace(/\s/g,'');if(!v)return;cur.typed=v;
- const ok=v===cur.it.x.w;settle(ok?(cur.hint?1:2):0);if(!autoplayExamples()&&canSpeak())speak(cur.it.x.w)});
+ const ok=v===cur.it.x.w;settle(ok?(cur.hint?1:2):0);if(!autoplayExamples())sayWord()});
 function sessMore(n){startSession(n)}
 document.addEventListener('keydown',e=>{if(!cur||$('#v-learn').hidden)return;const t=e.target;if(t.closest('button, a')&&!t.closest('#card'))return;if(t.tagName==='INPUT'&&t.id!=='wi'||t.tagName==='TEXTAREA'||t.tagName==='SELECT')return;
  if(t.id==='wi')return;
@@ -175,4 +182,4 @@ document.addEventListener('keydown',e=>{if(!cur||$('#v-learn').hidden)return;con
  if(cur.mode==='see'){if(!cur.shown&&(k===' '||k==='Enter')){e.preventDefault();flip()}else if(cur.shown&&/^[1-4]$/.test(k)&&!lock){lock=true;commit(+k-1)}}
  else if(cur.answered&&k==='Enter'&&!lock){e.preventDefault();lock=true;commit(cur.g)}
  else if(!cur.answered&&(cur.mode==='listen'||cur.mode==='mean')&&/^[1-4]$/.test(k)){const b=document.querySelector(`[data-o="${+k-1}"]`);b&&b.click()}
- if((k==='r'||k==='R')&&cur.mode!=='write')speak(cur.it.x.w)});
+ if((k==='r'||k==='R')&&cur.mode!=='write')sayWord()});

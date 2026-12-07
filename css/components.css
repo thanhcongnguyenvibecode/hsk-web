@@ -184,7 +184,8 @@
 .card,.top,.tabs,.account-menu,#word-popover,#audio-toast,.field,.field-area,.num-box{transition:background-color var(--motion-theme),color var(--motion-theme)}
 .num-box{background:var(--stat-gold)}
 .num-box.hot{background:var(--stat-red)}
-.num-box b,.num-box.hot b,.num-box span{color:var(--stat-ink)}
+.num-box b,.num-box span{color:var(--stat-ink)}
+.num-box.hot b,.num-box.hot span{color:var(--stat-red-ink)}
 .grade .g0{background:var(--dangersoft);color:var(--danger)}
 .grade .g3{background:var(--jadesoft);color:var(--jade)}
 @media(forced-colors:active){.num-box,.num-box.hot{background:Canvas}.num-box b,.num-box.hot b,.num-box span{color:CanvasText}.opt.right,.opt.wrong,.grade .btn,.verdict{background:Canvas;color:CanvasText}.opt.right{outline:2px solid Highlight}.opt.wrong{outline:2px dashed CanvasText}}

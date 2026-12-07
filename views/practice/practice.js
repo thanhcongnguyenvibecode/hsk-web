@@ -1,48 +1,38 @@
 import { $, esc, shuffle } from '../../js/ui.js';
-import { loadLevels } from '../../js/data.js';
+import { loadLevels, levelOf, levelSize } from '../../js/data.js';
 import { cfg, S, wordTaps, meta, markDirty } from '../../js/store.js';
 import { reviewToday, today } from '../../js/srs.js';
 import { playSentence, stopAudio } from '../../js/audio.js';
 import { audioButtons, loadSentences, meaning, sentenceDetails } from '../../js/sentences.js';
 import { makeOrder, orderMatches, orderChips, moveChip } from '../../js/order.js';
+import { learnerLevel, nearCount, listenOptions, fillDecoys } from './distractors.js';
 
 const TYPES = { listen: 'Nghe chọn nghĩa', order: 'Sắp xếp câu', fill: 'Điền từ' };
 const view = $('#practice-card');
 let session, request = 0;
 
-function listeningOptions(sentence, pool) {
-  const answer = meaning(sentence);
-  const near = shuffle(pool.filter(s => Boolean(s.vi) === Boolean(sentence.vi)));
-  near.sort((a, b) => Math.abs(a.hskLevel - sentence.hskLevel) - Math.abs(b.hskLevel - sentence.hskLevel));
-  const options = [...new Set([answer, ...near.map(meaning)])].slice(0, 4);
-  return options.length === 4 ? { answer, options: shuffle(options) } : null;
-}
-
-function makeItem(type, word, sentence, pool, peers) {
+function makeItem(type, word, sentence, pool, words, near) {
   const item = { type, word: word.w, sentence };
   if (type === 'listen') {
-    const options = listeningOptions(sentence, pool);
+    const options = listenOptions(sentence, pool, word.w, near);
     return options && { ...item, ...options };
   }
   if (type === 'order') {
     const order = makeOrder(sentence.tokens.map(([token]) => token));
     return order && { ...item, ...order };
   }
-  const decoys = shuffle(peers.filter(w => w !== word.w && !sentence.chinese.includes(w))).slice(0, 3);
-  if (decoys.length < 3) return null;
+  const decoys = fillDecoys(word, sentence, words, near);
+  if (!decoys) return null;
   return { ...item, answer: word.w, options: shuffle([word.w, ...decoys]) };
 }
 
 function makeSession(words, levels) {
+  const near = nearCount(learnerLevel(S, cfg.levels, levelOf, levelSize));
   const examples = new Map();
-  const peers = new Map();
   const pool = new Map();
   for (const { sentences } of levels.values()) for (const [id, sentence] of sentences) pool.set(id, sentence);
   const sentences = [...pool.values()];
   for (const word of words) {
-    const key = word.l + '/' + [...word.w].length;
-    if (!peers.has(key)) peers.set(key, new Set());
-    peers.get(key).add(word.w);
     const data = levels.get(word.l);
     if (Object.hasOwn(data.words, word.w)) examples.set(word.w, data.words[word.w]);
   }
@@ -59,8 +49,6 @@ function makeSession(words, levels) {
   const used = new Set();
   const counts = { listen: 0, order: 0, fill: 0 };
   for (const word of candidates) {
-    const key = word.l + '/' + [...word.w].length;
-    const list = [...peers.get(key)];
     const typeOrder = shuffle(Object.keys(TYPES)).sort((a, b) => counts[a] - counts[b]);
     let item;
     for (const type of typeOrder) {
@@ -68,7 +56,7 @@ function makeSession(words, levels) {
         const sentence = pool.get(id);
         const plain = sentence.tokens.map(([token]) => token).join('');
         if (used.has(plain)) continue;
-        item = makeItem(type, word, sentence, sentences, list);
+        item = makeItem(type, word, sentence, sentences, words, near);
         if (item) {
           used.add(plain);
           counts[type]++;

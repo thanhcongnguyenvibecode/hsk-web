@@ -36,7 +36,8 @@
 
 :where(#v-learn) .learn-stat{background:var(--stat-gold)}
 :where(#v-learn) .learn-stat.hot{background:var(--stat-red)}
-:where(#v-learn) .learn-stat b,:where(#v-learn) .learn-stat.hot b,:where(#v-learn) .learn-stat span{color:var(--stat-ink)}
+:where(#v-learn) .learn-stat b,:where(#v-learn) .learn-stat span{color:var(--stat-ink)}
+:where(#v-learn) .learn-stat.hot b,:where(#v-learn) .learn-stat.hot span{color:var(--stat-red-ink)}
 :where(#v-learn) .learn-write input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 @media(forced-colors:active){:where(#v-learn) .learn-stat,:where(#v-learn) .learn-stat.hot{background:Canvas}:where(#v-learn) .learn-stat b,:where(#v-learn) .learn-stat.hot b,:where(#v-learn) .learn-stat span{color:CanvasText}}
 

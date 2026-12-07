@@ -15,8 +15,12 @@
 :where(#v-home) .home-card-head{display:flex;align-items:center;gap:10px}
 :where(#v-home) .home-card-head h2{font-size:18px;margin:0}
 :where(#v-home) .home-icon{width:34px;height:34px;flex:none;display:grid;place-items:center;border:1.5px solid var(--red);border-radius:var(--radius-md);color:var(--red);font-size:19px;font-weight:700;line-height:1}
-:where(#v-home) .home-nums{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
-:where(#v-home) .home-nums .num-box{text-align:center}
+:where(#v-home) .home-nums{display:flex;flex-direction:column;gap:8px;container-type:inline-size}
+:where(#v-home) .home-nums .num-box{width:100%;text-align:center}
+:where(#v-home) .home-nums .num-box b{font-size:var(--text-word);white-space:nowrap;font-variant-numeric:tabular-nums}
+:where(#v-home) .home-secondary{margin:0;font-size:var(--text-sm);color:var(--mut)}
+:where(#v-home) .home-secondary span{white-space:nowrap}
+:where(#v-home) .home-secondary b{white-space:nowrap;font-variant-numeric:tabular-nums}
 :where(#v-home) .home-actions{display:flex;flex-direction:column;gap:10px}
 :where(#v-home) .home-hint{margin:0;font-size:14px;color:var(--mut)}
 :where(#v-home) .home-progress-summary{display:grid;gap:14px}
@@ -70,8 +74,9 @@
   :where(#v-home) .home-icon{width:24px;height:24px;font-size:var(--text-base)}
   :where(#v-home) .home-nums{gap:4px;align-self:start}
   :where(#v-home) .home-nums .num-box{padding:6px 4px}
-  :where(#v-home) .home-nums .num-box b{font-size:var(--text-title);overflow-wrap:anywhere}
+  :where(#v-home) .home-nums .num-box b{font-size:var(--text-stat);font-size:clamp(var(--text-title),20cqi,var(--text-stat))}
   :where(#v-home) .home-nums .num-box span{font-size:var(--text-xs);line-height:1.25}
+  :where(#v-home) .home-secondary{font-size:var(--text-xs)}
   :where(#v-home) .home-hint{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   :where(#v-home) .home-card>.home-actions{grid-row:3;margin-top:0;align-self:end;gap:8px}
   :where(#v-home) .home-card .btn{width:100%;min-height:44px;padding:6px 8px;font-size:var(--text-caption);line-height:1.4;white-space:normal;overflow-wrap:anywhere}

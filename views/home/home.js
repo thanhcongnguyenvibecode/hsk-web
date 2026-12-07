@@ -79,9 +79,9 @@ function wordLevels() {
   return levels;
 }
 
-function nums(parts) {
-  return parts.map(([n, text, hot]) =>
-    `<div class="num-box${hot && n ? ' hot' : ''}"><b>${n ?? '…'}</b><span>${text}</span></div>`).join('');
+function nums([n, text, hot], secondary = '') {
+  return `<div class="num-box${hot && n > 0 ? ' hot' : ''}"><b>${n ?? '…'}</b> <span>${text}</span></div>` +
+    (secondary ? `<p class="home-secondary">${secondary}</p>` : '');
 }
 
 function setButton(button, work, label, doneLabel) {
@@ -159,19 +159,25 @@ export function renderHome() {
     <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>
     ${allDone ? '<p class="home-done">Xong hết việc hôm nay 🎉</p>' : ''}`;
 
-  $('#home-words-nums').innerHTML = nums([[wordDue, 'cần ôn', true], [words.newLeft, 'cần học'], [words.done, 'đã học']]);
+  $('#home-words-nums').innerHTML = nums(
+    wordDue > 0 ? [wordDue, 'từ cần ôn', true] : [words.newLeft, 'từ cần học'],
+    `${wordDue > 0 ? `<span><b>${words.newLeft}</b> cần học</span> · ` : ''}<span><b>${words.done}</b> đã học</span>`);
   setButton($('#home-words-go'), wordWork, 'Học từ', 'Học thêm từ mới');
 
-  $('#home-grammar-nums').innerHTML = nums([[grammar.due, 'điểm cần ôn', true], [grammar.fresh, 'điểm cần học']]);
+  $('#home-grammar-nums').innerHTML = nums(
+    grammar.due > 0 ? [grammar.due, 'điểm cần ôn', true] : [grammar.fresh, 'điểm cần học'],
+    grammar.due > 0 ? `<b>${grammar.fresh ?? '…'}</b> cần học` : '');
   setButton($('#home-grammar-go'), grammarWork, 'Ôn ngữ pháp', 'Mở danh sách');
   $('#home-grammar-go').dataset.go = grammarWork ? 'grammar-review' : 'grammar';
 
-  $('#home-book-nums').innerHTML = nums([[bookDue, 'từ cần ôn', true], [bookSize, 'từ đã lưu']]);
+  $('#home-book-nums').innerHTML = nums(
+    bookDue > 0 ? [bookDue, 'từ cần ôn', true] : [bookSize, 'từ đã lưu'],
+    bookDue > 0 ? `<b>${bookSize}</b> đã lưu` : '');
   $('#home-book-hint').textContent = bookSize
     ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
     : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
 
-  $('#home-practice-nums').innerHTML = nums([[meta.days[d]?.p || 0, 'câu đã luyện']]);
+  $('#home-practice-nums').innerHTML = nums([meta.days[d]?.p || 0, 'câu đã luyện']);
   $('#home-practice').classList.toggle('home-suggest', allDone);
   $('#home-practice button').classList.toggle('pri', allDone);
 
