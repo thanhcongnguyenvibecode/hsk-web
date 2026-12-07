@@ -17,6 +17,8 @@
       const saved = localStorage.getItem('hsk-theme');
       if (['son','toi','hong','bac-ha','tu-dong'].includes(saved)) theme = saved;
     } catch {}
+    // Inside the island's WebView2 the page takes the island's black surface (tokens.css [data-host=island]).
+    if (window.chrome && window.chrome.webview) { document.documentElement.dataset.host = 'island'; theme = 'toi'; }
     const forced = new URLSearchParams(location.search).get('theme');
     if (['son','toi','hong','bac-ha','tu-dong'].includes(forced)) theme = forced;
     const resolved = theme === 'tu-dong' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'toi' : 'son') : theme;

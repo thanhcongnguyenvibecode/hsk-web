@@ -108,6 +108,8 @@ color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--li
  --motion-theme:160ms;
 }
 :root[data-theme="toi"]{--stat-red:linear-gradient(135deg,#9d291d,#c2412f);--stat-gold:linear-gradient(135deg,#391e22,#4a2429);--stat-ink:#ffd2c9}
+/* Inside the My Island panel: match the island's near-black surface (ui/render.rs BLACK, SURFACE, WHITE, MUTED, TRACK). */
+:root[data-host="island"]{--bg:#000000;--paper:#000000;--ink:#f7f7f8;--heading:#f7f7f8;--mut:#a5a5ad;--line:#303036;--glass-tint:23 23 27;--glass-card-frost:.9}
 :root[data-theme="hong"]{--stat-red:linear-gradient(135deg,#8f1d4a,#b8336b);--stat-gold:linear-gradient(135deg,#f7d5e2,#f0c2d3);--stat-ink:#681d3d}
 :root[data-theme="bac-ha"]{--stat-red:linear-gradient(135deg,#0f5a51,#18806f);--stat-gold:linear-gradient(135deg,#c6eae2,#b2e0d6);--stat-ink:#164a40}
 /* On a black page a bright sheen reads as plastic: keep the tab pill's glass dim in the dark theme. */
