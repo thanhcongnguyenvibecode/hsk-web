@@ -10,6 +10,14 @@ Tài liệu này mô tả cách đảo và Easy Hanyu nói chuyện với nhau. 
 - Bấm **Ôn** thì đảo mở bảng WebView chứa `island.html` ngay dưới đảo. Bảng ẩn sau 30 giây thì đóng hẳn WebView.
 - Lần đầu cài đảo không bắt đăng nhập. Người dùng tự bấm kết nối từng app nhỏ khi cần.
 
+## Trên đảo (cập nhật 07/12/2026)
+- Easy Hanyu là một trang của đảo, nằm sau Việc, Ghi chú, Khay và Nhạc. Lăn chuột trên đảo mở để tới trang này.
+- **Viên `学 N từ cần ôn`** hiện ở viên chính hoặc ở chấm bên phải. Viên chỉ lên khi nhắc đang bật hoặc khi đã ôn trong phiên này, và hôm nay vẫn còn việc.
+- **Trang "Ôn tiếng Trung"** có số từ cần ôn, nút **Ôn ngay** và công tắc **Nhắc ôn**.
+- **`Ctrl + Alt + H`** mở thẳng bảng ôn.
+- **Cửa sổ cài đặt** mở bằng chuột trái hoặc phải vào icon khay; menu chuột phải cũ đã bỏ. Mỗi app nhỏ có nút **Kết nối** riêng. Cài lần đầu thì đảo không bắt đăng nhập.
+- **Màu nền:** khi chạy trong WebView của đảo, trang tự đặt `data-host="island"`. Khi đó nền và chữ lấy theo màu của đảo (khai báo trong `tokens.css`).
+
 ## Trang quiz `island.html`
 | | |
 |---|---|
