@@ -114,7 +114,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
-## Trạng thái hiện tại (cập nhật 2026-12-07)
+## Trạng thái hiện tại (cập nhật 2026-12-08)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
@@ -130,7 +130,11 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Luyện câu: đáp án nhiễu trong `views/practice/distractors.js`; số đáp án "gần" theo cấp người học (≤HSK2: 1, HSK3: 2, ≥HSK4: 3).
   - Âm thanh có nguồn dự phòng (xem mục Công nghệ).
 - **Kết nối My Island (2026-12-07):** app đảo của chủ repo (Rust + WebView2, repo MyTask `windows/island`, nhánh `feature/my-island`). Easy Hanyu là một trang trên đảo (viên `学 N từ cần ôn`, trang "Ôn tiếng Trung", `Ctrl + Alt + H`); bấm Ôn ngay mới mở bảng WebView chứa `island.html` (nền đen theo đảo qua `[data-host=island]` trong tokens.css). Đăng nhập qua `island-auth.html` trên trình duyệt, token về đảo qua 127.0.0.1. Cài đặt đảo là cửa sổ Rust (bấm icon khay), không còn menu chuột phải, cài lần đầu không bắt đăng nhập. Chi tiết: [docs/island-integration.md](docs/island-integration.md).
-- **Tạm gác (2026-12-07), chờ chủ repo xin tài liệu từ giáo viên tiếng Trung:**
-  - Phase 4 (hội thoại): chưa chốt soạn theo giáo trình ôn HSK hay hội thoại tự do sát thực tế. Phương án đã đề xuất: bản thử 2 chủ đề × 3 bài (dễ/vừa/khó), âm thanh tạo sẵn bằng `edge-tts` lưu trong repo, chế độ nghe hiểu → lời thoại → shadowing → mẫu câu vào SRS; chuyển Từ điển lên header để nhường tab.
+- **Phase 4 (hội thoại), đang làm (2026-12-08):**
+  - Chủ repo đã có bộ giáo trình 新HSK教程 1, 2, 3, 4A, 4B (HSK 3.0, FLTRP). PDF và chữ OCR để ngoài repo vì có bản quyền (máy nhà: `D:\Claude Workspace\Content\Tài liệu HSK\`); sách bài tập và audio ở baulchino.com/new-hsk-books-2026 (trang cá nhân, không phải NXB).
+  - Đã đọc hết và ghi chép: [docs/hsk30-course/](docs/hsk30-course/README.md) có tóm tắt từng quyển và `vocab-hsk30-course.json` (1.726 từ, pinyin, nghĩa Việt). Chốt hướng: theo khung giáo trình (chủ đề, từ, ngữ pháp từng bài) nhưng **tự soạn lời thoại và nhân vật**, âm thanh `edge-tts`; không đưa câu chữ/audio của sách vào repo.
+  - **Việc tiếp theo:** [docs/briefs/p4-2-hoi-thoai-ban-thu.md](docs/briefs/p4-2-hoi-thoai-ban-thu.md): 2a nội dung + âm thanh (Claude soạn), 2b chuyển Từ điển lên header + tab Hội thoại, 2c view Hội thoại 4 bước (nghe hiểu → lời thoại → nhắc lại → kể lại). Chạy lần lượt 2a/2b → 2c.
+  - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); trên máy khác kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
+- **Tạm gác:**
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) và ngữ pháp cấp 5–6 (đã có trong `grammar_points.json` của no7z: cấp 5 có 71 điểm, cấp 6 có 66 điểm); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
   - Nút "Cập nhật hồ sơ" trong menu tài khoản, hiện đang gắn nhãn "Sắp có".

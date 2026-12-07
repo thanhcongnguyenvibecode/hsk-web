@@ -45,6 +45,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
 4. **Hội thoại đời sống theo chủ đề**
    - Các tình huống: ga tàu, sân bay, khách sạn, mua sắm, nhà hàng, đi khám bệnh, trả hàng hay khiếu nại, xã giao.
    - Có chế độ nghe hiểu, nghe rồi nhắc lại (shadowing), và học thuộc các mẫu câu.
+   - Nội dung bám khung giáo trình 新HSK教程 1–4B ([ghi chép](docs/hsk30-course/README.md)), lời thoại tự soạn. Bản thử: [P4-2](docs/briefs/p4-2-hoi-thoai-ban-thu.md).
 5. **Thi thử HSK 3.0** có bấm giờ, chấm điểm, cùng danh sách từ 9 cấp.
 
 ## Phân công
@@ -67,5 +68,7 @@ Cần xem lại trước khi mở web cho người khác dùng.
 | complete-hsk-vocabulary | Danh sách từ | MIT |
 | [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT) | Nghĩa tiếng Việt trong danh sách từ và cho từ ngoài HSK 2.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [hsk-sentences-audio](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2) | Câu ví dụ, âm thanh và bản dịch tiếng Việt phái sinh | CC BY-SA 4.0 |
+| [ivankra/hsk30](https://github.com/ivankra/hsk30) | Pinyin, từ loại, cấp HSK 3.0 trong ghi chép giáo trình | MIT |
+| 新HSK教程 1–4B (FLTRP) | Chỉ ghi chép tóm tắt để định hướng nội dung; không dùng câu chữ, ảnh, audio | Có bản quyền |
 | hsk4-mock-exam | Đề HSK 4 | CC BY-NC-SA, không được dùng thương mại |
 | hsk-infinite | Kho câu hỏi | Không ghi giấy phép, chỉ dùng cá nhân |
