@@ -3,7 +3,7 @@
 :where(#v-dialogue) h3{font-size:var(--text-section)}
 :where(#v-dialogue) .dialogue-topics{display:grid;gap:var(--space-4)}
 :where(#v-dialogue) .dialogue-lessons{display:grid;gap:var(--space-2)}
-:where(#v-dialogue) .dialogue-lesson{display:flex;align-items:center;gap:var(--space-3);width:100%;text-align:left;white-space:normal}
+:where(#v-dialogue) .btn.dialogue-lesson{display:flex;align-items:center;gap:var(--space-3);width:100%;text-align:left;white-space:normal;border-radius:var(--radius-lg)}
 :where(#v-dialogue) .dialogue-lesson>span:last-child{flex:1}
 :where(#v-dialogue) .dialogue-lesson small{display:block;color:var(--mut);margin-top:var(--space-1)}
 :where(#v-dialogue) .dialogue-bar{--fill:transparent;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--space-2);border-radius:var(--radius-pill);overflow:hidden;
@@ -68,5 +68,8 @@
   :where(#v-dialogue) .dialogue-steps .btn{font-size:var(--text-xs);padding:var(--space-2) var(--space-1)}
   :where(#v-dialogue) .dialogue-bubble{max-width:94%;padding:var(--space-3)}
   :where(#v-dialogue) .dialogue-title h2{font-size:var(--text-section)}
-  :where(#v-dialogue) .dialogue-lesson{padding:var(--space-3)}
+  :where(#v-dialogue) .btn.dialogue-lesson{padding:var(--space-3)}
+  :where(#v-dialogue) .card.dialogue-group{padding-inline:var(--space-3)}
+  :where(#v-dialogue) .dialogue-group summary h2{flex-shrink:0;white-space:nowrap}
+  :where(#v-dialogue) .dialogue-group-note,:where(#v-dialogue) .dialogue-progress{min-width:0;white-space:normal}
 }
