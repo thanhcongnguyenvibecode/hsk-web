@@ -1,0 +1,104 @@
+{
+ "id": "q4a-5",
+ "scene": "Minh, Lý Na và Trương Hạo đi ăn trưa. Minh đang khó chịu trong bụng nên cả nhóm chọn món riêng và gọi chung một bát canh.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "李娜", "voice": "zh-CN-XiaoxiaoNeural" },
+  "C": { "name": "张浩", "voice": "zh-CN-YunjianNeural" }
+ },
+ "lines": [
+  {
+   "s": "C",
+   "zh": "今天午餐我来安排，咱们吃中餐吧。",
+   "py": "Jīntiān wǔcān wǒ lái ānpái, zánmen chī zhōngcān ba.",
+   "vi": "Để mình lo bữa trưa hôm nay, chúng ta ăn món Trung Quốc nhé.",
+   "tokens": [["今天","jīntiān","hôm nay"],["午餐","wǔcān","bữa trưa"],["我","wǒ","mình"],["来","lái","để (nhận làm)"],["安排","ānpái","sắp xếp"],["，"],["咱们","zánmen","chúng ta"],["吃","chī","ăn"],["中餐","zhōngcān","món Trung Quốc"],["吧","ba","nhé"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "好啊，不过我肚子不太舒服，不敢吃辣的。",
+   "py": "Hǎo a, búguò wǒ dùzi bú tài shūfu, bù gǎn chī là de.",
+   "vi": "Được đấy, nhưng bụng mình hơi khó chịu, mình không dám ăn cay.",
+   "tokens": [["好","hǎo","được"],["啊","a","đấy"],["，"],["不过","búguò","nhưng"],["我","wǒ","mình"],["肚子","dùzi","bụng"],["不","bú","không"],["太","tài","lắm"],["舒服","shūfu","dễ chịu"],["，"],["不","bù","không"],["敢","gǎn","dám"],["吃","chī","ăn"],["辣","là","cay"],["的","de","đồ (lược danh từ)"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "那咱们各点各的。我想吃辣子鸡，你点清淡的面条，怎么样？",
+   "py": "Nà zánmen gè diǎn gè de. Wǒ xiǎng chī làzǐjī, nǐ diǎn qīngdàn de miàntiáo, zěnmeyàng?",
+   "vi": "Vậy mỗi người gọi món riêng. Mình muốn ăn gà xào ớt khô, bạn gọi mì thanh đạm nhé, được không?",
+   "tokens": [["那","nà","vậy"],["咱们","zánmen","chúng ta"],["各","gè","mỗi người"],["点","diǎn","gọi món"],["各","gè","của riêng mình"],["的","de","phần (lược danh từ)"],["。"],["我","wǒ","mình"],["想","xiǎng","muốn"],["吃","chī","ăn"],["辣子鸡","làzǐjī","gà xào ớt khô"],["，"],["你","nǐ","bạn"],["点","diǎn","gọi món"],["清淡","qīngdàn","thanh đạm"],["的","de","(trợ từ)"],["面条","miàntiáo","mì"],["，"],["怎么样","zěnmeyàng","thế nào"],["？"]]
+  },
+  {
+   "s": "A",
+   "zh": "好，面条少放油，也别太咸。我们要等多久？",
+   "py": "Hǎo, miàntiáo shǎo fàng yóu, yě bié tài xián. Wǒmen yào děng duō jiǔ?",
+   "vi": "Được, mì cho ít dầu và đừng mặn quá. Chúng ta phải đợi bao lâu?",
+   "tokens": [["好","hǎo","được"],["，"],["面条","miàntiáo","mì"],["少","shǎo","ít"],["放","fàng","cho vào"],["油","yóu","dầu"],["，"],["也","yě","cũng"],["别","bié","đừng"],["太","tài","quá"],["咸","xián","mặn"],["。"],["我们","wǒmen","chúng ta"],["要","yào","phải"],["等","děng","đợi"],["多久","duō jiǔ","bao lâu"],["？"]]
+  },
+  {
+   "s": "C",
+   "zh": "服务员说至少要等二十分钟。我们先找座位吧。",
+   "py": "Fúwùyuán shuō zhìshǎo yào děng èrshí fēnzhōng. Wǒmen xiān zhǎo zuòwèi ba.",
+   "vi": "Nhân viên nói phải đợi ít nhất hai mươi phút. Chúng ta tìm chỗ ngồi trước nhé.",
+   "tokens": [["服务员","fúwùyuán","nhân viên phục vụ"],["说","shuō","nói"],["至少","zhìshǎo","ít nhất"],["要","yào","phải"],["等","děng","đợi"],["二十","èrshí","hai mươi"],["分钟","fēnzhōng","phút"],["。"],["我们","wǒmen","chúng ta"],["先","xiān","trước"],["找","zhǎo","tìm"],["座位","zuòwèi","chỗ ngồi"],["吧","ba","nhé"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "靠窗的桌子够大的，三个人坐得下。",
+   "py": "Kào chuāng de zhuōzi gòu dà de, sān ge rén zuò de xià.",
+   "vi": "Bàn cạnh cửa sổ khá lớn, ba người ngồi vừa.",
+   "tokens": [["靠","kào","sát"],["窗","chuāng","cửa sổ"],["的","de","(trợ từ)"],["桌子","zhuōzi","bàn"],["够","gòu","khá"],["大","dà","lớn"],["的","de","(trợ từ nhấn mạnh)"],["，"],["三","sān","ba"],["个","ge","người (lượng từ)"],["人","rén","người"],["坐","zuò","ngồi"],["得","de","có thể (bổ ngữ khả năng)"],["下","xià","vừa chỗ"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "那就坐这儿。要不要再点一碗汤？",
+   "py": "Nà jiù zuò zhèr. Yào bu yào zài diǎn yì wǎn tāng?",
+   "vi": "Vậy ngồi đây đi. Có gọi thêm một bát canh không?",
+   "tokens": [["那","nà","vậy"],["就","jiù","thì"],["坐","zuò","ngồi"],["这儿","zhèr","ở đây"],["。"],["要","yào","muốn"],["不","bu","không (hỏi lựa chọn)"],["要","yào","muốn"],["再","zài","thêm"],["点","diǎn","gọi món"],["一","yì","một"],["碗","wǎn","bát"],["汤","tāng","canh"],["？"]]
+  },
+  {
+   "s": "C",
+   "zh": "一大碗汤够我们三个人喝了，不用各点一碗。",
+   "py": "Yí dà wǎn tāng gòu wǒmen sān ge rén hē le, bú yòng gè diǎn yì wǎn.",
+   "vi": "Một bát canh lớn đủ cho ba chúng ta rồi, không cần mỗi người gọi một bát.",
+   "tokens": [["一","yí","một"],["大","dà","lớn"],["碗","wǎn","bát"],["汤","tāng","canh"],["够","gòu","đủ"],["我们","wǒmen","chúng ta"],["三","sān","ba"],["个","ge","người (lượng từ)"],["人","rén","người"],["喝","hē","uống"],["了","le","rồi"],["，"],["不","bú","không"],["用","yòng","cần"],["各","gè","mỗi người"],["点","diǎn","gọi món"],["一","yì","một"],["碗","wǎn","bát"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "等大家吃完了再付钱吧，今天我请客。",
+   "py": "Děng dàjiā chī wán le zài fù qián ba, jīntiān wǒ qǐngkè.",
+   "vi": "Đợi mọi người ăn xong rồi hãy trả tiền nhé, hôm nay mình mời.",
+   "tokens": [["等","děng","đợi đến khi"],["大家","dàjiā","mọi người"],["吃","chī","ăn"],["完","wán","xong"],["了","le","rồi"],["再","zài","rồi mới"],["付","fù","trả"],["钱","qián","tiền"],["吧","ba","nhé"],["，"],["今天","jīntiān","hôm nay"],["我","wǒ","mình"],["请客","qǐngkè","mời ăn"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢！下次我们再聚餐，我来请大家。",
+   "py": "Xièxie! Xià cì wǒmen zài jùcān, wǒ lái qǐng dàjiā.",
+   "vi": "Cảm ơn! Lần sau chúng ta lại tụ tập ăn uống, mình sẽ mời mọi người.",
+   "tokens": [["谢谢","xièxie","cảm ơn"],["！"],["下次","xià cì","lần sau"],["我们","wǒmen","chúng ta"],["再","zài","lại"],["聚餐","jùcān","tụ tập ăn uống"],["，"],["我","wǒ","mình"],["来","lái","sẽ (nhận làm)"],["请","qǐng","mời"],["大家","dàjiā","mọi người"],["。"]]
+  },
+  {
+   "s": "C",
+   "zh": "那我去叫服务员，给自己点一份饺子，再告诉他你们要吃什么。",
+   "py": "Nà wǒ qù jiào fúwùyuán, gěi zìjǐ diǎn yí fèn jiǎozi, zài gàosu tā nǐmen yào chī shénme.",
+   "vi": "Vậy mình gọi nhân viên, gọi một phần sủi cảo cho mình rồi nói với anh ấy các bạn muốn ăn gì.",
+   "tokens": [["那","nà","vậy"],["我","wǒ","mình"],["去","qù","đi"],["叫","jiào","gọi"],["服务员","fúwùyuán","nhân viên phục vụ"],["，"],["给","gěi","cho"],["自己","zìjǐ","bản thân"],["点","diǎn","gọi món"],["一","yí","một"],["份","fèn","phần (lượng từ)"],["饺子","jiǎozi","sủi cảo"],["，"],["再","zài","rồi"],["告诉","gàosu","nói cho"],["他","tā","anh ấy"],["你们","nǐmen","các bạn"],["要","yào","muốn"],["吃","chī","ăn"],["什么","shénme","gì"],["。"]]
+  }
+ ],
+ "questions": [
+  { "q": "Vì sao Minh không dám ăn cay?", "choices": ["Không thích thịt gà", "Bụng đang khó chịu", "Sợ món ăn đắt", "Đã ăn cay buổi sáng"], "answer": 1 },
+  { "q": "Theo nhân viên, cả nhóm phải đợi ít nhất bao lâu?", "choices": ["Năm phút", "Mười phút", "Mười lăm phút", "Hai mươi phút"], "answer": 3 },
+  { "q": "Cả nhóm chọn chỗ ngồi ở đâu?", "choices": ["Ngoài cửa", "Trên tầng hai", "Cạnh cửa sổ", "Gần bếp"], "answer": 2 },
+  { "q": "Ai nói sẽ mời cả nhóm bữa trưa hôm nay?", "choices": ["Lý Na", "Minh", "Trương Hạo", "Mỗi người tự trả tiền"], "answer": 0 }
+ ],
+ "patterns": [
+  { "zh": "至少……", "vi": "Ít nhất …; nêu giới hạn thấp nhất về số lượng hoặc thời gian.", "line": 4 },
+  { "zh": "够＋形容词＋的", "vi": "Khá/thật …; nhấn mạnh mức độ. Ở dòng 8, 够 dùng như động từ, nghĩa là đủ cho ba người uống.", "line": 5 },
+  { "zh": "各……各的", "vi": "Mỗi người tự làm phần của mình; 各点各的 là mỗi người chọn món riêng.", "line": 2 },
+  { "zh": "等……再……", "vi": "Đợi đến khi … rồi mới …; xác định việc xảy ra trước và sau.", "line": 8 }
+ ],
+ "retell": {
+  "zh": "张浩安排大家一起吃{午餐}。阮明肚子不舒服，不敢吃辣的，所以大家各点各的。服务员说{至少}要等二十分钟，他们先找{座位}。靠窗的桌子够大，他们还打算合点一碗{汤}。李娜说等大家吃完再{付}钱，今天她请客，阮明打算下次请大家。",
+  "vi": "Trương Hạo sắp xếp cho cả nhóm ăn trưa. Minh khó chịu trong bụng, không dám ăn cay nên mọi người chọn món riêng. Nhân viên nói phải đợi ít nhất hai mươi phút, họ tìm chỗ ngồi trước. Bàn cạnh cửa sổ khá lớn, họ còn định gọi chung một bát canh. Lý Na nói ăn xong mới trả tiền, hôm nay cô mời; Minh dự định mời mọi người lần sau."
+ }
+}

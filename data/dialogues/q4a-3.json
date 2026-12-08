@@ -1,0 +1,96 @@
+{
+ "id": "q4a-3",
+ "scene": "Minh trao đổi với Trương Hạo về chiếc đèn bàn mua trên mạng, địa chỉ giao hàng bị ghi sai và cách sử dụng ứng dụng mua sắm.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "张浩", "voice": "zh-CN-YunjianNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，我昨天网购了一盏台灯，可是还没收到。",
+   "py": "Zhāng Hào, wǒ zuótiān wǎnggòu le yì zhǎn táidēng, kěshì hái méi shōudào.",
+   "vi": "Trương Hạo, hôm qua mình mua một chiếc đèn bàn trên mạng nhưng vẫn chưa nhận được.",
+   "tokens": [["张浩","Zhāng Hào","Trương Hạo"],["，"],["我","wǒ","mình"],["昨天","zuótiān","hôm qua"],["网购","wǎnggòu","mua trên mạng"],["了","le","đã"],["一","yì","một"],["盏","zhǎn","chiếc (lượng từ đèn)"],["台灯","táidēng","đèn bàn"],["，"],["可是","kěshì","nhưng"],["还","hái","vẫn"],["没","méi","chưa"],["收到","shōudào","nhận được"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "你在这个软件里查过快递吗？",
+   "py": "Nǐ zài zhège ruǎnjiàn lǐ chá guo kuàidì ma?",
+   "vi": "Bạn đã tra thông tin giao hàng trong ứng dụng này chưa?",
+   "tokens": [["你","nǐ","bạn"],["在","zài","trong"],["这个","zhège","này"],["软件","ruǎnjiàn","ứng dụng"],["里","lǐ","bên trong"],["查","chá","tra cứu"],["过","guo","đã từng"],["快递","kuàidì","chuyển phát nhanh"],["吗","ma","chưa (hỏi)"],["？"]]
+  },
+  {
+   "s": "A",
+   "zh": "查过了。我发现地址写错了，于是联系店家改了地址。",
+   "py": "Chá guo le. Wǒ fāxiàn dìzhǐ xiě cuò le, yúshì liánxì diànjiā gǎi le dìzhǐ.",
+   "vi": "Mình tra rồi. Mình phát hiện ghi sai địa chỉ nên đã liên hệ cửa hàng để đổi địa chỉ.",
+   "tokens": [["查","chá","tra cứu"],["过","guo","đã"],["了","le","rồi"],["。"],["我","wǒ","mình"],["发现","fāxiàn","phát hiện"],["地址","dìzhǐ","địa chỉ"],["写","xiě","ghi"],["错","cuò","sai"],["了","le","rồi"],["，"],["于是","yúshì","thế là"],["联系","liánxì","liên hệ"],["店家","diànjiā","cửa hàng"],["改","gǎi","đổi"],["了","le","đã"],["地址","dìzhǐ","địa chỉ"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "那就好。这个软件不仅能购物，还能直接跟店家聊天。",
+   "py": "Nà jiù hǎo. Zhège ruǎnjiàn bùjǐn néng gòuwù, hái néng zhíjiē gēn diànjiā liáotiān.",
+   "vi": "Vậy thì tốt. Ứng dụng này không chỉ dùng để mua sắm mà còn có thể trò chuyện trực tiếp với cửa hàng.",
+   "tokens": [["那","nà","vậy"],["就","jiù","thì"],["好","hǎo","tốt"],["。"],["这个","zhège","này"],["软件","ruǎnjiàn","ứng dụng"],["不仅","bùjǐn","không chỉ"],["能","néng","có thể"],["购物","gòuwù","mua sắm"],["，"],["还","hái","còn"],["能","néng","có thể"],["直接","zhíjiē","trực tiếp"],["跟","gēn","với"],["店家","diànjiā","cửa hàng"],["聊天","liáotiān","trò chuyện"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "方便是方便，不过我还不太熟悉。买东西时能扫码支付吗？",
+   "py": "Fāngbiàn shì fāngbiàn, búguò wǒ hái bú tài shúxi. Mǎi dōngxi shí néng sǎomǎ zhīfù ma?",
+   "vi": "Tiện thì tiện thật, nhưng mình vẫn chưa quen lắm. Khi mua đồ có thể quét mã thanh toán không?",
+   "tokens": [["方便","fāngbiàn","tiện"],["是","shì","thì (thừa nhận)"],["方便","fāngbiàn","tiện"],["，"],["不过","búguò","nhưng"],["我","wǒ","mình"],["还","hái","vẫn"],["不","bú","chưa"],["太","tài","lắm"],["熟悉","shúxi","quen thuộc"],["。"],["买","mǎi","mua"],["东西","dōngxi","đồ"],["时","shí","khi"],["能","néng","có thể"],["扫码","sǎomǎ","quét mã"],["支付","zhīfù","thanh toán"],["吗","ma","không (hỏi)"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "可以。在电脑上结账时，用手机扫付款码就行。",
+   "py": "Kěyǐ. Zài diànnǎo shang jiézhàng shí, yòng shǒujī sǎo fùkuǎnmǎ jiù xíng.",
+   "vi": "Được. Khi thanh toán trên máy tính, dùng điện thoại quét mã thanh toán là được.",
+   "tokens": [["可以","kěyǐ","được"],["。"],["在","zài","ở"],["电脑","diànnǎo","máy tính"],["上","shang","trên"],["结账","jiézhàng","thanh toán"],["时","shí","khi"],["，"],["用","yòng","dùng"],["手机","shǒujī","điện thoại"],["扫","sǎo","quét"],["付款码","fùkuǎnmǎ","mã thanh toán"],["就","jiù","là"],["行","xíng","được"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "我昨天用了银行卡，下次试试扫码。密码要告诉店家吗？",
+   "py": "Wǒ zuótiān yòng le yínhángkǎ, xià cì shìshi sǎomǎ. Mìmǎ yào gàosu diànjiā ma?",
+   "vi": "Hôm qua mình dùng thẻ ngân hàng, lần sau sẽ thử quét mã. Có cần nói mật khẩu cho cửa hàng không?",
+   "tokens": [["我","wǒ","mình"],["昨天","zuótiān","hôm qua"],["用","yòng","dùng"],["了","le","đã"],["银行卡","yínhángkǎ","thẻ ngân hàng"],["，"],["下次","xià cì","lần sau"],["试试","shìshi","thử xem"],["扫码","sǎomǎ","quét mã"],["。"],["密码","mìmǎ","mật khẩu"],["要","yào","cần"],["告诉","gàosu","nói cho"],["店家","diànjiā","cửa hàng"],["吗","ma","không (hỏi)"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "不用！要保护好个人信息，别随便把密码告诉别人。",
+   "py": "Bú yòng! Yào bǎohù hǎo gèrén xìnxī, bié suíbiàn bǎ mìmǎ gàosu biérén.",
+   "vi": "Không cần! Phải bảo vệ thông tin cá nhân, đừng tùy tiện nói mật khẩu cho người khác.",
+   "tokens": [["不","bú","không"],["用","yòng","cần"],["！"],["要","yào","phải"],["保护","bǎohù","bảo vệ"],["好","hǎo","cẩn thận"],["个人","gèrén","cá nhân"],["信息","xìnxī","thông tin"],["，"],["别","bié","đừng"],["随便","suíbiàn","tùy tiện"],["把","bǎ","(đưa tân ngữ lên trước)"],["密码","mìmǎ","mật khẩu"],["告诉","gàosu","nói cho"],["别人","biérén","người khác"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。店家说周末也送货，甚至晚上也能送。我选了今晚。",
+   "py": "Míngbai le. Diànjiā shuō zhōumò yě sòng huò, shènzhì wǎnshang yě néng sòng. Wǒ xuǎn le jīnwǎn.",
+   "vi": "Mình hiểu rồi. Cửa hàng nói cuối tuần cũng giao hàng, thậm chí buổi tối cũng giao được. Mình chọn giao tối nay.",
+   "tokens": [["明白","míngbai","hiểu"],["了","le","rồi"],["。"],["店家","diànjiā","cửa hàng"],["说","shuō","nói"],["周末","zhōumò","cuối tuần"],["也","yě","cũng"],["送","sòng","giao"],["货","huò","hàng"],["，"],["甚至","shènzhì","thậm chí"],["晚上","wǎnshang","buổi tối"],["也","yě","cũng"],["能","néng","có thể"],["送","sòng","giao"],["。"],["我","wǒ","mình"],["选","xuǎn","chọn"],["了","le","đã"],["今晚","jīnwǎn","tối nay"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "那你先问清楚大概几点到，别一直在家等。",
+   "py": "Nà nǐ xiān wèn qīngchu dàgài jǐ diǎn dào, bié yìzhí zài jiā děng.",
+   "vi": "Vậy bạn hỏi rõ khoảng mấy giờ hàng đến trước đi, đừng cứ ở nhà chờ mãi.",
+   "tokens": [["那","nà","vậy"],["你","nǐ","bạn"],["先","xiān","trước"],["问","wèn","hỏi"],["清楚","qīngchu","rõ"],["大概","dàgài","khoảng"],["几","jǐ","mấy"],["点","diǎn","giờ"],["到","dào","đến"],["，"],["别","bié","đừng"],["一直","yìzhí","suốt"],["在","zài","ở"],["家","jiā","nhà"],["等","děng","đợi"],["。"]]
+  }
+ ],
+ "questions": [
+  { "q": "Vì sao Minh liên hệ cửa hàng?", "choices": ["Muốn mua thêm đèn", "Muốn đổi màu đèn", "Không nhớ mật khẩu", "Phát hiện đã ghi sai địa chỉ"], "answer": 3 },
+  { "q": "Ngoài mua sắm, ứng dụng còn giúp làm gì?", "choices": ["Đặt lịch khám bệnh", "Học lái xe", "Trò chuyện trực tiếp với cửa hàng", "Đăng ký môn học"], "answer": 2 },
+  { "q": "Trương Hạo nói gì về mật khẩu?", "choices": ["Không tùy tiện nói cho người khác", "Gửi cho cửa hàng trước khi mua", "Viết trên gói hàng", "Nói cho người giao hàng"], "answer": 0 },
+  { "q": "Minh đã chọn giao đèn lúc nào?", "choices": ["Sáng mai", "Tối nay", "Trưa thứ hai", "Chiều tuần sau"], "answer": 1 }
+ ],
+ "patterns": [
+  { "zh": "……是……，不过……", "vi": "… thì … thật, nhưng …; thừa nhận một mặt rồi nêu hạn chế.", "line": 4 },
+  { "zh": "不仅……，还……", "vi": "Không chỉ … mà còn …; bổ sung ý ở mức cao hơn.", "line": 3 },
+  { "zh": "……，甚至……", "vi": "… thậm chí …; đưa thêm trường hợp vượt mong đợi.", "line": 8 },
+  { "zh": "……，于是……", "vi": "… thế là …; nối tình huống với hành động xảy ra tiếp theo.", "line": 2 }
+ ],
+ "retell": {
+  "zh": "阮明{网购}了一盏台灯。他查{快递}时发现地址写错了，于是联系店家改了地址。张浩告诉他，这个{软件}还能直接跟店家聊天，也能用手机{扫码}支付。张浩提醒他不要随便把{密码}告诉别人。阮明选了今晚收货。",
+  "vi": "Minh mua một chiếc đèn bàn trên mạng. Khi tra thông tin giao hàng, Minh phát hiện ghi sai địa chỉ nên đã liên hệ cửa hàng để đổi. Trương Hạo cho biết ứng dụng này còn có thể trò chuyện trực tiếp với cửa hàng và dùng điện thoại quét mã thanh toán. Trương Hạo nhắc Minh không tùy tiện nói mật khẩu cho người khác. Minh chọn nhận hàng tối nay."
+ }
+}

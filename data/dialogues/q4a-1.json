@@ -1,0 +1,96 @@
+{
+ "id": "q4a-1",
+ "scene": "Minh vừa nhận thông báo nhập học ở Bắc Kinh, nhờ Lý Na góp ý chọn môn và làm quen với cuộc sống ở trường.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "李娜", "voice": "zh-CN-XiaoxiaoNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，我收到入学通知了，下周去学校交材料。",
+   "py": "Lǐ Nà, wǒ shōudào rùxué tōngzhī le, xià zhōu qù xuéxiào jiāo cáiliào.",
+   "vi": "Lý Na, mình nhận được thông báo nhập học rồi, tuần sau mình đến trường nộp hồ sơ.",
+   "tokens": [["李娜","Lǐ Nà","Lý Na"],["，"],["我","wǒ","mình"],["收到","shōudào","nhận được"],["入学","rùxué","nhập học"],["通知","tōngzhī","thông báo"],["了","le","rồi"],["，"],["下周","xià zhōu","tuần sau"],["去","qù","đi"],["学校","xuéxiào","trường học"],["交","jiāo","nộp"],["材料","cáiliào","hồ sơ"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "太好了！你选好专业了吗？",
+   "py": "Tài hǎo le! Nǐ xuǎn hǎo zhuānyè le ma?",
+   "vi": "Tốt quá! Bạn chọn ngành học xong chưa?",
+   "tokens": [["太","tài","quá"],["好","hǎo","tốt"],["了","le","rồi"],["！"],["你","nǐ","bạn"],["选","xuǎn","chọn"],["好","hǎo","xong"],["专业","zhuānyè","ngành học"],["了","le","rồi"],["吗","ma","chưa (hỏi)"],["？"]]
+  },
+  {
+   "s": "A",
+   "zh": "我想学国际贸易，不过还没选课程。",
+   "py": "Wǒ xiǎng xué guójì màoyì, búguò hái méi xuǎn kèchéng.",
+   "vi": "Mình muốn học thương mại quốc tế, nhưng chưa chọn môn học.",
+   "tokens": [["我","wǒ","mình"],["想","xiǎng","muốn"],["学","xué","học"],["国际","guójì","quốc tế"],["贸易","màoyì","thương mại"],["，"],["不过","búguò","nhưng"],["还","hái","vẫn"],["没","méi","chưa"],["选","xuǎn","chọn"],["课程","kèchéng","môn học"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "你可以先听两节课。要是觉得太难，就换一门。",
+   "py": "Nǐ kěyǐ xiān tīng liǎng jié kè. Yàoshi juéde tài nán, jiù huàn yì mén.",
+   "vi": "Bạn có thể nghe thử hai tiết trước. Nếu thấy khó quá thì đổi môn khác.",
+   "tokens": [["你","nǐ","bạn"],["可以","kěyǐ","có thể"],["先","xiān","trước"],["听","tīng","nghe"],["两","liǎng","hai"],["节","jié","tiết (lượng từ)"],["课","kè","bài giảng"],["。"],["要是","yàoshi","nếu"],["觉得","juéde","cảm thấy"],["太","tài","quá"],["难","nán","khó"],["，"],["就","jiù","thì"],["换","huàn","đổi"],["一","yì","một"],["门","mén","môn (lượng từ)"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "我一方面想学专业知识，另一方面也想练习口语。",
+   "py": "Wǒ yì fāngmiàn xiǎng xué zhuānyè zhīshi, lìng yì fāngmiàn yě xiǎng liànxí kǒuyǔ.",
+   "vi": "Một mặt mình muốn học kiến thức chuyên ngành, mặt khác cũng muốn luyện nói.",
+   "tokens": [["我","wǒ","mình"],["一方面","yì fāngmiàn","một mặt"],["想","xiǎng","muốn"],["学","xué","học"],["专业","zhuānyè","chuyên ngành"],["知识","zhīshi","kiến thức"],["，"],["另一方面","lìng yì fāngmiàn","mặt khác"],["也","yě","cũng"],["想","xiǎng","muốn"],["练习","liànxí","luyện tập"],["口语","kǒuyǔ","khẩu ngữ"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "那就参加学校的交流活动，任何学生都可以报名。",
+   "py": "Nà jiù cānjiā xuéxiào de jiāoliú huódòng, rènhé xuésheng dōu kěyǐ bàomíng.",
+   "vi": "Vậy hãy tham gia hoạt động giao lưu của trường, sinh viên nào cũng có thể đăng ký.",
+   "tokens": [["那","nà","vậy"],["就","jiù","thì"],["参加","cānjiā","tham gia"],["学校","xuéxiào","trường học"],["的","de","của"],["交流","jiāoliú","giao lưu"],["活动","huódòng","hoạt động"],["，"],["任何","rènhé","bất kỳ"],["学生","xuésheng","sinh viên"],["都","dōu","đều"],["可以","kěyǐ","có thể"],["报名","bàomíng","đăng ký"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "我刚来北京，还不太适应这里的生活。",
+   "py": "Wǒ gāng lái Běijīng, hái bú tài shìyìng zhèlǐ de shēnghuó.",
+   "vi": "Mình mới đến Bắc Kinh, vẫn chưa quen lắm với cuộc sống ở đây.",
+   "tokens": [["我","wǒ","mình"],["刚","gāng","vừa mới"],["来","lái","đến"],["北京","Běijīng","Bắc Kinh"],["，"],["还","hái","vẫn"],["不","bú","chưa"],["太","tài","lắm"],["适应","shìyìng","thích nghi"],["这里","zhèlǐ","ở đây"],["的","de","(trợ từ)"],["生活","shēnghuó","cuộc sống"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "别着急，随着朋友越来越多，你会慢慢习惯的。",
+   "py": "Bié zháojí, suízhe péngyou yuè lái yuè duō, nǐ huì mànmàn xíguàn de.",
+   "vi": "Đừng sốt ruột, khi có ngày càng nhiều bạn bè, bạn sẽ dần quen thôi.",
+   "tokens": [["别","bié","đừng"],["着急","zháojí","sốt ruột"],["，"],["随着","suízhe","cùng với"],["朋友","péngyou","bạn bè"],["越来越","yuè lái yuè","ngày càng"],["多","duō","nhiều"],["，"],["你","nǐ","bạn"],["会","huì","sẽ"],["慢慢","mànmàn","dần dần"],["习惯","xíguàn","quen"],["的","de","thôi (khẳng định)"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "对了，申请奖学金需要准备什么材料？",
+   "py": "Duì le, shēnqǐng jiǎngxuéjīn xūyào zhǔnbèi shénme cáiliào?",
+   "vi": "À này, xin học bổng thì cần chuẩn bị những giấy tờ gì?",
+   "tokens": [["对了","duì le","à này"],["，"],["申请","shēnqǐng","xin"],["奖学金","jiǎngxuéjīn","học bổng"],["需要","xūyào","cần"],["准备","zhǔnbèi","chuẩn bị"],["什么","shénme","gì"],["材料","cáiliào","hồ sơ"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "先去学校网站看看要求吧。获得奖学金能减轻经济压力。",
+   "py": "Xiān qù xuéxiào wǎngzhàn kànkan yāoqiú ba. Huòdé jiǎngxuéjīn néng jiǎnqīng jīngjì yālì.",
+   "vi": "Trước tiên hãy xem yêu cầu trên trang web của trường nhé. Nhận được học bổng sẽ giúp giảm áp lực tài chính.",
+   "tokens": [["先","xiān","trước tiên"],["去","qù","vào"],["学校","xuéxiào","trường học"],["网站","wǎngzhàn","trang web"],["看看","kànkan","xem thử"],["要求","yāoqiú","yêu cầu"],["吧","ba","nhé"],["。"],["获得","huòdé","nhận được"],["奖学金","jiǎngxuéjīn","học bổng"],["能","néng","có thể"],["减轻","jiǎnqīng","giảm bớt"],["经济","jīngjì","tài chính"],["压力","yālì","áp lực"],["。"]]
+  }
+ ],
+ "questions": [
+  { "q": "Tuần sau Minh đến trường để làm gì?", "choices": ["Nhận học bổng", "Thi nói", "Nộp hồ sơ", "Gặp bạn cũ"], "answer": 2 },
+  { "q": "Minh muốn học ngành nào?", "choices": ["Thương mại quốc tế", "Y học", "Du lịch", "Máy tính"], "answer": 0 },
+  { "q": "Ai có thể đăng ký hoạt động giao lưu của trường?", "choices": ["Chỉ sinh viên mới", "Chỉ sinh viên Trung Quốc", "Chỉ người có học bổng", "Bất kỳ sinh viên nào"], "answer": 3 },
+  { "q": "Lý Na khuyên Minh tìm yêu cầu xin học bổng ở đâu trước?", "choices": ["Trong thư viện", "Trên trang web của trường", "Ở căng tin", "Tại ký túc xá"], "answer": 1 }
+ ],
+ "patterns": [
+  { "zh": "任何……都……", "vi": "Bất kỳ … cũng …; nhấn mạnh không có ngoại lệ.", "line": 5 },
+  { "zh": "要是……，就……", "vi": "Nếu … thì …; nêu giả thiết và kết quả.", "line": 3 },
+  { "zh": "随着……，……", "vi": "Cùng với sự thay đổi của …, … cũng thay đổi.", "line": 7 },
+  { "zh": "一方面……，另一方面……", "vi": "Một mặt …, mặt khác …; trình bày hai mặt song song.", "line": 4 }
+ ],
+ "retell": {
+  "zh": "阮明收到{入学}通知，下周要去学校交{材料}。他想学国际贸易，也想练习口语。李娜建议他参加学校的{交流}活动。阮明还不太{适应}北京的生活，也想了解怎样申请{奖学金}。",
+  "vi": "Minh nhận được thông báo nhập học, tuần sau sẽ đến trường nộp hồ sơ. Minh muốn học thương mại quốc tế và luyện nói. Lý Na gợi ý Minh tham gia hoạt động giao lưu của trường. Minh vẫn chưa quen lắm với cuộc sống ở Bắc Kinh và cũng muốn tìm hiểu cách xin học bổng."
+ }
+}

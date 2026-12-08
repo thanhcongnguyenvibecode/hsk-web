@@ -1,0 +1,319 @@
+{
+ "id": "q4a-6",
+ "scene": "Minh đến bệnh viện vì ho nhiều hơn trước. Lý Na đến gặp Minh ở sảnh và cùng hỏi y tá cách đăng ký khám.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "李娜", "voice": "zh-CN-XiaoxiaoNeural" },
+  "C": { "name": "护士", "voice": "zh-CN-XiaoyiNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "我在大厅等你。我昨天只是偶尔咳嗽，今天咳得很厉害。",
+   "py": "Wǒ zài dàtīng děng nǐ. Wǒ zuótiān zhǐ shì ǒu'ěr késou, jīntiān ké de hěn lìhai.",
+   "vi": "Mình đang đợi cậu ở sảnh. Hôm qua mình chỉ thỉnh thoảng ho, hôm nay ho dữ lắm.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["在","zài","ở"],
+    ["大厅","dàtīng","sảnh"],
+    ["等","děng","đợi"],
+    ["你","nǐ","cậu"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["昨天","zuótiān","hôm qua"],
+    ["只","zhǐ","chỉ"],
+    ["是","shì","là"],
+    ["偶尔","ǒu'ěr","thỉnh thoảng"],
+    ["咳嗽","késou","ho"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["咳","ké","ho"],
+    ["得","de","đến mức"],
+    ["很","hěn","rất"],
+    ["厉害","lìhai","dữ dội"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我到了。你昨晚睡得怎么样？",
+   "py": "Wǒ dào le. Nǐ zuówǎn shuì de zěnmeyàng?",
+   "vi": "Mình đến rồi. Tối qua cậu ngủ thế nào?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["到","dào","đến"],
+    ["了","le","rồi"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["昨晚","zuówǎn","tối qua"],
+    ["睡","shuì","ngủ"],
+    ["得","de","(nối bổ ngữ)"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "夜里醒了三次，早上也觉得难受。谢谢你陪我来。",
+   "py": "Yèli xǐng le sān cì, zǎoshang yě juéde nánshòu. Xièxie nǐ péi wǒ lái.",
+   "vi": "Ban đêm mình tỉnh giấc ba lần, sáng cũng thấy khó chịu. Cảm ơn cậu đã đến cùng mình.",
+   "tokens": [
+    ["夜里","yèli","ban đêm"],
+    ["醒","xǐng","tỉnh giấc"],
+    ["了","le","đã"],
+    ["三","sān","ba"],
+    ["次","cì","lần"],
+    ["，"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["也","yě","cũng"],
+    ["觉得","juéde","cảm thấy"],
+    ["难受","nánshòu","khó chịu"],
+    ["。"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["你","nǐ","cậu"],
+    ["陪","péi","đi cùng"],
+    ["我","wǒ","mình"],
+    ["来","lái","đến"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有什么好客气的？先问问护士在哪儿挂号吧。",
+   "py": "Yǒu shénme hǎo kèqi de? Xiān wènwen hùshi zài nǎr guàhào ba.",
+   "vi": "Có gì mà phải khách sáo? Hỏi y tá xem đăng ký khám ở đâu trước nhé.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["好","hǎo","đáng để"],
+    ["客气","kèqi","khách sáo"],
+    ["的","de","(trợ từ)"],
+    ["？"],
+    ["先","xiān","trước"],
+    ["问问","wènwen","hỏi thử"],
+    ["护士","hùshi","y tá"],
+    ["在","zài","ở"],
+    ["哪儿","nǎr","đâu"],
+    ["挂号","guàhào","đăng ký khám"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "护士，您好！我第一次来，要先做什么？",
+   "py": "Hùshi, nín hǎo! Wǒ dì yī cì lái, yào xiān zuò shénme?",
+   "vi": "Chào chị y tá! Đây là lần đầu tôi đến, tôi cần làm gì trước?",
+   "tokens": [
+    ["护士","hùshi","y tá"],
+    ["，"],
+    ["您","nín","chị"],
+    ["好","hǎo","chào"],
+    ["！"],
+    ["我","wǒ","tôi"],
+    ["第一","dì yī","đầu tiên"],
+    ["次","cì","lần"],
+    ["来","lái","đến"],
+    ["，"],
+    ["要","yào","cần"],
+    ["先","xiān","trước"],
+    ["做","zuò","làm"],
+    ["什么","shénme","gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "请先填这张表，写上姓名、国籍和家庭地址。",
+   "py": "Qǐng xiān tián zhè zhāng biǎo, xiě shang xìngmíng, guójí hé jiātíng dìzhǐ.",
+   "vi": "Anh điền phiếu này trước nhé, ghi họ tên, quốc tịch và địa chỉ nhà.",
+   "tokens": [
+    ["请","qǐng","xin mời"],
+    ["先","xiān","trước"],
+    ["填","tián","điền"],
+    ["这","zhè","này"],
+    ["张","zhāng","(lượng từ tờ)"],
+    ["表","biǎo","phiếu"],
+    ["，"],
+    ["写","xiě","ghi"],
+    ["上","shang","vào"],
+    ["姓名","xìngmíng","họ tên"],
+    ["、"],
+    ["国籍","guójí","quốc tịch"],
+    ["和","hé","và"],
+    ["家庭","jiātíng","gia đình"],
+    ["地址","dìzhǐ","địa chỉ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我住在朋友家，地址写现在住的地方吗？",
+   "py": "Wǒ zhù zài péngyou jiā, dìzhǐ xiě xiànzài zhù de dìfang ma?",
+   "vi": "Tôi đang ở nhà bạn, phần địa chỉ ghi nơi đang ở phải không?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["住","zhù","ở"],
+    ["在","zài","tại"],
+    ["朋友","péngyou","bạn"],
+    ["家","jiā","nhà"],
+    ["，"],
+    ["地址","dìzhǐ","địa chỉ"],
+    ["写","xiě","ghi"],
+    ["现在","xiànzài","hiện tại"],
+    ["住","zhù","ở"],
+    ["的","de","(nối định ngữ)"],
+    ["地方","dìfang","nơi"],
+    ["吗","ma","phải không"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "对。请把情况写清楚，好让医生了解你哪里不舒服。",
+   "py": "Duì. Qǐng bǎ qíngkuàng xiě qīngchu, hǎo ràng yīshēng liǎojiě nǐ nǎlǐ bù shūfu.",
+   "vi": "Đúng rồi. Anh ghi rõ tình trạng để bác sĩ biết anh khó chịu ở đâu nhé.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["请","qǐng","xin hãy"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["情况","qíngkuàng","tình trạng"],
+    ["写","xiě","ghi"],
+    ["清楚","qīngchu","rõ ràng"],
+    ["，"],
+    ["好","hǎo","để tiện"],
+    ["让","ràng","để cho"],
+    ["医生","yīshēng","bác sĩ"],
+    ["了解","liǎojiě","biết rõ"],
+    ["你","nǐ","anh"],
+    ["哪里","nǎlǐ","chỗ nào"],
+    ["不","bù","không"],
+    ["舒服","shūfu","dễ chịu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "写好了。我去哪里排队呢？",
+   "py": "Xiě hǎo le. Wǒ qù nǎlǐ páiduì ne?",
+   "vi": "Tôi điền xong rồi. Tôi đến đâu xếp hàng vậy?",
+   "tokens": [
+    ["写","xiě","điền"],
+    ["好","hǎo","xong"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["去","qù","đến"],
+    ["哪里","nǎlǐ","đâu"],
+    ["排队","páiduì","xếp hàng"],
+    ["呢","ne","vậy"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "在左边的窗口。挂号以后，在旁边等医生叫你的名字。",
+   "py": "Zài zuǒbian de chuāngkǒu. Guàhào yǐhòu, zài pángbiān děng yīshēng jiào nǐ de míngzi.",
+   "vi": "Ở quầy bên trái. Đăng ký xong, anh đợi bên cạnh để bác sĩ gọi tên nhé.",
+   "tokens": [
+    ["在","zài","ở"],
+    ["左边","zuǒbian","bên trái"],
+    ["的","de","(nối định ngữ)"],
+    ["窗口","chuāngkǒu","quầy"],
+    ["。"],
+    ["挂号","guàhào","đăng ký khám"],
+    ["以后","yǐhòu","sau khi"],
+    ["，"],
+    ["在","zài","ở"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["等","děng","đợi"],
+    ["医生","yīshēng","bác sĩ"],
+    ["叫","jiào","gọi"],
+    ["你","nǐ","anh"],
+    ["的","de","của"],
+    ["名字","míngzi","tên"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我怕听不懂医生的话，能请你帮我翻译吗？",
+   "py": "Wǒ pà tīng bu dǒng yīshēng de huà, néng qǐng nǐ bāng wǒ fānyì ma?",
+   "vi": "Mình sợ không hiểu bác sĩ nói gì, cậu giúp mình phiên dịch được không?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["怕","pà","sợ"],
+    ["听","tīng","nghe"],
+    ["不","bu","không (bổ ngữ khả năng)"],
+    ["懂","dǒng","hiểu"],
+    ["医生","yīshēng","bác sĩ"],
+    ["的","de","của"],
+    ["话","huà","lời nói"],
+    ["，"],
+    ["能","néng","có thể"],
+    ["请","qǐng","nhờ"],
+    ["你","nǐ","cậu"],
+    ["帮","bāng","giúp"],
+    ["我","wǒ","mình"],
+    ["翻译","fānyì","phiên dịch"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然可以。你先坐下，我陪你一起等。",
+   "py": "Dāngrán kěyǐ. Nǐ xiān zuò xia, wǒ péi nǐ yìqǐ děng.",
+   "vi": "Tất nhiên rồi. Cậu ngồi xuống trước đi, mình đợi cùng cậu.",
+   "tokens": [
+    ["当然","dāngrán","tất nhiên"],
+    ["可以","kěyǐ","được"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["先","xiān","trước"],
+    ["坐","zuò","ngồi"],
+    ["下","xia","xuống"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["陪","péi","ở cùng"],
+    ["你","nǐ","cậu"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["等","děng","đợi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao hôm nay Minh đến bệnh viện?",
+   "choices": ["Đến thăm bạn", "Ho dữ hơn hôm qua", "Đi khám răng", "Đi làm phiên dịch"],
+   "answer": 1
+  },
+  {
+   "q": "Đêm qua Minh tỉnh giấc mấy lần?",
+   "choices": ["Một lần", "Hai lần", "Bốn lần", "Ba lần"],
+   "answer": 3
+  },
+  {
+   "q": "Y tá bảo Minh ghi địa chỉ nào?",
+   "choices": ["Nơi Minh đang ở", "Nơi làm việc", "Nhà ở Việt Nam", "Địa chỉ bệnh viện"],
+   "answer": 0
+  },
+  {
+   "q": "Minh cần đến đâu để xếp hàng đăng ký khám?",
+   "choices": ["Tầng trên", "Ngoài cổng", "Quầy bên trái", "Quầy bên phải"],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  { "zh": "动词＋得＋很厉害", "vi": "Diễn tả hành động xảy ra ở mức độ rất cao, dữ dội.", "line": 0 },
+  { "zh": "有什么好……的？", "vi": "Hỏi tu từ: có gì mà phải…; ở đây dùng để đáp lời cảm ơn thân mật.", "line": 3 },
+  { "zh": "偶尔＋动词", "vi": "Thỉnh thoảng mới làm hoặc xảy ra việc gì, tần suất ít.", "line": 0 },
+  { "zh": "……，好……", "vi": "Làm việc trước để tạo thuận lợi cho mục đích ở vế sau.", "line": 7 }
+ ],
+ "retell": {
+  "zh": "阮明昨天只是{偶尔}咳嗽，今天咳得很{厉害}。李娜到医院陪他。护士请他填表，写上现在住的{地址}和身体情况。他要去左边的窗口{挂号}。李娜答应帮他{翻译}，也陪他等医生。",
+  "vi": "Hôm qua Minh chỉ thỉnh thoảng ho, hôm nay lại ho rất dữ. Lý Na đến bệnh viện cùng Minh. Y tá nhờ Minh điền phiếu, ghi địa chỉ đang ở và tình trạng sức khỏe. Minh cần ra quầy bên trái đăng ký khám. Lý Na đồng ý phiên dịch và cùng Minh đợi bác sĩ."
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "q4a-2",
+ "scene": "Minh xem một căn hộ gần công ty. Minh hỏi chủ nhà về cửa sổ bị hỏng và muốn quay lại buổi tối để kiểm tra tiếng ồn.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "房东", "voice": "zh-CN-XiaoyiNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我来看看出租的房子。房租每月多少钱？",
+   "py": "Nín hǎo, wǒ lái kànkan chūzū de fángzi. Fángzū měi yuè duōshao qián?",
+   "vi": "Chào chị, tôi đến xem căn nhà cho thuê. Tiền thuê mỗi tháng là bao nhiêu?",
+   "tokens": [["您","nín","chị"],["好","hǎo","chào"],["，"],["我","wǒ","tôi"],["来","lái","đến"],["看看","kànkan","xem thử"],["出租","chūzū","cho thuê"],["的","de","(trợ từ)"],["房子","fángzi","căn nhà"],["。"],["房租","fángzū","tiền thuê nhà"],["每","měi","mỗi"],["月","yuè","tháng"],["多少","duōshao","bao nhiêu"],["钱","qián","tiền"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "三千二。由于原来的房客昨天才搬走，客厅还没收拾好。",
+   "py": "Sān qiān èr. Yóuyú yuánlái de fángkè zuótiān cái bān zǒu, kètīng hái méi shōushi hǎo.",
+   "vi": "Ba nghìn hai trăm tệ. Vì người thuê trước hôm qua mới chuyển đi nên phòng khách vẫn chưa dọn xong.",
+   "tokens": [["三千二","sān qiān èr","ba nghìn hai trăm"],["。"],["由于","yóuyú","vì"],["原来","yuánlái","trước đây"],["的","de","(trợ từ)"],["房客","fángkè","người thuê nhà"],["昨天","zuótiān","hôm qua"],["才","cái","mới"],["搬","bān","chuyển"],["走","zǒu","đi"],["，"],["客厅","kètīng","phòng khách"],["还","hái","vẫn"],["没","méi","chưa"],["收拾","shōushi","dọn dẹp"],["好","hǎo","xong"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "没关系，房间很亮。不过厨房的窗户怎么关不上？",
+   "py": "Méi guānxi, fángjiān hěn liàng. Búguò chúfáng de chuānghu zěnme guān bu shàng?",
+   "vi": "Không sao, phòng sáng lắm. Nhưng sao cửa sổ bếp lại không đóng được?",
+   "tokens": [["没关系","méi guānxi","không sao"],["，"],["房间","fángjiān","căn phòng"],["很","hěn","rất"],["亮","liàng","sáng"],["。"],["不过","búguò","nhưng"],["厨房","chúfáng","nhà bếp"],["的","de","của"],["窗户","chuānghu","cửa sổ"],["怎么","zěnme","sao"],["关","guān","đóng"],["不","bu","không (bổ ngữ khả năng)"],["上","shàng","lại (đóng kín)"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "明天有人来修。入住前我会检查窗户，并把房子打扫干净。",
+   "py": "Míngtiān yǒu rén lái xiū. Rùzhù qián wǒ huì jiǎnchá chuānghu, bìng bǎ fángzi dǎsǎo gānjìng.",
+   "vi": "Ngày mai sẽ có người đến sửa. Trước khi anh vào ở, tôi sẽ kiểm tra cửa sổ và dọn nhà sạch sẽ.",
+   "tokens": [["明天","míngtiān","ngày mai"],["有","yǒu","có"],["人","rén","người"],["来","lái","đến"],["修","xiū","sửa"],["。"],["入住","rùzhù","vào ở"],["前","qián","trước"],["我","wǒ","tôi"],["会","huì","sẽ"],["检查","jiǎnchá","kiểm tra"],["窗户","chuānghu","cửa sổ"],["，"],["并","bìng","và"],["把","bǎ","(đưa tân ngữ lên trước)"],["房子","fángzi","căn nhà"],["打扫","dǎsǎo","quét dọn"],["干净","gānjìng","sạch sẽ"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "这里的价格比我昨天看的那套低，会不会很吵？",
+   "py": "Zhèlǐ de jiàgé bǐ wǒ zuótiān kàn de nà tào dī, huì bu huì hěn chǎo?",
+   "vi": "Giá ở đây thấp hơn căn tôi xem hôm qua, liệu có ồn lắm không?",
+   "tokens": [["这里","zhèlǐ","ở đây"],["的","de","(trợ từ)"],["价格","jiàgé","giá"],["比","bǐ","so với"],["我","wǒ","tôi"],["昨天","zuótiān","hôm qua"],["看","kàn","xem"],["的","de","(trợ từ)"],["那","nà","đó"],["套","tào","căn (lượng từ)"],["低","dī","thấp"],["，"],["会","huì","có thể"],["不","bu","không (hỏi lựa chọn)"],["会","huì","có thể"],["很","hěn","rất"],["吵","chǎo","ồn"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "您放心，周围并不吵。您可以晚上再来听听。",
+   "py": "Nín fàngxīn, zhōuwéi bìng bù chǎo. Nín kěyǐ wǎnshang zài lái tīngting.",
+   "vi": "Anh yên tâm, xung quanh không hề ồn. Anh có thể quay lại buổi tối nghe thử.",
+   "tokens": [["您","nín","anh"],["放心","fàngxīn","yên tâm"],["，"],["周围","zhōuwéi","xung quanh"],["并","bìng","hề (nhấn mạnh phủ định)"],["不","bù","không"],["吵","chǎo","ồn"],["。"],["您","nín","anh"],["可以","kěyǐ","có thể"],["晚上","wǎnshang","buổi tối"],["再","zài","lại"],["来","lái","đến"],["听听","tīngting","nghe thử"],["。"]]
+  },
+  {
+   "s": "A",
+   "zh": "那我今天六点再来。洗衣机也能试试吗？",
+   "py": "Nà wǒ jīntiān liù diǎn zài lái. Xǐyījī yě néng shìshi ma?",
+   "vi": "Vậy hôm nay sáu giờ tôi quay lại. Tôi cũng có thể thử máy giặt chứ?",
+   "tokens": [["那","nà","vậy"],["我","wǒ","tôi"],["今天","jīntiān","hôm nay"],["六","liù","sáu"],["点","diǎn","giờ"],["再","zài","lại"],["来","lái","đến"],["。"],["洗衣机","xǐyījī","máy giặt"],["也","yě","cũng"],["能","néng","có thể"],["试试","shìshi","thử xem"],["吗","ma","không (hỏi)"],["？"]]
+  },
+  {
+   "s": "B",
+   "zh": "当然，打开试试就是了。您平常几点下班？",
+   "py": "Dāngrán, dǎkāi shìshi jiùshì le. Nín píngcháng jǐ diǎn xiàbān?",
+   "vi": "Tất nhiên, anh cứ bật lên thử là được. Thường ngày anh tan làm lúc mấy giờ?",
+   "tokens": [["当然","dāngrán","tất nhiên"],["，"],["打开","dǎkāi","bật lên"],["试试","shìshi","thử xem"],["就是","jiùshì","là được"],["了","le","rồi"],["。"],["您","nín","anh"],["平常","píngcháng","thường ngày"],["几","jǐ","mấy"],["点","diǎn","giờ"],["下班","xiàbān","tan làm"],["？"]]
+  },
+  {
+   "s": "A",
+   "zh": "五点。这儿离公司近，上班方便，位置挺理想的。",
+   "py": "Wǔ diǎn. Zhèr lí gōngsī jìn, shàngbān fāngbiàn, wèizhì tǐng lǐxiǎng de.",
+   "vi": "Năm giờ. Ở đây gần công ty, đi làm tiện, vị trí khá lý tưởng.",
+   "tokens": [["五","wǔ","năm"],["点","diǎn","giờ"],["。"],["这儿","zhèr","ở đây"],["离","lí","cách"],["公司","gōngsī","công ty"],["近","jìn","gần"],["，"],["上班","shàngbān","đi làm"],["方便","fāngbiàn","thuận tiện"],["，"],["位置","wèizhì","vị trí"],["挺","tǐng","khá"],["理想","lǐxiǎng","lý tưởng"],["的","de","(trợ từ nhấn mạnh)"],["。"]]
+  },
+  {
+   "s": "B",
+   "zh": "好，您慢慢考虑。决定租的话，我们再谈入住时间。",
+   "py": "Hǎo, nín mànmàn kǎolǜ. Juédìng zū de huà, wǒmen zài tán rùzhù shíjiān.",
+   "vi": "Vâng, anh cứ thong thả cân nhắc. Nếu quyết định thuê thì chúng ta bàn tiếp ngày vào ở.",
+   "tokens": [["好","hǎo","vâng"],["，"],["您","nín","anh"],["慢慢","mànmàn","thong thả"],["考虑","kǎolǜ","cân nhắc"],["。"],["决定","juédìng","quyết định"],["租","zū","thuê"],["的话","de huà","nếu"],["，"],["我们","wǒmen","chúng ta"],["再","zài","tiếp"],["谈","tán","bàn"],["入住","rùzhù","vào ở"],["时间","shíjiān","thời gian"],["。"]]
+  }
+ ],
+ "questions": [
+  { "q": "Tiền thuê căn nhà mỗi tháng là bao nhiêu?", "choices": ["2.300 tệ", "3.200 tệ", "3.500 tệ", "5.200 tệ"], "answer": 1 },
+  { "q": "Vì sao phòng khách chưa được dọn xong?", "choices": ["Chủ nhà đang sửa sàn", "Minh đến sớm một ngày", "Máy giặt bị hỏng", "Người thuê trước hôm qua mới chuyển đi"], "answer": 3 },
+  { "q": "Minh phát hiện vấn đề gì trong bếp?", "choices": ["Cửa sổ không đóng được", "Không có nước", "Đèn không sáng", "Tủ lạnh quá nhỏ"], "answer": 0 },
+  { "q": "Minh hẹn quay lại lúc nào để nghe thử xem có ồn không?", "choices": ["Năm giờ hôm nay", "Sáu giờ ngày mai", "Sáu giờ hôm nay", "Tám giờ ngày mai"], "answer": 2 }
+ ],
+ "patterns": [
+  { "zh": "……就是了", "vi": "Cứ làm … là được; trấn an hoặc đưa cách làm đơn giản.", "line": 7 },
+  { "zh": "……，不过……", "vi": "… nhưng …; bổ sung ý chuyển hướng hoặc hạn chế.", "line": 2 },
+  { "zh": "……，并……", "vi": "… và đồng thời …; nối hai hành động của cùng chủ thể. 并不 còn nhấn mạnh phủ định ở dòng 6.", "line": 3 },
+  { "zh": "由于……，……", "vi": "Vì … nên …; nêu nguyên nhân trước kết quả.", "line": 1 }
+ ],
+ "retell": {
+  "zh": "阮明去看出租的房子，{房租}每月三千二。原来的房客刚搬走，{客厅}还没收拾好。厨房的窗户关不上，房东说明天有人来修。阮明觉得{位置}很理想，但想晚上六点再来听听{周围}吵不吵，然后再决定{入住}的事。",
+  "vi": "Minh đi xem nhà cho thuê, tiền thuê mỗi tháng là ba nghìn hai trăm tệ. Người thuê trước vừa chuyển đi nên phòng khách chưa dọn xong. Cửa sổ bếp không đóng được, chủ nhà nói ngày mai sẽ có người đến sửa. Minh thấy vị trí rất lý tưởng nhưng muốn quay lại lúc sáu giờ tối để nghe thử xem xung quanh có ồn không, rồi mới quyết định chuyện vào ở."
+ }
+}

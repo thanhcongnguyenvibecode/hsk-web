@@ -1,0 +1,351 @@
+{
+ "id": "q4a-7",
+ "scene": "Minh chuẩn bị khảo sát khách mua cốc tại một cửa hàng. Trương Hạo giúp Minh rút gọn câu hỏi và chia việc cho buổi khảo sát.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "张浩", "voice": "zh-CN-YunjianNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，打扰一下。明天要去商店做市场调查，我的计划还不太清楚。",
+   "py": "Zhāng Hào, dǎrǎo yíxià. Míngtiān yào qù shāngdiàn zuò shìchǎng diàochá, wǒ de jìhuà hái bú tài qīngchu.",
+   "vi": "Trương Hạo, phiền cậu một chút. Mai mình đi khảo sát thị trường ở cửa hàng mà kế hoạch vẫn chưa rõ lắm.",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["，"],
+    ["打扰","dǎrǎo","làm phiền"],
+    ["一下","yíxià","một chút"],
+    ["。"],
+    ["明天","míngtiān","ngày mai"],
+    ["要","yào","sẽ"],
+    ["去","qù","đi"],
+    ["商店","shāngdiàn","cửa hàng"],
+    ["做","zuò","làm"],
+    ["市场","shìchǎng","thị trường"],
+    ["调查","diàochá","khảo sát"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["的","de","của"],
+    ["计划","jìhuà","kế hoạch"],
+    ["还","hái","vẫn"],
+    ["不","bú","chưa"],
+    ["太","tài","lắm"],
+    ["清楚","qīngchu","rõ ràng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你想了解什么？在选择产品方面，客户最关心什么？",
+   "py": "Nǐ xiǎng liǎojiě shénme? Zài xuǎnzé chǎnpǐn fāngmiàn, kèhù zuì guānxīn shénme?",
+   "vi": "Cậu muốn tìm hiểu điều gì? Về việc chọn sản phẩm, khách hàng quan tâm nhất đến điều gì?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["想","xiǎng","muốn"],
+    ["了解","liǎojiě","tìm hiểu"],
+    ["什么","shénme","điều gì"],
+    ["？"],
+    ["在","zài","về"],
+    ["选择","xuǎnzé","lựa chọn"],
+    ["产品","chǎnpǐn","sản phẩm"],
+    ["方面","fāngmiàn","phương diện"],
+    ["，"],
+    ["客户","kèhù","khách hàng"],
+    ["最","zuì","nhất"],
+    ["关心","guānxīn","quan tâm"],
+    ["什么","shénme","điều gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我准备了二十个问题，还想让每个人介绍自己的工作。",
+   "py": "Wǒ zhǔnbèi le èrshí ge wèntí, hái xiǎng ràng měi ge rén jièshào zìjǐ de gōngzuò.",
+   "vi": "Mình chuẩn bị hai mươi câu hỏi, còn muốn mỗi người giới thiệu công việc của họ nữa.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["了","le","đã"],
+    ["二十","èrshí","hai mươi"],
+    ["个","ge","(lượng từ)"],
+    ["问题","wèntí","câu hỏi"],
+    ["，"],
+    ["还","hái","còn"],
+    ["想","xiǎng","muốn"],
+    ["让","ràng","để"],
+    ["每","měi","mỗi"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["介绍","jièshào","giới thiệu"],
+    ["自己","zìjǐ","bản thân"],
+    ["的","de","của"],
+    ["工作","gōngzuò","công việc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "问题太多了。既然每个人只有五分钟，就先问最重要的三个。",
+   "py": "Wèntí tài duō le. Jìrán měi ge rén zhǐ yǒu wǔ fēnzhōng, jiù xiān wèn zuì zhòngyào de sān ge.",
+   "vi": "Nhiều câu hỏi quá. Đã biết mỗi người chỉ có năm phút thì hãy hỏi ba câu quan trọng nhất trước.",
+   "tokens": [
+    ["问题","wèntí","câu hỏi"],
+    ["太","tài","quá"],
+    ["多","duō","nhiều"],
+    ["了","le","rồi"],
+    ["。"],
+    ["既然","jìrán","đã biết là"],
+    ["每","měi","mỗi"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["只","zhǐ","chỉ"],
+    ["有","yǒu","có"],
+    ["五","wǔ","năm"],
+    ["分钟","fēnzhōng","phút"],
+    ["，"],
+    ["就","jiù","thì"],
+    ["先","xiān","trước"],
+    ["问","wèn","hỏi"],
+    ["最","zuì","nhất"],
+    ["重要","zhòngyào","quan trọng"],
+    ["的","de","(câu…)"],
+    ["三","sān","ba"],
+    ["个","ge","(lượng từ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "三个问题够吗？我怕听不到他们真正的想法。",
+   "py": "Sān ge wèntí gòu ma? Wǒ pà tīng bu dào tāmen zhēnzhèng de xiǎngfǎ.",
+   "vi": "Ba câu có đủ không? Mình sợ không nghe được suy nghĩ thật của họ.",
+   "tokens": [
+    ["三","sān","ba"],
+    ["个","ge","(lượng từ)"],
+    ["问题","wèntí","câu hỏi"],
+    ["够","gòu","đủ"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我","wǒ","mình"],
+    ["怕","pà","sợ"],
+    ["听","tīng","nghe"],
+    ["不","bu","không (bổ ngữ khả năng)"],
+    ["到","dào","được"],
+    ["他们","tāmen","họ"],
+    ["真正","zhēnzhèng","thực sự"],
+    ["的","de","(nối định ngữ)"],
+    ["想法","xiǎngfǎ","suy nghĩ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "拿这个杯子来说，可以先问客户为什么买它，再问优点和缺点。",
+   "py": "Ná zhè ge bēizi lái shuō, kěyǐ xiān wèn kèhù wèishénme mǎi tā, zài wèn yōudiǎn hé quēdiǎn.",
+   "vi": "Lấy chiếc cốc này làm ví dụ, có thể hỏi khách vì sao mua nó trước, rồi hỏi về ưu và nhược điểm.",
+   "tokens": [
+    ["拿","ná","lấy"],
+    ["这","zhè","này"],
+    ["个","ge","(lượng từ)"],
+    ["杯子","bēizi","cốc"],
+    ["来","lái","để"],
+    ["说","shuō","nói"],
+    ["，"],
+    ["可以","kěyǐ","có thể"],
+    ["先","xiān","trước"],
+    ["问","wèn","hỏi"],
+    ["客户","kèhù","khách hàng"],
+    ["为什么","wèishénme","vì sao"],
+    ["买","mǎi","mua"],
+    ["它","tā","nó"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["问","wèn","hỏi"],
+    ["优点","yōudiǎn","ưu điểm"],
+    ["和","hé","và"],
+    ["缺点","quēdiǎn","nhược điểm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。如果只问价格，调查内容就太少了。",
+   "py": "Míngbai le. Rúguǒ zhǐ wèn jiàgé, diàochá nèiróng jiù tài shǎo le.",
+   "vi": "Mình hiểu rồi. Nếu chỉ hỏi giá cả thì nội dung khảo sát ít quá.",
+   "tokens": [
+    ["明白","míngbai","hiểu"],
+    ["了","le","rồi"],
+    ["。"],
+    ["如果","rúguǒ","nếu"],
+    ["只","zhǐ","chỉ"],
+    ["问","wèn","hỏi"],
+    ["价格","jiàgé","giá cả"],
+    ["，"],
+    ["调查","diàochá","khảo sát"],
+    ["内容","nèiróng","nội dung"],
+    ["就","jiù","thì"],
+    ["太","tài","quá"],
+    ["少","shǎo","ít"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。你还可以请他们说说使用时遇到的困难。",
+   "py": "Duì. Nǐ hái kěyǐ qǐng tāmen shuōshuo shǐyòng shí yùdào de kùnnan.",
+   "vi": "Đúng. Cậu còn có thể nhờ họ kể những khó khăn gặp phải khi sử dụng.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["还","hái","còn"],
+    ["可以","kěyǐ","có thể"],
+    ["请","qǐng","nhờ"],
+    ["他们","tāmen","họ"],
+    ["说说","shuōshuo","kể thử"],
+    ["使用","shǐyòng","sử dụng"],
+    ["时","shí","khi"],
+    ["遇到","yùdào","gặp phải"],
+    ["的","de","(nối định ngữ)"],
+    ["困难","kùnnan","khó khăn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这使我想起上次的经验：有位客人买杯子是为了送给孩子。",
+   "py": "Zhè shǐ wǒ xiǎngqǐ shàng cì de jīngyàn: Yǒu wèi kèrén mǎi bēizi shì wèile sòng gěi háizi.",
+   "vi": "Điều này khiến mình nhớ lại kinh nghiệm lần trước: có vị khách mua cốc để tặng con.",
+   "tokens": [
+    ["这","zhè","điều này"],
+    ["使","shǐ","khiến"],
+    ["我","wǒ","mình"],
+    ["想起","xiǎngqǐ","nhớ lại"],
+    ["上","shàng","trước"],
+    ["次","cì","lần"],
+    ["的","de","của"],
+    ["经验","jīngyàn","kinh nghiệm"],
+    ["："],
+    ["有","yǒu","có"],
+    ["位","wèi","vị"],
+    ["客人","kèrén","khách"],
+    ["买","mǎi","mua"],
+    ["杯子","bēizi","cốc"],
+    ["是","shì","là"],
+    ["为了","wèile","để"],
+    ["送","sòng","tặng"],
+    ["给","gěi","cho"],
+    ["孩子","háizi","con"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "所以要细心听，别急着介绍产品。我可以帮你记下客户的回答。",
+   "py": "Suǒyǐ yào xìxīn tīng, bié jí zhe jièshào chǎnpǐn. Wǒ kěyǐ bāng nǐ jì xia kèhù de huídá.",
+   "vi": "Vì vậy phải nghe cẩn thận, đừng vội giới thiệu sản phẩm. Mình có thể giúp cậu ghi lại câu trả lời của khách.",
+   "tokens": [
+    ["所以","suǒyǐ","vì vậy"],
+    ["要","yào","phải"],
+    ["细心","xìxīn","cẩn thận"],
+    ["听","tīng","nghe"],
+    ["，"],
+    ["别","bié","đừng"],
+    ["急","jí","vội"],
+    ["着","zhe","(trạng thái)"],
+    ["介绍","jièshào","giới thiệu"],
+    ["产品","chǎnpǐn","sản phẩm"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["可以","kěyǐ","có thể"],
+    ["帮","bāng","giúp"],
+    ["你","nǐ","cậu"],
+    ["记","jì","ghi"],
+    ["下","xia","lại"],
+    ["客户","kèhù","khách hàng"],
+    ["的","de","của"],
+    ["回答","huídá","câu trả lời"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！我们提前十分钟到，先谈谈各自的任务。",
+   "py": "Tài hǎo le! Wǒmen tíqián shí fēnzhōng dào, xiān tántan gèzì de rènwù.",
+   "vi": "Tốt quá! Mình đến sớm mười phút, bàn nhiệm vụ của mỗi người trước nhé.",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","rồi"],
+    ["！"],
+    ["我们","wǒmen","chúng mình"],
+    ["提前","tíqián","sớm hơn"],
+    ["十","shí","mười"],
+    ["分钟","fēnzhōng","phút"],
+    ["到","dào","đến"],
+    ["，"],
+    ["先","xiān","trước"],
+    ["谈谈","tántan","bàn một chút"],
+    ["各自","gèzì","mỗi người"],
+    ["的","de","của"],
+    ["任务","rènwù","nhiệm vụ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，调查结束以后再一起看结果，积累经验。",
+   "py": "Hǎo, diàochá jiéshù yǐhòu zài yìqǐ kàn jiéguǒ, jīlěi jīngyàn.",
+   "vi": "Được, khảo sát xong mình cùng xem kết quả để tích lũy kinh nghiệm.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["调查","diàochá","khảo sát"],
+    ["结束","jiéshù","kết thúc"],
+    ["以后","yǐhòu","sau khi"],
+    ["再","zài","rồi"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["看","kàn","xem"],
+    ["结果","jiéguǒ","kết quả"],
+    ["，"],
+    ["积累","jīlěi","tích lũy"],
+    ["经验","jīngyàn","kinh nghiệm"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo đề nghị hỏi trước bao nhiêu câu quan trọng nhất?",
+   "choices": ["Hai mươi câu", "Mười câu", "Ba câu", "Năm câu"],
+   "answer": 2
+  },
+  {
+   "q": "Mỗi khách hàng có bao nhiêu thời gian trả lời?",
+   "choices": ["Năm phút", "Mười phút", "Hai mươi phút", "Nửa giờ"],
+   "answer": 0
+  },
+  {
+   "q": "Trương Hạo lấy sản phẩm nào làm ví dụ?",
+   "choices": ["Điện thoại", "Áo khoác", "Bàn làm việc", "Cốc uống nước"],
+   "answer": 3
+  },
+  {
+   "q": "Trương Hạo đề nghị giúp Minh việc gì trong buổi khảo sát?",
+   "choices": ["Mua quà cho khách", "Ghi câu trả lời của khách", "Dịch tài liệu", "Chở khách đến cửa hàng"],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  { "zh": "在……方面", "vi": "Giới hạn phương diện đang bàn: về mặt…", "line": 1 },
+  { "zh": "既然……，就……", "vi": "Từ một tiền đề đã chấp nhận, đưa ra kết luận hoặc đề xuất phù hợp.", "line": 3 },
+  { "zh": "拿……来说", "vi": "Lấy người hoặc sự vật cụ thể làm ví dụ để giải thích.", "line": 5 },
+  { "zh": "主语＋使＋宾语＋动词短语", "vi": "Một điều khiến người hoặc sự vật có hành động, thay đổi hay kết quả.", "line": 8 }
+ ],
+ "retell": {
+  "zh": "阮明要去商店做市场{调查}，请张浩帮他看看{计划}。每位客户只有五分钟，所以他们先问三个重要的问题。他们要了解客户为什么买杯子，以及杯子的{优点}和{缺点}。张浩帮忙记下回答，两人也希望积累{经验}。",
+  "vi": "Minh sắp khảo sát thị trường tại cửa hàng nên nhờ Trương Hạo xem kế hoạch. Mỗi khách chỉ có năm phút nên họ sẽ hỏi ba câu quan trọng trước. Họ muốn biết vì sao khách mua cốc, cùng ưu và nhược điểm của cốc. Trương Hạo giúp ghi lại câu trả lời; cả hai cũng mong tích lũy kinh nghiệm."
+ }
+}

@@ -162,6 +162,82 @@
   ]
  },
  {
+  "id": "q4a",
+  "title": "Giáo trình 4A",
+  "lessons": [
+   {
+    "id": "q4a-1",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 1 · Chọn môn cho học kỳ mới",
+    "basedOn": "Q4A-1"
+   },
+   {
+    "id": "q4a-2",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 2 · Hẹn xem nhà buổi tối",
+    "basedOn": "Q4A-2"
+   },
+   {
+    "id": "q4a-3",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 3 · Sửa địa chỉ giao đèn",
+    "basedOn": "Q4A-3"
+   },
+   {
+    "id": "q4a-4",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 4 · Cùng mang sách đến trường",
+    "basedOn": "Q4A-4"
+   },
+   {
+    "id": "q4a-5",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 5 · Mỗi người chọn một món",
+    "basedOn": "Q4A-5"
+   },
+   {
+    "id": "q4a-6",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 6 · Điền phiếu khám bệnh",
+    "basedOn": "Q4A-6"
+   },
+   {
+    "id": "q4a-7",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 7 · Rút gọn câu hỏi khảo sát",
+    "basedOn": "Q4A-7"
+   },
+   {
+    "id": "q4a-8",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 8 · Để máy tính ở nhà",
+    "basedOn": "Q4A-8"
+   },
+   {
+    "id": "q4a-9",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 9 · Sách ảnh tặng bạn",
+    "basedOn": "Q4A-9"
+   },
+   {
+    "id": "q4a-10",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 10 · Đổi áo ấm trong khu nhà",
+    "basedOn": "Q4A-10"
+   }
+  ]
+ },
+ {
   "id": "q4b",
   "title": "Giáo trình 4B",
   "lessons": [

@@ -1,0 +1,304 @@
+{
+ "id": "q4a-8",
+ "scene": "Vừa xong một dự án, Minh vẫn muốn mang máy tính theo khi đi chơi. Lý Na rủ Minh dành vài giờ nghỉ ngơi ở ngoại ô vào thứ Bảy.",
+ "speakers": {
+  "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
+  "B": { "name": "李娜", "voice": "zh-CN-XiaoxiaoNeural" }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "这个项目做完了，可我还是一想到工作就紧张。",
+   "py": "Zhè ge xiàngmù zuò wán le, kě wǒ hái shì yì xiǎngdào gōngzuò jiù jǐnzhāng.",
+   "vi": "Dự án này xong rồi, nhưng cứ nghĩ đến công việc là mình vẫn căng thẳng.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["个","ge","(lượng từ)"],
+    ["项目","xiàngmù","dự án"],
+    ["做","zuò","làm"],
+    ["完","wán","xong"],
+    ["了","le","rồi"],
+    ["，"],
+    ["可","kě","nhưng"],
+    ["我","wǒ","mình"],
+    ["还","hái","vẫn"],
+    ["是","shì","là"],
+    ["一","yì","hễ"],
+    ["想到","xiǎngdào","nghĩ đến"],
+    ["工作","gōngzuò","công việc"],
+    ["就","jiù","thì"],
+    ["紧张","jǐnzhāng","căng thẳng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你最近总是加班。周六跟我去郊区放松一下吧。",
+   "py": "Nǐ zuìjìn zǒngshì jiābān. Zhōuliù gēn wǒ qù jiāoqū fàngsōng yíxià ba.",
+   "vi": "Dạo này cậu cứ làm thêm giờ suốt. Thứ Bảy ra ngoại ô thư giãn với mình nhé.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["最近","zuìjìn","gần đây"],
+    ["总是","zǒngshì","luôn"],
+    ["加班","jiābān","làm thêm giờ"],
+    ["。"],
+    ["周六","zhōuliù","thứ Bảy"],
+    ["跟","gēn","cùng"],
+    ["我","wǒ","mình"],
+    ["去","qù","đi"],
+    ["郊区","jiāoqū","ngoại ô"],
+    ["放松","fàngsōng","thư giãn"],
+    ["一下","yíxià","một chút"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我想把电脑带去，吃完饭还能做点儿工作。",
+   "py": "Wǒ xiǎng bǎ diànnǎo dài qù, chī wán fàn hái néng zuò diǎnr gōngzuò.",
+   "vi": "Mình muốn mang máy tính theo, ăn xong còn làm chút việc được.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["想","xiǎng","muốn"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["电脑","diànnǎo","máy tính"],
+    ["带","dài","mang"],
+    ["去","qù","đi"],
+    ["，"],
+    ["吃","chī","ăn"],
+    ["完","wán","xong"],
+    ["饭","fàn","cơm"],
+    ["还","hái","còn"],
+    ["能","néng","có thể"],
+    ["做","zuò","làm"],
+    ["点儿","diǎnr","một chút"],
+    ["工作","gōngzuò","công việc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不管有多忙，我们都得给自己一点儿休息的时间。",
+   "py": "Bùguǎn yǒu duō máng, wǒmen dōu děi gěi zìjǐ yìdiǎnr xiūxi de shíjiān.",
+   "vi": "Dù bận đến đâu, mình cũng phải dành cho bản thân chút thời gian nghỉ ngơi.",
+   "tokens": [
+    ["不管","bùguǎn","bất kể"],
+    ["有","yǒu","có"],
+    ["多","duō","bao nhiêu"],
+    ["忙","máng","bận"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["都","dōu","đều"],
+    ["得","děi","phải"],
+    ["给","gěi","dành cho"],
+    ["自己","zìjǐ","bản thân"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["休息","xiūxi","nghỉ ngơi"],
+    ["的","de","(nối định ngữ)"],
+    ["时间","shíjiān","thời gian"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你说得对。最近我总熬夜，白天做事的效率也下降了。",
+   "py": "Nǐ shuō de duì. Zuìjìn wǒ zǒng áoyè, báitiān zuò shì de xiàolǜ yě xiàjiàng le.",
+   "vi": "Cậu nói đúng. Gần đây mình hay thức khuya, hiệu suất làm việc ban ngày cũng giảm rồi.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["说","shuō","nói"],
+    ["得","de","(nối bổ ngữ)"],
+    ["对","duì","đúng"],
+    ["。"],
+    ["最近","zuìjìn","gần đây"],
+    ["我","wǒ","mình"],
+    ["总","zǒng","hay"],
+    ["熬夜","áoyè","thức khuya"],
+    ["，"],
+    ["白天","báitiān","ban ngày"],
+    ["做","zuò","làm"],
+    ["事","shì","việc"],
+    ["的","de","(nối định ngữ)"],
+    ["效率","xiàolǜ","hiệu suất"],
+    ["也","yě","cũng"],
+    ["下降","xiàjiàng","giảm xuống"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "今天早点儿睡，否则明天又没精神。周六我们去河边散步。",
+   "py": "Jīntiān zǎo diǎnr shuì, fǒuzé míngtiān yòu méi jīngshen. Zhōuliù wǒmen qù hébiān sànbù.",
+   "vi": "Hôm nay ngủ sớm chút đi, nếu không mai lại uể oải đấy. Thứ Bảy mình đi dạo ven sông nhé.",
+   "tokens": [
+    ["今天","jīntiān","hôm nay"],
+    ["早","zǎo","sớm"],
+    ["点儿","diǎnr","một chút"],
+    ["睡","shuì","ngủ"],
+    ["，"],
+    ["否则","fǒuzé","nếu không thì"],
+    ["明天","míngtiān","ngày mai"],
+    ["又","yòu","lại"],
+    ["没","méi","không có"],
+    ["精神","jīngshen","tinh thần tỉnh táo"],
+    ["。"],
+    ["周六","zhōuliù","thứ Bảy"],
+    ["我们","wǒmen","chúng mình"],
+    ["去","qù","đi"],
+    ["河边","hébiān","ven sông"],
+    ["散步","sànbù","đi dạo"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "跟在市区逛街相比，我更想去看自然风景。那里远吗？",
+   "py": "Gēn zài shìqū guàngjiē xiāngbǐ, wǒ gèng xiǎng qù kàn zìrán fēngjǐng. Nàlǐ yuǎn ma?",
+   "vi": "So với dạo phố trong nội thành, mình muốn ngắm cảnh thiên nhiên hơn. Chỗ đó có xa không?",
+   "tokens": [
+    ["跟","gēn","so với"],
+    ["在","zài","ở"],
+    ["市区","shìqū","nội thành"],
+    ["逛街","guàngjiē","dạo phố"],
+    ["相比","xiāngbǐ","so sánh"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["更","gèng","hơn"],
+    ["想","xiǎng","muốn"],
+    ["去","qù","đi"],
+    ["看","kàn","ngắm"],
+    ["自然","zìrán","thiên nhiên"],
+    ["风景","fēngjǐng","phong cảnh"],
+    ["。"],
+    ["那里","nàlǐ","chỗ đó"],
+    ["远","yuǎn","xa"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不远，坐公共汽车半个小时就到。那里有花有树，走累了还能坐着聊天。",
+   "py": "Bù yuǎn, zuò gōnggòng qìchē bàn ge xiǎoshí jiù dào. Nàlǐ yǒu huā yǒu shù, zǒu lèi le hái néng zuò zhe liáotiān.",
+   "vi": "Không xa, đi xe buýt nửa tiếng là đến. Ở đó có hoa có cây, đi mệt còn có thể ngồi trò chuyện.",
+   "tokens": [
+    ["不","bù","không"],
+    ["远","yuǎn","xa"],
+    ["，"],
+    ["坐","zuò","đi bằng"],
+    ["公共汽车","gōnggòng qìchē","xe buýt"],
+    ["半","bàn","nửa"],
+    ["个","ge","(lượng từ)"],
+    ["小时","xiǎoshí","giờ"],
+    ["就","jiù","là"],
+    ["到","dào","đến"],
+    ["。"],
+    ["那里","nàlǐ","chỗ đó"],
+    ["有","yǒu","có"],
+    ["花","huā","hoa"],
+    ["有","yǒu","có"],
+    ["树","shù","cây"],
+    ["，"],
+    ["走","zǒu","đi bộ"],
+    ["累","lèi","mệt"],
+    ["了","le","rồi"],
+    ["还","hái","còn"],
+    ["能","néng","có thể"],
+    ["坐","zuò","ngồi"],
+    ["着","zhe","(trạng thái)"],
+    ["聊天","liáotiān","trò chuyện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，那我就把电脑留在家里。我们九点出发，下午两点回来吧。",
+   "py": "Hǎo, nà wǒ jiù bǎ diànnǎo liú zài jiā lǐ. Wǒmen jiǔ diǎn chūfā, xiàwǔ liǎng diǎn huílai ba.",
+   "vi": "Được, vậy mình sẽ để máy tính ở nhà. Mình đi lúc chín giờ, hai giờ chiều về nhé.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["那","nà","vậy"],
+    ["我","wǒ","mình"],
+    ["就","jiù","sẽ"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["电脑","diànnǎo","máy tính"],
+    ["留","liú","để lại"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["里","lǐ","trong"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["出发","chūfā","xuất phát"],
+    ["，"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["两","liǎng","hai"],
+    ["点","diǎn","giờ"],
+    ["回来","huílai","trở về"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题。记得带水、戴帽子，出发前我再提醒你。",
+   "py": "Méi wèntí. Jìde dài shuǐ, dài màozi, chūfā qián wǒ zài tíxǐng nǐ.",
+   "vi": "Được thôi. Nhớ mang nước và đội mũ, trước lúc đi mình sẽ nhắc cậu lần nữa.",
+   "tokens": [
+    ["没","méi","không có"],
+    ["问题","wèntí","vấn đề"],
+    ["。"],
+    ["记得","jìde","nhớ"],
+    ["带","dài","mang"],
+    ["水","shuǐ","nước"],
+    ["、"],
+    ["戴","dài","đội"],
+    ["帽子","màozi","mũ"],
+    ["，"],
+    ["出发","chūfā","xuất phát"],
+    ["前","qián","trước"],
+    ["我","wǒ","mình"],
+    ["再","zài","lại"],
+    ["提醒","tíxǐng","nhắc nhở"],
+    ["你","nǐ","cậu"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Ban đầu Minh muốn mang gì theo để làm việc?",
+   "choices": ["Máy tính", "Máy ảnh", "Sách giáo khoa", "Bản đồ"],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na rủ Minh đến đâu vào thứ Bảy?",
+   "choices": ["Trung tâm thương mại", "Văn phòng công ty", "Đi dạo ven sông ở ngoại ô", "Tham quan trường học"],
+   "answer": 2
+  },
+  {
+   "q": "Đi xe buýt đến đó mất bao lâu?",
+   "choices": ["Mười phút", "Nửa giờ", "Một giờ", "Hai giờ"],
+   "answer": 1
+  },
+  {
+   "q": "Hai người dự định về lúc mấy giờ?",
+   "choices": ["Chín giờ sáng", "Mười hai giờ trưa", "Bốn giờ chiều", "Hai giờ chiều"],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  { "zh": "不管……，都……", "vi": "Dù điều kiện thay đổi thế nào, kết quả hoặc yêu cầu vẫn không đổi.", "line": 3 },
+  { "zh": "……，否则……", "vi": "Nêu lời khuyên rồi nói hậu quả nếu không làm theo: nếu không thì…", "line": 5 },
+  { "zh": "跟……相比，……", "vi": "So với một đối tượng hoặc cách làm khác, nêu sự khác biệt hay lựa chọn.", "line": 6 },
+  { "zh": "有A有B", "vi": "Có cả A lẫn B; hai danh từ liên quan giúp mô tả đặc điểm, như có hoa có cây.", "line": 7 }
+ ],
+ "retell": {
+  "zh": "阮明做完了一个{项目}，但最近经常{加班}，还不能放松。李娜约他周六去{郊区}看{风景}。两人打算坐半个小时的公共汽车，九点出发，下午两点回来。阮明决定把电脑留在家里，李娜提醒他带水、戴{帽子}。",
+  "vi": "Minh đã xong một dự án, nhưng gần đây thường làm thêm giờ nên vẫn chưa thư giãn được. Lý Na hẹn Minh thứ Bảy ra ngoại ô ngắm cảnh. Hai người định đi xe buýt nửa tiếng, xuất phát lúc chín giờ và về lúc hai giờ chiều. Minh quyết định để máy tính ở nhà; Lý Na nhắc Minh mang nước và đội mũ."
+ }
+}
