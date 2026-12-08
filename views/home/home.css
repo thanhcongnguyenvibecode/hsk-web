@@ -3,26 +3,24 @@
 :where(#v-home) .home-date{font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.01em}
 :where(#v-home) .home-streak{color:var(--mut)}
 :where(#v-home) .home-streak b{color:var(--red);font-size:18px}
-:where(#v-home) .home-done{margin:0;font-size:16px;font-weight:700;color:var(--jade);align-self:center}
 :where(#v-home) .home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
-:where(#v-home) .home-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;gap:14px;}
-:where(#v-home) .home-card>.home-card-head{grid-row:1}
-:where(#v-home) .home-card>.home-nums{grid-row:2}
-:where(#v-home) .home-card>.home-hint{grid-row:3;align-self:start}
-:where(#v-home) .home-card>.home-actions{grid-row:4;align-self:start}
-:where(#v-home) .home-card.home-wide{grid-column:1/-1;grid-row:span 1;display:flex;flex-direction:column}
-:where(#v-home) .home-card.home-suggest{border-color:var(--red)}
+:where(#v-home) .home-card{display:flex;flex-direction:column;gap:14px}
+:where(#v-home) .home-card.home-wide{grid-column:1/-1}
 :where(#v-home) .home-card-head{display:flex;align-items:center;gap:10px}
 :where(#v-home) .home-card-head h2{font-size:18px;margin:0}
 :where(#v-home) .home-icon{width:34px;height:34px;flex:none;display:grid;place-items:center;border:1.5px solid var(--red);border-radius:var(--radius-md);color:var(--red);font-size:19px;font-weight:700;line-height:1}
-:where(#v-home) .home-nums{display:flex;flex-direction:column;gap:8px;container-type:inline-size}
-:where(#v-home) .home-nums .num-box{width:100%;text-align:center}
-:where(#v-home) .home-nums .num-box b{font-size:var(--text-word);white-space:nowrap;font-variant-numeric:tabular-nums}
-:where(#v-home) .home-secondary{margin:0;font-size:var(--text-sm);color:var(--mut)}
-:where(#v-home) .home-secondary span{white-space:nowrap}
-:where(#v-home) .home-secondary b{white-space:nowrap;font-variant-numeric:tabular-nums}
-:where(#v-home) .home-actions{display:flex;flex-direction:column;gap:10px}
-:where(#v-home) .home-hint{margin:0;font-size:14px;color:var(--mut)}
+:where(#v-home) #home-today-go{align-self:flex-start}
+:where(#v-home) .home-rows{display:flex;flex-direction:column}
+:where(#v-home) .home-row{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 6px;border:0;border-radius:0;background:none;text-align:left}
+:where(#v-home) .home-row+.home-row{border-top:1px solid var(--line)}
+:where(#v-home) .home-row:is(:hover,:active,:focus-visible){background:var(--glass-row)}
+:where(#v-home) .home-row:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+:where(#v-home) .home-row-name{font-weight:600;white-space:nowrap}
+:where(#v-home) .home-row-info{display:flex;flex-direction:column;gap:2px;text-align:right;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+:where(#v-home) .home-row-main{font-weight:700;color:var(--mut)}
+:where(#v-home) .home-row-main.hot{color:var(--red)}
+:where(#v-home) .home-row-sub{font-size:var(--text-sm);color:var(--mut)}
+:where(#v-home) .home-row-arrow{font-size:var(--text-title);color:var(--mut)}
 :where(#v-home) .home-progress-summary{display:grid;gap:14px}
 :where(#v-home) .home-levelbar-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 :where(#v-home) .home-levelbar-head h3{margin:0;font-size:var(--text-body)}
@@ -47,10 +45,6 @@
 :where(#v-home) .drawer .levels{margin-top:0}
 :where(#v-home) .drawer .lv{grid-template-columns:6.5em minmax(0,1fr) 7.5em;font-size:13px;padding:3px 0}
 :where(#v-home) .drawer .btn{margin-top:10px;width:100%;min-height:44px;font-size:14px}
-@supports not (grid-template-rows:subgrid){
-  :where(#v-home) .home-card{grid-row:auto;display:flex;flex-direction:column}
-  :where(#v-home) .home-card>.home-actions{margin-top:auto;align-self:stretch}
-}
 :where(#v-home) .home-note{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border:1px dashed var(--grid);border-radius:var(--radius-panel)}
 :where(#v-home) .home-note p{margin:0;font-size:14px;flex:1 1 220px}
 :where(#v-home) .home-note-actions{display:flex;gap:8px}
@@ -63,23 +57,17 @@
 :where(#v-home) .home-heat.today{outline:2px solid var(--ink);outline-offset:1px}
 :where(#v-home) .home-heat-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:4px}
 
-:where(#v-home) .home-done{background:var(--jadesoft);padding:4px 10px;border-radius:var(--radius-pill)}
 @media(max-width:600px){
   :where(#v-home) .home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  /* Shared rows keep headers, numbers and actions aligned within each pair. */
-  :where(#v-home) .home-card{grid-row:span 3;display:grid;grid-template-rows:subgrid;gap:8px;padding:10px}
-  :where(#v-home) .home-card.home-wide{grid-row:span 1;display:flex}
+  :where(#v-home) .home-card{gap:8px;padding:10px}
   :where(#v-home) .home-card-head{gap:6px}
   :where(#v-home) .home-card-head h2{font-size:var(--text-body)}
   :where(#v-home) .home-icon{width:24px;height:24px;font-size:var(--text-base)}
-  :where(#v-home) .home-nums{gap:4px;align-self:start}
-  :where(#v-home) .home-nums .num-box{padding:6px 4px}
-  :where(#v-home) .home-nums .num-box b{font-size:var(--text-stat);font-size:clamp(var(--text-title),20cqi,var(--text-stat))}
-  :where(#v-home) .home-nums .num-box span{font-size:var(--text-xs);line-height:1.25}
-  :where(#v-home) .home-secondary{font-size:var(--text-xs)}
-  :where(#v-home) .home-hint{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-  :where(#v-home) .home-card>.home-actions{grid-row:3;margin-top:0;align-self:end;gap:8px}
   :where(#v-home) .home-card .btn{width:100%;min-height:44px;padding:6px 8px;font-size:var(--text-caption);line-height:1.4;white-space:normal;overflow-wrap:anywhere}
+  :where(#v-home) #home-today{padding:14px}
+  :where(#v-home) #home-today-go{width:100%;font-size:var(--text-body)}
+  :where(#v-home) .home-row{gap:6px;padding:10px 2px;font-size:var(--text-caption)}
+  :where(#v-home) .home-row-sub{font-size:var(--text-xs)}
   :where(#v-home) .home-progress-grid{grid-template-columns:minmax(0,1fr)}
   :where(#v-home) .drawer summary{min-height:44px;font-size:var(--text-body);line-height:1.4;overflow-wrap:anywhere}
   :where(#v-home) .drawer .lv{gap:6px;font-size:var(--text-xs);padding:4px 0}

@@ -80,14 +80,13 @@ function wordLevels() {
   return levels;
 }
 
-function nums([n, text, hot], secondary = '') {
-  return `<div class="num-box${hot && n > 0 ? ' hot' : ''}"><b>${n ?? '…'}</b> <span>${text}</span></div>` +
-    (secondary ? `<p class="home-secondary">${secondary}</p>` : '');
-}
-
-function setButton(button, work, label, doneLabel) {
-  button.textContent = work ? label : doneLabel;
-  button.classList.toggle('pri', Boolean(work));
+function homeRow({ icon, name, go, main, secondary = [], hot = false }) {
+  const label = `${name}: ${[main, ...secondary].join(', ')}`;
+  return `<button type="button" class="home-row" data-go="${esc(go)}" aria-label="${esc(label)}">
+    <span class="home-icon hz" aria-hidden="true">${esc(icon)}</span><span class="home-row-name">${esc(name)}</span>
+    <span class="home-row-info"><strong class="home-row-main${hot ? ' hot' : ''}">${esc(main)}</strong>
+      ${secondary.length ? `<span class="home-row-sub">${esc(secondary.join(' · '))}</span>` : ''}</span>
+    <span class="home-row-arrow" aria-hidden="true">›</span></button>`;
 }
 
 function heatmap() {
@@ -154,39 +153,51 @@ export function renderHome() {
 
   const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
-  const allDone = !wordWork && !bookDue && grammar.fresh !== null && !grammarWork && !dialogue.due;
+  const todayWork = wordWork + bookDue + grammarWork + dialogue.due;
+  const allDone = todayWork === 0 && grammar.fresh !== null;
   const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
   $('#home-greeting').innerHTML = `<div><p class="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</p>
-    <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>
-    ${allDone ? '<p class="home-done">Xong hết việc hôm nay 🎉</p>' : ''}`;
+    <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>`;
 
-  $('#home-words-nums').innerHTML = nums(
-    wordDue > 0 ? [wordDue, 'từ cần ôn', true] : [words.newLeft, 'từ cần học'],
-    `${wordDue > 0 ? `<span><b>${words.newLeft}</b> cần học</span> · ` : ''}<span><b>${words.done}</b> đã học</span>`);
-  setButton($('#home-words-go'), wordWork, 'Học từ', 'Học thêm từ mới');
+  $('#home-today-title').textContent = allDone ? 'Xong hết việc hôm nay 🎉' : `Hôm nay: ${todayWork} việc`;
+  const [, go, label] = [
+    [wordDue + bookDue, 'learn', `Ôn ${wordDue + bookDue} từ`],
+    [grammar.due, 'grammar-review', `Ôn ${grammar.due} điểm ngữ pháp`],
+    [dialogue.due, 'dialogue-review', `Ôn ${dialogue.due} mẫu câu`],
+    [words.newLeft, 'learn', `Học ${words.newLeft} từ mới`],
+    [grammar.fresh, 'grammar-review', `Học ${grammar.fresh} điểm ngữ pháp`]
+  ].find(([work]) => work > 0) || [0, 'practice', 'Luyện 10 câu'];
+  $('#home-today-go').dataset.go = go;
+  $('#home-today-go').textContent = label;
 
-  $('#home-grammar-nums').innerHTML = nums(
-    grammar.due > 0 ? [grammar.due, 'điểm cần ôn', true] : [grammar.fresh, 'điểm cần học'],
-    grammar.due > 0 ? `<b>${grammar.fresh ?? '…'}</b> cần học` : '');
-  setButton($('#home-grammar-go'), grammarWork, 'Ôn ngữ pháp', 'Mở danh sách');
-  $('#home-grammar-go').dataset.go = grammarWork ? 'grammar-review' : 'grammar';
-
-  $('#home-book-nums').innerHTML = nums(
-    bookDue > 0 ? [bookDue, 'từ cần ôn', true] : [bookSize, 'từ đã lưu'],
-    bookDue > 0 ? `<b>${bookSize}</b> đã lưu` : '');
-  $('#home-book-hint').textContent = bookSize
-    ? 'Từ trong sổ được ôn cùng lượt học từ vựng.'
-    : 'Chạm vào một từ trong câu ví dụ để lưu những từ ngoài HSK bạn muốn nhớ.';
-
-  $('#home-practice-nums').innerHTML = nums([meta.days[d]?.p || 0, 'câu đã luyện']);
-  $('#home-practice').classList.toggle('home-suggest', allDone);
-  $('#home-practice button').classList.toggle('pri', allDone);
-
-  $('#home-dialogue-nums').innerHTML = nums([dialogue.due, 'mẫu câu cần ôn', true],
-    `<b>${dialogue.completed}</b>${dialogue.total == null ? '' : ` / ${dialogue.total}`} bài đã xong`);
-  setButton($('#home-dialogue-go'), dialogue.due, 'Ôn mẫu câu', 'Mở hội thoại');
-  $('#home-dialogue-go').dataset.go = dialogue.due ? 'dialogue-review' : 'dialogue';
+  const dialogueProgress = `${dialogue.completed}${dialogue.total == null ? '' : ` / ${dialogue.total}`} bài đã xong`;
+  $('#home-today-rows').innerHTML = [
+    {
+      icon: '字', name: 'Từ vựng', go: 'learn', hot: wordWork > 0,
+      main: wordDue > 0 ? `${wordDue} từ cần ôn` : words.newLeft > 0 ? `${words.newLeft} từ mới` : 'Xong hôm nay',
+      secondary: [...(wordDue > 0 && words.newLeft ? [`${words.newLeft} từ mới`] : []), `${words.done} đã học`]
+    },
+    {
+      icon: '法', name: 'Ngữ pháp', go: grammarWork > 0 ? 'grammar-review' : 'grammar', hot: grammarWork > 0,
+      main: grammar.due > 0 ? `${grammar.due} điểm cần ôn` : grammar.fresh > 0 ? `${grammar.fresh} điểm mới` : grammar.fresh === null ? '…' : 'Xong hôm nay',
+      secondary: grammar.due > 0 ? [`${grammar.fresh ?? '…'} điểm mới`] : []
+    },
+    {
+      icon: '话', name: 'Hội thoại', go: dialogue.due > 0 ? 'dialogue-review' : 'dialogue', hot: dialogue.due > 0,
+      main: dialogue.due > 0 ? `${dialogue.due} mẫu câu cần ôn` : dialogueProgress,
+      secondary: dialogue.due > 0 ? [dialogueProgress] : []
+    },
+    {
+      icon: '听', name: 'Luyện câu', go: 'practice', main: `${meta.days[d]?.p || 0} câu hôm nay`,
+      secondary: ['10 câu mỗi lượt']
+    },
+    {
+      icon: '本', name: 'Sổ từ', go: 'wordbook', hot: bookDue > 0,
+      main: bookDue > 0 ? `${bookDue} từ cần ôn` : `${bookSize} từ đã lưu`,
+      secondary: bookSize ? [] : ['Chạm vào từ trong câu để lưu']
+    }
+  ].map(homeRow).join('');
 
   $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 
