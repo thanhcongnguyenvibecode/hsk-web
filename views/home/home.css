@@ -1,8 +1,18 @@
-:where(#v-home) .home-greeting{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-:where(#v-home) .home-greeting p{margin:0}
-:where(#v-home) .home-date{font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.01em}
-:where(#v-home) .home-streak{color:var(--mut)}
-:where(#v-home) .home-streak b{color:var(--red);font-size:18px}
+:where(#v-home) .home-streak-head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);flex-wrap:wrap}
+:where(#v-home) .home-date{margin:0;font-size:clamp(22px,4vw,28px);font-weight:800;letter-spacing:-.01em}
+:where(#v-home) .home-streak-count{margin:0 0 0 auto;color:var(--mut);white-space:nowrap}
+:where(#v-home) .home-streak-count b{color:var(--red);font-size:var(--text-display);font-variant-numeric:tabular-nums}
+:where(#v-home) .home-streak-count.empty b{color:var(--mut)}
+:where(#v-home) .home-streak-count.empty span{opacity:.5}
+:where(#v-home) .home-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--space-2)}
+:where(#v-home) .home-week-day{display:flex;flex-direction:column;align-items:center;gap:var(--space-2)}
+:where(#v-home) .home-week-label{font-size:var(--text-xs);color:var(--mut)}
+:where(#v-home) .home-week-dot{width:var(--space-4);height:var(--space-4);border:1px solid var(--line);border-radius:var(--radius-circle)}
+:where(#v-home) .home-week-day.studied .home-week-dot{background:var(--red);border-color:var(--red)}
+:where(#v-home) .home-week-day.future .home-week-dot{background:var(--seg-track);border:0}
+:where(#v-home) .home-week-day.today .home-week-dot{border:2px solid var(--red)}
+:where(#v-home) .home-week-day.today .home-week-label{font-weight:700;color:var(--ink)}
+:where(#v-home) .home-streak-reminder{margin:0;font-size:var(--text-sm)}
 :where(#v-home) .home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
 :where(#v-home) .home-card{display:flex;flex-direction:column;gap:14px}
 :where(#v-home) .home-card.home-wide{grid-column:1/-1}
@@ -65,7 +75,7 @@
   :where(#v-home) .home-card-head h2{font-size:var(--text-body)}
   :where(#v-home) .home-icon{width:24px;height:24px;font-size:var(--text-base)}
   :where(#v-home) .home-card .btn{width:100%;min-height:44px;padding:6px 8px;font-size:var(--text-caption);line-height:1.4;white-space:normal;overflow-wrap:anywhere}
-  :where(#v-home) #home-today{padding:14px}
+  :where(#v-home) #home-streak-card,:where(#v-home) #home-today{padding:14px}
   :where(#v-home) #home-today-go{width:100%;font-size:var(--text-body)}
   :where(#v-home) .home-row{gap:6px;padding:10px 2px;font-size:var(--text-caption)}
   :where(#v-home) .home-row-sub{font-size:var(--text-xs)}

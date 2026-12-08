@@ -22,6 +22,48 @@ const dayLabel = day => {
 };
 const total = value => value ? (value.r || 0) + (value.n || 0) : 0;
 
+function bestStreak() {
+  const days = Object.keys(meta.days).filter(day => total(meta.days[day]) > 0).map(Number).sort((a, b) => a - b);
+  let best = 0, current = 0, previous;
+  for (const day of days) {
+    current = day === previous + 1 ? current + 1 : 1;
+    best = Math.max(best, current);
+    previous = day;
+  }
+  return best;
+}
+
+function streakCard() {
+  const d = today();
+  const date = dayDate(d);
+  const days = streak();
+  const best = bestStreak();
+  let reminder;
+  if (total(meta.days[d]) > 0) {
+    reminder = 'Đã giữ chuỗi hôm nay ✓';
+    if (best > days) reminder += ` · kỷ lục ${best} ngày`;
+    else if (days === best && days >= 2) reminder += ' · kỷ lục mới!';
+  } else if (days >= 1) {
+    reminder = `Học hôm nay để giữ chuỗi ${days} ngày`;
+  } else if (best >= 2) {
+    reminder = `Bắt đầu lại hôm nay — kỷ lục của bạn là ${best} ngày`;
+  } else {
+    reminder = best ? 'Học hôm nay để bắt đầu chuỗi' : 'Học ngày đầu tiên để bắt đầu chuỗi';
+  }
+  const monday = d - (date.getUTCDay() + 6) % 7;
+  const week = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((label, i) => ({
+    label, day: monday + i, studied: total(meta.days[monday + i]) > 0
+  }));
+  const studied = week.filter(day => day.studied).map(day => day.label);
+  const weekLabel = `Tuần này: đã học ${studied.length}/7 ngày${studied.length ? ` (${studied.join(', ')})` : ''}`;
+  return `<header class="home-streak-head"><h2 class="home-date" id="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</h2>
+    <p class="home-streak-count${days ? '' : ' empty'}"><span aria-hidden="true">🔥</span> <b>${days}</b>${days ? ' ngày' : ''}</p></header>
+    <div class="home-week" role="img" aria-label="${esc(weekLabel)}">${week.map(({ label, day, studied }) =>
+      `<div class="home-week-day${studied ? ' studied' : day > d ? ' future' : ''}${day === d ? ' today' : ''}" aria-hidden="true"><span class="home-week-label">${label}</span><i class="home-week-dot"></i></div>`
+    ).join('')}</div>
+    <p class="home-streak-reminder">${reminder}</p>`;
+}
+
 function wordBookDue() {
   const d = today();
   return Object.entries(X.cards).filter(([word, card]) => savedWord(word) && card[0] <= d).length;
@@ -103,16 +145,16 @@ function heatmap() {
     return `<i class="home-heat l${level}${day === d ? ' today' : ''}" title="${title}" aria-label="${title}"></i>`;
   }).join('');
   let reviews = 0, fresh = 0, active = 0;
-  for (let day = d - 6; day <= d; day++) {
+  for (const day of days) {
     const value = meta.days[day];
     if (!value) continue;
     reviews += value.r || 0;
     fresh += value.n || 0;
-    if (total(value)) active++;
+    if (total(value) > 0) active++;
   }
   return `<div class="home-heatmap" role="img" aria-label="Số thẻ đã làm trong 30 ngày gần nhất">${cells}</div>
     <div class="home-heat-axis"><span>${dayLabel(d - 29)}</span><span>Hôm nay</span></div>
-    <p class="count">7 ngày qua: <b>${reviews}</b> lượt ôn · <b>${fresh}</b> từ mới · học <b>${active}</b>/7 ngày</p>`;
+    <p class="count">30 ngày qua: <b>${active}</b> ngày học · <b>${reviews}</b> lượt ôn · <b>${fresh}</b> từ mới</p>`;
 }
 
 function signedIn() {
@@ -144,13 +186,11 @@ export function renderHome() {
   ensureGrammarIndex();
   renderStats();
   const d = today();
-  const date = dayDate(d);
   const words = counts();
   const bookDue = wordBookDue();
   const wordDue = words.due - bookDue;
   const grammar = grammarCounts();
   const dialogue = dialogueCounts();
-  const days = streak();
 
   const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
@@ -158,8 +198,7 @@ export function renderHome() {
   const allDone = todayWork === 0 && grammar.fresh !== null;
   const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
-  $('#home-greeting').innerHTML = `<div><p class="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</p>
-    <p class="home-streak">${days ? `🔥 <b>${days}</b> ngày liên tiếp` : 'Bắt đầu chuỗi mới hôm nay'}</p></div>`;
+  $('#home-streak-card').innerHTML = streakCard();
 
   $('#home-today-title').textContent = allDone ? 'Xong hết việc hôm nay 🎉' : `Hôm nay: ${todayWork} việc`;
   const [, go, label] = [
