@@ -1,0 +1,404 @@
+{
+ "id": "an-uong-3",
+ "scene": "Minh và Lý Na ăn ở một nhà hàng. Món đậu phụ ra quá cay, một món khác chờ mãi chưa có. Cuối bữa Minh thanh toán bằng mã QR và xin hoá đơn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "服务员",
+   "voice": "zh-CN-XiaoyiNeural"
+  },
+  "C": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "服务员，麻烦你过来一下。",
+   "py": "Fúwùyuán, máfan nǐ guòlai yíxià.",
+   "vi": "Phục vụ ơi, phiền bạn lại đây một chút.",
+   "tokens": [
+    ["服务员","fúwùyuán","phục vụ"],
+    ["，"],
+    ["麻烦","máfan","phiền"],
+    ["你","nǐ","bạn"],
+    ["过来","guòlai","lại đây"],
+    ["一下","yíxià","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "您好，有什么需要？",
+   "py": "Nín hǎo, yǒu shénme xūyào?",
+   "vi": "Chào anh, anh cần gì ạ?",
+   "tokens": [
+    ["您好","nín hǎo","chào anh"],
+    ["，"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["需要","xūyào","cần"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我们点的是微辣的麻婆豆腐，可这个也太辣了吧，我朋友一口都吃不了。",
+   "py": "Wǒmen diǎn de shì wēi là de mápó dòufu, kě zhège yě tài là le ba, wǒ péngyou yì kǒu dōu chī bu liǎo.",
+   "vi": "Chúng tôi gọi đậu phụ Ma Bà loại hơi cay, nhưng món này cay quá rồi, bạn tôi không ăn nổi một miếng.",
+   "tokens": [
+    ["我们","wǒmen","chúng tôi"],
+    ["点","diǎn","gọi"],
+    ["的","de","(trợ từ)"],
+    ["是","shì","là"],
+    ["微辣","wēi là","hơi cay"],
+    ["的","de","(trợ từ)"],
+    ["麻婆豆腐","mápó dòufu","đậu phụ Ma Bà"],
+    ["，"],
+    ["可","kě","nhưng"],
+    ["这个","zhège","cái này"],
+    ["也","yě","cũng"],
+    ["太","tài","quá"],
+    ["辣","là","cay"],
+    ["了","le","rồi"],
+    ["吧","ba","chứ"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["朋友","péngyou","bạn"],
+    ["一","yì","một"],
+    ["口","kǒu","miếng"],
+    ["都","dōu","cũng"],
+    ["吃不了","chī bu liǎo","không ăn được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "真不好意思，可能是厨房弄错了。我马上给您换一份。",
+   "py": "Zhēn bù hǎoyìsi, kěnéng shì chúfáng nòng cuò le. Wǒ mǎshàng gěi nín huàn yí fèn.",
+   "vi": "Thật xin lỗi, có lẽ nhà bếp làm nhầm. Tôi đổi cho anh phần khác ngay.",
+   "tokens": [
+    ["真","zhēn","thật"],
+    ["不好意思","bù hǎoyìsi","xin lỗi"],
+    ["，"],
+    ["可能","kěnéng","có thể"],
+    ["是","shì","là"],
+    ["厨房","chúfáng","nhà bếp"],
+    ["弄错","nòng cuò","làm nhầm"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["马上","mǎshàng","ngay"],
+    ["给","gěi","cho"],
+    ["您","nín","anh"],
+    ["换","huàn","đổi"],
+    ["一","yí","một"],
+    ["份","fèn","phần"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "另外，我们点的鱼香肉丝怎么还没上？都等了快半个小时了。",
+   "py": "Lìngwài, wǒmen diǎn de yúxiāng ròusī zěnme hái méi shàng? Dōu děng le kuài bàn ge xiǎoshí le.",
+   "vi": "Ngoài ra, món thịt xé sợi xào chúng tôi gọi sao vẫn chưa lên? Đợi gần nửa tiếng rồi.",
+   "tokens": [
+    ["另外","lìngwài","ngoài ra"],
+    ["，"],
+    ["我们","wǒmen","chúng tôi"],
+    ["点","diǎn","gọi"],
+    ["的","de","(trợ từ)"],
+    ["鱼香肉丝","yúxiāng ròusī","thịt xé sợi xào kiểu Tứ Xuyên"],
+    ["怎么","zěnme","sao"],
+    ["还","hái","vẫn"],
+    ["没","méi","chưa"],
+    ["上","shàng","mang lên"],
+    ["？"],
+    ["都","dōu","đã"],
+    ["等","děng","đợi"],
+    ["了","le","(trợ từ)"],
+    ["快","kuài","gần"],
+    ["半","bàn","nửa"],
+    ["个","ge","(lượng từ)"],
+    ["小时","xiǎoshí","tiếng"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我这就去厨房催一下。为了表示歉意，这份豆腐不收钱，再送二位一份水果。",
+   "py": "Wǒ zhè jiù qù chúfáng cuī yíxià. Wèile biǎoshì qiànyì, zhè fèn dòufu bù shōu qián, zài sòng èr wèi yí fèn shuǐguǒ.",
+   "vi": "Tôi vào bếp giục ngay. Để xin lỗi, phần đậu phụ này không tính tiền, nhà hàng tặng thêm hai anh chị một đĩa hoa quả.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["这","zhè","ngay"],
+    ["就","jiù","bây giờ"],
+    ["去","qù","đi"],
+    ["厨房","chúfáng","nhà bếp"],
+    ["催","cuī","giục"],
+    ["一下","yíxià","một chút"],
+    ["。"],
+    ["为了","wèile","để"],
+    ["表示","biǎoshì","bày tỏ"],
+    ["歉意","qiànyì","lời xin lỗi"],
+    ["，"],
+    ["这","zhè","này"],
+    ["份","fèn","phần"],
+    ["豆腐","dòufu","đậu phụ"],
+    ["不","bù","không"],
+    ["收","shōu","thu"],
+    ["钱","qián","tiền"],
+    ["，"],
+    ["再","zài","còn"],
+    ["送","sòng","tặng"],
+    ["二位","èr wèi","hai vị"],
+    ["一","yí","một"],
+    ["份","fèn","phần"],
+    ["水果","shuǐguǒ","hoa quả"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢，那就麻烦你了。",
+   "py": "Xièxie, nà jiù máfan nǐ le.",
+   "vi": "Cảm ơn, vậy phiền bạn nhé.",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["就","jiù","đành"],
+    ["麻烦","máfan","phiền"],
+    ["你","nǐ","bạn"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我们吃好了，结账吧。可以扫码付吗？",
+   "py": "Wǒmen chī hǎo le, jiézhàng ba. Kěyǐ sǎo mǎ fù ma?",
+   "vi": "Chúng tôi ăn xong rồi, tính tiền nhé. Trả bằng quét mã được không?",
+   "tokens": [
+    ["我们","wǒmen","chúng tôi"],
+    ["吃","chī","ăn"],
+    ["好","hǎo","xong"],
+    ["了","le","rồi"],
+    ["，"],
+    ["结账","jiézhàng","tính tiền"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["可以","kěyǐ","có thể"],
+    ["扫码","sǎo mǎ","quét mã"],
+    ["付","fù","trả"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，微信、支付宝都行，您扫这个码。对了，您要是办一张会员卡，今天就能打九折。",
+   "py": "Kěyǐ, Wēixìn, Zhīfùbǎo dōu xíng, nín sǎo zhège mǎ. Duì le, nín yàoshi bàn yì zhāng huìyuánkǎ, jīntiān jiù néng dǎ jiǔ zhé.",
+   "vi": "Được ạ, WeChat hay Alipay đều được, anh quét mã này. À, nếu anh làm thẻ hội viên thì hôm nay được giảm 10% luôn.",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["，"],
+    ["微信","Wēixìn","WeChat"],
+    ["、"],
+    ["支付宝","Zhīfùbǎo","Alipay"],
+    ["都","dōu","đều"],
+    ["行","xíng","được"],
+    ["，"],
+    ["您","nín","anh"],
+    ["扫","sǎo","quét"],
+    ["这个","zhège","cái này"],
+    ["码","mǎ","mã"],
+    ["。"],
+    ["对了","duì le","à phải rồi"],
+    ["，"],
+    ["您","nín","anh"],
+    ["要是","yàoshi","nếu"],
+    ["办","bàn","làm"],
+    ["一","yì","một"],
+    ["张","zhāng","(lượng từ thẻ)"],
+    ["会员卡","huìyuánkǎ","thẻ hội viên"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["就","jiù","thì"],
+    ["能","néng","có thể"],
+    ["打九折","dǎ jiǔ zhé","giảm 10%"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "办卡要交钱吗？",
+   "py": "Bàn kǎ yào jiāo qián ma?",
+   "vi": "Làm thẻ có mất tiền không?",
+   "tokens": [
+    ["办","bàn","làm"],
+    ["卡","kǎ","thẻ"],
+    ["要","yào","phải"],
+    ["交","jiāo","nộp"],
+    ["钱","qián","tiền"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不用，用手机号注册就行，以后每次来都能打折。",
+   "py": "Búyòng, yòng shǒujīhào zhùcè jiù xíng, yǐhòu měi cì lái dōu néng dǎzhé.",
+   "vi": "Không mất ạ, đăng ký bằng số điện thoại là được, sau này lần nào đến cũng được giảm giá.",
+   "tokens": [
+    ["不用","búyòng","không cần"],
+    ["，"],
+    ["用","yòng","dùng"],
+    ["手机号","shǒujīhào","số điện thoại"],
+    ["注册","zhùcè","đăng ký"],
+    ["就","jiù","là"],
+    ["行","xíng","được"],
+    ["，"],
+    ["以后","yǐhòu","sau này"],
+    ["每次","měi cì","mỗi lần"],
+    ["来","lái","đến"],
+    ["都","dōu","đều"],
+    ["能","néng","có thể"],
+    ["打折","dǎzhé","giảm giá"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就办一张吧。另外，能给我开一张发票吗？公司可以报销。",
+   "py": "Nà jiù bàn yì zhāng ba. Lìngwài, néng gěi wǒ kāi yì zhāng fāpiào ma? Gōngsī kěyǐ bàoxiāo.",
+   "vi": "Vậy làm một thẻ đi. Ngoài ra, xuất cho tôi một hoá đơn được không? Công ty sẽ thanh toán lại.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["就","jiù","cứ"],
+    ["办","bàn","làm"],
+    ["一","yì","một"],
+    ["张","zhāng","(lượng từ thẻ)"],
+    ["吧","ba","đi"],
+    ["。"],
+    ["另外","lìngwài","ngoài ra"],
+    ["，"],
+    ["能","néng","có thể"],
+    ["给","gěi","cho"],
+    ["我","wǒ","tôi"],
+    ["开","kāi","xuất"],
+    ["一","yì","một"],
+    ["张","zhāng","(lượng từ)"],
+    ["发票","fāpiào","hoá đơn"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["公司","gōngsī","công ty"],
+    ["可以","kěyǐ","có thể"],
+    ["报销","bàoxiāo","thanh toán lại"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题。发票会发到您的手机上，请您留一下邮箱。",
+   "py": "Méi wèntí. Fāpiào huì fā dào nín de shǒujī shang, qǐng nín liú yíxià yóuxiāng.",
+   "vi": "Không vấn đề gì. Hoá đơn sẽ gửi về điện thoại của anh, anh để lại địa chỉ email giúp tôi nhé.",
+   "tokens": [
+    ["没问题","méi wèntí","không vấn đề gì"],
+    ["。"],
+    ["发票","fāpiào","hoá đơn"],
+    ["会","huì","sẽ"],
+    ["发","fā","gửi"],
+    ["到","dào","đến"],
+    ["您的","nín de","của anh"],
+    ["手机","shǒujī","điện thoại"],
+    ["上","shang","trên"],
+    ["，"],
+    ["请","qǐng","xin"],
+    ["您","nín","anh"],
+    ["留","liú","để lại"],
+    ["一下","yíxià","một chút"],
+    ["邮箱","yóuxiāng","hộp thư"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Món đậu phụ có vấn đề gì?",
+   "choices": [
+    "Quá mặn",
+    "Quá cay",
+    "Bị nguội",
+    "Không phải món đã gọi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nhà hàng xin lỗi bằng cách nào?",
+   "choices": [
+    "Giảm 50% cả bữa",
+    "Không tính tiền đậu phụ và tặng hoa quả",
+    "Tặng đồ uống",
+    "Tặng phiếu giảm giá"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Làm thẻ hội viên thì được gì?",
+   "choices": [
+    "Hôm nay được giảm 10%",
+    "Miễn phí đồ uống",
+    "Tích điểm đổi quà",
+    "Không phải xếp hàng"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Minh xin hoá đơn để làm gì?",
+   "choices": [
+    "Để đổi món",
+    "Để công ty thanh toán lại",
+    "Để làm thẻ hội viên",
+    "Để gửi cho bạn"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "麻烦你过来一下",
+   "vi": "Phiền bạn lại đây một chút",
+   "line": 0
+  },
+  {
+   "zh": "……也太……了吧",
+   "vi": "… thì cũng … quá rồi",
+   "line": 2
+  },
+  {
+   "zh": "为了表示歉意，……",
+   "vi": "Để xin lỗi, …",
+   "line": 5
+  },
+  {
+   "zh": "要是……，……就能……",
+   "vi": "Nếu … thì … có thể …",
+   "line": 8
+  },
+  {
+   "zh": "能给我开一张发票吗？",
+   "vi": "Xuất cho tôi một hoá đơn được không?",
+   "line": 11
+  }
+ ],
+ "retell": {
+  "zh": "服务员上的麻婆豆腐太辣了，他们点的是{微辣}的。服务员给他们换了一份，这份豆腐不{收}钱，还送了一份{水果}。结账的时候，阮明{扫码}付钱，还办了一张{会员卡}，打了九折。",
+  "vi": "Món đậu phụ Ma Bà mang ra quá cay, trong khi họ gọi loại hơi cay. Phục vụ đổi phần khác, không tính tiền phần đậu phụ đó và tặng một đĩa hoa quả. Lúc tính tiền, Minh quét mã để trả, còn làm một thẻ hội viên và được giảm 10%."
+ }
+}

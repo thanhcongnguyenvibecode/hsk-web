@@ -1,0 +1,322 @@
+{
+ "id": "an-uong-2",
+ "scene": "Minh đi ăn trưa với Lý Na, một người bạn Tứ Xuyên. Hai người bàn chuyện ăn cay, gọi món và trả tiền.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "阮明，你来中国多久了？能吃辣吗？",
+   "py": "Ruǎn Míng, nǐ lái Zhōngguó duō jiǔ le? Néng chī là ma?",
+   "vi": "Minh, cậu sang Trung Quốc bao lâu rồi? Ăn cay được không?",
+   "tokens": [
+    ["阮明","Ruǎn Míng","Minh"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["来","lái","đến"],
+    ["中国","Zhōngguó","Trung Quốc"],
+    ["多久","duō jiǔ","bao lâu"],
+    ["了","le","rồi"],
+    ["？"],
+    ["能","néng","có thể"],
+    ["吃","chī","ăn"],
+    ["辣","là","cay"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "至少半年了。辣是能吃，但是太辣的不行。",
+   "py": "Zhìshǎo bàn nián le. Là shì néng chī, dànshì tài là de bùxíng.",
+   "vi": "Ít nhất cũng nửa năm rồi. Cay thì ăn được, nhưng cay quá thì chịu.",
+   "tokens": [
+    ["至少","zhìshǎo","ít nhất"],
+    ["半","bàn","nửa"],
+    ["年","nián","năm"],
+    ["了","le","rồi"],
+    ["。"],
+    ["辣","là","cay"],
+    ["是","shì","thì"],
+    ["能","néng","có thể"],
+    ["吃","chī","ăn"],
+    ["，"],
+    ["但是","dànshì","nhưng"],
+    ["太","tài","quá"],
+    ["辣","là","cay"],
+    ["的","de","(đồ…)"],
+    ["不行","bùxíng","không được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我是四川人，我们那儿的人不怕辣，就怕不辣！",
+   "py": "Wǒ shì Sìchuān rén, wǒmen nàr de rén bú pà là, jiù pà bú là!",
+   "vi": "Mình là người Tứ Xuyên, người chỗ mình không sợ cay, chỉ sợ không cay!",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["四川","Sìchuān","Tứ Xuyên"],
+    ["人","rén","người"],
+    ["，"],
+    ["我们","wǒmen","chúng tôi"],
+    ["那儿","nàr","ở đó"],
+    ["的","de","của"],
+    ["人","rén","người"],
+    ["不","bú","không"],
+    ["怕","pà","sợ"],
+    ["辣","là","cay"],
+    ["，"],
+    ["就","jiù","chỉ"],
+    ["怕","pà","sợ"],
+    ["不","bú","không"],
+    ["辣","là","cay"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "哈哈，那你点一个辣的，我点一个不辣的，各点各的。",
+   "py": "Hāhā, nà nǐ diǎn yí ge là de, wǒ diǎn yí ge bú là de, gè diǎn gè de.",
+   "vi": "Haha, vậy cậu gọi một món cay, mình gọi một món không cay, ai gọi món nấy.",
+   "tokens": [
+    ["哈哈","hāhā","haha"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["你","nǐ","cậu"],
+    ["点","diǎn","gọi"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["辣","là","cay"],
+    ["的","de","(món…)"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["点","diǎn","gọi"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["不","bú","không"],
+    ["辣","là","cay"],
+    ["的","de","(món…)"],
+    ["，"],
+    ["各","gè","mỗi người"],
+    ["点","diǎn","gọi"],
+    ["各","gè","mỗi người"],
+    ["的","de","của mình"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好主意。我要水煮牛肉，你呢？",
+   "py": "Hǎo zhǔyi. Wǒ yào shuǐzhǔ niúròu, nǐ ne?",
+   "vi": "Ý hay đấy. Mình lấy bò nấu cay, còn cậu?",
+   "tokens": [
+    ["好","hǎo","hay"],
+    ["主意","zhǔyi","ý kiến"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["要","yào","lấy"],
+    ["水煮牛肉","shuǐzhǔ niúròu","bò nấu cay kiểu Tứ Xuyên"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["呢","ne","thì sao"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我要一个西红柿炒鸡蛋，再要个青菜。这些够我们两个人吃了吧？",
+   "py": "Wǒ yào yí ge xīhóngshì chǎo jīdàn, zài yào ge qīngcài. Zhèxiē gòu wǒmen liǎng ge rén chī le ba?",
+   "vi": "Mình lấy trứng xào cà chua, thêm một đĩa rau xanh. Chừng này đủ hai đứa mình ăn rồi nhỉ?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["要","yào","lấy"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["西红柿炒鸡蛋","xīhóngshì chǎo jīdàn","trứng xào cà chua"],
+    ["，"],
+    ["再","zài","thêm"],
+    ["要","yào","lấy"],
+    ["个","ge","(lượng từ)"],
+    ["青菜","qīngcài","rau xanh"],
+    ["。"],
+    ["这些","zhèxiē","những món này"],
+    ["够","gòu","đủ"],
+    ["我们","wǒmen","chúng ta"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["吃","chī","ăn"],
+    ["了","le","rồi"],
+    ["吧","ba","chứ"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "够了。等吃完了，不够再点。",
+   "py": "Gòu le. Děng chī wán le, bú gòu zài diǎn.",
+   "vi": "Đủ rồi. Ăn xong mà không đủ thì gọi thêm.",
+   "tokens": [
+    ["够","gòu","đủ"],
+    ["了","le","rồi"],
+    ["。"],
+    ["等","děng","đợi"],
+    ["吃完","chī wán","ăn xong"],
+    ["了","le","rồi"],
+    ["，"],
+    ["不够","bú gòu","không đủ"],
+    ["再","zài","lại"],
+    ["点","diǎn","gọi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "服务员，结账！今天我请你吧。",
+   "py": "Fúwùyuán, jiézhàng! Jīntiān wǒ qǐng nǐ ba.",
+   "vi": "Phục vụ ơi, tính tiền! Hôm nay mình mời cậu nhé.",
+   "tokens": [
+    ["服务员","fúwùyuán","phục vụ"],
+    ["，"],
+    ["结账","jiézhàng","tính tiền"],
+    ["！"],
+    ["今天","jīntiān","hôm nay"],
+    ["我","wǒ","tôi"],
+    ["请","qǐng","mời"],
+    ["你","nǐ","cậu"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不行不行，上次就是你请的。今天各付各的吧。",
+   "py": "Bùxíng bùxíng, shàng cì jiù shì nǐ qǐng de. Jīntiān gè fù gè de ba.",
+   "vi": "Không được, lần trước cậu mời rồi. Hôm nay ai trả phần nấy đi.",
+   "tokens": [
+    ["不行","bùxíng","không được"],
+    ["不行","bùxíng","không được"],
+    ["，"],
+    ["上次","shàng cì","lần trước"],
+    ["就是","jiù shì","chính là"],
+    ["你","nǐ","cậu"],
+    ["请","qǐng","mời"],
+    ["的","de","(nhấn mạnh)"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["各","gè","mỗi người"],
+    ["付","fù","trả"],
+    ["各","gè","mỗi người"],
+    ["的","de","của mình"],
+    ["吧","ba","đi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那好吧。一共一百二，我先付，你等会儿再把六十块转给我。",
+   "py": "Nà hǎo ba. Yígòng yìbǎi èr, wǒ xiān fù, nǐ děng huìr zài bǎ liùshí kuài zhuǎn gěi wǒ.",
+   "vi": "Thôi được. Tổng cộng một trăm hai, mình trả trước, lát nữa cậu chuyển lại cho mình sáu mươi tệ.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["好","hǎo","được"],
+    ["吧","ba","thôi"],
+    ["。"],
+    ["一共","yígòng","tổng cộng"],
+    ["一百二","yìbǎi èr","một trăm hai"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["先","xiān","trước"],
+    ["付","fù","trả"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["等会儿","děng huìr","lát nữa"],
+    ["再","zài","rồi"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["六十","liùshí","sáu mươi"],
+    ["块","kuài","đồng"],
+    ["转给","zhuǎn gěi","chuyển cho"],
+    ["我","wǒ","tôi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lý Na là người ở đâu?",
+   "choices": [
+    "Bắc Kinh",
+    "Tứ Xuyên",
+    "Thượng Hải",
+    "Quảng Đông"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh ăn cay thế nào?",
+   "choices": [
+    "Không ăn được chút nào",
+    "Ăn được, nhưng cay quá thì không",
+    "Rất thích ăn thật cay",
+    "Chỉ ăn cay khi đi cùng bạn"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na gọi món gì?",
+   "choices": [
+    "Trứng xào cà chua",
+    "Rau xanh",
+    "Bò nấu cay",
+    "Cá chua ngọt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Cuối cùng hai người trả tiền thế nào?",
+   "choices": [
+    "Minh mời",
+    "Lý Na mời",
+    "Minh trả trước, Lý Na chuyển lại 60 tệ",
+    "Lý Na trả trước, Minh chuyển lại 60 tệ"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……是……，但是……",
+   "vi": "… thì …, nhưng …",
+   "line": 1
+  },
+  {
+   "zh": "不怕辣，就怕不辣",
+   "vi": "Không sợ cay, chỉ sợ không cay",
+   "line": 2
+  },
+  {
+   "zh": "各点各的 / 各付各的",
+   "vi": "Ai gọi món nấy / Ai trả phần nấy",
+   "line": 8
+  },
+  {
+   "zh": "等会儿再……",
+   "vi": "Lát nữa rồi …",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "李娜是{四川}人，那儿的人不怕辣，就怕{不辣}。她点了{水煮牛肉}，阮明点了西红柿炒鸡蛋和{青菜}。吃完饭，他们{各付各的}：阮明先付钱，李娜等会儿再把六十块转给他。",
+  "vi": "Lý Na là người Tứ Xuyên, người ở đó không sợ cay, chỉ sợ không cay. Na gọi bò nấu cay, Minh gọi trứng xào cà chua và rau xanh. Ăn xong, hai người ai trả phần nấy: Minh trả trước, lát nữa Na chuyển lại sáu mươi tệ."
+ }
+}

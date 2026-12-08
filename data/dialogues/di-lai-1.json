@@ -1,0 +1,254 @@
+{
+ "id": "di-lai-1",
+ "scene": "Ra khỏi ga tàu điện, Minh hỏi một cô đi đường cách đến khu chung cư Dương Quang (阳光小区).",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "阿姨",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "阿姨，您好！请问，阳光小区怎么走？",
+   "py": "Āyí, nín hǎo! Qǐngwèn, Yángguāng xiǎoqū zěnme zǒu?",
+   "vi": "Chào cô! Xin hỏi, đến khu Dương Quang đi thế nào ạ?",
+   "tokens": [
+    ["阿姨","āyí","cô"],
+    ["，"],
+    ["您好","nín hǎo","chào cô"],
+    ["！"],
+    ["请问","qǐngwèn","xin hỏi"],
+    ["，"],
+    ["阳光小区","Yángguāng xiǎoqū","khu Dương Quang"],
+    ["怎么","zěnme","thế nào"],
+    ["走","zǒu","đi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "阳光小区？离这儿不远，走路十分钟就到了。",
+   "py": "Yángguāng xiǎoqū? Lí zhèr bù yuǎn, zǒulù shí fēnzhōng jiù dào le.",
+   "vi": "Khu Dương Quang à? Cách đây không xa, đi bộ mười phút là tới.",
+   "tokens": [
+    ["阳光小区","Yángguāng xiǎoqū","khu Dương Quang"],
+    ["？"],
+    ["离","lí","cách"],
+    ["这儿","zhèr","đây"],
+    ["不","bù","không"],
+    ["远","yuǎn","xa"],
+    ["，"],
+    ["走路","zǒulù","đi bộ"],
+    ["十","shí","mười"],
+    ["分钟","fēnzhōng","phút"],
+    ["就","jiù","là"],
+    ["到","dào","đến"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了。我是从这个出口出去吗？",
+   "py": "Tài hǎo le. Wǒ shì cóng zhège chūkǒu chūqu ma?",
+   "vi": "Tốt quá. Cháu đi ra từ cửa này phải không ạ?",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(trợ từ)"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["从","cóng","từ"],
+    ["这个","zhège","cái này"],
+    ["出口","chūkǒu","cửa ra"],
+    ["出去","chūqu","đi ra"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。出去以后一直往前走，到第二个十字路口往右拐。",
+   "py": "Duì. Chūqu yǐhòu yìzhí wǎng qián zǒu, dào dì-èr ge shízì lùkǒu wǎng yòu guǎi.",
+   "vi": "Đúng rồi. Ra ngoài thì cứ đi thẳng, đến ngã tư thứ hai thì rẽ phải.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["出去","chūqu","đi ra"],
+    ["以后","yǐhòu","sau khi"],
+    ["一直","yìzhí","cứ, thẳng"],
+    ["往","wǎng","về phía"],
+    ["前","qián","trước"],
+    ["走","zǒu","đi"],
+    ["，"],
+    ["到","dào","đến"],
+    ["第二","dì-èr","thứ hai"],
+    ["个","ge","(lượng từ)"],
+    ["十字路口","shízì lùkǒu","ngã tư"],
+    ["往","wǎng","về phía"],
+    ["右","yòu","phải"],
+    ["拐","guǎi","rẽ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "第二个路口往右拐……然后呢？",
+   "py": "Dì-èr ge lùkǒu wǎng yòu guǎi… ránhòu ne?",
+   "vi": "Ngã tư thứ hai rẽ phải… rồi sau đó ạ?",
+   "tokens": [
+    ["第二","dì-èr","thứ hai"],
+    ["个","ge","(lượng từ)"],
+    ["路口","lùkǒu","ngã tư"],
+    ["往","wǎng","về phía"],
+    ["右","yòu","phải"],
+    ["拐","guǎi","rẽ"],
+    ["……"],
+    ["然后","ránhòu","sau đó"],
+    ["呢","ne","(trợ từ hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "拐过去以后再走两三分钟，你会看到一家超市，小区就在超市旁边。",
+   "py": "Guǎi guòqu yǐhòu zài zǒu liǎng-sān fēnzhōng, nǐ huì kàndào yì jiā chāoshì, xiǎoqū jiù zài chāoshì pángbiān.",
+   "vi": "Rẽ qua rồi đi thêm hai ba phút, cháu sẽ thấy một siêu thị, khu chung cư ở ngay cạnh siêu thị.",
+   "tokens": [
+    ["拐","guǎi","rẽ"],
+    ["过去","guòqu","qua"],
+    ["以后","yǐhòu","sau khi"],
+    ["再","zài","lại, tiếp"],
+    ["走","zǒu","đi"],
+    ["两三","liǎng-sān","hai ba"],
+    ["分钟","fēnzhōng","phút"],
+    ["，"],
+    ["你","nǐ","cháu, bạn"],
+    ["会","huì","sẽ"],
+    ["看到","kàndào","nhìn thấy"],
+    ["一","yì","một"],
+    ["家","jiā","(lượng từ cửa hàng)"],
+    ["超市","chāoshì","siêu thị"],
+    ["，"],
+    ["小区","xiǎoqū","khu chung cư"],
+    ["就","jiù","chính là"],
+    ["在","zài","ở"],
+    ["超市","chāoshì","siêu thị"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "在超市旁边，我记住了。谢谢您！",
+   "py": "Zài chāoshì pángbiān, wǒ jìzhù le. Xièxie nín!",
+   "vi": "Ở cạnh siêu thị, cháu nhớ rồi. Cảm ơn cô ạ!",
+   "tokens": [
+    ["在","zài","ở"],
+    ["超市","chāoshì","siêu thị"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["记住","jìzhù","nhớ kỹ"],
+    ["了","le","rồi"],
+    ["。"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["您","nín","cô (kính trọng)"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不客气。要是找不到，就用手机地图看看。",
+   "py": "Bú kèqi. Yàoshi zhǎo bu dào, jiù yòng shǒujī dìtú kànkan.",
+   "vi": "Không có gì. Nếu không tìm thấy thì xem bản đồ trên điện thoại nhé.",
+   "tokens": [
+    ["不客气","bú kèqi","không có gì"],
+    ["。"],
+    ["要是","yàoshi","nếu"],
+    ["找不到","zhǎo bu dào","không tìm thấy"],
+    ["，"],
+    ["就","jiù","thì"],
+    ["用","yòng","dùng"],
+    ["手机","shǒujī","điện thoại"],
+    ["地图","dìtú","bản đồ"],
+    ["看看","kànkan","xem thử"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh muốn đi đâu?",
+   "choices": [
+    "Ga tàu điện",
+    "Khu chung cư Dương Quang",
+    "Siêu thị",
+    "Bệnh viện"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Từ ga đi bộ đến đó mất khoảng bao lâu?",
+   "choices": [
+    "5 phút",
+    "10 phút",
+    "20 phút",
+    "Nửa tiếng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Đến ngã tư nào thì rẽ phải?",
+   "choices": [
+    "Ngã tư thứ nhất",
+    "Ngã tư thứ hai",
+    "Ngã tư thứ ba",
+    "Không cần rẽ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Khu chung cư nằm cạnh cái gì?",
+   "choices": [
+    "Ga tàu điện",
+    "Ngân hàng",
+    "Siêu thị",
+    "Trường học"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……怎么走？",
+   "vi": "… đi thế nào?",
+   "line": 0
+  },
+  {
+   "zh": "一直往前走，到……往右拐",
+   "vi": "Cứ đi thẳng, đến … thì rẽ phải",
+   "line": 3
+  },
+  {
+   "zh": "……就在……旁边",
+   "vi": "… ở ngay cạnh …",
+   "line": 5
+  },
+  {
+   "zh": "要是……，就……",
+   "vi": "Nếu … thì …",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明从地铁站出来，想去{阳光小区}。阿姨告诉他，出去以后一直往前走，到第二个{十字路口}往右拐，再走两三分钟就能看到一家{超市}，小区就在超市{旁边}。",
+  "vi": "Minh ra khỏi ga tàu điện, muốn đến khu Dương Quang. Cô chỉ cho Minh: ra ngoài cứ đi thẳng, đến ngã tư thứ hai rẽ phải, đi thêm hai ba phút sẽ thấy một siêu thị, khu chung cư ở ngay cạnh siêu thị."
+ }
+}

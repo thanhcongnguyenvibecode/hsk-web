@@ -7,6 +7,7 @@ import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
 import { resetPractice, resumePractice } from '../views/practice/practice.js';
+import { resumeDialogue, stopDialogue } from '../views/dialogue/dialogue.js';
 import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/grammar.js';
 import { closeWord } from './word-popover.js';
 import { initHome, renderHome } from '../views/home/home.js';
@@ -15,13 +16,13 @@ import { initTabIndicator, updateTabIndicator } from './tab-indicator.js';
 
 initTabIndicator();
 
-const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'set'];
+const VIEWS = ['home', 'learn', 'dict', 'grammar', 'practice', 'dialogue', 'set'];
 const HASH = {
   home: 'tong-quan', learn: 'hoc', grammar: 'ngu-phap', practice: 'luyen-cau',
-  dict: 'tu-dien', set: 'cai-dat'
+  dialogue: 'hoi-thoai', dict: 'tu-dien', set: 'cai-dat'
 };
 const TAB_OF = Object.fromEntries(Object.entries(HASH).map(([tab, hash]) => [hash, tab]));
-const PARENT = { set: null };
+const PARENT = { set: null, dict: null };
 
 function showTab(tab, { push = true } = {}) {
   if (!VIEWS.includes(tab)) tab = 'home';
@@ -29,6 +30,7 @@ function showTab(tab, { push = true } = {}) {
   if (changed) {
     closeWord();
     stopAudio();
+    stopDialogue();
   }
   const selected = tab in PARENT ? PARENT[tab] : tab;
   document.querySelectorAll('.tabs button').forEach(button => {
@@ -36,6 +38,7 @@ function showTab(tab, { push = true } = {}) {
   });
   updateTabIndicator();
   $('#account-button').classList.toggle('active', tab === 'set');
+  $('#dict-button').classList.toggle('active', tab === 'dict');
   for (const view of VIEWS) $('#v-' + view).hidden = view !== tab;
   if (push && location.hash.slice(1) !== HASH[tab]) history.pushState(null, '', '#' + HASH[tab]);
   if (changed) window.scrollTo(0, 0);
@@ -47,6 +50,7 @@ function showTab(tab, { push = true } = {}) {
   }
   if (tab === 'grammar') refreshGrammar();
   if (tab === 'practice' && changed) resumePractice();
+  if (tab === 'dialogue' && changed) resumeDialogue();
 }
 
 const tabFromHash = () => TAB_OF[decodeURIComponent(location.hash.slice(1))] ?? 'home';
@@ -57,6 +61,7 @@ document.querySelector('.tabs').addEventListener('click', event => {
   if (button) showTab(button.dataset.tab);
 });
 initAccountMenu(Boolean(firebaseConfig), () => showTab('set'));
+$('#dict-button').onclick = () => showTab('dict');
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');
   const tab = link && TAB_OF[link.getAttribute('href').slice(1)];

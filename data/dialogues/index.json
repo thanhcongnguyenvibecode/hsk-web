@@ -1,0 +1,50 @@
+[
+ {
+  "id": "di-lai",
+  "title": "Đi lại trong thành phố",
+  "lessons": [
+   {
+    "id": "di-lai-1",
+    "level": "de",
+    "title": "Hỏi đường đến khu chung cư",
+    "basedOn": "Q3-6, Q4A-3"
+   },
+   {
+    "id": "di-lai-2",
+    "level": "vua",
+    "title": "Không quét được mã ở ga tàu điện",
+    "basedOn": "Q4A-4"
+   },
+   {
+    "id": "di-lai-3",
+    "level": "kho",
+    "title": "Lỡ tàu cao tốc, đổi vé",
+    "basedOn": "Q4B-20, Q3-6"
+   }
+  ]
+ },
+ {
+  "id": "an-uong",
+  "title": "Ăn uống",
+  "lessons": [
+   {
+    "id": "an-uong-1",
+    "level": "de",
+    "title": "Gọi món ở quán",
+    "basedOn": "Q3-2"
+   },
+   {
+    "id": "an-uong-2",
+    "level": "vua",
+    "title": "Ăn với bạn, mỗi người trả phần mình",
+    "basedOn": "Q4A-5"
+   },
+   {
+    "id": "an-uong-3",
+    "level": "kho",
+    "title": "Món ra sai, thanh toán và xin hoá đơn",
+    "basedOn": "Q4A-5, Q4B-14"
+   }
+  ]
+ }
+]

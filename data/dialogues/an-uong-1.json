@@ -1,0 +1,259 @@
+{
+ "id": "an-uong-1",
+ "scene": "Minh vào một quán ăn nhỏ, bạn của Minh sắp đến. Minh gọi món với nhân viên phục vụ.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "服务员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "欢迎光临！几位？",
+   "py": "Huānyíng guānglín! Jǐ wèi?",
+   "vi": "Xin chào quý khách! Anh đi mấy người?",
+   "tokens": [
+    ["欢迎光临","huānyíng guānglín","xin chào quý khách"],
+    ["！"],
+    ["几","jǐ","mấy"],
+    ["位","wèi","vị"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "两位，我朋友马上就到。有菜单吗？",
+   "py": "Liǎng wèi, wǒ péngyou mǎshàng jiù dào. Yǒu càidān ma?",
+   "vi": "Hai người, bạn tôi sắp đến. Có thực đơn không?",
+   "tokens": [
+    ["两","liǎng","hai"],
+    ["位","wèi","vị"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["朋友","péngyou","bạn"],
+    ["马上","mǎshàng","ngay"],
+    ["就","jiù","sẽ"],
+    ["到","dào","đến"],
+    ["。"],
+    ["有","yǒu","có"],
+    ["菜单","càidān","thực đơn"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有，您看看。想吃什么就点什么，扫桌子上的码也能点。",
+   "py": "Yǒu, nín kànkan. Xiǎng chī shénme jiù diǎn shénme, sǎo zhuōzi shang de mǎ yě néng diǎn.",
+   "vi": "Có, anh xem đi. Muốn ăn gì cứ gọi món đó, quét mã trên bàn cũng gọi được.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["，"],
+    ["您","nín","anh"],
+    ["看看","kànkan","xem thử"],
+    ["。"],
+    ["想","xiǎng","muốn"],
+    ["吃","chī","ăn"],
+    ["什么","shénme","gì"],
+    ["就","jiù","thì"],
+    ["点","diǎn","gọi"],
+    ["什么","shénme","cái đó"],
+    ["，"],
+    ["扫","sǎo","quét"],
+    ["桌子","zhuōzi","bàn"],
+    ["上","shang","trên"],
+    ["的","de","(trợ từ)"],
+    ["码","mǎ","mã"],
+    ["也","yě","cũng"],
+    ["能","néng","có thể"],
+    ["点","diǎn","gọi món"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这几个菜哪个不辣？我朋友不太能吃辣的。",
+   "py": "Zhè jǐ ge cài nǎge bú là? Wǒ péngyou bú tài néng chī là de.",
+   "vi": "Mấy món này món nào không cay? Bạn tôi không ăn cay được lắm.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["几","jǐ","vài"],
+    ["个","ge","(lượng từ)"],
+    ["菜","cài","món"],
+    ["哪个","nǎge","cái nào"],
+    ["不","bú","không"],
+    ["辣","là","cay"],
+    ["？"],
+    ["我","wǒ","tôi"],
+    ["朋友","péngyou","bạn"],
+    ["不太","bú tài","không lắm"],
+    ["能","néng","có thể"],
+    ["吃","chī","ăn"],
+    ["辣","là","cay"],
+    ["的","de","(đồ…)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "西红柿炒鸡蛋和糖醋鱼都不辣，又好吃又便宜。",
+   "py": "Xīhóngshì chǎo jīdàn hé tángcù yú dōu bú là, yòu hǎochī yòu piányi.",
+   "vi": "Trứng xào cà chua và cá chua ngọt đều không cay, vừa ngon vừa rẻ.",
+   "tokens": [
+    ["西红柿炒鸡蛋","xīhóngshì chǎo jīdàn","trứng xào cà chua"],
+    ["和","hé","và"],
+    ["糖醋鱼","tángcù yú","cá chua ngọt"],
+    ["都","dōu","đều"],
+    ["不","bú","không"],
+    ["辣","là","cay"],
+    ["，"],
+    ["又","yòu","vừa"],
+    ["好吃","hǎochī","ngon"],
+    ["又","yòu","vừa"],
+    ["便宜","piányi","rẻ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就要这两个，再来两碗米饭和两瓶水。",
+   "py": "Nà jiù yào zhè liǎng ge, zài lái liǎng wǎn mǐfàn hé liǎng píng shuǐ.",
+   "vi": "Vậy lấy hai món này, thêm hai bát cơm và hai chai nước.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["就","jiù","cứ"],
+    ["要","yào","lấy"],
+    ["这","zhè","này"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["，"],
+    ["再","zài","thêm"],
+    ["来","lái","cho"],
+    ["两","liǎng","hai"],
+    ["碗","wǎn","bát"],
+    ["米饭","mǐfàn","cơm"],
+    ["和","hé","và"],
+    ["两","liǎng","hai"],
+    ["瓶","píng","chai"],
+    ["水","shuǐ","nước"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的。还要别的吗？",
+   "py": "Hǎo de. Hái yào biéde ma?",
+   "vi": "Vâng. Anh còn cần gì nữa không?",
+   "tokens": [
+    ["好的","hǎo de","vâng"],
+    ["。"],
+    ["还","hái","còn"],
+    ["要","yào","cần"],
+    ["别的","biéde","cái khác"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "先这些吧。对了，麻烦你多拿一双筷子，再拿两个勺子。",
+   "py": "Xiān zhèxiē ba. Duì le, máfan nǐ duō ná yì shuāng kuàizi, zài ná liǎng ge sháozi.",
+   "vi": "Trước mắt thế đã. À, phiền bạn lấy thêm một đôi đũa và hai cái thìa nhé.",
+   "tokens": [
+    ["先","xiān","trước"],
+    ["这些","zhèxiē","những cái này"],
+    ["吧","ba","đã"],
+    ["。"],
+    ["对了","duì le","à phải rồi"],
+    ["，"],
+    ["麻烦","máfan","phiền"],
+    ["你","nǐ","bạn"],
+    ["多","duō","thêm"],
+    ["拿","ná","lấy"],
+    ["一","yì","một"],
+    ["双","shuāng","đôi"],
+    ["筷子","kuàizi","đũa"],
+    ["，"],
+    ["再","zài","lại"],
+    ["拿","ná","lấy"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["勺子","sháozi","thìa"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh đi mấy người?",
+   "choices": [
+    "Một người",
+    "Hai người",
+    "Ba người",
+    "Bốn người"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh hỏi món nào không cay?",
+   "choices": [
+    "Minh bị đau dạ dày",
+    "Bạn của Minh không ăn cay được lắm",
+    "Món cay đắt hơn",
+    "Phục vụ khuyên như vậy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh gọi những món gì?",
+   "choices": [
+    "Cá chua ngọt và trứng xào cà chua",
+    "Lẩu cay",
+    "Mì và sủi cảo",
+    "Chỉ gọi đồ uống"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cuối cùng Minh xin thêm gì?",
+   "choices": [
+    "Thực đơn",
+    "Một đôi đũa và hai cái thìa",
+    "Khăn giấy",
+    "Nước nóng"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "想吃什么就点什么",
+   "vi": "Muốn ăn gì thì gọi món đó",
+   "line": 2
+  },
+  {
+   "zh": "哪个不辣？",
+   "vi": "Món nào không cay?",
+   "line": 3
+  },
+  {
+   "zh": "又……又……",
+   "vi": "Vừa … vừa …",
+   "line": 4
+  },
+  {
+   "zh": "麻烦你多拿一双筷子",
+   "vi": "Phiền bạn lấy thêm một đôi đũa",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明和朋友去饭馆吃饭。他的朋友不太能吃{辣}的，所以他点了西红柿炒鸡蛋和{糖醋鱼}，还要了两碗{米饭}和两瓶水。最后他请服务员多拿一双{筷子}和两个勺子。",
+  "vi": "Minh đi ăn cùng bạn. Bạn Minh không ăn cay được lắm, nên Minh gọi trứng xào cà chua và cá chua ngọt, thêm hai bát cơm và hai chai nước. Cuối cùng Minh nhờ phục vụ lấy thêm một đôi đũa và hai cái thìa."
+ }
+}

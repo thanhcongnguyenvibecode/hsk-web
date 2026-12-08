@@ -1,0 +1,317 @@
+{
+ "id": "di-lai-2",
+ "scene": "Ở cửa soát vé ga tàu điện, điện thoại của Minh bị khoá thuê bao nên không mở được mã đi tàu. Một chị đi đường đến hỏi.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "大姐",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "奇怪，怎么刷不了码呢？",
+   "py": "Qíguài, zěnme shuā bu liǎo mǎ ne?",
+   "vi": "Lạ thật, sao không quét mã được nhỉ?",
+   "tokens": [
+    ["奇怪","qíguài","lạ thật"],
+    ["，"],
+    ["怎么","zěnme","sao"],
+    ["刷不了","shuā bu liǎo","không quét được"],
+    ["码","mǎ","mã"],
+    ["呢","ne","(trợ từ)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "小伙子，怎么了？需要帮忙吗？",
+   "py": "Xiǎohuǒzi, zěnme le? Xūyào bāngmáng ma?",
+   "vi": "Cậu ơi, sao thế? Có cần giúp không?",
+   "tokens": [
+    ["小伙子","xiǎohuǒzi","chàng trai"],
+    ["，"],
+    ["怎么了","zěnme le","sao vậy"],
+    ["？"],
+    ["需要","xūyào","cần"],
+    ["帮忙","bāngmáng","giúp đỡ"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我的手机好像停机了，上不了网，乘车码打不开。",
+   "py": "Wǒ de shǒujī hǎoxiàng tíngjī le, shàng bu liǎo wǎng, chéngchēmǎ dǎ bu kāi.",
+   "vi": "Điện thoại em hình như bị khoá thuê bao rồi, không vào mạng được, mã đi tàu không mở ra được.",
+   "tokens": [
+    ["我的","wǒ de","của tôi"],
+    ["手机","shǒujī","điện thoại"],
+    ["好像","hǎoxiàng","hình như"],
+    ["停机","tíngjī","bị khoá thuê bao"],
+    ["了","le","rồi"],
+    ["，"],
+    ["上不了","shàng bu liǎo","không vào được"],
+    ["网","wǎng","mạng"],
+    ["，"],
+    ["乘车码","chéngchēmǎ","mã đi tàu"],
+    ["打不开","dǎ bu kāi","không mở được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那你可以先连车站的免费无线网，再给手机充话费。",
+   "py": "Nà nǐ kěyǐ xiān lián chēzhàn de miǎnfèi wúxiànwǎng, zài gěi shǒujī chōng huàfèi.",
+   "vi": "Vậy cậu kết nối mạng không dây miễn phí của nhà ga trước, rồi nạp tiền cho điện thoại.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["你","nǐ","cậu"],
+    ["可以","kěyǐ","có thể"],
+    ["先","xiān","trước"],
+    ["连","lián","kết nối"],
+    ["车站","chēzhàn","nhà ga"],
+    ["的","de","của"],
+    ["免费","miǎnfèi","miễn phí"],
+    ["无线网","wúxiànwǎng","mạng không dây"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["给","gěi","cho"],
+    ["手机","shǒujī","điện thoại"],
+    ["充","chōng","nạp"],
+    ["话费","huàfèi","tiền điện thoại"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我试过了，网太慢，连不上。我八点要到公司开会，快来不及了。",
+   "py": "Wǒ shì guo le, wǎng tài màn, lián bu shàng. Wǒ bā diǎn yào dào gōngsī kāihuì, kuài lái bu jí le.",
+   "vi": "Em thử rồi, mạng chậm quá, không kết nối được. Tám giờ em phải đến công ty họp, sắp không kịp rồi.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["试","shì","thử"],
+    ["过","guo","đã từng"],
+    ["了","le","rồi"],
+    ["，"],
+    ["网","wǎng","mạng"],
+    ["太","tài","quá"],
+    ["慢","màn","chậm"],
+    ["，"],
+    ["连不上","lián bu shàng","không kết nối được"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["八点","bā diǎn","tám giờ"],
+    ["要","yào","phải"],
+    ["到","dào","đến"],
+    ["公司","gōngsī","công ty"],
+    ["开会","kāihuì","họp"],
+    ["，"],
+    ["快","kuài","sắp"],
+    ["来不及","lái bu jí","không kịp"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别着急，还来得及。那边有自动售票机，既能用现金，也能刷银行卡。",
+   "py": "Bié zháojí, hái lái de jí. Nàbiān yǒu zìdòng shòupiàojī, jì néng yòng xiànjīn, yě néng shuā yínhángkǎ.",
+   "vi": "Đừng sốt ruột, vẫn còn kịp. Bên kia có máy bán vé tự động, trả được bằng tiền mặt, cũng quẹt được thẻ ngân hàng.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["着急","zháojí","sốt ruột"],
+    ["，"],
+    ["还","hái","vẫn còn"],
+    ["来得及","lái de jí","kịp"],
+    ["。"],
+    ["那边","nàbiān","bên kia"],
+    ["有","yǒu","có"],
+    ["自动售票机","zìdòng shòupiàojī","máy bán vé tự động"],
+    ["，"],
+    ["既","jì","vừa"],
+    ["能","néng","có thể"],
+    ["用","yòng","dùng"],
+    ["现金","xiànjīn","tiền mặt"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["能","néng","có thể"],
+    ["刷","shuā","quẹt"],
+    ["银行卡","yínhángkǎ","thẻ ngân hàng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可是我没带现金，再说我也不会用那台机器。",
+   "py": "Kěshì wǒ méi dài xiànjīn, zàishuō wǒ yě bú huì yòng nà tái jīqì.",
+   "vi": "Nhưng em không mang tiền mặt, hơn nữa em cũng không biết dùng cái máy đó.",
+   "tokens": [
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","tôi"],
+    ["没","méi","không"],
+    ["带","dài","mang"],
+    ["现金","xiànjīn","tiền mặt"],
+    ["，"],
+    ["再说","zàishuō","hơn nữa"],
+    ["我","wǒ","tôi"],
+    ["也","yě","cũng"],
+    ["不会","bú huì","không biết"],
+    ["用","yòng","dùng"],
+    ["那","nà","kia"],
+    ["台","tái","(lượng từ máy)"],
+    ["机器","jīqì","máy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没关系，我帮你买吧。你去哪儿？",
+   "py": "Méi guānxi, wǒ bāng nǐ mǎi ba. Nǐ qù nǎr?",
+   "vi": "Không sao, để chị mua giúp cho. Cậu đi đâu?",
+   "tokens": [
+    ["没关系","méi guānxi","không sao"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["帮","bāng","giúp"],
+    ["你","nǐ","cậu"],
+    ["买","mǎi","mua"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["去","qù","đi"],
+    ["哪儿","nǎr","đâu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "国贸站。太谢谢您了！我加一下您的微信，等手机好了就把钱转给您。",
+   "py": "Guómào zhàn. Tài xièxie nín le! Wǒ jiā yíxià nín de Wēixìn, děng shǒujī hǎo le jiù bǎ qián zhuǎn gěi nín.",
+   "vi": "Ga Quốc Mậu ạ. Cảm ơn chị nhiều lắm! Em kết bạn WeChat với chị, khi nào điện thoại dùng được em chuyển tiền lại cho chị.",
+   "tokens": [
+    ["国贸站","Guómào zhàn","ga Quốc Mậu"],
+    ["。"],
+    ["太","tài","quá"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["您","nín","chị (kính trọng)"],
+    ["了","le","(trợ từ)"],
+    ["！"],
+    ["我","wǒ","tôi"],
+    ["加","jiā","thêm"],
+    ["一下","yíxià","một chút"],
+    ["您的","nín de","của chị"],
+    ["微信","Wēixìn","WeChat"],
+    ["，"],
+    ["等","děng","đợi"],
+    ["手机","shǒujī","điện thoại"],
+    ["好","hǎo","ổn"],
+    ["了","le","rồi"],
+    ["就","jiù","thì"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["钱","qián","tiền"],
+    ["转给","zhuǎn gěi","chuyển cho"],
+    ["您","nín","chị"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不用了，才几块钱。快进站吧，车马上就来了。",
+   "py": "Búyòng le, cái jǐ kuài qián. Kuài jìn zhàn ba, chē mǎshàng jiù lái le.",
+   "vi": "Không cần đâu, có mấy đồng thôi mà. Mau vào ga đi, tàu sắp đến rồi.",
+   "tokens": [
+    ["不用","búyòng","không cần"],
+    ["了","le","(trợ từ)"],
+    ["，"],
+    ["才","cái","chỉ mới"],
+    ["几","jǐ","vài"],
+    ["块","kuài","đồng"],
+    ["钱","qián","tiền"],
+    ["。"],
+    ["快","kuài","mau"],
+    ["进站","jìn zhàn","vào ga"],
+    ["吧","ba","đi"],
+    ["，"],
+    ["车","chē","tàu"],
+    ["马上","mǎshàng","ngay"],
+    ["就","jiù","sẽ"],
+    ["来","lái","đến"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh không quét được mã?",
+   "choices": [
+    "Điện thoại hết pin",
+    "Điện thoại bị khoá thuê bao, không vào được mạng",
+    "Quên mang điện thoại",
+    "Máy soát vé bị hỏng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh đang vội vì việc gì?",
+   "choices": [
+    "Tám giờ phải họp ở công ty",
+    "Sắp muộn giờ học",
+    "Hẹn bạn ăn sáng",
+    "Phải ra sân bay"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vì sao Minh không tự mua vé ở máy?",
+   "choices": [
+    "Máy bị hỏng",
+    "Không mang tiền mặt và không biết dùng máy",
+    "Hàng người xếp quá dài",
+    "Máy không nhận thẻ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cuối cùng vé được mua thế nào?",
+   "choices": [
+    "Minh trả tiền mặt",
+    "Minh quẹt thẻ ngân hàng",
+    "Chị đi đường mua giúp",
+    "Nhân viên ga cho vé miễn phí"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "怎么……不了呢？",
+   "vi": "Sao lại không … được nhỉ?",
+   "line": 0
+  },
+  {
+   "zh": "快来不及了 / 还来得及",
+   "vi": "Sắp không kịp rồi / Vẫn còn kịp",
+   "line": 4
+  },
+  {
+   "zh": "既能……，也能……",
+   "vi": "Vừa có thể …, cũng có thể …",
+   "line": 5
+  },
+  {
+   "zh": "……，再说……",
+   "vi": "…, hơn nữa …",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明的手机{停机}了，乘车码打不开，他八点要开会，快{来不及}了。一位大姐告诉他可以用{自动售票机}买票，可是他没带{现金}。最后大姐帮他买了一张去{国贸站}的票。",
+  "vi": "Điện thoại của Minh bị khoá thuê bao, mã đi tàu không mở được, tám giờ Minh phải họp, sắp không kịp. Một chị bảo có thể mua vé ở máy bán vé tự động, nhưng Minh không mang tiền mặt. Cuối cùng chị ấy mua giúp Minh một vé đến ga Quốc Mậu."
+ }
+}

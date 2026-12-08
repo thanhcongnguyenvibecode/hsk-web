@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="./views/learn/learn.css">
   <link rel="stylesheet" href="./views/grammar/grammar.css">
   <link rel="stylesheet" href="./views/practice/practice.css">
+  <link rel="stylesheet" href="./views/dialogue/dialogue.css">
   <link rel="stylesheet" href="./views/dict/dict.css">
   <link rel="stylesheet" href="./views/settings/settings.css">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -42,6 +43,7 @@
 <header class="top">
   <div class="row">
     <div class="brand"><span class="seal hz">学</span>Easy Hanyu</div>
+    <button type="button" id="dict-button" class="account-button" aria-label="Từ điển"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg></button>
     <div class="account-area" id="account-area">
       <button type="button" id="account-button" class="account-button" data-signed-in="false" data-sync-state="local" aria-label="Tài khoản: Khách" aria-haspopup="menu" aria-expanded="false" aria-controls="account-menu">
         <span class="account-avatar" aria-hidden="true"><span class="account-avatar-fallback"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span><i class="sync-dot"></i></span>
@@ -67,7 +69,7 @@
     <button role="tab" data-tab="learn" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16M4 12h16"/></svg><span>Học từ</span></button>
     <button role="tab" data-tab="grammar" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h10M4 19h13"/></svg><span>Ngữ pháp</span></button>
     <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg><span>Luyện câu</span></button>
-    <button role="tab" data-tab="dict" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg><span>Từ điển</span></button>
+    <button role="tab" data-tab="dialogue" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14H7l-4 3V4h14v6"/><path d="M10 10h11v11l-3-2h-8Z"/></svg><span>Hội thoại</span></button>
   </nav>
 
 <main aria-busy="true">
@@ -79,6 +81,8 @@
 <section id="v-dict" hidden></section>
 
 <section id="v-practice" hidden></section>
+
+<section id="v-dialogue" hidden></section>
 
 <section id="v-grammar" hidden></section>
 

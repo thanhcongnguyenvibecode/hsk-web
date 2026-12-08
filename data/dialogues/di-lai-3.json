@@ -1,0 +1,401 @@
+{
+ "id": "di-lai-3",
+ "scene": "Minh lỡ chuyến tàu cao tốc đi Thượng Hải vì kẹt xe, ra quầy bán vé ở ga để đổi vé. Lên tàu rồi lại có người nói Minh ngồi nhầm chỗ.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "售票员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "乘客",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我买的是十点二十的车，路上堵车，没赶上。还能改签吗？",
+   "py": "Nín hǎo, wǒ mǎi de shì shí diǎn èrshí de chē, lùshang dǔchē, méi gǎnshang. Hái néng gǎiqiān ma?",
+   "vi": "Chào chị, tôi mua vé chuyến mười giờ hai mươi, trên đường kẹt xe nên không kịp. Còn đổi vé được không?",
+   "tokens": [
+    ["您好","nín hǎo","chào chị"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["买","mǎi","mua"],
+    ["的","de","(trợ từ)"],
+    ["是","shì","là"],
+    ["十点二十","shí diǎn èrshí","mười giờ hai mươi"],
+    ["的","de","(trợ từ)"],
+    ["车","chē","chuyến tàu"],
+    ["，"],
+    ["路上","lùshang","trên đường"],
+    ["堵车","dǔchē","kẹt xe"],
+    ["，"],
+    ["没","méi","không"],
+    ["赶上","gǎnshang","đuổi kịp"],
+    ["。"],
+    ["还","hái","còn"],
+    ["能","néng","có thể"],
+    ["改签","gǎiqiān","đổi vé"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。开车以后当天还能改签，不过只能改有余票的车次。您去哪儿？",
+   "py": "Kěyǐ. Kāichē yǐhòu dàngtiān hái néng gǎiqiān, búguò zhǐ néng gǎi yǒu yúpiào de chēcì. Nín qù nǎr?",
+   "vi": "Được. Sau khi tàu chạy vẫn đổi được trong ngày, nhưng chỉ đổi sang chuyến còn vé thôi. Anh đi đâu?",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["。"],
+    ["开车","kāichē","tàu chạy"],
+    ["以后","yǐhòu","sau khi"],
+    ["当天","dàngtiān","trong ngày"],
+    ["还","hái","vẫn"],
+    ["能","néng","có thể"],
+    ["改签","gǎiqiān","đổi vé"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["只能","zhǐ néng","chỉ có thể"],
+    ["改","gǎi","đổi"],
+    ["有","yǒu","có"],
+    ["余票","yúpiào","vé còn lại"],
+    ["的","de","(trợ từ)"],
+    ["车次","chēcì","chuyến tàu"],
+    ["。"],
+    ["您","nín","anh"],
+    ["去","qù","đi"],
+    ["哪儿","nǎr","đâu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "去上海。下一趟是几点的？",
+   "py": "Qù Shànghǎi. Xià yí tàng shì jǐ diǎn de?",
+   "vi": "Đi Thượng Hải. Chuyến kế tiếp là mấy giờ?",
+   "tokens": [
+    ["去","qù","đi"],
+    ["上海","Shànghǎi","Thượng Hải"],
+    ["。"],
+    ["下","xià","kế tiếp"],
+    ["一","yí","một"],
+    ["趟","tàng","chuyến"],
+    ["是","shì","là"],
+    ["几点","jǐ diǎn","mấy giờ"],
+    ["的","de","(trợ từ)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下一趟十一点零五，二等座已经卖完了，只剩一等座，要补差价。",
+   "py": "Xià yí tàng shíyī diǎn líng wǔ, èrděngzuò yǐjīng mài wán le, zhǐ shèng yīděngzuò, yào bǔ chājià.",
+   "vi": "Chuyến sau lúc mười một giờ năm phút, ghế hạng hai bán hết rồi, chỉ còn ghế hạng nhất, phải bù tiền chênh lệch.",
+   "tokens": [
+    ["下","xià","kế tiếp"],
+    ["一","yí","một"],
+    ["趟","tàng","chuyến"],
+    ["十一点零五","shíyī diǎn líng wǔ","mười một giờ năm phút"],
+    ["，"],
+    ["二等座","èrděngzuò","ghế hạng hai"],
+    ["已经","yǐjīng","đã"],
+    ["卖完","mài wán","bán hết"],
+    ["了","le","rồi"],
+    ["，"],
+    ["只","zhǐ","chỉ"],
+    ["剩","shèng","còn lại"],
+    ["一等座","yīděngzuò","ghế hạng nhất"],
+    ["，"],
+    ["要","yào","phải"],
+    ["补","bǔ","bù thêm"],
+    ["差价","chājià","tiền chênh lệch"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "差多少钱？",
+   "py": "Chà duōshao qián?",
+   "vi": "Chênh bao nhiêu tiền?",
+   "tokens": [
+    ["差","chà","chênh"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "三百多。要是您不想加钱，十二点半那趟还有二等座。",
+   "py": "Sānbǎi duō. Yàoshi nín bù xiǎng jiā qián, shí'èr diǎn bàn nà tàng hái yǒu èrděngzuò.",
+   "vi": "Hơn ba trăm. Nếu anh không muốn trả thêm thì chuyến mười hai rưỡi vẫn còn ghế hạng hai.",
+   "tokens": [
+    ["三百多","sānbǎi duō","hơn ba trăm"],
+    ["。"],
+    ["要是","yàoshi","nếu"],
+    ["您","nín","anh"],
+    ["不","bù","không"],
+    ["想","xiǎng","muốn"],
+    ["加","jiā","thêm"],
+    ["钱","qián","tiền"],
+    ["，"],
+    ["十二点半","shí'èr diǎn bàn","mười hai giờ rưỡi"],
+    ["那","nà","đó"],
+    ["趟","tàng","chuyến"],
+    ["还有","hái yǒu","vẫn còn"],
+    ["二等座","èrděngzuò","ghế hạng hai"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "十二点半的到上海就太晚了，我晚上还有事。算了，贵就贵点儿吧，就要十一点零五的。",
+   "py": "Shí'èr diǎn bàn de dào Shànghǎi jiù tài wǎn le, wǒ wǎnshang hái yǒu shì. Suàn le, guì jiù guì diǎnr ba, jiù yào shíyī diǎn líng wǔ de.",
+   "vi": "Chuyến mười hai rưỡi đến Thượng Hải thì muộn quá, tối tôi còn có việc. Thôi, đắt thì đắt một chút, lấy chuyến mười một giờ năm phút.",
+   "tokens": [
+    ["十二点半","shí'èr diǎn bàn","mười hai giờ rưỡi"],
+    ["的","de","(trợ từ)"],
+    ["到","dào","đến"],
+    ["上海","Shànghǎi","Thượng Hải"],
+    ["就","jiù","thì"],
+    ["太","tài","quá"],
+    ["晚","wǎn","muộn"],
+    ["了","le","rồi"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["还","hái","còn"],
+    ["有","yǒu","có"],
+    ["事","shì","việc"],
+    ["。"],
+    ["算了","suàn le","thôi được"],
+    ["，"],
+    ["贵","guì","đắt"],
+    ["就","jiù","thì"],
+    ["贵","guì","đắt"],
+    ["点儿","diǎnr","một chút"],
+    ["吧","ba","vậy"],
+    ["，"],
+    ["就","jiù","cứ"],
+    ["要","yào","lấy"],
+    ["十一点零五","shíyī diǎn líng wǔ","mười một giờ năm phút"],
+    ["的","de","(trợ từ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的，请出示一下证件。……改好了，八号车厢十二F。",
+   "py": "Hǎo de, qǐng chūshì yíxià zhèngjiàn. … Gǎi hǎo le, bā hào chēxiāng shí'èr F.",
+   "vi": "Vâng, anh cho xem giấy tờ. … Đổi xong rồi, toa số tám, ghế 12F.",
+   "tokens": [
+    ["好的","hǎo de","được ạ"],
+    ["，"],
+    ["请","qǐng","xin mời"],
+    ["出示","chūshì","xuất trình"],
+    ["一下","yíxià","một chút"],
+    ["证件","zhèngjiàn","giấy tờ"],
+    ["。"],
+    ["……"],
+    ["改","gǎi","đổi"],
+    ["好","hǎo","xong"],
+    ["了","le","rồi"],
+    ["，"],
+    ["八号","bā hào","số tám"],
+    ["车厢","chēxiāng","toa"],
+    ["十二F","shí'èr F","12F"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "不好意思，这好像是我的座位。",
+   "py": "Bù hǎoyìsi, zhè hǎoxiàng shì wǒ de zuòwèi.",
+   "vi": "Xin lỗi, đây hình như là chỗ của tôi.",
+   "tokens": [
+    ["不好意思","bù hǎoyìsi","xin lỗi"],
+    ["，"],
+    ["这","zhè","đây"],
+    ["好像","hǎoxiàng","hình như"],
+    ["是","shì","là"],
+    ["我的","wǒ de","của tôi"],
+    ["座位","zuòwèi","chỗ ngồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不会吧？我的票上写的也是十二F啊。",
+   "py": "Bú huì ba? Wǒ de piào shang xiě de yě shì shí'èr F a.",
+   "vi": "Không lẽ nào? Vé của tôi cũng ghi là 12F mà.",
+   "tokens": [
+    ["不会","bú huì","không thể"],
+    ["吧","ba","chứ"],
+    ["？"],
+    ["我的","wǒ de","của tôi"],
+    ["票","piào","vé"],
+    ["上","shang","trên"],
+    ["写","xiě","viết"],
+    ["的","de","(trợ từ)"],
+    ["也","yě","cũng"],
+    ["是","shì","là"],
+    ["十二F","shí'èr F","12F"],
+    ["啊","a","mà"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "难道系统出错了？你看，我的是七号车厢十二F。",
+   "py": "Nándào xìtǒng chūcuò le? Nǐ kàn, wǒ de shì qī hào chēxiāng shí'èr F.",
+   "vi": "Lẽ nào hệ thống bị lỗi? Anh xem, vé của tôi là toa số bảy, 12F.",
+   "tokens": [
+    ["难道","nándào","lẽ nào"],
+    ["系统","xìtǒng","hệ thống"],
+    ["出错","chūcuò","bị lỗi"],
+    ["了","le","rồi"],
+    ["？"],
+    ["你","nǐ","anh"],
+    ["看","kàn","xem"],
+    ["，"],
+    ["我的","wǒ de","của tôi"],
+    ["是","shì","là"],
+    ["七号","qī hào","số bảy"],
+    ["车厢","chēxiāng","toa"],
+    ["十二F","shí'èr F","12F"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "哦，真对不起！座位号没错，可是我是八号车厢，这是七号。",
+   "py": "Ò, zhēn duìbuqǐ! Zuòwèihào méi cuò, kěshì wǒ shì bā hào chēxiāng, zhè shì qī hào.",
+   "vi": "À, thật xin lỗi! Số ghế không sai, nhưng tôi ở toa số tám, đây là toa số bảy.",
+   "tokens": [
+    ["哦","ò","à"],
+    ["，"],
+    ["真","zhēn","thật"],
+    ["对不起","duìbuqǐ","xin lỗi"],
+    ["！"],
+    ["座位号","zuòwèihào","số ghế"],
+    ["没错","méi cuò","không sai"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["八号","bā hào","số tám"],
+    ["车厢","chēxiāng","toa"],
+    ["，"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["七号","qī hào","số bảy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "没事儿，谁都有看错的时候。往后走一节就是八号。",
+   "py": "Méi shìr, shéi dōu yǒu kàn cuò de shíhou. Wǎng hòu zǒu yì jié jiù shì bā hào.",
+   "vi": "Không sao, ai cũng có lúc nhìn nhầm. Đi về phía sau một toa là toa số tám.",
+   "tokens": [
+    ["没事儿","méi shìr","không sao"],
+    ["，"],
+    ["谁","shéi","ai"],
+    ["都","dōu","cũng"],
+    ["有","yǒu","có"],
+    ["看错","kàn cuò","nhìn nhầm"],
+    ["的","de","(trợ từ)"],
+    ["时候","shíhou","lúc"],
+    ["。"],
+    ["往","wǎng","về phía"],
+    ["后","hòu","sau"],
+    ["走","zǒu","đi"],
+    ["一","yì","một"],
+    ["节","jié","(lượng từ toa)"],
+    ["就","jiù","là"],
+    ["是","shì","đến"],
+    ["八号","bā hào","số tám"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh lỡ tàu?",
+   "choices": [
+    "Ngủ dậy muộn",
+    "Trên đường bị kẹt xe",
+    "Đi nhầm ga",
+    "Quên mang giấy tờ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chuyến mười một giờ năm phút còn loại ghế nào?",
+   "choices": [
+    "Chỉ còn ghế hạng hai",
+    "Chỉ còn ghế hạng nhất",
+    "Chỉ còn vé đứng",
+    "Hết vé"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh không chọn chuyến mười hai rưỡi?",
+   "choices": [
+    "Chuyến đó hết ghế",
+    "Chuyến đó đắt hơn",
+    "Đến Thượng Hải quá muộn",
+    "Phải đổi sang ga khác"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trên tàu đã xảy ra chuyện gì?",
+   "choices": [
+    "Minh làm mất vé",
+    "Minh ngồi nhầm toa",
+    "Hệ thống bán trùng một ghế",
+    "Người kia ngồi nhầm ghế của Minh"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……，没赶上。还能改签吗？",
+   "vi": "…, không kịp tàu. Còn đổi vé được không?",
+   "line": 0
+  },
+  {
+   "zh": "要是……，……还有……",
+   "vi": "Nếu …, thì … vẫn còn …",
+   "line": 5
+  },
+  {
+   "zh": "贵就贵点儿吧",
+   "vi": "Đắt thì đắt một chút vậy",
+   "line": 6
+  },
+  {
+   "zh": "难道……了？",
+   "vi": "Lẽ nào … rồi?",
+   "line": 10
+  },
+  {
+   "zh": "谁都有……的时候",
+   "vi": "Ai cũng có lúc …",
+   "line": 12
+  }
+ ],
+ "retell": {
+  "zh": "阮明因为路上{堵车}，没赶上十点二十的高铁。他去窗口{改签}，下一趟只剩{一等座}，要补三百多块{差价}。他觉得贵就贵点儿吧。上车以后，他发现自己坐错了{车厢}。",
+  "vi": "Minh bị kẹt xe nên lỡ chuyến tàu cao tốc lúc mười giờ hai mươi. Minh ra quầy đổi vé, chuyến sau chỉ còn ghế hạng nhất, phải bù hơn ba trăm tệ. Minh nghĩ đắt thì đắt một chút. Lên tàu rồi, Minh mới phát hiện mình ngồi nhầm toa."
+ }
+}

@@ -18,6 +18,7 @@ const shell = new Set([
   'views/learn/learn.html', 'views/learn/learn.css', 'views/learn/learn.js',
   'views/grammar/grammar.html', 'views/grammar/grammar.css', 'views/grammar/grammar.js',
   'views/practice/practice.html', 'views/practice/practice.css', 'views/practice/practice.js', 'views/practice/distractors.js',
+  'views/dialogue/dialogue.html', 'views/dialogue/dialogue.css', 'views/dialogue/dialogue.js',
   'views/dict/dict.html', 'views/dict/dict.css', 'views/dict/dict.js',
   'views/settings/settings.html', 'views/settings/settings.css', 'views/settings/settings.js',
   'island.html', 'css/island.css', 'js/island.js',
@@ -101,6 +102,11 @@ self.addEventListener('fetch', event => {
   } else if (shell.has(shellURL.href)) {
     // Versioned markup fetches share the precached, unversioned shell entry offline.
     event.respondWith(networkFirst(request, shellURL.href));
+  } else if (url.href.startsWith(new URL('dialogues/audio/', dataPath).href)) {
+    // Cache a complete file even when an audio element asks for a byte range.
+    const headers = new Headers(request.headers);
+    headers.delete('Range');
+    event.respondWith(cacheAudio(new Request(request, { headers })));
   } else if (request.mode === 'cors' && audioPaths.some(path => url.href.startsWith(path))) {
     event.respondWith(cacheAudio(request));
   } else if (url.href.startsWith(dataPath)

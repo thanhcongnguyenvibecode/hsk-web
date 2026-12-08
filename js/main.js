@@ -1,6 +1,6 @@
 import { CACHE_NAME } from './cache.js';
 
-const views = ['home', 'learn', 'grammar', 'practice', 'dict', 'settings'];
+const views = ['home', 'learn', 'grammar', 'practice', 'dialogue', 'dict', 'settings'];
 const message = 'Không tải được giao diện. Kiểm tra kết nối rồi tải lại trang.';
 
 function showError(section) {
