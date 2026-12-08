@@ -101,7 +101,7 @@ function levelBar(title, segments) {
     (segments.indexOf(current) + (current.size ? current.learned / current.size : 1)) / segments.length)) : 0;
   const fill = pos <= .25 ? 1 : pos <= .5 ? 2 : pos <= .75 ? 3 : 4;
   const label = `${title}: ${learned} trên ${size}${current ? `, đang ở HSK ${current.level} (${current.learned}/${current.size})` : ''}`;
-  return `<section class="home-levelbar-group" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
+  return `<section class="home-levelbar-group" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})"><div class="home-levelbar-head"><h3>${title}</h3></div>
     <div class="home-bar" role="img" aria-label="${esc(label)}">
       ${segments.map((s, index) => `<span class="home-seg${pos > (index + .5) / segments.length ? ' done' : ''}${index > segments.indexOf(current) && s.learned < s.size ? ' upcoming' : ''}"
         aria-hidden="true" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">HSK ${esc(s.level)}</span>`).join('')}</div>
@@ -130,31 +130,6 @@ function homeRow({ icon, name, go, main, secondary = [], hot = false }) {
     <span class="home-row-info"><strong class="home-row-main${hot ? ' hot' : ''}">${esc(main)}</strong>
       ${secondary.length ? `<span class="home-row-sub">${esc(secondary.join(' · '))}</span>` : ''}</span>
     <span class="home-row-arrow" aria-hidden="true">›</span></button>`;
-}
-
-function heatmap() {
-  const d = today();
-  const days = Array.from({ length: 30 }, (_, i) => d - 29 + i);
-  const values = days.map(day => total(meta.days[day]));
-  const max = Math.max(...values, 1);
-  const cells = days.map((day, i) => {
-    const n = values[i];
-    const level = n === 0 ? 0 : Math.min(4, Math.ceil(n / max * 4));
-    const date = dayDate(day);
-    const title = `${weekdays[date.getUTCDay()]}, ${dayLabel(day)}: ${n ? n + ' thẻ' : 'chưa học'}`;
-    return `<i class="home-heat l${level}${day === d ? ' today' : ''}" title="${title}" aria-label="${title}"></i>`;
-  }).join('');
-  let reviews = 0, fresh = 0, active = 0;
-  for (const day of days) {
-    const value = meta.days[day];
-    if (!value) continue;
-    reviews += value.r || 0;
-    fresh += value.n || 0;
-    if (total(value) > 0) active++;
-  }
-  return `<div class="home-heatmap" role="img" aria-label="Số thẻ đã làm trong 30 ngày gần nhất">${cells}</div>
-    <div class="home-heat-axis"><span>${dayLabel(d - 29)}</span><span>Hôm nay</span></div>
-    <p class="count">30 ngày qua: <b>${active}</b> ngày học · <b>${reviews}</b> lượt ôn · <b>${fresh}</b> từ mới</p>`;
 }
 
 function signedIn() {
@@ -237,7 +212,6 @@ export function renderHome() {
     }
   ].map(homeRow).join('');
 
-  $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 
   $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 2.0', wordLevels()) +
     (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', grammar.levels) : '');
