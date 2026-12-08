@@ -49,8 +49,8 @@
 :where(#v-dialogue) .dialogue-review .prompt{font-size:var(--text-title);overflow-wrap:anywhere}
 :where(#v-dialogue) .dialogue-review .sentence-example{overflow-wrap:anywhere}
 
-:where(#v-dialogue) .dialogue-group{margin-top:var(--space-4)}
-:where(#v-dialogue) .dialogue-group summary{display:flex;align-items:baseline;gap:var(--space-2);min-height:44px;padding:var(--space-1) 6px;cursor:pointer;list-style:none}
+:where(#v-dialogue) .dialogue-group{margin:0}
+:where(#v-dialogue) .dialogue-group summary{display:flex;align-items:baseline;gap:var(--space-2);min-height:44px;padding:var(--space-1) 0;cursor:pointer;list-style:none}
 :where(#v-dialogue) .dialogue-group summary::-webkit-details-marker{display:none}
 :where(#v-dialogue) .dialogue-group summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 :where(#v-dialogue) .dialogue-group summary h2{margin:0}
@@ -58,7 +58,8 @@
 :where(#v-dialogue) .dialogue-progress{margin-inline-start:auto;color:var(--mut);font-size:var(--text-caption)}
 :where(#v-dialogue) .dialogue-chevron{align-self:center;width:8px;height:8px;flex-shrink:0;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform var(--motion-press)}
 :where(#v-dialogue) .dialogue-group[open] .dialogue-chevron{transform:rotate(45deg)}
-:where(#v-dialogue) .dialogue-group>.card{margin-top:var(--space-3)}
+/* One card per HSK level; topics inside are plain sections split by a hairline. */
+:where(#v-dialogue) .dialogue-topic{margin-top:var(--space-3);padding-top:var(--space-3);border-top:1px solid var(--line)}
 :where(#v-dialogue) .dialogue-group h3{margin:0 0 var(--space-3)}
 
 @media(max-width:600px){

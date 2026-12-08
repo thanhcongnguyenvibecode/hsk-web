@@ -107,16 +107,16 @@ function renderList() {
   content.innerHTML = `<div class="dialogue-topics">${hskLevels().map(hsk => {
       const all = topics.flatMap(topic => topic.lessons).filter(item => item.hsk === hsk);
       const finished = all.filter(item => D.lessons[item.id]?.step === 4).length;
-      return `<details class="dialogue-group" data-hsk="${hsk}"${levelOpen(hsk) ? ' open' : ''}>
+      return `<details class="card dialogue-group" data-hsk="${hsk}"${levelOpen(hsk) ? ' open' : ''}>
       <summary><h2>HSK ${hsk}</h2><span class="dialogue-group-note">chương trình 3.0</span>
         <span class="dialogue-progress">${finished} / ${all.length} bài đã xong</span><span class="dialogue-chevron" aria-hidden="true"></span></summary>
-      ${topics.filter(topic => topic.lessons.some(item => item.hsk === hsk)).map(topic => `<article class="card">
+      ${topics.filter(topic => topic.lessons.some(item => item.hsk === hsk)).map(topic => `<section class="dialogue-topic">
       <h3>${esc(topic.title)}</h3><div class="dialogue-lessons">${topic.lessons.filter(item => item.hsk === hsk).map(item => {
         const done = D.lessons[item.id]?.step || 0;
         return `<button type="button" class="btn dialogue-lesson" data-lesson="${esc(item.id)}">
           <span class="tag dialogue-level" data-level="${esc(item.level)}">${levels[item.level]}</span><span>${esc(item.title)}
           ${progressBar(done)}</span></button>`;
-      }).join('')}</div></article>`).join('')}</details>`;
+      }).join('')}</div></section>`).join('')}</details>`;
     }).join('')}</div>`;
   for (const group of content.querySelectorAll('.dialogue-group')) {
     let previousOpen = group.open;
