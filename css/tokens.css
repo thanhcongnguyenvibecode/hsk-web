@@ -101,6 +101,8 @@ color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--li
 }
 :root{
  --jade:#11795a;--jadesoft:#e1f3ec;--danger:#b52b1b;--dangersoft:#fbe6e2;--amber:#925000;--ambersoft:#fff0d5;
+ /* Dialogue step bar: empty track, then red -> orange -> olive -> green as steps finish (white text). */
+ --seg-track:color-mix(in srgb,var(--line) 55%,transparent);--seg-ink:#fff;--seg-1:#c0392b;--seg-2:#c4610f;--seg-3:#7f8a12;--seg-4:#18865a;
  /* Dialogue difficulty chips (Dễ / Vừa / Khó); dark theme overrides below. */
  --level-easy:var(--jade);--level-easy-soft:var(--jadesoft);--level-mid:var(--amber);--level-mid-soft:var(--ambersoft);--level-hard:var(--danger);--level-hard-soft:var(--dangersoft);
  /* Stat boxes follow the theme: .hot (something due) is a solid accent tile, the calm box a soft accent tint. */

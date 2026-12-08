@@ -120,7 +120,7 @@ function renderList() {
         const done = D.lessons[item.id]?.step || 0;
         return `<button type="button" class="btn dialogue-lesson" data-lesson="${esc(item.id)}">
           <span class="tag dialogue-level" data-level="${esc(item.level)}">${levels[item.level]}</span><span>${esc(item.title)}
-          <small>${done ? `Đã xong ${done}/4 bước: ${steps.slice(0, done).join(' · ')}` : 'Chưa bắt đầu'}${patternCounts[item.id] ? ` · ${patternCounts[item.id]} mẫu câu` : ''}</small></span></button>`;
+          ${progressBar(done)}${patternCounts[item.id] ? `<small>${patternCounts[item.id]} mẫu câu đang ôn</small>` : ''}</span></button>`;
       }).join('')}</div></article>`).join('')}</details>`;
     }).join('')}</div>`;
   for (const group of content.querySelectorAll('.dialogue-group')) {
@@ -132,6 +132,13 @@ function renderList() {
       levelToggles.set(Number(group.dataset.hsk), group.open);
     });
   }
+}
+
+// Four segments, one per step; finished ones fill from red (step 1) to green (step 4).
+function progressBar(done) {
+  const label = done ? `Đã xong ${done}/4 bước` : 'Chưa bắt đầu';
+  return `<span class="dialogue-bar" role="img" aria-label="${label}">${steps.map((name, i) =>
+    `<span class="dialogue-seg${i < done ? ' done' : ''}" aria-hidden="true">${name}</span>`).join('')}</span>`;
 }
 
 const levelToggles = new Map();
