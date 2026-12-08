@@ -48,7 +48,7 @@ function ensureGrammarIndex() {
   }).catch(() => {}).finally(() => { indexRequest = null; });
 }
 
-// Each level ends at a milestone; the pointer locates progress within the current stretch.
+// Each level occupies an equal segment; the fill locates progress within the current level.
 function levelBar(title, note, segments) {
   const learned = segments.reduce((sum, s) => sum + s.learned, 0);
   const size = segments.reduce((sum, s) => sum + s.size, 0);
@@ -56,16 +56,12 @@ function levelBar(title, note, segments) {
   const complete = segments.length > 0 && segments.every(s => s.learned >= s.size);
   const pos = complete ? 1 : current ? Math.max(0, Math.min(1,
     (segments.indexOf(current) + (current.size ? current.learned / current.size : 1)) / segments.length)) : 0;
+  const fill = pos <= .25 ? 1 : pos <= .5 ? 2 : pos <= .75 ? 3 : 4;
   const label = `${title}: ${learned} trên ${size}${current ? `, đang ở HSK ${current.level} (${current.learned}/${current.size})` : ''}`;
   return `<section class="home-levelbar-group"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
-    <div class="home-stepper" role="img" aria-label="${esc(label)}" style="--pos:${pos * 100}%">
-      <div class="home-stepper-line" aria-hidden="true"><i></i></div>
-      <span class="home-stepper-start" aria-hidden="true"></span>
-      <svg class="home-stepper-pointer" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M0 0h12L6 8z" fill="currentColor"/></svg>
-      ${segments.map((s, index) => `<div class="home-stepper-milestone${s.off ? ' off' : s.learned >= s.size ? ' complete' : s === current ? ' now' : ''}"
-        style="left:${(index + 1) / segments.length * 100}%" aria-hidden="true">
-        <span class="home-stepper-dot" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">${esc(s.level)}</span>
-        <span class="home-stepper-label">HSK ${esc(s.level)}</span></div>`).join('')}</div>
+    <div class="home-bar" role="img" aria-label="${esc(label)}" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})">
+      ${segments.map((s, index) => `<span class="home-seg${pos > (index + .5) / segments.length ? ' done' : ''}${s.off ? ' off' : ''}"
+        aria-hidden="true" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">HSK ${esc(s.level)}</span>`).join('')}</div>
     <p class="home-levelbar-note">${current ? `Đang ở <b>HSK ${current.level}</b>: ${current.learned} / ${current.size}` : ''}${note ? ` · ${note}` : ''}</p></section>`;
 }
 
@@ -189,13 +185,11 @@ export function renderHome() {
       secondary: dialogue.due > 0 ? [dialogueProgress] : []
     },
     {
-      icon: '听', name: 'Luyện câu', go: 'practice', main: `${meta.days[d]?.p || 0} câu hôm nay`,
-      secondary: ['10 câu mỗi lượt']
+      icon: '听', name: 'Luyện câu', go: 'practice', main: `${meta.days[d]?.p || 0} câu hôm nay`
     },
     {
       icon: '本', name: 'Sổ từ', go: 'wordbook', hot: bookDue > 0,
-      main: bookDue > 0 ? `${bookDue} từ cần ôn` : `${bookSize} từ đã lưu`,
-      secondary: bookSize ? [] : ['Chạm vào từ trong câu để lưu']
+      main: bookDue > 0 ? `${bookDue} từ cần ôn` : `${bookSize} từ đã lưu`
     }
   ].map(homeRow).join('');
 

@@ -25,18 +25,11 @@
 :where(#v-home) .home-levelbar-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 :where(#v-home) .home-levelbar-head h3{margin:0;font-size:var(--text-body)}
 :where(#v-home) .home-levelbar-head span{color:var(--mut);font-size:var(--text-sm);white-space:nowrap}
-:where(#v-home) .home-stepper{position:relative;height:64px;margin:8px 22px 0 4px}
-:where(#v-home) .home-stepper-line{position:absolute;top:24px;left:0;right:0;height:4px;background:var(--line);border-radius:var(--radius-progress)}
-:where(#v-home) .home-stepper-line i{display:block;width:var(--pos);height:100%;background:var(--red);border-radius:inherit}
-:where(#v-home) .home-stepper-start{position:absolute;top:23px;left:0;width:6px;height:6px;transform:translateX(-50%);border-radius:var(--radius-circle);background:var(--line)}
-:where(#v-home) .home-stepper-pointer{position:absolute;top:3px;left:clamp(6px,var(--pos),calc(100% - 6px));width:12px;height:8px;transform:translateX(-50%);color:var(--red)}
-:where(#v-home) .home-stepper-milestone{position:absolute;top:15px;width:44px;transform:translateX(-50%);text-align:center;color:var(--mut);font-size:var(--text-xs)}
-:where(#v-home) .home-stepper-dot{display:grid;place-items:center;width:22px;height:22px;margin:0 auto;border:2px solid var(--line);border-radius:var(--radius-circle);background:var(--paper);line-height:1}
-:where(#v-home) .home-stepper-label{display:block;margin-top:6px;line-height:16px;white-space:nowrap}
-:where(#v-home) .home-stepper-milestone.complete .home-stepper-dot{border-color:var(--jade);background:var(--jade);color:var(--on-accent)}
-:where(#v-home) .home-stepper-milestone.now{color:var(--red);font-weight:700}
-:where(#v-home) .home-stepper-milestone.now .home-stepper-dot{border-color:var(--red)}
-:where(#v-home) .home-stepper-milestone.off{opacity:.45}
+:where(#v-home) .home-bar{display:grid;grid-template-columns:repeat(var(--segments),minmax(0,1fr));margin-top:var(--space-2);border-radius:var(--radius-pill);overflow:hidden;
+  background:linear-gradient(90deg,var(--fill),color-mix(in srgb,var(--fill) 78%,var(--seg-shade))) 0 0/var(--pos) 100% no-repeat,var(--seg-track)}
+:where(#v-home) .home-seg{padding:2px 0;color:var(--mut);font-size:var(--text-2xs);font-weight:600;line-height:1.5;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:where(#v-home) .home-seg.done{color:var(--seg-ink)}
+:where(#v-home) .home-seg.off{opacity:.45}
 :where(#v-home) .home-levelbar-note{margin:4px 0 0;font-size:var(--text-xs);color:var(--mut)}
 :where(#v-home) #home-progress .drawer{margin-top:12px}
 :where(#v-home) .home-progress-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
