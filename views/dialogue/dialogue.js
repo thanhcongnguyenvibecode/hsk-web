@@ -411,7 +411,8 @@ function canContinue() {
 
 function renderLesson() {
   content.innerHTML = `<div class="dialogue-heading"><button type="button" class="btn" data-action="back">← Danh sách</button>
-    <h2 tabindex="-1">${esc(lessonInfo.title)}</h2><span class="tag dialogue-level-tag" data-level="${esc(lessonInfo.level)}">HSK ${lessonInfo.hsk} · ${levels[lessonInfo.level]}</span></div>
+    <div class="dialogue-title"><span class="tag dialogue-level-tag" data-level="${esc(lessonInfo.level)}">HSK ${lessonInfo.hsk} · ${levels[lessonInfo.level]}</span>
+    <h2 tabindex="-1">${esc(lessonInfo.title)}</h2></div></div>
     <nav class="dialogue-steps" aria-label="Các bước học">${steps.map((label, i) => `<button type="button" class="btn${completed() > i ? ' dialogue-complete' : ''}" data-step="${i}"
       ${i === step ? 'aria-current="step"' : ''} ${i > completed() ? 'disabled' : ''}>${i + 1}. ${label}${completed() > i ? ' ✓' : ''}</button>`).join('')}</nav>
     <article class="card dialogue-panel"><h3>${steps[step]}</h3>${step === 0

@@ -15,7 +15,9 @@
 :where(#v-dialogue) .dialogue-seg{padding:2px 0;color:var(--mut);font-size:var(--text-2xs);font-weight:600;line-height:1.5;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 :where(#v-dialogue) .dialogue-seg.done{color:var(--seg-ink)}
 :where(#v-dialogue) .dialogue-heading{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;margin-bottom:var(--space-4)}
-:where(#v-dialogue) .dialogue-heading h2{flex:1;margin:0}
+:where(#v-dialogue) .dialogue-title{display:flex;align-items:center;gap:var(--space-2);flex:1 1 100%;min-width:0}
+:where(#v-dialogue) .dialogue-title h2{flex:1;min-width:0;margin:0}
+:where(#v-dialogue) .dialogue-level-tag{flex:none;padding:3px 10px;font-size:var(--text-caption);white-space:nowrap}
 :where(#v-dialogue) .dialogue-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-1);margin-bottom:var(--space-4)}
 :where(#v-dialogue) .dialogue-steps .btn{padding:var(--space-2) var(--space-1);font-size:var(--text-caption);border-radius:var(--radius-control)}
 :where(#v-dialogue) .dialogue-steps [aria-current=step]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
@@ -58,14 +60,13 @@
 :where(#v-dialogue) .dialogue-progress{margin-inline-start:auto;color:var(--mut);font-size:var(--text-caption)}
 :where(#v-dialogue) .dialogue-chevron{align-self:center;width:8px;height:8px;flex-shrink:0;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform var(--motion-press)}
 :where(#v-dialogue) .dialogue-group[open] .dialogue-chevron{transform:rotate(45deg)}
-/* One card per HSK level; topics inside are plain sections split by a hairline. */
-:where(#v-dialogue) .dialogue-topic{margin-top:var(--space-3);padding-top:var(--space-3);border-top:1px solid var(--line)}
+/* One card per HSK level; topics inside are plain headed sections. */
+:where(#v-dialogue) .dialogue-topic{margin-top:var(--space-4)}
 :where(#v-dialogue) .dialogue-group h3{margin:0 0 var(--space-3)}
 
 @media(max-width:600px){
   :where(#v-dialogue) .dialogue-steps .btn{font-size:var(--text-xs);padding:var(--space-2) var(--space-1)}
   :where(#v-dialogue) .dialogue-bubble{max-width:94%;padding:var(--space-3)}
-  :where(#v-dialogue) .dialogue-heading{align-items:flex-start}
-  :where(#v-dialogue) .dialogue-heading h2{flex-basis:100%;font-size:var(--text-section)}
+  :where(#v-dialogue) .dialogue-title h2{font-size:var(--text-section)}
   :where(#v-dialogue) .dialogue-lesson{padding:var(--space-3)}
 }
