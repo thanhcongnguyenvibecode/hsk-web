@@ -1,0 +1,592 @@
+{
+ "id": "q2-10",
+ "scene": "Một ngày trước kỳ thi, Minh và Trương Hạo đang ở lớp. Minh muốn nhờ bạn xem lại cách viết từ tiếng Trung.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，明天就要考试了，你今天有时间吗？",
+   "py": "Zhāng Hào, míngtiān jiù yào kǎoshì le, nǐ jīntiān yǒu shíjiān ma?",
+   "vi": "Trương Hạo, mai thi rồi, hôm nay cậu có thời gian không?",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "就",
+     "jiù",
+     "sắp (cùng 要…了)"
+    ],
+    [
+     "要",
+     "yào",
+     "sắp"
+    ],
+    [
+     "考试",
+     "kǎoshì",
+     "thi"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有。你的词学得怎么样？",
+   "py": "Yǒu. Nǐ de cí xué de zěnmeyàng?",
+   "vi": "Có chứ. Cậu học từ vựng thế nào rồi?",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "词",
+     "cí",
+     "từ vựng"
+    ],
+    [
+     "学",
+     "xué",
+     "học"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "怎么样",
+     "zěnmeyàng",
+     "thế nào"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这些词我都会读，可是写的时候经常错。",
+   "py": "Zhèxiē cí wǒ dōu huì dú, kěshì xiě de shíhou jīngcháng cuò.",
+   "vi": "Những từ này tớ đều biết đọc, nhưng lúc viết thì hay sai.",
+   "tokens": [
+    [
+     "这些",
+     "zhèxiē",
+     "những…này"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "会",
+     "huì",
+     "biết"
+    ],
+    [
+     "读",
+     "dú",
+     "đọc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "的",
+     "de",
+     "trợ từ"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "经常",
+     "jīngcháng",
+     "thường xuyên"
+    ],
+    [
+     "错",
+     "cuò",
+     "sai"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你想先写词，还是先做题？",
+   "py": "Nǐ xiǎng xiān xiě cí, háishi xiān zuò tí?",
+   "vi": "Cậu muốn viết từ trước hay làm bài tập trước?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还是",
+     "háishi",
+     "hay"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "题",
+     "tí",
+     "câu bài tập"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "先写词吧。我的本子你看见了吗？",
+   "py": "Xiān xiě cí ba. Wǒ de běnzi nǐ kànjiàn le ma?",
+   "vi": "Viết từ trước nhé. Cậu có thấy vở của tớ không?",
+   "tokens": [
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "本子",
+     "běnzi",
+     "vở"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "nhìn thấy"
+    ],
+    [
+     "了",
+     "le",
+     "trợ từ hoàn thành"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "在门后面的桌子上。笔也在那儿。",
+   "py": "Zài mén hòumiàn de zhuōzi shang. Bǐ yě zài nàr.",
+   "vi": "Ở trên bàn phía sau cửa ấy. Bút cũng ở đó.",
+   "tokens": [
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "门",
+     "mén",
+     "cửa"
+    ],
+    [
+     "后面",
+     "hòumiàn",
+     "phía sau"
+    ],
+    [
+     "的",
+     "de",
+     "trợ từ"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ],
+    [
+     "笔",
+     "bǐ",
+     "bút"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "找到了。你能帮我看看吗？",
+   "py": "Zhǎo dào le. Nǐ néng bāng wǒ kànkan ma?",
+   "vi": "Tìm thấy rồi. Cậu xem giúp tớ được không?",
+   "tokens": [
+    [
+     "找",
+     "zhǎo",
+     "tìm"
+    ],
+    [
+     "到",
+     "dào",
+     "được (kết quả)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。快要上课了，我们下课后一起看吧。",
+   "py": "Kěyǐ. Kuàiyào shàngkè le, wǒmen xiàkè hòu yìqǐ kàn ba.",
+   "vi": "Được. Sắp vào học rồi, tan học mình cùng xem nhé.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "快要",
+     "kuàiyào",
+     "sắp"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "vào học"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "下课",
+     "xiàkè",
+     "tan học"
+    ],
+    [
+     "后",
+     "hòu",
+     "sau"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh sẽ thi khi nào?",
+   "choices": [
+    "Hôm nay",
+    "Tuần sau",
+    "Ngày mai",
+    "Tháng sau"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh muốn làm gì trước?",
+   "choices": [
+    "Viết từ",
+    "Đọc truyện",
+    "Làm bài tập",
+    "Uống cà phê"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vở của Minh nằm ở đâu?",
+   "choices": [
+    "Trong cặp Trương Hạo",
+    "Trên ghế trước cửa",
+    "Trong thư viện",
+    "Trên bàn phía sau cửa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hai bạn sẽ cùng xem lại bài lúc nào?",
+   "choices": [
+    "Trước bữa sáng",
+    "Sau khi tan học",
+    "Giữa giờ thi",
+    "Tối mai"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "话题＋主语＋谓语",
+   "vi": "Đưa điều muốn nói lên đầu câu, rồi dùng cụm chủ–vị để nói về điều đó: những từ này, tớ đều biết đọc.",
+   "line": 2
+  },
+  {
+   "zh": "A还是B？",
+   "vi": "Dùng 还是 để hỏi chọn giữa hai hoạt động hoặc sự vật.",
+   "line": 3
+  },
+  {
+   "zh": "时间＋就要……了；快要……了",
+   "vi": "Diễn tả việc sắp xảy ra; có mốc thời gian cụ thể như 明天 thì dùng 就要……了.",
+   "line": 0
+  }
+ ],
+ "retell": {
+  "zh": "阮明明天要{考试}。这些{词}他都会读，可是写的时候经常{错}。他的{本子}和笔在门后面的桌子上。张浩会帮他看，两个人下课后{一起}看。",
+  "vi": "Ngày mai Minh thi. Minh biết đọc những từ này nhưng lúc viết thường bị sai. Vở và bút của Minh ở trên bàn phía sau cửa. Trương Hạo sẽ giúp Minh xem lại; hai người sẽ cùng xem sau khi tan học."
+ }
+}

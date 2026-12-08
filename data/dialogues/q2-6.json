@@ -1,0 +1,226 @@
+{
+ "id": "q2-6",
+ "scene": "Lý Na đến nhà Minh mừng sinh nhật, tặng bút vẽ và cùng bạn chuẩn bị một bữa ăn tại nhà.",
+ "speakers": {
+  "A": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "B": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "阮明，生日快乐！这是我给你的礼物。",
+   "py": "Ruǎn Míng, shēngrì kuàilè! Zhè shì wǒ gěi nǐ de lǐwù.",
+   "vi": "Minh, chúc mừng sinh nhật! Đây là quà tớ tặng cậu.",
+   "tokens": [
+    ["阮明","Ruǎn Míng","Minh"],
+    ["，"],
+    ["生日","shēngrì","sinh nhật"],
+    ["快乐","kuàilè","vui vẻ"],
+    ["！"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["我","wǒ","tớ"],
+    ["给","gěi","tặng cho"],
+    ["你","nǐ","cậu"],
+    ["的","de","(nối định ngữ)"],
+    ["礼物","lǐwù","quà"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "谢谢！我现在可以打开吗？",
+   "py": "Xièxie! Wǒ xiànzài kěyǐ dǎkāi ma?",
+   "vi": "Cảm ơn cậu! Tớ mở ngay bây giờ được không?",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["！"],
+    ["我","wǒ","tớ"],
+    ["现在","xiànzài","bây giờ"],
+    ["可以","kěyǐ","có thể"],
+    ["打开","dǎkāi","mở"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可以，是画笔。你不是喜欢画画吗？",
+   "py": "Kěyǐ, shì huàbǐ. Nǐ bú shì xǐhuan huà huà ma?",
+   "vi": "Được chứ, là bút vẽ đấy. Cậu thích vẽ tranh mà, đúng không?",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["，"],
+    ["是","shì","là"],
+    ["画笔","huàbǐ","bút vẽ"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["不","bú","không"],
+    ["是","shì","phải"],
+    ["喜欢","xǐhuan","thích"],
+    ["画","huà","vẽ"],
+    ["画","huà","tranh"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "太好了！我想画一只小小的猫。",
+   "py": "Tài hǎo le! Wǒ xiǎng huà yì zhī xiǎoxiǎo de māo.",
+   "vi": "Tuyệt quá! Tớ muốn vẽ một chú mèo nho nhỏ.",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(cảm thán)"],
+    ["！"],
+    ["我","wǒ","tớ"],
+    ["想","xiǎng","muốn"],
+    ["画","huà","vẽ"],
+    ["一","yì","một"],
+    ["只","zhī","(lượng từ con vật)"],
+    ["小小","xiǎoxiǎo","nho nhỏ"],
+    ["的","de","(nối định ngữ)"],
+    ["猫","māo","mèo"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好啊。今天我们在家吃饭，我买了蛋糕、水果什么的。",
+   "py": "Hǎo a. Jīntiān wǒmen zài jiā chī fàn, wǒ mǎi le dàngāo, shuǐguǒ shénme de.",
+   "vi": "Được đấy. Hôm nay chúng mình ăn ở nhà, tớ đã mua bánh ngọt, trái cây và mấy thứ nữa.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["啊","a","đấy"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["我们","wǒmen","chúng mình"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["买","mǎi","mua"],
+    ["了","le","(việc đã làm)"],
+    ["蛋糕","dàngāo","bánh ngọt"],
+    ["、"],
+    ["水果","shuǐguǒ","trái cây"],
+    ["什么的","shénme de","và những thứ tương tự"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我来做鱼和面条，你坐一会儿吧。",
+   "py": "Wǒ lái zuò yú hé miàntiáo, nǐ zuò yíhuìr ba.",
+   "vi": "Để tớ làm món cá và mì, cậu ngồi nghỉ một lát nhé.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["来","lái","để (tớ làm)"],
+    ["做","zuò","làm món"],
+    ["鱼","yú","cá"],
+    ["和","hé","và"],
+    ["面条","miàntiáo","mì"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["坐","zuò","ngồi"],
+    ["一会儿","yíhuìr","một lát"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，今天我们高高兴兴地吃饭，慢慢地聊天。",
+   "py": "Hǎo, jīntiān wǒmen gāogāoxìngxìng de chī fàn, mànmàn de liáotiān.",
+   "vi": "Được, hôm nay chúng mình cứ ăn uống thật vui vẻ, thong thả trò chuyện.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["我们","wǒmen","chúng mình"],
+    ["高高兴兴","gāogāoxìngxìng","thật vui vẻ"],
+    ["地","de","(nối trạng ngữ)"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["，"],
+    ["慢慢","mànmàn","thong thả"],
+    ["地","de","(nối trạng ngữ)"],
+    ["聊天","liáotiān","trò chuyện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，吃完饭再画画。今天真快乐！",
+   "py": "Hǎo, chī wán fàn zài huà huà. Jīntiān zhēn kuàilè!",
+   "vi": "Ừ, ăn xong rồi vẽ tranh. Hôm nay vui thật!",
+   "tokens": [
+    ["好","hǎo","ừ"],
+    ["，"],
+    ["吃","chī","ăn"],
+    ["完","wán","xong"],
+    ["饭","fàn","cơm"],
+    ["再","zài","rồi"],
+    ["画","huà","vẽ"],
+    ["画","huà","tranh"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["真","zhēn","thật"],
+    ["快乐","kuàilè","vui vẻ"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hôm nay là sinh nhật của ai?",
+   "choices": ["Lý Na","Trương Hạo","Mẹ Minh","Minh"],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na tặng Minh món quà gì?",
+   "choices": ["Một quyển sách","Bút vẽ","Một chiếc đồng hồ","Một chiếc áo"],
+   "answer": 1
+  },
+  {
+   "q": "Minh muốn vẽ con gì?",
+   "choices": ["Một chú mèo nhỏ","Một con cá","Một con chó","Một con chim"],
+   "answer": 0
+  },
+  {
+   "q": "Minh định làm những món gì?",
+   "choices": ["Bánh và trái cây","Cơm và thịt","Cá và mì","Trứng và rau"],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "AA／AABB＋的＋N",
+   "vi": "Lặp tính từ để miêu tả rõ nét hoặc thể hiện sự yêu thích, như 小小的猫.",
+   "line": 3
+  },
+  {
+   "zh": "……什么的",
+   "vi": "Đặt 什么的 sau vài ví dụ để chỉ những thứ cùng loại khác.",
+   "line": 4
+  },
+  {
+   "zh": "形容词／短语＋地＋V",
+   "vi": "地 nối trạng ngữ chỉ cách thức với động từ, như 高高兴兴地吃饭.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "今天是阮明的{生日}。李娜送他{画笔}，还买了{蛋糕}、水果什么的。阮明想画一只小小的猫，也要做{鱼}和面条。两个人在家高高兴兴地吃饭、聊天，阮明觉得很{快乐}。",
+  "vi": "Hôm nay là sinh nhật Minh. Lý Na tặng Minh bút vẽ và còn mua bánh ngọt, trái cây cùng vài thứ khác. Minh muốn vẽ một chú mèo nhỏ và định làm cá với mì. Hai người vui vẻ ăn uống, trò chuyện ở nhà; Minh cảm thấy rất vui."
+ }
+}

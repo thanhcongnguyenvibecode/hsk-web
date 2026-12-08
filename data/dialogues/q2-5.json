@@ -1,0 +1,210 @@
+{
+ "id": "q2-5",
+ "scene": "Minh mang trái cây đến thăm nhà Lý Na, gọi điện khi tới dưới nhà rồi lên ăn trưa cùng bạn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，我到你家楼下了。",
+   "py": "Lǐ Nà, wǒ dào nǐ jiā lóuxià le.",
+   "vi": "Lý Na, tớ đến dưới nhà cậu rồi.",
+   "tokens": [
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["到","dào","đến"],
+    ["你","nǐ","cậu"],
+    ["家","jiā","nhà"],
+    ["楼下","lóuxià","dưới nhà"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "快上来吧！我在家等你。",
+   "py": "Kuài shànglái ba! Wǒ zài jiā děng nǐ.",
+   "vi": "Lên đây nhanh nhé! Tớ đang ở nhà đợi cậu.",
+   "tokens": [
+    ["快","kuài","nhanh"],
+    ["上来","shànglái","lên đây"],
+    ["吧","ba","nhé"],
+    ["！"],
+    ["我","wǒ","tớ"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["等","děng","đợi"],
+    ["你","nǐ","cậu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我拿了一些水果来，给你和奶奶吃。",
+   "py": "Wǒ ná le yìxiē shuǐguǒ lái, gěi nǐ hé nǎinai chī.",
+   "vi": "Tớ mang ít trái cây đến cho cậu và bà ăn.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["拿","ná","mang"],
+    ["了","le","(việc đã làm)"],
+    ["一些","yìxiē","một ít"],
+    ["水果","shuǐguǒ","trái cây"],
+    ["来","lái","đến đây"],
+    ["，"],
+    ["给","gěi","cho"],
+    ["你","nǐ","cậu"],
+    ["和","hé","và"],
+    ["奶奶","nǎinai","bà nội"],
+    ["吃","chī","ăn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "谢谢！奶奶去买菜了，一会儿回来。",
+   "py": "Xièxie! Nǎinai qù mǎi cài le, yíhuìr huílái.",
+   "vi": "Cảm ơn cậu! Bà đi mua thức ăn rồi, lát nữa sẽ về.",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["！"],
+    ["奶奶","nǎinai","bà nội"],
+    ["去","qù","đi"],
+    ["买","mǎi","mua"],
+    ["菜","cài","thức ăn"],
+    ["了","le","rồi"],
+    ["，"],
+    ["一会儿","yíhuìr","lát nữa"],
+    ["回来","huílái","về"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我已经到门口了。",
+   "py": "Wǒ yǐjīng dào ménkǒu le.",
+   "vi": "Tớ đến cửa rồi.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["已经","yǐjīng","đã"],
+    ["到","dào","đến"],
+    ["门口","ménkǒu","cửa"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "都一点了，快进来！我准备了面条。",
+   "py": "Dōu yì diǎn le, kuài jìnlái! Wǒ zhǔnbèi le miàntiáo.",
+   "vi": "Đã một giờ rồi, vào nhanh đi! Tớ chuẩn bị mì rồi.",
+   "tokens": [
+    ["都","dōu","đã tận"],
+    ["一","yì","một"],
+    ["点","diǎn","giờ"],
+    ["了","le","rồi"],
+    ["，"],
+    ["快","kuài","nhanh"],
+    ["进来","jìnlái","vào đây"],
+    ["！"],
+    ["我","wǒ","tớ"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["了","le","(việc đã làm)"],
+    ["面条","miàntiáo","mì"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！我下午还要回学校去。",
+   "py": "Tài hǎo le! Wǒ xiàwǔ hái yào huí xuéxiào qù.",
+   "vi": "Tốt quá! Chiều nay tớ còn phải về trường.",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(cảm thán)"],
+    ["！"],
+    ["我","wǒ","tớ"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["还","hái","còn"],
+    ["要","yào","phải"],
+    ["回","huí","về"],
+    ["学校","xuéxiào","trường học"],
+    ["去","qù","đó (rời nơi này)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那先吃面条吧，我再给你拿奶茶。",
+   "py": "Nà xiān chī miàntiáo ba, wǒ zài gěi nǐ ná nǎichá.",
+   "vi": "Vậy ăn mì trước nhé, rồi tớ lấy trà sữa cho cậu.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["先","xiān","trước"],
+    ["吃","chī","ăn"],
+    ["面条","miàntiáo","mì"],
+    ["吧","ba","nhé"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["再","zài","rồi"],
+    ["给","gěi","cho"],
+    ["你","nǐ","cậu"],
+    ["拿","ná","lấy"],
+    ["奶茶","nǎichá","trà sữa"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh mang gì đến nhà Lý Na?",
+   "choices": ["Bánh sinh nhật","Hoa","Trái cây","Sách"],
+   "answer": 2
+  },
+  {
+   "q": "Bà của Lý Na đang đi đâu?",
+   "choices": ["Đi học","Đi du lịch","Đi khám bệnh","Đi mua thức ăn"],
+   "answer": 3
+  },
+  {
+   "q": "Khi Minh đến cửa, Lý Na nói đã mấy giờ rồi?",
+   "choices": ["Một giờ chiều","Mười giờ sáng","Mười một giờ trưa","Mười hai giờ trưa"],
+   "answer": 0
+  },
+  {
+   "q": "Chiều nay Minh còn phải đi đâu?",
+   "choices": ["Đến khách sạn","Về trường","Ra sân bay","Đến nhà bà"],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "V＋来／去",
+   "vi": "来 hướng về phía người nói; 上来 là đi lên chỗ Lý Na đang ở.",
+   "line": 1
+  },
+  {
+   "zh": "V＋O＋来／去",
+   "vi": "Tân ngữ chỉ vật có thể đứng trước 来／去: 拿水果来 là mang trái cây đến.",
+   "line": 2
+  },
+  {
+   "zh": "都……了",
+   "vi": "Nhấn mạnh đã đến một mốc thời gian, ở đây là một giờ chiều.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "阮明去李娜家，拿了一些水果。李娜的{奶奶}去买菜了，{一会儿}回来。李娜{准备}了{面条}，还要给阮明拿{奶茶}。阮明下午还要回学校，所以先在李娜家吃饭。",
+  "vi": "Minh mang ít trái cây đến nhà Lý Na. Bà của Lý Na đi mua thức ăn và lát nữa sẽ về. Lý Na đã chuẩn bị mì và còn định lấy trà sữa cho Minh. Chiều Minh còn phải về trường nên ăn trước ở nhà Lý Na."
+ }
+}

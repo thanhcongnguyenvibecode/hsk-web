@@ -1,0 +1,579 @@
+{
+ "id": "q2-9",
+ "scene": "Sau khi mua sắm, Minh và Lý Na chọn một quán cà phê để ngồi nghỉ trước giờ học.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，我们去哪儿喝咖啡？",
+   "py": "Lǐ Nà, wǒmen qù nǎr hē kāfēi?",
+   "vi": "Lý Na, mình đi đâu uống cà phê nhỉ?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "喝",
+     "hē",
+     "uống"
+    ],
+    [
+     "咖啡",
+     "kāfēi",
+     "cà phê"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "学校旁边有一家小店，离这儿很近。",
+   "py": "Xuéxiào pángbiān yǒu yì jiā xiǎo diàn, lí zhèr hěn jìn.",
+   "vi": "Cạnh trường có một quán nhỏ, rất gần đây.",
+   "tokens": [
+    [
+     "学校",
+     "xuéxiào",
+     "trường học"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "家",
+     "jiā",
+     "quán (lượng từ)"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "店",
+     "diàn",
+     "quán"
+    ],
+    [
+     "，"
+    ],
+    [
+     "离",
+     "lí",
+     "cách"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "近",
+     "jìn",
+     "gần"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那家店没有商场里的那么贵吧？",
+   "py": "Nà jiā diàn méiyǒu shāngchǎng lǐ de nàme guì ba?",
+   "vi": "Quán đó không đắt bằng quán trong trung tâm thương mại nhỉ?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "家",
+     "jiā",
+     "quán (lượng từ)"
+    ],
+    [
+     "店",
+     "diàn",
+     "quán"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không bằng"
+    ],
+    [
+     "商场",
+     "shāngchǎng",
+     "trung tâm thương mại"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "的",
+     "de",
+     "quán (thay danh từ)"
+    ],
+    [
+     "那么",
+     "nàme",
+     "đến thế"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhỉ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没有，而且咖啡很好喝。走路只要十分钟。",
+   "py": "Méiyǒu, érqiě kāfēi hěn hǎohē. Zǒulù zhǐ yào shí fēnzhōng.",
+   "vi": "Không đắt bằng đâu, mà cà phê còn ngon nữa. Đi bộ chỉ mất mười phút.",
+   "tokens": [
+    [
+     "没有",
+     "méiyǒu",
+     "không bằng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "而且",
+     "érqiě",
+     "hơn nữa"
+    ],
+    [
+     "咖啡",
+     "kāfēi",
+     "cà phê"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "好喝",
+     "hǎohē",
+     "ngon (đồ uống)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "走路",
+     "zǒulù",
+     "đi bộ"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "要",
+     "yào",
+     "mất (thời gian)"
+    ],
+    [
+     "十",
+     "shí",
+     "mười"
+    ],
+    [
+     "分钟",
+     "fēnzhōng",
+     "phút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我们可以在那儿坐半个小时吗？",
+   "py": "Wǒmen kěyǐ zài nàr zuò bàn ge xiǎoshí ma?",
+   "vi": "Mình ngồi ở đó nửa tiếng được không?",
+   "tokens": [
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "半",
+     "bàn",
+     "nửa"
+    ],
+    [
+     "个",
+     "ge",
+     "lượng từ"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "tiếng"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。离上课还有一个小时。",
+   "py": "Kěyǐ. Lí shàngkè hái yǒu yí ge xiǎoshí.",
+   "vi": "Được chứ. Còn một tiếng nữa mới đến giờ học.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "离",
+     "lí",
+     "cách"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "vào học"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "còn"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "lượng từ"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "tiếng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我先去买本子。你在商场门口等我五分钟吧。",
+   "py": "Hǎo, wǒ xiān qù mǎi běnzi. Nǐ zài shāngchǎng ménkǒu děng wǒ wǔ fēnzhōng ba.",
+   "vi": "Được, tớ đi mua vở trước. Cậu đợi tớ năm phút ở cửa trung tâm thương mại nhé.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "本子",
+     "běnzi",
+     "vở"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "商场",
+     "shāngchǎng",
+     "trung tâm thương mại"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "cửa ra vào"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "五",
+     "wǔ",
+     "năm"
+    ],
+    [
+     "分钟",
+     "fēnzhōng",
+     "phút"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，就这样。我去门口等你。",
+   "py": "Hǎo, jiù zhèyàng. Wǒ qù ménkǒu děng nǐ.",
+   "vi": "Ừ, cứ thế nhé. Tớ ra cửa đợi cậu.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "ừ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "cứ"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "cửa ra vào"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Quán cà phê nhỏ nằm ở đâu?",
+   "choices": [
+    "Trong bệnh viện",
+    "Cạnh trường học",
+    "Trong ga tàu",
+    "Cạnh nhà Minh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Đi bộ đến quán mất bao lâu?",
+   "choices": [
+    "Năm phút",
+    "Nửa tiếng",
+    "Một tiếng",
+    "Mười phút"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh muốn ngồi ở quán bao lâu?",
+   "choices": [
+    "Nửa tiếng",
+    "Mười phút",
+    "Một tiếng",
+    "Hai tiếng"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na sẽ đợi Minh ở đâu?",
+   "choices": [
+    "Trong lớp học",
+    "Ở nhà Minh",
+    "Ở cửa trung tâm thương mại",
+    "Trong quán cà phê"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "A没有B那么＋形容词",
+   "vi": "A không bằng B về một đặc điểm; ở đây so sánh giá của hai quán.",
+   "line": 2
+  },
+  {
+   "zh": "A离B＋近／远；离……还有……",
+   "vi": "离 nói khoảng cách giữa hai nơi hoặc khoảng thời gian còn lại đến một việc.",
+   "line": 1
+  },
+  {
+   "zh": "动词＋时量；动词＋人称代词＋时量",
+   "vi": "Thời lượng sau động từ cho biết làm bao lâu; tân ngữ chỉ người đứng trước thời lượng.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明和李娜想喝{咖啡}。李娜说学校{旁边}的小店离他们很{近}，价格也不贵。他们{走路}去只要十分钟。阮明先去买本子，李娜去商场{门口}等他。",
+  "vi": "Minh và Lý Na muốn uống cà phê. Lý Na nói quán nhỏ cạnh trường ở rất gần họ, giá cũng không đắt. Họ đi bộ đến đó chỉ mất mười phút. Minh đi mua vở trước, còn Lý Na ra cửa trung tâm thương mại đợi Minh."
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "id": "q2-11",
+ "scene": "Minh nghỉ học vì đau đầu. Lý Na ghé thăm và mang theo một quyển sách Minh thích.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，你怎么来了？我今天头疼，没去上课。",
+   "py": "Lǐ Nà, nǐ zěnme lái le? Wǒ jīntiān tóu téng, méi qù shàngkè.",
+   "vi": "Lý Na, sao cậu lại đến đây? Hôm nay tớ đau đầu nên không đi học.",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "头",
+     "tóu",
+     "đầu"
+    ],
+    [
+     "疼",
+     "téng",
+     "đau"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没",
+     "méi",
+     "không (đã xảy ra)"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "học"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我来看看你。你坐着吧，现在还疼吗？",
+   "py": "Wǒ lái kànkan nǐ. Nǐ zuò zhe ba, xiànzài hái téng ma?",
+   "vi": "Tớ đến thăm cậu. Cậu cứ ngồi nhé, giờ còn đau không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "thăm"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "着",
+     "zhe",
+     "duy trì trạng thái"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "疼",
+     "téng",
+     "đau"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "还有一点儿。你手里拿着书吗？",
+   "py": "Hái yǒu yìdiǎnr. Nǐ shǒu lǐ ná zhe shū ma?",
+   "vi": "Vẫn còn hơi đau. Cậu đang cầm sách trong tay à?",
+   "tokens": [
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "手",
+     "shǒu",
+     "tay"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "拿",
+     "ná",
+     "cầm"
+    ],
+    [
+     "着",
+     "zhe",
+     "duy trì trạng thái"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "吗",
+     "ma",
+     "à (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，这本书你最喜欢看。",
+   "py": "Duì, zhè běn shū nǐ zuì xǐhuan kàn.",
+   "vi": "Ừ, đây là quyển sách cậu thích đọc nhất.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển (lượng từ)"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "thích"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢！我想看，可是现在身体不舒服。",
+   "py": "Xièxie! Wǒ xiǎng kàn, kěshì xiànzài shēntǐ bù shūfu.",
+   "vi": "Cảm ơn cậu! Tớ muốn đọc, nhưng giờ trong người không khỏe.",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "身体",
+     "shēntǐ",
+     "cơ thể"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "舒服",
+     "shūfu",
+     "khỏe, dễ chịu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那就明天再看吧。你经常很晚才睡吗？",
+   "py": "Nà jiù míngtiān zài kàn ba. Nǐ jīngcháng hěn wǎn cái shuì ma?",
+   "vi": "Vậy để mai đọc nhé. Cậu có hay thức khuya mới ngủ không?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi hãy"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "经常",
+     "jīngcháng",
+     "thường xuyên"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "晚",
+     "wǎn",
+     "muộn"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "睡",
+     "shuì",
+     "ngủ"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不是，我昨天看书看得太晚了。",
+   "py": "Bú shì, wǒ zuótiān kàn shū kàn de tài wǎn le.",
+   "vi": "Không, hôm qua tớ đọc sách đến khuya quá.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "phải"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "昨天",
+     "zuótiān",
+     "hôm qua"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "晚",
+     "wǎn",
+     "muộn"
+    ],
+    [
+     "了",
+     "le",
+     "trợ từ cảm thán"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "今天早点儿休息吧，我明天再来看你。",
+   "py": "Jīntiān zǎo diǎnr xiūxi ba, wǒ míngtiān zài lái kàn nǐ.",
+   "vi": "Hôm nay nghỉ sớm chút nhé, mai tớ lại đến thăm cậu.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "早",
+     "zǎo",
+     "sớm"
+    ],
+    [
+     "点儿",
+     "diǎnr",
+     "một chút"
+    ],
+    [
+     "休息",
+     "xiūxi",
+     "nghỉ ngơi"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "看",
+     "kàn",
+     "thăm"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao hôm nay Minh không đi học?",
+   "choices": [
+    "Vì đau đầu",
+    "Vì quên giờ học",
+    "Vì đi mua sách",
+    "Vì trời mưa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na mang gì đến thăm Minh?",
+   "choices": [
+    "Một túi táo",
+    "Một cốc cà phê",
+    "Một quyển sách",
+    "Một chiếc áo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tối qua Minh làm gì đến khuya?",
+   "choices": [
+    "Xem phim",
+    "Đọc sách",
+    "Chơi bóng",
+    "Đi mua đồ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na nói sẽ đến thăm Minh lần nữa khi nào?",
+   "choices": [
+    "Chiều nay",
+    "Tuần sau",
+    "Cuối tháng",
+    "Ngày mai"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "动词＋着",
+   "vi": "着 sau động từ diễn tả tư thế hoặc trạng thái được duy trì, như cứ ngồi.",
+   "line": 1
+  },
+  {
+   "zh": "动词＋着＋宾语＋吗？",
+   "vi": "V着 có thể đi với tân ngữ; thêm 吗 để hỏi một trạng thái có đang được duy trì không.",
+   "line": 2
+  },
+  {
+   "zh": "最＋形容词／心理动词",
+   "vi": "最 chỉ mức cao nhất; 最喜欢 là thích nhất.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "阮明今天头{疼}，没有去上课。李娜来看他，手里拿着一本他{最}喜欢看的书。阮明现在{身体}不舒服，想{明天}再看。他昨天看书看得太晚了，李娜请他早点儿{休息}。",
+  "vi": "Hôm nay Minh đau đầu nên không đi học. Lý Na đến thăm, cầm theo quyển sách Minh thích đọc nhất. Giờ Minh không khỏe nên muốn để mai đọc. Hôm qua Minh đọc sách đến quá khuya, Lý Na nhắc Minh nghỉ sớm một chút."
+ }
+}

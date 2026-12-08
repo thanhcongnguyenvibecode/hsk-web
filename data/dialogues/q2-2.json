@@ -1,0 +1,207 @@
+{
+ "id": "q2-2",
+ "scene": "Minh và Lý Na đang chờ xe đến trường. Thấy nhiều người đợi xe buýt, hai bạn bàn cách đi cho kịp giờ học.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "去学校的公交车在这儿停吗？",
+   "py": "Qù xuéxiào de gōngjiāochē zài zhèr tíng ma?",
+   "vi": "Xe buýt đi đến trường có dừng ở đây không?",
+   "tokens": [
+    ["去","qù","đi đến"],
+    ["学校","xuéxiào","trường học"],
+    ["的","de","(nối định ngữ)"],
+    ["公交车","gōngjiāochē","xe buýt"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["停","tíng","dừng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "停，但车站那边有三十多个人在等车。",
+   "py": "Tíng, dàn chēzhàn nàbian yǒu sānshí duō ge rén zài děng chē.",
+   "vi": "Có, nhưng ở trạm bên kia có hơn ba mươi người đang đợi xe.",
+   "tokens": [
+    ["停","tíng","có dừng"],
+    ["，"],
+    ["但","dàn","nhưng"],
+    ["车站","chēzhàn","trạm xe"],
+    ["那边","nàbian","bên kia"],
+    ["有","yǒu","có"],
+    ["三十","sānshí","ba mươi"],
+    ["多","duō","hơn"],
+    ["个","ge","(lượng từ người)"],
+    ["人","rén","người"],
+    ["在","zài","đang"],
+    ["等","děng","đợi"],
+    ["车","chē","xe"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "人太多了！学校远吗？",
+   "py": "Rén tài duō le! Xuéxiào yuǎn ma?",
+   "vi": "Đông người quá! Trường có xa không?",
+   "tokens": [
+    ["人","rén","người"],
+    ["太","tài","quá"],
+    ["多","duō","đông"],
+    ["了","le","(cảm thán)"],
+    ["！"],
+    ["学校","xuéxiào","trường học"],
+    ["远","yuǎn","xa"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不远，打车十多分钟就到。",
+   "py": "Bù yuǎn, dǎchē shí duō fēnzhōng jiù dào.",
+   "vi": "Không xa, đi taxi hơn mười phút là đến.",
+   "tokens": [
+    ["不","bù","không"],
+    ["远","yuǎn","xa"],
+    ["，"],
+    ["打车","dǎchē","đi taxi"],
+    ["十","shí","mười"],
+    ["多","duō","hơn"],
+    ["分钟","fēnzhōng","phút"],
+    ["就","jiù","là"],
+    ["到","dào","đến"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那还是打车吧。我们九点有课。",
+   "py": "Nà háishi dǎchē ba. Wǒmen jiǔ diǎn yǒu kè.",
+   "vi": "Vậy hay là đi taxi nhé. Chín giờ chúng mình có tiết học.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["还是","háishi","hay là"],
+    ["打车","dǎchē","đi taxi"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["有","yǒu","có"],
+    ["课","kè","tiết học"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，你知道教室在哪儿吗？",
+   "py": "Hǎo, nǐ zhīdào jiàoshì zài nǎr ma?",
+   "vi": "Được, cậu biết phòng học ở đâu không?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["知道","zhīdào","biết"],
+    ["教室","jiàoshì","phòng học"],
+    ["在","zài","ở"],
+    ["哪儿","nǎr","đâu"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "知道，我在网上看了，在二楼。",
+   "py": "Zhīdào, wǒ zài wǎngshang kàn le, zài èr lóu.",
+   "vi": "Biết, tớ xem trên mạng rồi, ở tầng hai.",
+   "tokens": [
+    ["知道","zhīdào","biết"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["在","zài","trên"],
+    ["网上","wǎngshang","mạng"],
+    ["看","kàn","xem"],
+    ["了","le","rồi"],
+    ["，"],
+    ["在","zài","ở"],
+    ["二","èr","hai"],
+    ["楼","lóu","tầng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，车来了，我们走吧。",
+   "py": "Hǎo, chē lái le, wǒmen zǒu ba.",
+   "vi": "Được, xe đến rồi, chúng mình đi thôi.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["车","chē","xe"],
+    ["来","lái","đến"],
+    ["了","le","rồi"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["走","zǒu","đi"],
+    ["吧","ba","thôi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Có khoảng bao nhiêu người đang đợi xe ở trạm?",
+   "choices": ["Hơn mười người","Hơn hai mươi người","Hơn ba mươi người","Hơn năm mươi người"],
+   "answer": 2
+  },
+  {
+   "q": "Hai bạn quyết định đến trường bằng gì?",
+   "choices": ["Taxi","Xe buýt","Xe đạp","Đi bộ"],
+   "answer": 0
+  },
+  {
+   "q": "Hai bạn có tiết học lúc mấy giờ?",
+   "choices": ["Bảy giờ","Tám giờ","Mười giờ","Chín giờ"],
+   "answer": 3
+  },
+  {
+   "q": "Phòng học ở tầng nào?",
+   "choices": ["Tầng một","Tầng hai","Tầng ba","Tầng bốn"],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "还是……吧",
+   "vi": "Dùng 还是…吧 để đề xuất phương án thấy phù hợp hơn.",
+   "line": 4
+  },
+  {
+   "zh": "整十数＋多＋量词",
+   "vi": "Đặt 多 sau số tròn chục để nói một số lượng hơn mức đó.",
+   "line": 1
+  },
+  {
+   "zh": "V／动词短语＋的＋N",
+   "vi": "Dùng động từ hoặc cụm động từ trước 的 để bổ nghĩa cho danh từ.",
+   "line": 0
+  }
+ ],
+ "retell": {
+  "zh": "去学校的{公交车}在这儿停，但{车站}那边有三十多个人等车。学校不{远}，{打车}十多分钟就到。阮明和李娜九点有课，他们打车去学校，教室在二楼。",
+  "vi": "Xe buýt đi đến trường dừng ở đây, nhưng trạm bên kia có hơn ba mươi người đợi xe. Trường không xa, đi taxi hơn mười phút là đến. Minh và Lý Na có tiết học lúc chín giờ nên chọn đi taxi. Phòng học ở tầng hai."
+ }
+}

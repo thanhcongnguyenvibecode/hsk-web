@@ -1,0 +1,600 @@
+{
+ "id": "q2-14",
+ "scene": "Minh và Trương Hạo đang chuẩn bị đón khách ăn Tết tại nhà. Nhìn xuống dưới, họ thấy cô giáo và con gái cô đã đến.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，房子前面站着一位老师，是来找你的吗？",
+   "py": "Zhāng Hào, fángzi qiánmiàn zhàn zhe yí wèi lǎoshī, shì lái zhǎo nǐ de ma?",
+   "vi": "Trương Hạo, trước nhà có một cô giáo đang đứng, cô ấy đến tìm cậu à?",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "房子",
+     "fángzi",
+     "nhà"
+    ],
+    [
+     "前面",
+     "qiánmiàn",
+     "phía trước"
+    ],
+    [
+     "站",
+     "zhàn",
+     "đứng"
+    ],
+    [
+     "着",
+     "zhe",
+     "duy trì trạng thái"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "位",
+     "wèi",
+     "vị (lượng từ kính trọng)"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "cô giáo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "tìm"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "的",
+     "de",
+     "trợ từ nhấn mạnh"
+    ],
+    [
+     "吗",
+     "ma",
+     "à (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，我请她和她女儿来过年。",
+   "py": "Duì, wǒ qǐng tā hé tā nǚ'ér lái guònián.",
+   "vi": "Ừ, tớ mời cô ấy và con gái đến ăn Tết.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "请",
+     "qǐng",
+     "mời"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "女儿",
+     "nǚ'ér",
+     "con gái"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "过年",
+     "guònián",
+     "đón Tết"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "她们来了，多高兴啊！我们下去接她们吧。",
+   "py": "Tāmen lái le, duō gāoxìng a! Wǒmen xiàqu jiē tāmen ba.",
+   "vi": "Hai mẹ con đến rồi, vui biết bao! Mình xuống đón họ nhé.",
+   "tokens": [
+    [
+     "她们",
+     "tāmen",
+     "hai mẹ con"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "多",
+     "duō",
+     "biết bao"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "vui"
+    ],
+    [
+     "啊",
+     "a",
+     "trợ từ cảm thán"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "下去",
+     "xiàqu",
+     "đi xuống"
+    ],
+    [
+     "接",
+     "jiē",
+     "đón"
+    ],
+    [
+     "她们",
+     "tāmen",
+     "hai mẹ con"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。你的包还在桌子上，拿回房间去吧。",
+   "py": "Hǎo. Nǐ de bāo hái zài zhuōzi shang, ná huí fángjiān qu ba.",
+   "vi": "Được. Túi của cậu vẫn ở trên bàn, cậu mang về phòng nhé.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "包",
+     "bāo",
+     "túi"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "，"
+    ],
+    [
+     "拿",
+     "ná",
+     "mang"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "phòng"
+    ],
+    [
+     "去",
+     "qu",
+     "đi (hướng ra xa)"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我去拿。她们怎么还不进来？",
+   "py": "Hǎo, wǒ qù ná. Tāmen zěnme hái bú jìnlai?",
+   "vi": "Ừ, tớ đi lấy túi. Sao hai mẹ con vẫn chưa vào nhỉ?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "ừ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "拿",
+     "ná",
+     "lấy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她们",
+     "tāmen",
+     "hai mẹ con"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "不",
+     "bú",
+     "chưa"
+    ],
+    [
+     "进来",
+     "jìnlai",
+     "vào đây"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那个小女孩儿在看门口的猫呢。",
+   "py": "Nà ge xiǎo nǚháir zài kàn ménkǒu de māo ne.",
+   "vi": "Cô bé đang ngắm con mèo ở cửa ấy mà.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "kia"
+    ],
+    [
+     "个",
+     "ge",
+     "lượng từ"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "女孩儿",
+     "nǚháir",
+     "bé gái"
+    ],
+    [
+     "在",
+     "zài",
+     "đang"
+    ],
+    [
+     "看",
+     "kàn",
+     "ngắm"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "cửa ra vào"
+    ],
+    [
+     "的",
+     "de",
+     "trợ từ"
+    ],
+    [
+     "猫",
+     "māo",
+     "mèo"
+    ],
+    [
+     "呢",
+     "ne",
+     "đấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "外面冷，我去请她们上来。",
+   "py": "Wàimiàn lěng, wǒ qù qǐng tāmen shànglai.",
+   "vi": "Ngoài trời lạnh, tớ đi mời hai mẹ con lên.",
+   "tokens": [
+    [
+     "外面",
+     "wàimiàn",
+     "bên ngoài"
+    ],
+    [
+     "冷",
+     "lěng",
+     "lạnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "请",
+     "qǐng",
+     "mời"
+    ],
+    [
+     "她们",
+     "tāmen",
+     "hai mẹ con"
+    ],
+    [
+     "上来",
+     "shànglai",
+     "lên đây"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我也去。今天我们一起做饭！",
+   "py": "Wǒ yě qù. Jīntiān wǒmen yìqǐ zuòfàn!",
+   "vi": "Tớ cũng đi. Hôm nay mọi người cùng nấu cơm nhé!",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "mọi người"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "做饭",
+     "zuòfàn",
+     "nấu cơm"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo mời ai đến ăn Tết?",
+   "choices": [
+    "Bố mẹ Minh",
+    "Một cô giáo và con gái cô",
+    "Một bác sĩ",
+    "Hai người bán hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao cô bé vẫn ở ngoài cửa?",
+   "choices": [
+    "Đang ngắm mèo",
+    "Đang tìm túi",
+    "Đang đợi xe",
+    "Đang nghe điện thoại"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Trương Hạo nhắc Minh mang túi đi đâu?",
+   "choices": [
+    "Ra cửa",
+    "Xuống sân",
+    "Vào bếp",
+    "Về phòng"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hôm nay mọi người sẽ làm gì cùng nhau?",
+   "choices": [
+    "Đi xem phim",
+    "Đi mua quần áo",
+    "Nấu cơm",
+    "Làm bài tập"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "处所＋动词＋着＋人／物",
+   "vi": "Đưa nơi chốn lên đầu rồi nói có người hoặc vật đang ở đó trong một tư thế nhất định.",
+   "line": 0
+  },
+  {
+   "zh": "多＋形容词＋啊！",
+   "vi": "多 đứng trước tính từ tạo câu cảm thán: vui biết bao!",
+   "line": 2
+  },
+  {
+   "zh": "动词＋回＋处所＋去",
+   "vi": "Bổ ngữ xu hướng kép chỉ hướng di chuyển; tân ngữ chỉ nơi chốn đặt trước 来 hoặc 去.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "阮明和张浩看见房子{前面}站着一{位}老师。张浩请她和女儿来{过年}。阮明的{包}还在桌子上，他要拿回房间去。小{女孩儿}在门口看猫。两个人想下去接她们，今天大家一起做饭。",
+  "vi": "Minh và Trương Hạo thấy một cô giáo đứng trước nhà. Trương Hạo đã mời cô và con gái đến ăn Tết. Túi của Minh vẫn ở trên bàn, Minh cần mang về phòng. Cô bé đang ngắm mèo ở cửa. Hai người định xuống đón hai mẹ con; hôm nay mọi người sẽ cùng nấu cơm."
+ }
+}

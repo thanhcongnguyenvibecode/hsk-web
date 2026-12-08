@@ -1,0 +1,218 @@
+{
+ "id": "q2-4",
+ "scene": "Minh muốn mua áo sơ mi để mặc đi chơi cuối tuần. Lý Na cùng Minh chọn áo ở trung tâm thương mại.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你来过这个商场吗？",
+   "py": "Nǐ lái guo zhège shāngchǎng ma?",
+   "vi": "Cậu từng đến trung tâm thương mại này chưa?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["来","lái","đến"],
+    ["过","guo","từng"],
+    ["这个","zhège","này"],
+    ["商场","shāngchǎng","trung tâm thương mại"],
+    ["吗","ma","chưa (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "来过。你今天想买什么？",
+   "py": "Lái guo. Nǐ jīntiān xiǎng mǎi shénme?",
+   "vi": "Từng đến rồi. Hôm nay cậu muốn mua gì?",
+   "tokens": [
+    ["来","lái","đến"],
+    ["过","guo","từng"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["今天","jīntiān","hôm nay"],
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["什么","shénme","gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "想买一件衬衫，周末出去玩儿穿。",
+   "py": "Xiǎng mǎi yí jiàn chènshān, zhōumò chūqù wánr chuān.",
+   "vi": "Tớ muốn mua một chiếc áo sơ mi để mặc đi chơi cuối tuần.",
+   "tokens": [
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["一","yí","một"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["衬衫","chènshān","áo sơ mi"],
+    ["，"],
+    ["周末","zhōumò","cuối tuần"],
+    ["出去","chūqù","ra ngoài"],
+    ["玩儿","wánr","chơi"],
+    ["穿","chuān","mặc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这儿有白色的和绿色的，你喜欢什么颜色？",
+   "py": "Zhèr yǒu báisè de hé lǜsè de, nǐ xǐhuan shénme yánsè?",
+   "vi": "Ở đây có màu trắng và màu xanh lá, cậu thích màu gì?",
+   "tokens": [
+    ["这儿","zhèr","ở đây"],
+    ["有","yǒu","có"],
+    ["白色","báisè","màu trắng"],
+    ["的","de","chiếc (áo)"],
+    ["和","hé","và"],
+    ["绿色","lǜsè","màu xanh lá"],
+    ["的","de","chiếc (áo)"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["喜欢","xǐhuan","thích"],
+    ["什么","shénme","gì"],
+    ["颜色","yánsè","màu sắc"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "因为我已经有白色的了，所以想试试绿色的。",
+   "py": "Yīnwèi wǒ yǐjīng yǒu báisè de le, suǒyǐ xiǎng shìshi lǜsè de.",
+   "vi": "Vì tớ đã có áo trắng rồi nên muốn thử áo xanh lá.",
+   "tokens": [
+    ["因为","yīnwèi","bởi vì"],
+    ["我","wǒ","tớ"],
+    ["已经","yǐjīng","đã"],
+    ["有","yǒu","có"],
+    ["白色","báisè","màu trắng"],
+    ["的","de","chiếc (áo)"],
+    ["了","le","rồi"],
+    ["，"],
+    ["所以","suǒyǐ","nên"],
+    ["想","xiǎng","muốn"],
+    ["试","shì","thử"],
+    ["试","shi","xem"],
+    ["绿色","lǜsè","màu xanh lá"],
+    ["的","de","chiếc (áo)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这件绿色的不错，和你的黑色裤子一起穿很好看。",
+   "py": "Zhè jiàn lǜsè de búcuò, hé nǐ de hēisè kùzi yìqǐ chuān hěn hǎokàn.",
+   "vi": "Chiếc xanh lá này được đấy, mặc cùng quần đen của cậu sẽ rất đẹp.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["绿色","lǜsè","màu xanh lá"],
+    ["的","de","chiếc (áo)"],
+    ["不错","búcuò","được đấy"],
+    ["，"],
+    ["和","hé","với"],
+    ["你","nǐ","cậu"],
+    ["的","de","của"],
+    ["黑色","hēisè","màu đen"],
+    ["裤子","kùzi","quần"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["穿","chuān","mặc"],
+    ["很","hěn","rất"],
+    ["好看","hǎokàn","đẹp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我试试这件。你帮我看看，好吗？",
+   "py": "Nà wǒ shìshi zhè jiàn. Nǐ bāng wǒ kànkan, hǎo ma?",
+   "vi": "Vậy tớ thử chiếc này. Cậu xem giúp tớ nhé?",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["我","wǒ","tớ"],
+    ["试","shì","thử"],
+    ["试","shi","xem"],
+    ["这","zhè","này"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["帮","bāng","giúp"],
+    ["我","wǒ","tớ"],
+    ["看","kàn","xem"],
+    ["看","kan","một chút"],
+    ["，"],
+    ["好","hǎo","được"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我在这儿等你。",
+   "py": "Hǎo, wǒ zài zhèr děng nǐ.",
+   "vi": "Được, tớ đợi cậu ở đây.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["等","děng","đợi"],
+    ["你","nǐ","cậu"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh muốn mua gì để đi chơi?",
+   "choices": ["Một chiếc quần","Một đôi giày","Một chiếc cặp","Một chiếc áo sơ mi"],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Minh không chọn áo trắng?",
+   "choices": ["Không có cỡ vừa","Minh đã có áo trắng","Áo trắng quá đắt","Lý Na không thích màu trắng"],
+   "answer": 1
+  },
+  {
+   "q": "Theo Lý Na, áo xanh lá hợp với chiếc quần màu nào của Minh?",
+   "choices": ["Màu đen","Màu đỏ","Màu trắng","Màu xanh lá"],
+   "answer": 0
+  },
+  {
+   "q": "Cuối cuộc trò chuyện, Minh định làm gì?",
+   "choices": ["Về nhà","Mua quần","Thử áo xanh lá","Đến cửa hàng khác"],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "V＋过",
+   "vi": "Dùng 过 sau động từ để nói kinh nghiệm đã từng làm gì.",
+   "line": 1
+  },
+  {
+   "zh": "因为……，所以……",
+   "vi": "Nêu nguyên nhân với 因为 và kết quả với 所以.",
+   "line": 4
+  },
+  {
+   "zh": "形容词＋的",
+   "vi": "Lược danh từ đã rõ; 白色的 ở đây chỉ chiếc áo màu trắng.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "李娜来{过}这个{商场}。阮明想买衬衫，因为已经有{白色}的，所以想试试{绿色}的。李娜觉得这件衬衫和他的{黑色}裤子一起穿很好看，就在这儿等他试衣服。",
+  "vi": "Lý Na từng đến trung tâm thương mại này. Minh muốn mua áo sơ mi; vì đã có áo trắng nên muốn thử áo xanh lá. Lý Na thấy chiếc áo này mặc cùng quần đen của Minh sẽ rất đẹp và đợi Minh thử áo."
+ }
+}

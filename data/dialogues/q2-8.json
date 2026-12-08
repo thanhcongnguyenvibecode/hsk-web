@@ -1,0 +1,224 @@
+{
+ "id": "q2-8",
+ "scene": "Lý Na muốn mua đồng hồ tặng mẹ. Minh cùng bạn so sánh hai chiếc đồng hồ rồi bàn chỗ ăn sau khi mua quà.",
+ "speakers": {
+  "A": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "B": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "我想给妈妈买块手表，你帮我看看。",
+   "py": "Wǒ xiǎng gěi māma mǎi kuài shǒubiǎo, nǐ bāng wǒ kànkan.",
+   "vi": "Tớ muốn mua đồng hồ tặng mẹ, cậu xem giúp tớ nhé.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["想","xiǎng","muốn"],
+    ["给","gěi","cho"],
+    ["妈妈","māma","mẹ"],
+    ["买","mǎi","mua"],
+    ["块","kuài","(lượng từ đồng hồ)"],
+    ["手表","shǒubiǎo","đồng hồ đeo tay"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["帮","bāng","giúp"],
+    ["我","wǒ","tớ"],
+    ["看","kàn","xem"],
+    ["看","kan","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "左边的比右边的便宜，你喜欢哪块？",
+   "py": "Zuǒbian de bǐ yòubian de piányi, nǐ xǐhuan nǎ kuài?",
+   "vi": "Chiếc bên trái rẻ hơn chiếc bên phải, cậu thích chiếc nào?",
+   "tokens": [
+    ["左边","zuǒbian","bên trái"],
+    ["的","de","chiếc (đồng hồ)"],
+    ["比","bǐ","so với"],
+    ["右边","yòubian","bên phải"],
+    ["的","de","chiếc (đồng hồ)"],
+    ["便宜","piányi","rẻ"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["喜欢","xǐhuan","thích"],
+    ["哪","nǎ","nào"],
+    ["块","kuài","(lượng từ đồng hồ)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "右边的比左边的更好看。妈妈会喜欢。",
+   "py": "Yòubian de bǐ zuǒbian de gèng hǎokàn. Māma huì xǐhuan.",
+   "vi": "Chiếc bên phải còn đẹp hơn chiếc bên trái. Mẹ tớ sẽ thích.",
+   "tokens": [
+    ["右边","yòubian","bên phải"],
+    ["的","de","chiếc (đồng hồ)"],
+    ["比","bǐ","so với"],
+    ["左边","zuǒbian","bên trái"],
+    ["的","de","chiếc (đồng hồ)"],
+    ["更","gèng","còn hơn"],
+    ["好看","hǎokàn","đẹp"],
+    ["。"],
+    ["妈妈","māma","mẹ"],
+    ["会","huì","sẽ"],
+    ["喜欢","xǐhuan","thích"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你记得右边的多少钱吗？",
+   "py": "Nǐ jìde yòubian de duōshao qián ma?",
+   "vi": "Cậu nhớ chiếc bên phải bao nhiêu tiền không?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["记得","jìde","nhớ"],
+    ["右边","yòubian","bên phải"],
+    ["的","de","chiếc (đồng hồ)"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "三百块。虽然贵，但是我想买这块。",
+   "py": "Sānbǎi kuài. Suīrán guì, dànshì wǒ xiǎng mǎi zhè kuài.",
+   "vi": "Ba trăm tệ. Tuy đắt nhưng tớ muốn mua chiếc này.",
+   "tokens": [
+    ["三百","sānbǎi","ba trăm"],
+    ["块","kuài","tệ"],
+    ["。"],
+    ["虽然","suīrán","tuy"],
+    ["贵","guì","đắt"],
+    ["，"],
+    ["但是","dànshì","nhưng"],
+    ["我","wǒ","tớ"],
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["这","zhè","này"],
+    ["块","kuài","(lượng từ đồng hồ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。买完以后，我们去旁边的饭馆吃饭吧。",
+   "py": "Hǎo. Mǎi wán yǐhòu, wǒmen qù pángbiān de fànguǎn chī fàn ba.",
+   "vi": "Được. Mua xong, chúng mình đến quán ăn bên cạnh ăn cơm nhé.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["买","mǎi","mua"],
+    ["完","wán","xong"],
+    ["以后","yǐhòu","sau khi"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["去","qù","đi"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["的","de","(nối định ngữ)"],
+    ["饭馆","fànguǎn","quán ăn"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，吃饭我不想花太多钱，吃面条就好。",
+   "py": "Hǎo, chī fàn wǒ bù xiǎng huā tài duō qián, chī miàntiáo jiù hǎo.",
+   "vi": "Được, tiền ăn thì tớ không muốn tốn nhiều, ăn mì là được.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["我","wǒ","tớ"],
+    ["不","bù","không"],
+    ["想","xiǎng","muốn"],
+    ["花","huā","tiêu"],
+    ["太","tài","quá"],
+    ["多","duō","nhiều"],
+    ["钱","qián","tiền"],
+    ["，"],
+    ["吃","chī","ăn"],
+    ["面条","miàntiáo","mì"],
+    ["就","jiù","là"],
+    ["好","hǎo","được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，那家饭馆的面条很好吃。",
+   "py": "Kěyǐ, nà jiā fànguǎn de miàntiáo hěn hǎochī.",
+   "vi": "Được, mì ở quán đó ngon lắm.",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["，"],
+    ["那","nà","đó"],
+    ["家","jiā","(lượng từ quán)"],
+    ["饭馆","fànguǎn","quán ăn"],
+    ["的","de","của"],
+    ["面条","miàntiáo","mì"],
+    ["很","hěn","rất"],
+    ["好吃","hǎochī","ngon"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lý Na muốn mua đồng hồ cho ai?",
+   "choices": ["Minh","Bố","Mẹ","Trương Hạo"],
+   "answer": 2
+  },
+  {
+   "q": "Chiếc đồng hồ nào rẻ hơn?",
+   "choices": ["Chiếc bên trái","Chiếc bên phải","Hai chiếc bằng giá","Không chiếc nào được bán"],
+   "answer": 0
+  },
+  {
+   "q": "Chiếc đồng hồ Lý Na muốn mua giá bao nhiêu?",
+   "choices": ["Một trăm tệ","Hai trăm tệ","Bốn trăm tệ","Ba trăm tệ"],
+   "answer": 3
+  },
+  {
+   "q": "Sau khi mua quà, hai bạn định ăn gì?",
+   "choices": ["Cơm rang","Mì","Vịt quay","Bánh ngọt"],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "A＋比＋B＋形容词",
+   "vi": "So sánh đặc điểm của hai đối tượng: chiếc bên trái rẻ hơn chiếc bên phải.",
+   "line": 1
+  },
+  {
+   "zh": "A＋比＋B＋更／还＋形容词",
+   "vi": "Thêm 更 hoặc 还 để nhấn mạnh mức độ hơn trong phép so sánh.",
+   "line": 2
+  },
+  {
+   "zh": "虽然……，但是……",
+   "vi": "Nêu sự nhượng bộ rồi chuyển sang ý đối lập: tuy đắt nhưng vẫn muốn mua.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "李娜想给妈妈买{手表}。{左边}的比右边的便宜，但右边的更好看。她{记得}右边的要三百块。{虽然}贵，但是她想买右边的。买完以后，她和阮明要去旁边的{饭馆}吃面条。",
+  "vi": "Lý Na muốn mua đồng hồ tặng mẹ. Chiếc bên trái rẻ hơn chiếc bên phải, nhưng chiếc bên phải đẹp hơn. Cô nhớ chiếc bên phải giá ba trăm tệ. Tuy đắt nhưng cô vẫn muốn mua chiếc đó. Mua xong, cô và Minh định đến quán ăn bên cạnh ăn mì."
+ }
+}

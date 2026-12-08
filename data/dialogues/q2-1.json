@@ -1,0 +1,221 @@
+{
+ "id": "q2-1",
+ "scene": "Minh đang ở trường khi mẹ đến Bắc Kinh du lịch. Minh nhờ Trương Hạo ra sân bay đón mẹ giúp mình.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，你今天不忙吧？我想请你帮忙。",
+   "py": "Zhāng Hào, nǐ jīntiān bù máng ba? Wǒ xiǎng qǐng nǐ bāngmáng.",
+   "vi": "Trương Hạo, hôm nay cậu không bận nhỉ? Tớ muốn nhờ cậu giúp.",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["今天","jīntiān","hôm nay"],
+    ["不","bù","không"],
+    ["忙","máng","bận"],
+    ["吧","ba","nhỉ"],
+    ["？"],
+    ["我","wǒ","tớ"],
+    ["想","xiǎng","muốn"],
+    ["请","qǐng","nhờ"],
+    ["你","nǐ","cậu"],
+    ["帮忙","bāngmáng","giúp đỡ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不忙。你妈妈今天来北京旅游，对吗？",
+   "py": "Bù máng. Nǐ māma jīntiān lái Běijīng lǚyóu, duì ma?",
+   "vi": "Không bận. Hôm nay mẹ cậu đến Bắc Kinh du lịch, đúng không?",
+   "tokens": [
+    ["不","bù","không"],
+    ["忙","máng","bận"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["妈妈","māma","mẹ"],
+    ["今天","jīntiān","hôm nay"],
+    ["来","lái","đến"],
+    ["北京","Běijīng","Bắc Kinh"],
+    ["旅游","lǚyóu","du lịch"],
+    ["，"],
+    ["对","duì","đúng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对，她已经到了，是今天上午到的。",
+   "py": "Duì, tā yǐjīng dào le, shì jīntiān shàngwǔ dào de.",
+   "vi": "Đúng, mẹ tớ đến rồi, đến hồi sáng nay.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["她","tā","mẹ tớ"],
+    ["已经","yǐjīng","đã"],
+    ["到","dào","đến"],
+    ["了","le","rồi"],
+    ["，"],
+    ["是","shì","(nhấn mạnh)"],
+    ["今天","jīntiān","hôm nay"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["到","dào","đến"],
+    ["的","de","(nhấn mạnh thời gian)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你想让我去机场接她吗？",
+   "py": "Nǐ xiǎng ràng wǒ qù jīchǎng jiē tā ma?",
+   "vi": "Cậu muốn tớ ra sân bay đón bác phải không?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["想","xiǎng","muốn"],
+    ["让","ràng","nhờ"],
+    ["我","wǒ","tớ"],
+    ["去","qù","đi"],
+    ["机场","jīchǎng","sân bay"],
+    ["接","jiē","đón"],
+    ["她","tā","bác ấy"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对，不好意思，我还有课。她是第一次来中国。",
+   "py": "Duì, bù hǎoyìsi, wǒ hái yǒu kè. Tā shì dì yī cì lái Zhōngguó.",
+   "vi": "Đúng, ngại quá, tớ còn có giờ học. Đây là lần đầu mẹ tớ đến Trung Quốc.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["不好意思","bù hǎoyìsi","ngại quá"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["还","hái","còn"],
+    ["有","yǒu","có"],
+    ["课","kè","giờ học"],
+    ["。"],
+    ["她","tā","mẹ tớ"],
+    ["是","shì","là"],
+    ["第","dì","(chỉ thứ tự)"],
+    ["一","yī","một"],
+    ["次","cì","lần"],
+    ["来","lái","đến"],
+    ["中国","Zhōngguó","Trung Quốc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题。她懂汉语吗？",
+   "py": "Méi wèntí. Tā dǒng Hànyǔ ma?",
+   "vi": "Không vấn đề gì. Bác có hiểu tiếng Trung không?",
+   "tokens": [
+    ["没","méi","không có"],
+    ["问题","wèntí","vấn đề"],
+    ["。"],
+    ["她","tā","bác ấy"],
+    ["懂","dǒng","hiểu"],
+    ["汉语","Hànyǔ","tiếng Trung"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "懂一点儿。我给你她的电话。",
+   "py": "Dǒng yìdiǎnr. Wǒ gěi nǐ tā de diànhuà.",
+   "vi": "Hiểu một chút. Tớ đưa cậu số điện thoại của mẹ tớ nhé.",
+   "tokens": [
+    ["懂","dǒng","hiểu"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["。"],
+    ["我","wǒ","tớ"],
+    ["给","gěi","đưa cho"],
+    ["你","nǐ","cậu"],
+    ["她","tā","mẹ tớ"],
+    ["的","de","của"],
+    ["电话","diànhuà","số điện thoại"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我现在就去机场，接她来学校。",
+   "py": "Hǎo, wǒ xiànzài jiù qù jīchǎng, jiē tā lái xuéxiào.",
+   "vi": "Được, tớ ra sân bay ngay bây giờ, đón bác đến trường.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["现在","xiànzài","bây giờ"],
+    ["就","jiù","ngay"],
+    ["去","qù","đi"],
+    ["机场","jīchǎng","sân bay"],
+    ["，"],
+    ["接","jiē","đón"],
+    ["她","tā","bác ấy"],
+    ["来","lái","đến"],
+    ["学校","xuéxiào","trường học"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Mẹ Minh đến Bắc Kinh để làm gì?",
+   "choices": ["Đi làm","Đi du lịch","Đi khám bệnh","Đi học"],
+   "answer": 1
+  },
+  {
+   "q": "Mẹ Minh đến vào lúc nào?",
+   "choices": ["Tối hôm qua","Chiều hôm qua","Trưa nay","Sáng nay"],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Minh nhờ bạn đón mẹ?",
+   "choices": ["Minh còn có giờ học","Minh bị ốm","Minh không biết sân bay ở đâu","Minh đang ở nước ngoài"],
+   "answer": 0
+  },
+  {
+   "q": "Đón mẹ Minh xong, Trương Hạo sẽ đưa bác đến đâu?",
+   "choices": ["Khách sạn","Nhà hàng","Trường học","Ga tàu"],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……吧？",
+   "vi": "Đặt 吧 cuối câu để hỏi xác nhận điều mình phỏng đoán.",
+   "line": 0
+  },
+  {
+   "zh": "是……的",
+   "vi": "Nhấn mạnh thời gian của sự việc đã xảy ra.",
+   "line": 2
+  },
+  {
+   "zh": "请／让／叫＋人＋V",
+   "vi": "Nhờ hoặc bảo ai làm việc gì; người đó là chủ thể của động từ sau.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "阮明的妈妈来北京{旅游}，{已经}到了。阮明还有课，想请张浩{帮忙}。他妈妈{懂}一点儿汉语。张浩现在去{机场}接她，再接她来学校。",
+  "vi": "Mẹ Minh đến Bắc Kinh du lịch và đã tới nơi. Minh còn có giờ học nên muốn nhờ Trương Hạo giúp. Mẹ Minh hiểu một chút tiếng Trung. Trương Hạo ra sân bay đón bác rồi đưa bác đến trường."
+ }
+}

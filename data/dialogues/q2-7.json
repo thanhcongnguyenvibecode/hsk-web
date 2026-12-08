@@ -1,0 +1,204 @@
+{
+ "id": "q2-7",
+ "scene": "Trước giờ tan học, Trương Hạo và Minh bàn về các môn thể thao mình thích rồi hẹn đi bơi cùng nhau.",
+ "speakers": {
+  "A": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "B": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "阮明，你今天一下课就去运动吗？",
+   "py": "Ruǎn Míng, nǐ jīntiān yí xiàkè jiù qù yùndòng ma?",
+   "vi": "Minh, hôm nay cậu vừa tan học là đi tập thể thao luôn à?",
+   "tokens": [
+    ["阮明","Ruǎn Míng","Minh"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["今天","jīntiān","hôm nay"],
+    ["一","yí","vừa"],
+    ["下课","xiàkè","tan học"],
+    ["就","jiù","liền"],
+    ["去","qù","đi"],
+    ["运动","yùndòng","tập thể thao"],
+    ["吗","ma","à (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，我想去游泳。你呢？",
+   "py": "Duì, wǒ xiǎng qù yóuyǒng. Nǐ ne?",
+   "vi": "Đúng, tớ muốn đi bơi. Còn cậu?",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["想","xiǎng","muốn"],
+    ["去","qù","đi"],
+    ["游泳","yóuyǒng","bơi"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["呢","ne","thì sao"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我喜欢跑步，也喜欢打篮球。",
+   "py": "Wǒ xǐhuan pǎobù, yě xǐhuan dǎ lánqiú.",
+   "vi": "Tớ thích chạy bộ, cũng thích chơi bóng rổ.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["喜欢","xǐhuan","thích"],
+    ["跑步","pǎobù","chạy bộ"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["喜欢","xǐhuan","thích"],
+    ["打","dǎ","chơi"],
+    ["篮球","lánqiú","bóng rổ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我跑得不快。你游泳游得怎么样？",
+   "py": "Wǒ pǎo de bú kuài. Nǐ yóuyǒng yóu de zěnmeyàng?",
+   "vi": "Tớ chạy không nhanh. Cậu bơi thế nào?",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["跑","pǎo","chạy"],
+    ["得","de","(nối bổ ngữ trạng thái)"],
+    ["不","bú","không"],
+    ["快","kuài","nhanh"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["游泳","yóuyǒng","bơi"],
+    ["游","yóu","bơi"],
+    ["得","de","(nối bổ ngữ trạng thái)"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我游泳游得还可以，十岁就开始学了。",
+   "py": "Wǒ yóuyǒng yóu de hái kěyǐ, shí suì jiù kāishǐ xué le.",
+   "vi": "Tớ bơi cũng được, bắt đầu học từ năm mười tuổi rồi.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["游泳","yóuyǒng","bơi"],
+    ["游","yóu","bơi"],
+    ["得","de","(nối bổ ngữ trạng thái)"],
+    ["还","hái","cũng"],
+    ["可以","kěyǐ","khá ổn"],
+    ["，"],
+    ["十","shí","mười"],
+    ["岁","suì","tuổi"],
+    ["就","jiù","đã"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["学","xué","học"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那今天一起去吧。我们慢慢游。",
+   "py": "Nà jīntiān yìqǐ qù ba. Wǒmen mànmàn yóu.",
+   "vi": "Vậy hôm nay cùng đi nhé. Chúng mình cứ bơi từ từ.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["今天","jīntiān","hôm nay"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["去","qù","đi"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["慢慢","mànmàn","từ từ"],
+    ["游","yóu","bơi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好！我们几点见面？",
+   "py": "Hǎo! Wǒmen jǐ diǎn jiànmiàn?",
+   "vi": "Được! Mấy giờ chúng mình gặp nhau?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["！"],
+    ["我们","wǒmen","chúng mình"],
+    ["几","jǐ","mấy"],
+    ["点","diǎn","giờ"],
+    ["见面","jiànmiàn","gặp nhau"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下午四点，学校门口见。",
+   "py": "Xiàwǔ sì diǎn, xuéxiào ménkǒu jiàn.",
+   "vi": "Bốn giờ chiều, gặp ở cổng trường nhé.",
+   "tokens": [
+    ["下午","xiàwǔ","buổi chiều"],
+    ["四","sì","bốn"],
+    ["点","diǎn","giờ"],
+    ["，"],
+    ["学校","xuéxiào","trường học"],
+    ["门口","ménkǒu","cổng"],
+    ["见","jiàn","gặp"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hôm nay Minh muốn tập môn gì?",
+   "choices": ["Bóng rổ","Bơi","Bóng đá","Cầu lông"],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo nói mình thích những môn nào?",
+   "choices": ["Bóng đá và chạy bộ","Bóng rổ và bóng đá","Chạy bộ và bóng rổ","Quần vợt và bơi"],
+   "answer": 2
+  },
+  {
+   "q": "Trương Hạo bắt đầu học bơi khi bao nhiêu tuổi?",
+   "choices": ["Sáu tuổi","Tám tuổi","Mười hai tuổi","Mười tuổi"],
+   "answer": 3
+  },
+  {
+   "q": "Hai bạn hẹn gặp ở đâu và khi nào?",
+   "choices": ["Cổng trường lúc bốn giờ chiều","Cổng trường lúc ba giờ chiều","Trạm xe lúc bốn giờ chiều","Nhà Minh lúc bốn giờ chiều"],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "一……就……",
+   "vi": "Hành động thứ hai diễn ra ngay sau hành động thứ nhất.",
+   "line": 0
+  },
+  {
+   "zh": "V＋得＋（不）＋形容词",
+   "vi": "Bổ ngữ sau 得 nói hành động được thực hiện thế nào; 不 đứng trước tính từ.",
+   "line": 3
+  },
+  {
+   "zh": "V＋O＋V＋得＋补语",
+   "vi": "Khi động từ có tân ngữ hoặc là từ li hợp, lặp phần động từ trước 得, như 游泳游得还可以.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明下课就想去{运动}，今天他想去{游泳}。张浩喜欢{跑步}和打{篮球}，十岁就{开始}学游泳，现在游得还可以。他们说好下午四点在学校门口见面，一起去游泳。",
+  "vi": "Minh muốn tập thể thao ngay sau giờ học và hôm nay định đi bơi. Trương Hạo thích chạy bộ và bóng rổ, bắt đầu học bơi từ năm mười tuổi và giờ bơi khá ổn. Hai bạn hẹn bốn giờ chiều gặp ở cổng trường để cùng đi bơi."
+ }
+}

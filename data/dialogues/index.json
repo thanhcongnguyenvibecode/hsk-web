@@ -162,6 +162,117 @@
   ]
  },
  {
+  "id": "q2",
+  "title": "Giáo trình 2",
+  "lessons": [
+   {
+    "id": "q2-1",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 1 · Nhờ đón mẹ ở sân bay",
+    "basedOn": "Q2-1"
+   },
+   {
+    "id": "q2-2",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 2 · Chọn xe đến trường",
+    "basedOn": "Q2-2"
+   },
+   {
+    "id": "q2-3",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 3 · Xong việc rồi đi chơi",
+    "basedOn": "Q2-3"
+   },
+   {
+    "id": "q2-4",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 4 · Chọn áo đi chơi",
+    "basedOn": "Q2-4"
+   },
+   {
+    "id": "q2-5",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 5 · Mang trái cây đến nhà bạn",
+    "basedOn": "Q2-5"
+   },
+   {
+    "id": "q2-6",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 6 · Sinh nhật ở nhà",
+    "basedOn": "Q2-6"
+   },
+   {
+    "id": "q2-7",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 7 · Hẹn nhau đi bơi",
+    "basedOn": "Q2-7"
+   },
+   {
+    "id": "q2-8",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 8 · Chọn quà tặng mẹ",
+    "basedOn": "Q2-8"
+   },
+   {
+    "id": "q2-9",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 9 · Chọn quán cà phê",
+    "basedOn": "Q2-9"
+   },
+   {
+    "id": "q2-10",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 10 · Ôn bài trước kỳ thi",
+    "basedOn": "Q2-10"
+   },
+   {
+    "id": "q2-11",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 11 · Bạn đến thăm Minh",
+    "basedOn": "Q2-11"
+   },
+   {
+    "id": "q2-12",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 12 · Hẹn chạy bộ khi trời nắng",
+    "basedOn": "Q2-12"
+   },
+   {
+    "id": "q2-13",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 13 · Quà cảm ơn bạn học",
+    "basedOn": "Q2-13"
+   },
+   {
+    "id": "q2-14",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 14 · Đón bạn đến ăn Tết",
+    "basedOn": "Q2-14"
+   },
+   {
+    "id": "q2-15",
+    "hsk": 2,
+    "level": "de",
+    "title": "Bài 15 · Chuyến đi cùng bạn cũ",
+    "basedOn": "Q2-15"
+   }
+  ]
+ },
+ {
   "id": "q3",
   "title": "Giáo trình 3",
   "lessons": [

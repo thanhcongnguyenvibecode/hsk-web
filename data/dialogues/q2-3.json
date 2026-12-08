@@ -1,0 +1,209 @@
+{
+ "id": "q2-3",
+ "scene": "Trương Hạo vừa đi làm về. Minh rủ bạn nghỉ ngơi và bàn chuyến đi Thiên Tân vào cuối tuần.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你回来了？工作做完了吗？",
+   "py": "Nǐ huílái le? Gōngzuò zuò wán le ma?",
+   "vi": "Cậu về rồi à? Công việc đã làm xong chưa?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["回来","huílái","trở về"],
+    ["了","le","rồi"],
+    ["？"],
+    ["工作","gōngzuò","công việc"],
+    ["做","zuò","làm"],
+    ["完","wán","xong"],
+    ["了","le","rồi"],
+    ["吗","ma","chưa (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "还没做完，今天有点儿累。",
+   "py": "Hái méi zuò wán, jīntiān yǒudiǎnr lèi.",
+   "vi": "Vẫn chưa làm xong, hôm nay tớ hơi mệt.",
+   "tokens": [
+    ["还","hái","vẫn"],
+    ["没","méi","chưa"],
+    ["做","zuò","làm"],
+    ["完","wán","xong"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["累","lèi","mệt"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "先休息休息吧。周末我们一起出去玩儿，怎么样？",
+   "py": "Xiān xiūxi xiūxi ba. Zhōumò wǒmen yìqǐ chūqù wánr, zěnmeyàng?",
+   "vi": "Nghỉ ngơi một chút đã nhé. Cuối tuần chúng mình cùng đi chơi nhé, cậu thấy sao?",
+   "tokens": [
+    ["先","xiān","trước"],
+    ["休息休息","xiūxi xiūxi","nghỉ ngơi một chút"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["周末","zhōumò","cuối tuần"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["出去","chūqù","ra ngoài"],
+    ["玩儿","wánr","chơi"],
+    ["，"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊，去哪儿？",
+   "py": "Hǎo a, qù nǎr?",
+   "vi": "Được đấy, đi đâu?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["啊","a","đấy"],
+    ["，"],
+    ["去","qù","đi"],
+    ["哪儿","nǎr","đâu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我看了看网上的介绍，天津不错。",
+   "py": "Wǒ kàn le kàn wǎngshang de jièshào, Tiānjīn búcuò.",
+   "vi": "Tớ đã xem qua phần giới thiệu trên mạng, Thiên Tân được đấy.",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["看","kàn","xem"],
+    ["了","le","(việc đã xảy ra)"],
+    ["看","kàn","qua"],
+    ["网上","wǎngshang","trên mạng"],
+    ["的","de","(nối định ngữ)"],
+    ["介绍","jièshào","phần giới thiệu"],
+    ["，"],
+    ["天津","Tiānjīn","Thiên Tân"],
+    ["不错","búcuò","khá hay"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我没去过天津。你想什么时候去？",
+   "py": "Wǒ méi qù guo Tiānjīn. Nǐ xiǎng shénme shíhou qù?",
+   "vi": "Tớ chưa từng đến Thiên Tân. Cậu muốn đi khi nào?",
+   "tokens": [
+    ["我","wǒ","tớ"],
+    ["没","méi","chưa"],
+    ["去","qù","đi"],
+    ["过","guo","từng"],
+    ["天津","Tiānjīn","Thiên Tân"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["想","xiǎng","muốn"],
+    ["什么","shénme","nào"],
+    ["时候","shíhou","lúc"],
+    ["去","qù","đi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "星期六上午去，星期天晚上回来。你再想一想。",
+   "py": "Xīngqīliù shàngwǔ qù, xīngqītiān wǎnshang huílái. Nǐ zài xiǎng yi xiǎng.",
+   "vi": "Sáng thứ Bảy đi, tối Chủ nhật về. Cậu cứ nghĩ thêm nhé.",
+   "tokens": [
+    ["星期六","xīngqīliù","thứ Bảy"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["去","qù","đi"],
+    ["，"],
+    ["星期天","xīngqītiān","Chủ nhật"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["回来","huílái","trở về"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["再","zài","thêm"],
+    ["想一想","xiǎng yi xiǎng","nghĩ một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我先吃饭，再工作。周末一起去！",
+   "py": "Hǎo, wǒ xiān chī fàn, zài gōngzuò. Zhōumò yìqǐ qù!",
+   "vi": "Được, tớ ăn cơm trước rồi làm việc tiếp. Cuối tuần cùng đi nhé!",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tớ"],
+    ["先","xiān","trước"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["工作","gōngzuò","công việc"],
+    ["。"],
+    ["周末","zhōumò","cuối tuần"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["去","qù","đi"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Khi về nhà, Trương Hạo cảm thấy thế nào?",
+   "choices": ["Hơi mệt","Rất đói bụng","Rất lạnh","Rất vui vì đã xong việc"],
+   "answer": 0
+  },
+  {
+   "q": "Minh đã xem thông tin chuyến đi ở đâu?",
+   "choices": ["Trên báo","Trong sách","Trên mạng","Trên tivi"],
+   "answer": 2
+  },
+  {
+   "q": "Hai bạn định đi đâu vào cuối tuần?",
+   "choices": ["Thượng Hải","Thiên Tân","Tây An","Quảng Châu"],
+   "answer": 1
+  },
+  {
+   "q": "Hai bạn định trở về khi nào?",
+   "choices": ["Sáng thứ Bảy","Tối thứ Bảy","Sáng Chủ nhật","Tối Chủ nhật"],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "V＋完；没＋V＋完",
+   "vi": "完 chỉ kết quả hoàn thành; dạng phủ định 没做完 nghĩa là chưa làm xong.",
+   "line": 1
+  },
+  {
+   "zh": "ABAB／A一A",
+   "vi": "Lặp động từ để nói làm trong chốc lát, với giọng nhẹ nhàng.",
+   "line": 2
+  },
+  {
+   "zh": "A了A",
+   "vi": "Lặp động từ kèm 了 để nói hành động ngắn đã xảy ra.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "张浩{回来}了，工作还没做{完}，他有点儿{累}。阮明看了网上的介绍，觉得天津{不错}。他们想周末{一起}去天津，星期六上午去，星期天晚上回来。",
+  "vi": "Trương Hạo về nhà nhưng vẫn chưa xong việc và hơi mệt. Minh đã xem giới thiệu trên mạng và thấy Thiên Tân khá hay. Hai bạn định cùng đi Thiên Tân vào cuối tuần, đi sáng thứ Bảy và về tối Chủ nhật."
+ }
+}

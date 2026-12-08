@@ -1,0 +1,624 @@
+{
+ "id": "q2-12",
+ "scene": "Sau một ngày âm u, trời Bắc Kinh đã nắng. Minh và Lý Na gọi điện hẹn nhau chạy bộ gần nhà.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，今天晴了，我们去跑步吧。",
+   "py": "Lǐ Nà, jīntiān qíng le, wǒmen qù pǎobù ba.",
+   "vi": "Lý Na, hôm nay trời nắng rồi, mình đi chạy bộ nhé.",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "晴",
+     "qíng",
+     "trời nắng"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "chạy bộ"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！昨天是阴天，今天外面比昨天暖和多了。",
+   "py": "Hǎo a! Zuótiān shì yīntiān, jīntiān wàimiàn bǐ zuótiān nuǎnhuo duō le.",
+   "vi": "Được đấy! Hôm qua trời âm u, hôm nay ngoài trời ấm hơn hôm qua nhiều.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "啊",
+     "a",
+     "đấy"
+    ],
+    [
+     "！"
+    ],
+    [
+     "昨天",
+     "zuótiān",
+     "hôm qua"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "阴天",
+     "yīntiān",
+     "trời âm u"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "外面",
+     "wàimiàn",
+     "bên ngoài"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "昨天",
+     "zuótiān",
+     "hôm qua"
+    ],
+    [
+     "暖和",
+     "nuǎnhuo",
+     "ấm áp"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "了",
+     "le",
+     "trợ từ mức độ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是啊。你今天起得比我早吗？",
+   "py": "Shì a. Nǐ jīntiān qǐ de bǐ wǒ zǎo ma?",
+   "vi": "Ừ. Hôm nay cậu dậy sớm hơn tớ à?",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "đúng"
+    ],
+    [
+     "啊",
+     "a",
+     "vậy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "起",
+     "qǐ",
+     "dậy"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "早",
+     "zǎo",
+     "sớm"
+    ],
+    [
+     "吗",
+     "ma",
+     "à (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "早半个小时。我正在楼下等你呢。",
+   "py": "Zǎo bàn ge xiǎoshí. Wǒ zhèng zài lóuxià děng nǐ ne.",
+   "vi": "Sớm hơn nửa tiếng. Tớ đang đợi cậu dưới nhà đây.",
+   "tokens": [
+    [
+     "早",
+     "zǎo",
+     "sớm"
+    ],
+    [
+     "半",
+     "bàn",
+     "nửa"
+    ],
+    [
+     "个",
+     "ge",
+     "lượng từ"
+    ],
+    [
+     "小时",
+     "xiǎoshí",
+     "tiếng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "正",
+     "zhèng",
+     "đang"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "楼下",
+     "lóuxià",
+     "dưới nhà"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "呢",
+     "ne",
+     "đây"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我现在就下来。你跑步跑得比我快，今天慢一点儿吧。",
+   "py": "Wǒ xiànzài jiù xiàlai. Nǐ pǎobù pǎo de bǐ wǒ kuài, jīntiān màn yìdiǎnr ba.",
+   "vi": "Tớ xuống ngay đây. Cậu chạy bộ nhanh hơn tớ, hôm nay chạy chậm một chút nhé.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "就",
+     "jiù",
+     "ngay"
+    ],
+    [
+     "下来",
+     "xiàlai",
+     "xuống đây"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "chạy bộ"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "chạy"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "慢",
+     "màn",
+     "chậm"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我从小就爱跑步。我们跑到地铁站，好吗？",
+   "py": "Hǎo, wǒ cóngxiǎo jiù ài pǎobù. Wǒmen pǎo dào dìtiě zhàn, hǎo ma?",
+   "vi": "Ừ, tớ thích chạy bộ từ nhỏ. Mình chạy đến ga tàu điện ngầm nhé?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "ừ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "从小",
+     "cóngxiǎo",
+     "từ nhỏ"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "爱",
+     "ài",
+     "thích"
+    ],
+    [
+     "跑步",
+     "pǎobù",
+     "chạy bộ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "chạy"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "地铁",
+     "dìtiě",
+     "tàu điện ngầm"
+    ],
+    [
+     "站",
+     "zhàn",
+     "ga"
+    ],
+    [
+     "，"
+    ],
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我们跑到那儿，再走路回来。",
+   "py": "Hǎo, wǒmen pǎo dào nàr, zài zǒulù huílai.",
+   "vi": "Được, mình chạy đến đó rồi đi bộ về.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "chạy"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "走路",
+     "zǒulù",
+     "đi bộ"
+    ],
+    [
+     "回来",
+     "huílai",
+     "trở về"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，我在这儿等你。",
+   "py": "Kěyǐ, wǒ zài zhèr děng nǐ.",
+   "vi": "Được, tớ đợi cậu ở đây.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Thời tiết hôm nay so với hôm qua thế nào?",
+   "choices": [
+    "Lạnh hơn nhiều",
+    "Mưa to hơn",
+    "Tuyết dày hơn",
+    "Ấm hơn nhiều"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na đang đợi Minh ở đâu?",
+   "choices": [
+    "Dưới nhà",
+    "Trong lớp học",
+    "Trong quán ăn",
+    "Ở sân bay"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vì sao Minh nhờ Lý Na chạy chậm lại?",
+   "choices": [
+    "Vì Lý Na đang đau đầu",
+    "Vì trời đang mưa",
+    "Vì Lý Na chạy nhanh hơn Minh",
+    "Vì Minh quên đường"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Sau khi chạy đến ga tàu điện ngầm, họ định làm gì?",
+   "choices": [
+    "Lên tàu đi học",
+    "Đi bộ về",
+    "Mua cà phê",
+    "Đón một người bạn"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "A比B＋形容词＋多了／得多",
+   "vi": "Đặt 多了 hoặc 得多 sau tính từ để nói mức chênh lệch lớn.",
+   "line": 1
+  },
+  {
+   "zh": "A＋动词＋得＋比B＋形容词",
+   "vi": "So sánh cách thực hiện hành động bằng bổ ngữ sau 得, như dậy sớm hơn.",
+   "line": 2
+  },
+  {
+   "zh": "A＋动词＋宾语＋动词＋得＋比B＋形容词",
+   "vi": "Khi vừa có tân ngữ vừa có bổ ngữ, lặp động từ; 跑步 lặp 跑 thành 跑步跑得…….",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "今天{晴}了，{外面}比昨天暖和多了。李娜{正}在楼下等阮明。她{从小}就爱跑步，跑得比阮明快。他们想跑到{地铁}站，再走路回来。",
+  "vi": "Hôm nay trời nắng, ngoài trời ấm hơn hôm qua nhiều. Lý Na đang đợi Minh dưới nhà. Cô thích chạy bộ từ nhỏ và chạy nhanh hơn Minh. Hai người định chạy đến ga tàu điện ngầm rồi đi bộ về."
+ }
+}

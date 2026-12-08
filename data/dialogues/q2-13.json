@@ -1,0 +1,644 @@
+{
+ "id": "q2-13",
+ "scene": "Minh và Lý Na đang xem cốc trong cửa hàng. Minh muốn tặng bạn một món quà cảm ơn dịp năm mới.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，新年快到了，我想送给你这个杯子。",
+   "py": "Lǐ Nà, xīnnián kuài dào le, wǒ xiǎng sòng gěi nǐ zhè ge bēizi.",
+   "vi": "Lý Na, sắp năm mới rồi, tớ muốn tặng cậu chiếc cốc này.",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "新年",
+     "xīnnián",
+     "năm mới"
+    ],
+    [
+     "快",
+     "kuài",
+     "sắp"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "杯子",
+     "bēizi",
+     "cốc"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "谢谢！你怎么知道我想买杯子？",
+   "py": "Xièxie! Nǐ zěnme zhīdào wǒ xiǎng mǎi bēizi?",
+   "vi": "Cảm ơn cậu! Sao cậu biết tớ đang muốn mua cốc?",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "biết"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "杯子",
+     "bēizi",
+     "cốc"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你在班里告诉过我。你教我写汉字，我也想谢谢你。",
+   "py": "Nǐ zài bān lǐ gàosu guo wǒ. Nǐ jiāo wǒ xiě Hànzì, wǒ yě xiǎng xièxie nǐ.",
+   "vi": "Cậu từng nói với tớ ở lớp mà. Cậu dạy tớ viết chữ Hán nên tớ cũng muốn cảm ơn cậu.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "班",
+     "bān",
+     "lớp"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "告诉",
+     "gàosu",
+     "nói cho biết"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "教",
+     "jiāo",
+     "dạy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "汉字",
+     "Hànzì",
+     "chữ Hán"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个杯子上面有花，真好看！",
+   "py": "Zhè ge bēizi shàngmiàn yǒu huā, zhēn hǎokàn!",
+   "vi": "Trên chiếc cốc này có hoa, đẹp thật!",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "杯子",
+     "bēizi",
+     "cốc"
+    ],
+    [
+     "上面",
+     "shàngmiàn",
+     "bên trên"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "花",
+     "huā",
+     "hoa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "đẹp"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这个比旁边那个贵五块钱。",
+   "py": "Zhè ge bǐ pángbiān nà ge guì wǔ kuài qián.",
+   "vi": "Chiếc này đắt hơn chiếc bên cạnh năm tệ.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "那",
+     "nà",
+     "kia"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "五",
+     "wǔ",
+     "năm"
+    ],
+    [
+     "块",
+     "kuài",
+     "tệ"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个比那个大一点儿，喝水用它很好。",
+   "py": "Zhè ge bǐ nà ge dà yìdiǎnr, hē shuǐ yòng tā hěn hǎo.",
+   "vi": "Chiếc này lớn hơn chiếc kia một chút, dùng uống nước thì thích lắm.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "那",
+     "nà",
+     "kia"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "大",
+     "dà",
+     "lớn"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "，"
+    ],
+    [
+     "喝",
+     "hē",
+     "uống"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就买这个。希望你新年每天都高高兴兴的。",
+   "py": "Nà jiù mǎi zhè ge. Xīwàng nǐ xīnnián měi tiān dōu gāogāoxìngxìng de.",
+   "vi": "Vậy mua chiếc này nhé. Mong năm mới ngày nào cậu cũng vui vẻ.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "chiếc (lượng từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "希望",
+     "xīwàng",
+     "mong"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "新年",
+     "xīnnián",
+     "năm mới"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "天",
+     "tiān",
+     "ngày"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "高高兴兴",
+     "gāogāoxìngxìng",
+     "vui vẻ"
+    ],
+    [
+     "的",
+     "de",
+     "trợ từ miêu tả"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我明天就带它去上课。",
+   "py": "Hǎo, wǒ míngtiān jiù dài tā qù shàngkè.",
+   "vi": "Ừ, ngày mai tớ mang nó đi học luôn.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "ừ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "就",
+     "jiù",
+     "ngay"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "học"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh muốn tặng quà vào dịp nào?",
+   "choices": [
+    "Sinh nhật Lý Na",
+    "Ngày khai giảng",
+    "Năm mới",
+    "Ngày Lý Na về quê"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh muốn cảm ơn Lý Na vì điều gì?",
+   "choices": [
+    "Giúp Minh chuyển nhà",
+    "Mua vé tàu cho Minh",
+    "Nấu cơm cho Minh",
+    "Dạy Minh viết chữ Hán"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chiếc cốc Minh chọn đắt hơn chiếc bên cạnh bao nhiêu?",
+   "choices": [
+    "Hai tệ",
+    "Năm tệ",
+    "Mười tệ",
+    "Hai mươi tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trên chiếc cốc được chọn có gì?",
+   "choices": [
+    "Hoa",
+    "Chim",
+    "Tên của Minh",
+    "Hình ngôi nhà"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语＋送给＋人＋物",
+   "vi": "送给 đi với người nhận rồi đến món đồ: tặng cho ai cái gì.",
+   "line": 0
+  },
+  {
+   "zh": "A比B＋形容词＋数量短语",
+   "vi": "Sau tính từ thêm số lượng để nêu chênh lệch cụ thể, như đắt hơn năm tệ.",
+   "line": 4
+  },
+  {
+   "zh": "A比B＋形容词＋一点儿／一些",
+   "vi": "一点儿 hoặc 一些 sau tính từ diễn tả mức chênh lệch nhỏ.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "快到{新年}了，阮明想送给李娜一个{杯子}，谢谢她{教}他写汉字。这个杯子{上面}有花，比旁边那个贵五块钱，也大一点儿。阮明{希望}李娜每天都高高兴兴的。李娜想明天带它去上课。",
+  "vi": "Sắp năm mới, Minh muốn tặng Lý Na một chiếc cốc để cảm ơn cô đã dạy mình viết chữ Hán. Trên cốc có hoa; cốc đắt hơn chiếc bên cạnh năm tệ và lớn hơn một chút. Minh mong Lý Na ngày nào cũng vui vẻ. Lý Na định ngày mai mang cốc đi học."
+ }
+}

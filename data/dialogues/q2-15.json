@@ -1,0 +1,672 @@
+{
+ "id": "q2-15",
+ "scene": "Một người bạn học cấp ba của Minh sắp từ Việt Nam sang Bắc Kinh. Minh và Trương Hạo bàn việc đón bạn và đi chơi.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，我的高中同学下周来北京，我想带他去玩。",
+   "py": "Zhāng Hào, wǒ de gāozhōng tóngxué xià zhōu lái Běijīng, wǒ xiǎng dài tā qù wán.",
+   "vi": "Trương Hạo, bạn học cấp ba của tớ tuần sau đến Bắc Kinh, tớ muốn dẫn bạn ấy đi chơi.",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "高中",
+     "gāozhōng",
+     "cấp ba"
+    ],
+    [
+     "同学",
+     "tóngxué",
+     "bạn học"
+    ],
+    [
+     "下",
+     "xià",
+     "tới"
+    ],
+    [
+     "周",
+     "zhōu",
+     "tuần"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "带",
+     "dài",
+     "dẫn"
+    ],
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "玩",
+     "wán",
+     "chơi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "他来过北京几次？",
+   "py": "Tā lái guo Běijīng jǐ cì?",
+   "vi": "Bạn ấy từng đến Bắc Kinh mấy lần rồi?",
+   "tokens": [
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "来过一次。他有两年没出国了，这次想多住几天。",
+   "py": "Lái guo yí cì. Tā yǒu liǎng nián méi chūguó le, zhè cì xiǎng duō zhù jǐ tiān.",
+   "vi": "Từng đến một lần. Hai năm rồi bạn ấy chưa ra nước ngoài, lần này muốn ở lại thêm vài ngày.",
+   "tokens": [
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "有",
+     "yǒu",
+     "đã được (thời gian)"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "年",
+     "nián",
+     "năm"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "出国",
+     "chūguó",
+     "ra nước ngoài"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "多",
+     "duō",
+     "thêm"
+    ],
+    [
+     "住",
+     "zhù",
+     "ở"
+    ],
+    [
+     "几",
+     "jǐ",
+     "vài"
+    ],
+    [
+     "天",
+     "tiān",
+     "ngày"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那我带你们去公园吧。你买过那儿的门票吗？",
+   "py": "Nà wǒ dài nǐmen qù gōngyuán ba. Nǐ mǎi guo nàr de ménpiào ma?",
+   "vi": "Vậy tớ dẫn hai cậu đi công viên nhé. Cậu từng mua vé vào đó chưa?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "带",
+     "dài",
+     "dẫn"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "hai cậu"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "公园",
+     "gōngyuán",
+     "công viên"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "门票",
+     "ménpiào",
+     "vé vào cửa"
+    ],
+    [
+     "吗",
+     "ma",
+     "chưa (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我买过一次门票。你能帮我买三张吗？",
+   "py": "Wǒ mǎi guo yí cì ménpiào. Nǐ néng bāng wǒ mǎi sān zhāng ma?",
+   "vi": "Tớ từng mua vé vào cửa một lần. Cậu giúp tớ mua ba vé được không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "门票",
+     "ménpiào",
+     "vé vào cửa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "张",
+     "zhāng",
+     "tấm (lượng từ vé)"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，请写一下他的姓名。",
+   "py": "Kěyǐ, qǐng xiě yíxià tā de xìngmíng.",
+   "vi": "Được, cậu viết họ tên bạn ấy cho tớ nhé.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "vui lòng"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "姓名",
+     "xìngmíng",
+     "họ tên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。他的机票买好了，星期五飞到北京。",
+   "py": "Hǎo. Tā de jīpiào mǎi hǎo le, xīngqīwǔ fēi dào Běijīng.",
+   "vi": "Được. Bạn ấy mua vé máy bay rồi, thứ Sáu sẽ bay đến Bắc Kinh.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "机票",
+     "jīpiào",
+     "vé máy bay"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "thứ Sáu"
+    ],
+    [
+     "飞",
+     "fēi",
+     "bay"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那我们星期五去机场接他，星期六去公园。",
+   "py": "Nà wǒmen xīngqīwǔ qù jīchǎng jiē tā, xīngqīliù qù gōngyuán.",
+   "vi": "Vậy thứ Sáu mình ra sân bay đón bạn ấy, thứ Bảy đi công viên.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "星期五",
+     "xīngqīwǔ",
+     "thứ Sáu"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "sân bay"
+    ],
+    [
+     "接",
+     "jiē",
+     "đón"
+    ],
+    [
+     "他",
+     "tā",
+     "bạn ấy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "星期六",
+     "xīngqīliù",
+     "thứ Bảy"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "公园",
+     "gōngyuán",
+     "công viên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Bạn của Minh sẽ bay đến Bắc Kinh vào ngày nào?",
+   "choices": [
+    "Thứ Hai",
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Sáu"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Đã bao lâu bạn của Minh chưa ra nước ngoài?",
+   "choices": [
+    "Một năm",
+    "Hai năm",
+    "Ba tháng",
+    "Năm năm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh nhờ Trương Hạo mua bao nhiêu vé vào công viên?",
+   "choices": [
+    "Ba vé",
+    "Hai vé",
+    "Một vé",
+    "Bốn vé"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ba người dự định đi công viên khi nào?",
+   "choices": [
+    "Sáng thứ Sáu",
+    "Tối thứ Năm",
+    "Thứ Bảy",
+    "Chủ nhật"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "动词＋过＋地点＋几次？",
+   "vi": "Hỏi số lần từng làm việc gì; tân ngữ chỉ nơi chốn có thể đứng trước số lần.",
+   "line": 1
+  },
+  {
+   "zh": "动词＋过＋数量＋次＋事物宾语",
+   "vi": "Với tân ngữ chỉ vật, số lần đứng trước tân ngữ: đã mua vé một lần.",
+   "line": 4
+  },
+  {
+   "zh": "有＋时量＋没＋动词＋了",
+   "vi": "Nói đã bao lâu chưa làm một việc; 有两年没出国了 là hai năm rồi chưa ra nước ngoài.",
+   "line": 2
+  }
+ ],
+ "retell": {
+  "zh": "阮明的{高中}同学来过北京一次，有两年没{出国}了。他买好了{机票}，星期五{飞}到北京。阮明想请张浩帮忙买三张{门票}，三个人星期六去公园。",
+  "vi": "Bạn học cấp ba của Minh từng đến Bắc Kinh một lần, hai năm rồi chưa ra nước ngoài. Bạn ấy đã mua vé máy bay, thứ Sáu sẽ bay đến Bắc Kinh. Minh muốn nhờ Trương Hạo mua giúp ba vé vào cửa; ba người sẽ đi công viên vào thứ Bảy."
+ }
+}
