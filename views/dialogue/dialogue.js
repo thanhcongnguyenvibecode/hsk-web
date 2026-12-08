@@ -104,11 +104,6 @@ export function dialogueCounts() {
 }
 
 function renderList() {
-  const patternCounts = Object.create(null);
-  for (const key of Object.keys(D.cards)) {
-    const id = key.split('#')[0];
-    patternCounts[id] = (patternCounts[id] || 0) + 1;
-  }
   content.innerHTML = `<div class="dialogue-topics">${hskLevels().map(hsk => {
       const all = topics.flatMap(topic => topic.lessons).filter(item => item.hsk === hsk);
       const finished = all.filter(item => D.lessons[item.id]?.step === 4).length;
@@ -120,7 +115,7 @@ function renderList() {
         const done = D.lessons[item.id]?.step || 0;
         return `<button type="button" class="btn dialogue-lesson" data-lesson="${esc(item.id)}">
           <span class="tag dialogue-level" data-level="${esc(item.level)}">${levels[item.level]}</span><span>${esc(item.title)}
-          ${progressBar(done)}${patternCounts[item.id] ? `<small>${patternCounts[item.id]} mẫu câu đang ôn</small>` : ''}</span></button>`;
+          ${progressBar(done)}</span></button>`;
       }).join('')}</div></article>`).join('')}</details>`;
     }).join('')}</div>`;
   for (const group of content.querySelectorAll('.dialogue-group')) {
