@@ -49,31 +49,36 @@ function ensureGrammarIndex() {
 }
 
 // Each level occupies an equal segment; the fill locates progress within the current level.
-function levelBar(title, note, segments) {
+function levelBar(title, segments) {
+  if (!segments.length) return '';
   const learned = segments.reduce((sum, s) => sum + s.learned, 0);
   const size = segments.reduce((sum, s) => sum + s.size, 0);
-  const current = segments.find(s => !s.off && s.learned < s.size) ?? segments.findLast(s => !s.off);
+  const current = segments.find(s => s.learned < s.size) ?? segments.at(-1);
   const complete = segments.length > 0 && segments.every(s => s.learned >= s.size);
   const pos = complete ? 1 : current ? Math.max(0, Math.min(1,
     (segments.indexOf(current) + (current.size ? current.learned / current.size : 1)) / segments.length)) : 0;
   const fill = pos <= .25 ? 1 : pos <= .5 ? 2 : pos <= .75 ? 3 : 4;
   const label = `${title}: ${learned} trên ${size}${current ? `, đang ở HSK ${current.level} (${current.learned}/${current.size})` : ''}`;
-  return `<section class="home-levelbar-group"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
-    <div class="home-bar" role="img" aria-label="${esc(label)}" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})">
-      ${segments.map((s, index) => `<span class="home-seg${pos > (index + .5) / segments.length ? ' done' : ''}${s.off ? ' off' : ''}"
+  return `<section class="home-levelbar-group" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})"><div class="home-levelbar-head"><h3>${title}</h3><span>${learned} / ${size}</span></div>
+    <div class="home-bar" role="img" aria-label="${esc(label)}">
+      ${segments.map((s, index) => `<span class="home-seg${pos > (index + .5) / segments.length ? ' done' : ''}${index > segments.indexOf(current) && s.learned < s.size ? ' upcoming' : ''}"
         aria-hidden="true" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">HSK ${esc(s.level)}</span>`).join('')}</div>
-    <p class="home-levelbar-note">${current ? `Đang ở <b>HSK ${current.level}</b>: ${current.learned} / ${current.size}` : ''}${note ? ` · ${note}` : ''}</p></section>`;
+    <div class="home-axis" aria-hidden="true" style="--marker-width:${String(learned).length}ch">
+      <span class="home-axis-edge home-axis-start"><span>0</span></span>
+      <b class="home-axis-marker">${learned}</b>
+      <span class="home-axis-edge home-axis-end"><span>${size}</span></span>
+    </div></section>`;
 }
 
 function wordLevels() {
-  const levels = LEVELS.map(level => ({ level, learned: 0, mature: 0, size: levelSize(level), off: !cfg.levels.includes(level) }));
+  const levels = LEVELS.map(level => ({ level, learned: 0, mature: 0, size: levelSize(level) }));
   for (const [word, card] of Object.entries(S)) {
     const level = levelOf(word);
     if (!level) continue;
     levels[level - 1].learned++;
     if (card[1] >= 21) levels[level - 1].mature++;
   }
-  return levels;
+  return levels.filter(({ level }) => cfg.levels.includes(level));
 }
 
 function homeRow({ icon, name, go, main, secondary = [], hot = false }) {
@@ -195,8 +200,8 @@ export function renderHome() {
 
   $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 
-  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 2.0', 'cấp tắt hiện mờ', wordLevels()) +
-    (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', 'dữ liệu hiện có cấp 1–4', grammar.levels) : '');
+  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 2.0', wordLevels()) +
+    (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', grammar.levels) : '');
 
   $('#home-grammar-progress').innerHTML = grammar.levels.map(({ level, learned, size }) =>
     `<div class="lv"><span>HSK ${esc(level)}</span><div class="track"><i class="m" style="width:${learned / size * 100}%"></i></div><span>${learned} / ${size}</span></div>`
