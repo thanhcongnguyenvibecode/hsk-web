@@ -1,0 +1,1137 @@
+{
+ "id": "q4b-18",
+ "scene": "Minh đến nhà Lý Na và thấy cô đang chuẩn bị quần áo cho dịch vụ giặt là đến lấy tận nhà. Hai người trao đổi về cách đặt lịch trên điện thoại và nỗi lo giao nhầm đồ.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，你门口怎么放着一大袋衣服？准备搬家吗？",
+   "py": "Lǐ Nà, nǐ ménkǒu zěnme fàngzhe yí dà dài yīfu? Zhǔnbèi bānjiā ma?",
+   "vi": "Lý Na, sao trước cửa nhà cậu có cả một túi quần áo to thế? Cậu định chuyển nhà à?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "trước cửa"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "放",
+     "fàng",
+     "để"
+    ],
+    [
+     "着",
+     "zhe",
+     "(trạng thái đang duy trì)"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "大",
+     "dà",
+     "to"
+    ],
+    [
+     "袋",
+     "dài",
+     "túi"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "？"
+    ],
+    [
+     "准备",
+     "zhǔnbèi",
+     "định"
+    ],
+    [
+     "搬家",
+     "bānjiā",
+     "chuyển nhà"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不是。这家洗衣店刚推出上门取衣服的服务，我想试试。",
+   "py": "Bú shì. Zhè jiā xǐyīdiàn gāng tuīchū shàngmén qǔ yīfu de fúwù, wǒ xiǎng shìshi.",
+   "vi": "Không phải. Tiệm giặt này vừa mở dịch vụ đến tận nhà lấy quần áo, mình muốn thử xem.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "phải"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "家",
+     "jiā",
+     "(lượng từ cửa tiệm)"
+    ],
+    [
+     "洗衣店",
+     "xǐyīdiàn",
+     "tiệm giặt"
+    ],
+    [
+     "刚",
+     "gāng",
+     "vừa"
+    ],
+    [
+     "推出",
+     "tuīchū",
+     "ra mắt"
+    ],
+    [
+     "上门",
+     "shàngmén",
+     "đến tận nhà"
+    ],
+    [
+     "取",
+     "qǔ",
+     "lấy"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "服务",
+     "fúwù",
+     "dịch vụ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "试试",
+     "shìshi",
+     "thử xem"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你到底怎么预约的？我以前都是自己送到店里。",
+   "py": "Nǐ dàodǐ zěnme yùyuē de? Wǒ yǐqián dōu shì zìjǐ sòng dào diàn lǐ.",
+   "vi": "Rốt cuộc cậu đặt lịch bằng cách nào vậy? Trước đây mình toàn tự mang đến tiệm.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "到底",
+     "dàodǐ",
+     "rốt cuộc"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "bằng cách nào"
+    ],
+    [
+     "预约",
+     "yùyuē",
+     "đặt lịch"
+    ],
+    [
+     "的",
+     "de",
+     "(nhấn mạnh cách thức)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "trước đây"
+    ],
+    [
+     "都",
+     "dōu",
+     "toàn"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "送",
+     "sòng",
+     "mang"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "店",
+     "diàn",
+     "tiệm"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "扫这个二维码，先注册，再选时间。费用也写得很清楚。",
+   "py": "Sǎo zhè ge èrwéimǎ, xiān zhùcè, zài xuǎn shíjiān. Fèiyong yě xiě de hěn qīngchu.",
+   "vi": "Quét mã QR này, đăng ký trước rồi chọn giờ. Chi phí cũng được ghi rất rõ.",
+   "tokens": [
+    [
+     "扫",
+     "sǎo",
+     "quét"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "个",
+     "ge",
+     "(lượng từ)"
+    ],
+    [
+     "二维码",
+     "èrwéimǎ",
+     "mã QR"
+    ],
+    [
+     "，"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "注册",
+     "zhùcè",
+     "đăng ký"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "选",
+     "xuǎn",
+     "chọn"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "。"
+    ],
+    [
+     "费用",
+     "fèiyong",
+     "chi phí"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "写",
+     "xiě",
+     "ghi"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ bổ ngữ)"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ ràng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这样确实方便，然而我还是不太放心。",
+   "py": "Zhèyàng quèshí fāngbiàn, rán'ér wǒ háishi bú tài fàngxīn.",
+   "vi": "Làm vậy đúng là tiện, tuy nhiên mình vẫn chưa yên tâm lắm.",
+   "tokens": [
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "确实",
+     "quèshí",
+     "đúng là"
+    ],
+    [
+     "方便",
+     "fāngbiàn",
+     "tiện lợi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "然而",
+     "rán'ér",
+     "tuy nhiên"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "还是",
+     "háishi",
+     "vẫn"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "太",
+     "tài",
+     "lắm"
+    ],
+    [
+     "放心",
+     "fàngxīn",
+     "yên tâm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你是担心衣服会送错吗？",
+   "py": "Nǐ shì dānxīn yīfu huì sòng cuò ma?",
+   "vi": "Cậu lo quần áo sẽ bị giao nhầm à?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "担心",
+     "dānxīn",
+     "lo"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "送",
+     "sòng",
+     "giao"
+    ],
+    [
+     "错",
+     "cuò",
+     "nhầm"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对，上次我的外套让店员送错了地方，后来找了两天才找到。",
+   "py": "Duì, shàng cì wǒ de wàitào ràng diànyuán sòng cuò le dìfang, hòulái zhǎo le liǎng tiān cái zhǎodào.",
+   "vi": "Đúng, lần trước áo khoác của mình bị nhân viên tiệm giao nhầm chỗ, sau đó tìm mất hai ngày mới thấy.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "上",
+     "shàng",
+     "trước"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "外套",
+     "wàitào",
+     "áo khoác"
+    ],
+    [
+     "让",
+     "ràng",
+     "bị"
+    ],
+    [
+     "店员",
+     "diànyuán",
+     "nhân viên tiệm"
+    ],
+    [
+     "送",
+     "sòng",
+     "giao"
+    ],
+    [
+     "错",
+     "cuò",
+     "nhầm"
+    ],
+    [
+     "了",
+     "le",
+     "đã"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "chỗ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "后来",
+     "hòulái",
+     "sau đó"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "tìm"
+    ],
+    [
+     "了",
+     "le",
+     "(đã kéo dài)"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "天",
+     "tiān",
+     "ngày"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "找到",
+     "zhǎodào",
+     "tìm thấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我问过了，店员说，每袋衣服都有一个号码，取的时候我们一起确认。",
+   "py": "Wǒ wèn guo le, diànyuán shuō, měi dài yīfu dōu yǒu yí ge hàomǎ, qǔ de shíhou wǒmen yìqǐ quèrèn.",
+   "vi": "Mình hỏi rồi, nhân viên nói mỗi túi quần áo đều có một mã số, lúc họ lấy đồ thì mình cùng kiểm tra lại.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "过",
+     "guo",
+     "(đã từng)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "店员",
+     "diànyuán",
+     "nhân viên tiệm"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "，"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "袋",
+     "dài",
+     "túi"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "(lượng từ)"
+    ],
+    [
+     "号码",
+     "hàomǎ",
+     "mã số"
+    ],
+    [
+     "，"
+    ],
+    [
+     "取",
+     "qǔ",
+     "lấy"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "确认",
+     "quèrèn",
+     "xác nhận"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就好。这种服务节省时间，不过注册时要填哪些信息？",
+   "py": "Nà jiù hǎo. Zhè zhǒng fúwù jiéshěng shíjiān, búguò zhùcè shí yào tián nǎxiē xìnxī?",
+   "vi": "Vậy thì tốt. Dịch vụ này tiết kiệm thời gian, nhưng khi đăng ký phải điền những thông tin gì?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "种",
+     "zhǒng",
+     "loại"
+    ],
+    [
+     "服务",
+     "fúwù",
+     "dịch vụ"
+    ],
+    [
+     "节省",
+     "jiéshěng",
+     "tiết kiệm"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "注册",
+     "zhùcè",
+     "đăng ký"
+    ],
+    [
+     "时",
+     "shí",
+     "khi"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "哪些",
+     "nǎxiē",
+     "những gì"
+    ],
+    [
+     "信息",
+     "xìnxī",
+     "thông tin"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "姓名、电话和地址。不必填身份证号码，这一点我专门问过。",
+   "py": "Xìngmíng, diànhuà hé dìzhǐ. Bú bì tián shēnfènzhèng hàomǎ, zhè yì diǎn wǒ zhuānmén wèn guo.",
+   "vi": "Họ tên, số điện thoại và địa chỉ. Không cần điền số căn cước, việc này mình đã hỏi riêng rồi.",
+   "tokens": [
+    [
+     "姓名",
+     "xìngmíng",
+     "họ tên"
+    ],
+    [
+     "、"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "số điện thoại"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不必",
+     "bú bì",
+     "không cần"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "身份证",
+     "shēnfènzhèng",
+     "căn cước"
+    ],
+    [
+     "号码",
+     "hàomǎ",
+     "số"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "点",
+     "diǎn",
+     "điểm"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "专门",
+     "zhuānmén",
+     "riêng"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "过",
+     "guo",
+     "(đã từng)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我也试试。取衣服的时间可以改吗？",
+   "py": "Nà wǒ yě shìshi. Qǔ yīfu de shíjiān kěyǐ gǎi ma?",
+   "vi": "Vậy mình cũng thử xem. Giờ đến lấy quần áo có đổi được không?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "试试",
+     "shìshi",
+     "thử xem"
+    ],
+    [
+     "。"
+    ],
+    [
+     "取",
+     "qǔ",
+     "lấy"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "改",
+     "gǎi",
+     "đổi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以提前在手机上改。我约了明天下午，到时候再看看服务怎么样。",
+   "py": "Kěyǐ tíqián zài shǒujī shang gǎi. Wǒ yuē le míngtiān xiàwǔ, dào shíhou zài kànkan fúwù zěnmeyàng.",
+   "vi": "Có thể đổi trước trên điện thoại. Mình hẹn chiều mai, đến lúc đó xem dịch vụ thế nào.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "提前",
+     "tíqián",
+     "trước"
+    ],
+    [
+     "在",
+     "zài",
+     "trên"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "改",
+     "gǎi",
+     "đổi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "约",
+     "yuē",
+     "hẹn"
+    ],
+    [
+     "了",
+     "le",
+     "đã"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "，"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc đó"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "服务",
+     "fúwù",
+     "dịch vụ"
+    ],
+    [
+     "怎么样",
+     "zěnmeyàng",
+     "thế nào"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Lý Na để một túi quần áo lớn trước cửa?",
+   "choices": [
+    "Sắp chuyển nhà",
+    "Định tặng cho bạn",
+    "Chuẩn bị bán quần áo cũ",
+    "Chuẩn bị cho tiệm giặt đến lấy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Sau khi quét mã QR, cần làm gì trước khi chọn giờ?",
+   "choices": [
+    "Gọi cho tài xế",
+    "Đăng ký",
+    "Đến tiệm lấy phiếu",
+    "Gửi ảnh căn cước"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh chưa yên tâm về dịch vụ lấy quần áo?",
+   "choices": [
+    "Lần trước phải trả phí rất cao",
+    "Điện thoại của Minh bị hỏng",
+    "Áo khoác từng bị giao nhầm chỗ",
+    "Tiệm không nhận áo mùa đông"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lý Na đã hẹn lấy quần áo vào lúc nào?",
+   "choices": [
+    "Chiều mai",
+    "Tối nay",
+    "Sáng thứ Bảy",
+    "Trưa nay"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "数词＋形容词＋量词＋名词",
+   "vi": "Đặt tính từ trước lượng từ để nhấn mạnh lượng hoặc kích cỡ: 一大袋衣服 là cả một túi quần áo to.",
+   "line": 0
+  },
+  {
+   "zh": "主语＋让／叫＋宾语＋动词＋其他成分",
+   "vi": "Câu bị động với 让 hoặc 叫: chủ ngữ chịu tác động do người đứng sau 让／叫 gây ra.",
+   "line": 6
+  },
+  {
+   "zh": "到底……？",
+   "vi": "Nhấn mạnh câu hỏi để làm rõ điều còn băn khoăn: rốt cuộc, thực ra…?",
+   "line": 2
+  },
+  {
+   "zh": "……，然而……",
+   "vi": "Nối hai ý tương phản: tuy nhiên, thế nhưng…",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "李娜想试试洗衣店刚推出的{上门}取衣服服务。她扫了{二维码}，先{注册}，再选时间，也看清了{费用}。阮明因为外套曾被送错地方而不太放心。李娜听店员说，每袋衣服都有号码，取衣服时会一起{确认}。她约了明天下午，准备看看服务怎么样。",
+  "vi": "Lý Na muốn thử dịch vụ đến tận nhà lấy quần áo mà tiệm giặt vừa mở. Cô quét mã QR, đăng ký rồi chọn giờ và xem rõ chi phí. Minh chưa yên tâm vì áo khoác từng bị giao nhầm chỗ. Lý Na thuật lại lời giải thích của nhân viên: mỗi túi đều có mã số, lúc lấy đồ sẽ cùng xác nhận. Cô đã hẹn chiều mai và định xem dịch vụ ra sao."
+ }
+}

@@ -1,0 +1,1301 @@
+{
+ "id": "q4b-20",
+ "scene": "Minh và Trương Hạo lên kế hoạch đi nghỉ ở biển. Họ so sánh chuyến bay thẳng với chuyến phải chuyển máy bay, rồi tính giờ ra sân bay và nối chuyến xe du lịch.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，我们去海边度假的航班订了吗？我想早点到，下午还能散步。",
+   "py": "Zhāng Hào, wǒmen qù hǎibiān dùjià de hángbān dìng le ma? Wǒ xiǎng zǎo diǎn dào, xiàwǔ hái néng sànbù.",
+   "vi": "Trương Hạo, đã đặt chuyến bay đi nghỉ ở biển chưa? Mình muốn đến sớm một chút, buổi chiều còn đi dạo được.",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "海边",
+     "hǎibiān",
+     "bờ biển"
+    ],
+    [
+     "度假",
+     "dùjià",
+     "nghỉ dưỡng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "订",
+     "dìng",
+     "đặt (vé)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "吗",
+     "ma",
+     "chưa (hỏi)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "早",
+     "zǎo",
+     "sớm"
+    ],
+    [
+     "点",
+     "diǎn",
+     "một chút"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "散步",
+     "sànbù",
+     "đi dạo"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "还没。早上那班便宜两百块，可是要转机，下午五点才到。",
+   "py": "Hái méi. Zǎoshang nà bān piányi liǎngbǎi kuài, kěshì yào zhuǎnjī, xiàwǔ wǔ diǎn cái dào.",
+   "vi": "Chưa. Chuyến buổi sáng đó rẻ hơn hai trăm tệ, nhưng phải chuyển máy bay, năm giờ chiều mới đến.",
+   "tokens": [
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "buổi sáng"
+    ],
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "班",
+     "bān",
+     "chuyến"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ hơn"
+    ],
+    [
+     "两百",
+     "liǎngbǎi",
+     "hai trăm"
+    ],
+    [
+     "块",
+     "kuài",
+     "tệ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "转机",
+     "zhuǎnjī",
+     "chuyển máy bay"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "五",
+     "wǔ",
+     "năm"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "难道我们要为了省钱，在机场等一下午吗？",
+   "py": "Nándào wǒmen yào wèile shěng qián, zài jīchǎng děng yí xiàwǔ ma?",
+   "vi": "Chẳng lẽ vì tiết kiệm tiền mà chúng mình phải đợi ở sân bay cả buổi chiều sao?",
+   "tokens": [
+    [
+     "难道",
+     "nándào",
+     "chẳng lẽ"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "为了",
+     "wèile",
+     "để"
+    ],
+    [
+     "省",
+     "shěng",
+     "tiết kiệm"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "，"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "sân bay"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "一",
+     "yí",
+     "cả một"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "吗",
+     "ma",
+     "sao (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你说得对，谁愿意把假期都花在等飞机上呢？",
+   "py": "Nǐ shuō de duì, shéi yuànyì bǎ jiàqī dōu huā zài děng fēijī shang ne?",
+   "vi": "Cậu nói đúng, ai lại muốn dành cả kỳ nghỉ để chờ máy bay chứ?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ bổ ngữ)"
+    ],
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "谁",
+     "shéi",
+     "ai"
+    ],
+    [
+     "愿意",
+     "yuànyì",
+     "muốn"
+    ],
+    [
+     "把",
+     "bǎ",
+     "(đưa tân ngữ lên trước)"
+    ],
+    [
+     "假期",
+     "jiàqī",
+     "kỳ nghỉ"
+    ],
+    [
+     "都",
+     "dōu",
+     "toàn bộ"
+    ],
+    [
+     "花",
+     "huā",
+     "dành"
+    ],
+    [
+     "在",
+     "zài",
+     "vào"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "máy bay"
+    ],
+    [
+     "上",
+     "shang",
+     "vào việc"
+    ],
+    [
+     "呢",
+     "ne",
+     "chứ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就选上午直飞的吧，十一点就到。贵就贵点儿吧，能节省不少时间。",
+   "py": "Nà jiù xuǎn shàngwǔ zhífēi de ba, shíyī diǎn jiù dào. Guì jiù guì diǎnr ba, néng jiéshěng bù shǎo shíjiān.",
+   "vi": "Vậy chọn chuyến bay thẳng buổi sáng đi, mười một giờ là đến. Đắt hơn một chút cũng được, tiết kiệm được khá nhiều thời gian.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "选",
+     "xuǎn",
+     "chọn"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "buổi sáng"
+    ],
+    [
+     "直飞",
+     "zhífēi",
+     "bay thẳng"
+    ],
+    [
+     "的",
+     "de",
+     "(chuyến…)"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "十一",
+     "shíyī",
+     "mười một"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "。"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "点儿",
+     "diǎnr",
+     "một chút"
+    ],
+    [
+     "吧",
+     "ba",
+     "vậy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "节省",
+     "jiéshěng",
+     "tiết kiệm"
+    ],
+    [
+     "不少",
+     "bù shǎo",
+     "khá nhiều"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。到了以后，我们乘旅游大巴去海边，司机会在机场出口等大家。",
+   "py": "Hǎo. Dào le yǐhòu, wǒmen chéng lǚyóu dàbā qù hǎibiān, sījī huì zài jīchǎng chūkǒu děng dàjiā.",
+   "vi": "Được. Đến nơi rồi chúng mình đi xe du lịch ra biển, tài xế sẽ đợi mọi người ở lối ra sân bay.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "乘",
+     "chéng",
+     "đi (phương tiện)"
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     "du lịch"
+    ],
+    [
+     "大巴",
+     "dàbā",
+     "xe khách"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "海边",
+     "hǎibiān",
+     "bờ biển"
+    ],
+    [
+     "，"
+    ],
+    [
+     "司机",
+     "sījī",
+     "tài xế"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "sân bay"
+    ],
+    [
+     "出口",
+     "chūkǒu",
+     "lối ra"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "要是想赶上中午的大巴，我们就得早点出门，否则路上堵车就麻烦了。",
+   "py": "Yàoshi xiǎng gǎnshàng zhōngwǔ de dàbā, wǒmen jiù děi zǎo diǎn chūmén, fǒuzé lùshang dǔchē jiù máfan le.",
+   "vi": "Nếu muốn kịp xe khách buổi trưa thì chúng mình phải ra khỏi nhà sớm, nếu không mà đường kẹt xe thì phiền đấy.",
+   "tokens": [
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "赶上",
+     "gǎnshàng",
+     "kịp"
+    ],
+    [
+     "中午",
+     "zhōngwǔ",
+     "buổi trưa"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "大巴",
+     "dàbā",
+     "xe khách"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "早",
+     "zǎo",
+     "sớm"
+    ],
+    [
+     "点",
+     "diǎn",
+     "một chút"
+    ],
+    [
+     "出门",
+     "chūmén",
+     "ra khỏi nhà"
+    ],
+    [
+     "，"
+    ],
+    [
+     "否则",
+     "fǒuzé",
+     "nếu không thì"
+    ],
+    [
+     "路上",
+     "lùshang",
+     "trên đường"
+    ],
+    [
+     "堵车",
+     "dǔchē",
+     "kẹt xe"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "麻烦",
+     "máfan",
+     "phiền phức"
+    ],
+    [
+     "了",
+     "le",
+     "đấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我查过了，早上六点出门，先办值机，再过安检，八点登机。",
+   "py": "Wǒ chá guo le, zǎoshang liù diǎn chūmén, xiān bàn zhíjī, zài guò ānjiǎn, bā diǎn dēngjī.",
+   "vi": "Mình tra rồi, sáu giờ sáng ra khỏi nhà, làm thủ tục chuyến bay trước rồi qua kiểm tra an ninh, tám giờ lên máy bay.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "查",
+     "chá",
+     "tra cứu"
+    ],
+    [
+     "过",
+     "guo",
+     "(đã từng)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "buổi sáng"
+    ],
+    [
+     "六",
+     "liù",
+     "sáu"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "出门",
+     "chūmén",
+     "ra khỏi nhà"
+    ],
+    [
+     "，"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "值机",
+     "zhíjī",
+     "thủ tục chuyến bay"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "过",
+     "guò",
+     "qua"
+    ],
+    [
+     "安检",
+     "ānjiǎn",
+     "kiểm tra an ninh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "八",
+     "bā",
+     "tám"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "登机",
+     "dēngjī",
+     "lên máy bay"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，证件我今晚就准备好。大巴上有导游吗？",
+   "py": "Hǎo, zhèngjiàn wǒ jīnwǎn jiù zhǔnbèi hǎo. Dàbā shang yǒu dǎoyóu ma?",
+   "vi": "Được, tối nay mình sẽ chuẩn bị sẵn giấy tờ. Trên xe khách có hướng dẫn viên không?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "证件",
+     "zhèngjiàn",
+     "giấy tờ"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "今晚",
+     "jīnwǎn",
+     "tối nay"
+    ],
+    [
+     "就",
+     "jiù",
+     "ngay"
+    ],
+    [
+     "准备",
+     "zhǔnbèi",
+     "chuẩn bị"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大巴",
+     "dàbā",
+     "xe khách"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "导游",
+     "dǎoyóu",
+     "hướng dẫn viên"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有，他会介绍当地的风景，还会解释一些有关老房子的故事。",
+   "py": "Yǒu, tā huì jièshào dāngdì de fēngjǐng, hái huì jiěshì yìxiē yǒuguān lǎo fángzi de gùshi.",
+   "vi": "Có, anh ấy sẽ giới thiệu phong cảnh địa phương và giải thích một số câu chuyện liên quan đến những ngôi nhà cổ.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他",
+     "tā",
+     "anh ấy"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "介绍",
+     "jièshào",
+     "giới thiệu"
+    ],
+    [
+     "当地",
+     "dāngdì",
+     "địa phương"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "风景",
+     "fēngjǐng",
+     "phong cảnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "解释",
+     "jiěshì",
+     "giải thích"
+    ],
+    [
+     "一些",
+     "yìxiē",
+     "một số"
+    ],
+    [
+     "有关",
+     "yǒuguān",
+     "liên quan đến"
+    ],
+    [
+     "老",
+     "lǎo",
+     "cổ"
+    ],
+    [
+     "房子",
+     "fángzi",
+     "ngôi nhà"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "故事",
+     "gùshi",
+     "câu chuyện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那太好了。我带本小说，路上看；到了以后多听导游讲。",
+   "py": "Nà tài hǎo le. Wǒ dài běn xiǎoshuō, lùshang kàn; dào le yǐhòu duō tīng dǎoyóu jiǎng.",
+   "vi": "Vậy tốt quá. Mình mang một cuốn tiểu thuyết để đọc trên đường; đến nơi sẽ nghe hướng dẫn viên kể nhiều hơn.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "(cảm thán)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "本",
+     "běn",
+     "(lượng từ sách)"
+    ],
+    [
+     "小说",
+     "xiǎoshuō",
+     "tiểu thuyết"
+    ],
+    [
+     "，"
+    ],
+    [
+     "路上",
+     "lùshang",
+     "trên đường"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "；"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều hơn"
+    ],
+    [
+     "听",
+     "tīng",
+     "nghe"
+    ],
+    [
+     "导游",
+     "dǎoyóu",
+     "hướng dẫn viên"
+    ],
+    [
+     "讲",
+     "jiǎng",
+     "kể"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别只看书啊，也看看窗外。所有行李都放好后，我们就可以安心旅行了。",
+   "py": "Bié zhǐ kàn shū a, yě kànkan chuāngwài. Suǒyǒu xíngli dōu fàng hǎo hòu, wǒmen jiù kěyǐ ānxīn lǚxíng le.",
+   "vi": "Đừng chỉ đọc sách nhé, cũng ngắm bên ngoài cửa sổ nữa. Cất hết hành lý gọn gàng rồi là chúng mình có thể yên tâm tận hưởng chuyến đi.",
+   "tokens": [
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "看",
+     "kàn",
+     "đọc"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "啊",
+     "a",
+     "nhé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "ngắm thử"
+    ],
+    [
+     "窗外",
+     "chuāngwài",
+     "ngoài cửa sổ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "所有",
+     "suǒyǒu",
+     "tất cả"
+    ],
+    [
+     "行李",
+     "xíngli",
+     "hành lý"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "放",
+     "fàng",
+     "đặt"
+    ],
+    [
+     "好",
+     "hǎo",
+     "gọn"
+    ],
+    [
+     "后",
+     "hòu",
+     "sau"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "安心",
+     "ānxīn",
+     "yên tâm"
+    ],
+    [
+     "旅行",
+     "lǚxíng",
+     "du lịch"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao hai người không chọn chuyến bay rẻ hơn?",
+   "choices": [
+    "Chuyến đó đã hết chỗ",
+    "Phải chuyển máy bay và năm giờ chiều mới đến",
+    "Không được mang hành lý",
+    "Sân bay đến quá xa biển"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai người chọn chuyến bay thẳng để làm gì?",
+   "choices": [
+    "Tiết kiệm thời gian và đến lúc mười một giờ",
+    "Được ngồi cạnh cửa sổ",
+    "Mang thêm nhiều hành lý",
+    "Tránh phải đi xe khách"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Họ dự định ra khỏi nhà và lên máy bay lúc mấy giờ?",
+   "choices": [
+    "Bảy giờ và chín giờ",
+    "Tám giờ và mười một giờ",
+    "Năm giờ và sáu giờ",
+    "Sáu giờ và tám giờ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tài xế xe du lịch sẽ đợi mọi người ở đâu?",
+   "choices": [
+    "Cổng khách sạn",
+    "Bên ngoài ga tàu",
+    "Lối ra sân bay",
+    "Bãi biển"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "难道……吗？",
+   "vi": "Hỏi tu từ để bày tỏ ngạc nhiên hoặc không đồng tình: chẳng lẽ… sao?",
+   "line": 2
+  },
+  {
+   "zh": "谁……呢？",
+   "vi": "Dùng đại từ nghi vấn để hỏi tu từ; 谁愿意…呢 ngầm khẳng định không ai muốn như vậy.",
+   "line": 3
+  },
+  {
+   "zh": "×就×（点儿）吧",
+   "vi": "Chấp nhận một điều hơi bất lợi: đắt thì đắt một chút cũng được.",
+   "line": 4
+  },
+  {
+   "zh": "要是……，……，否则……",
+   "vi": "Nêu giả thiết với 要是, cách xử lý tương ứng và hậu quả nếu không làm theo với 否则.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明和张浩打算去海边度假。他们比较了两个{航班}，便宜的需要{转机}，下午五点才到。两人为了{节省}时间，决定选十一点到达的直飞航班，再乘旅游{大巴}去海边。他们计划六点出门，办值机、过安检后八点{登机}。阮明还准备带一本小说在路上看。",
+  "vi": "Minh và Trương Hạo định đi nghỉ ở biển. Họ so sánh hai chuyến bay: chuyến rẻ hơn phải chuyển máy bay, năm giờ chiều mới tới. Để tiết kiệm thời gian, họ chọn chuyến bay thẳng đến lúc mười một giờ, rồi đi xe du lịch ra biển. Họ dự định sáu giờ ra khỏi nhà, làm thủ tục và qua an ninh, tám giờ lên máy bay. Minh còn định mang một cuốn tiểu thuyết đọc trên đường."
+ }
+}

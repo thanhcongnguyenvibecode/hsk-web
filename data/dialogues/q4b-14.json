@@ -1,0 +1,381 @@
+{
+ "id": "q4b-14",
+ "scene": "Minh vào cửa hàng chọn áo khoác để đi du lịch. Khi nghe chương trình giảm tiền theo hóa đơn, Minh tính xem có nên mua thêm tất hay không.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "售货员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你好，我想买件外套。你们的广告说今天有促销活动？",
+   "py": "Nǐ hǎo, wǒ xiǎng mǎi jiàn wàitào. Nǐmen de guǎnggào shuō jīntiān yǒu cùxiāo huódòng?",
+   "vi": "Chào chị, tôi muốn mua một chiếc áo khoác. Quảng cáo của cửa hàng nói hôm nay có khuyến mãi phải không?",
+   "tokens": [
+    ["你好","nǐ hǎo","xin chào"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["件","jiàn","chiếc (lượng từ áo)"],
+    ["外套","wàitào","áo khoác"],
+    ["。"],
+    ["你们","nǐmen","cửa hàng mình"],
+    ["的","de","của"],
+    ["广告","guǎnggào","quảng cáo"],
+    ["说","shuō","nói"],
+    ["今天","jīntiān","hôm nay"],
+    ["有","yǒu","có"],
+    ["促销","cùxiāo","khuyến mãi"],
+    ["活动","huódòng","chương trình"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是的。这边两个牌子的外套都降价了，您可以看看。",
+   "py": "Shì de. Zhèbiān liǎng ge páizi de wàitào dōu jiàngjià le, nín kěyǐ kànkan.",
+   "vi": "Vâng. Áo khoác của hai hãng bên này đều giảm giá rồi, anh xem thử nhé.",
+   "tokens": [
+    ["是","shì","đúng"],
+    ["的","de","vậy"],
+    ["。"],
+    ["这边","zhèbiān","bên này"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["牌子","páizi","nhãn hiệu"],
+    ["的","de","của"],
+    ["外套","wàitào","áo khoác"],
+    ["都","dōu","đều"],
+    ["降价","jiàngjià","giảm giá"],
+    ["了","le","rồi"],
+    ["，"],
+    ["您","nín","anh"],
+    ["可以","kěyǐ","có thể"],
+    ["看看","kànkan","xem thử"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这两件样式差不多，价钱究竟差多少？",
+   "py": "Zhè liǎng jiàn yàngshì chàbuduō, jiàqián jiūjìng chà duōshao?",
+   "vi": "Hai chiếc này kiểu dáng gần giống nhau, rốt cuộc giá chênh bao nhiêu?",
+   "tokens": [
+    ["这","zhè","này"],
+    ["两","liǎng","hai"],
+    ["件","jiàn","chiếc (lượng từ áo)"],
+    ["样式","yàngshì","kiểu dáng"],
+    ["差不多","chàbuduō","gần giống nhau"],
+    ["，"],
+    ["价钱","jiàqián","giá tiền"],
+    ["究竟","jiūjìng","rốt cuộc"],
+    ["差","chà","chênh"],
+    ["多少","duōshao","bao nhiêu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "蓝色的一百八十，黑色的两百四十，黑色的更厚一些。",
+   "py": "Lánsè de yìbǎi bāshí, hēisè de liǎngbǎi sìshí, hēisè de gèng hòu yìxiē.",
+   "vi": "Chiếc xanh lam một trăm tám mươi tệ, chiếc đen hai trăm bốn mươi tệ; chiếc đen dày hơn một chút.",
+   "tokens": [
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","chiếc…"],
+    ["一百八十","yìbǎi bāshí","một trăm tám mươi"],
+    ["，"],
+    ["黑色","hēisè","màu đen"],
+    ["的","de","chiếc…"],
+    ["两百四十","liǎngbǎi sìshí","hai trăm bốn mươi"],
+    ["，"],
+    ["黑色","hēisè","màu đen"],
+    ["的","de","chiếc…"],
+    ["更","gèng","hơn"],
+    ["厚","hòu","dày"],
+    ["一些","yìxiē","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对于我来说，轻一点儿更重要，我想旅行的时候穿。",
+   "py": "Duìyú wǒ láishuō, qīng yìdiǎnr gèng zhòngyào, wǒ xiǎng lǚxíng de shíhou chuān.",
+   "vi": "Với tôi, nhẹ một chút quan trọng hơn, tôi muốn mặc khi đi du lịch.",
+   "tokens": [
+    ["对于","duìyú","đối với"],
+    ["我","wǒ","tôi"],
+    ["来说","láishuō","mà nói"],
+    ["，"],
+    ["轻","qīng","nhẹ"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["更","gèng","hơn"],
+    ["重要","zhòngyào","quan trọng"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["想","xiǎng","muốn"],
+    ["旅行","lǚxíng","du lịch"],
+    ["的","de","(nối định ngữ)"],
+    ["时候","shíhou","lúc"],
+    ["穿","chuān","mặc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那您可以选蓝色的。首先看看大小，然后试试走动方不方便。",
+   "py": "Nà nín kěyǐ xuǎn lánsè de. Shǒuxiān kànkan dàxiǎo, ránhòu shìshi zǒudòng fāng bu fāngbiàn.",
+   "vi": "Vậy anh có thể chọn chiếc xanh lam. Trước tiên xem kích cỡ, rồi thử xem đi lại có thoải mái không.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["您","nín","anh"],
+    ["可以","kěyǐ","có thể"],
+    ["选","xuǎn","chọn"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","chiếc…"],
+    ["。"],
+    ["首先","shǒuxiān","trước tiên"],
+    ["看看","kànkan","xem thử"],
+    ["大小","dàxiǎo","kích cỡ"],
+    ["，"],
+    ["然后","ránhòu","sau đó"],
+    ["试试","shìshi","thử xem"],
+    ["走动","zǒudòng","đi lại"],
+    ["方不方便","fāng bu fāngbiàn","có thuận tiện không"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这件穿着挺舒服。我要是再买双袜子，能减多少钱？",
+   "py": "Zhè jiàn chuān zhe tǐng shūfu. Wǒ yàoshi zài mǎi shuāng wàzi, néng jiǎn duōshao qián?",
+   "vi": "Chiếc này mặc khá thoải mái. Nếu tôi mua thêm một đôi tất thì được giảm bao nhiêu tiền?",
+   "tokens": [
+    ["这","zhè","này"],
+    ["件","jiàn","chiếc (lượng từ áo)"],
+    ["穿","chuān","mặc"],
+    ["着","zhe","(trạng thái đang duy trì)"],
+    ["挺","tǐng","khá"],
+    ["舒服","shūfu","thoải mái"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["要是","yàoshi","nếu"],
+    ["再","zài","thêm"],
+    ["买","mǎi","mua"],
+    ["双","shuāng","đôi"],
+    ["袜子","wàzi","tất"],
+    ["，"],
+    ["能","néng","có thể"],
+    ["减","jiǎn","giảm"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "买满两百减二十。不过这双袜子要三十元。",
+   "py": "Mǎi mǎn liǎngbǎi jiǎn èrshí. Búguò zhè shuāng wàzi yào sānshí yuán.",
+   "vi": "Mua đủ hai trăm thì giảm hai mươi. Nhưng đôi tất này giá ba mươi tệ.",
+   "tokens": [
+    ["买","mǎi","mua"],
+    ["满","mǎn","đủ mức"],
+    ["两百","liǎngbǎi","hai trăm"],
+    ["减","jiǎn","giảm"],
+    ["二十","èrshí","hai mươi"],
+    ["。"],
+    ["不过","búguò","nhưng"],
+    ["这","zhè","này"],
+    ["双","shuāng","đôi"],
+    ["袜子","wàzi","tất"],
+    ["要","yào","có giá"],
+    ["三十","sānshí","ba mươi"],
+    ["元","yuán","tệ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "外套加上袜子是两百一十，减二十还要一百九十，比只买外套贵十元。",
+   "py": "Wàitào jiāshàng wàzi shì liǎngbǎi yīshí, jiǎn èrshí hái yào yìbǎi jiǔshí, bǐ zhǐ mǎi wàitào guì shí yuán.",
+   "vi": "Áo khoác cộng với tất là hai trăm mười, giảm hai mươi vẫn phải trả một trăm chín mươi, đắt hơn chỉ mua áo mười tệ.",
+   "tokens": [
+    ["外套","wàitào","áo khoác"],
+    ["加上","jiāshàng","cộng thêm"],
+    ["袜子","wàzi","tất"],
+    ["是","shì","là"],
+    ["两百一十","liǎngbǎi yīshí","hai trăm mười"],
+    ["，"],
+    ["减","jiǎn","giảm"],
+    ["二十","èrshí","hai mươi"],
+    ["还","hái","vẫn"],
+    ["要","yào","phải trả"],
+    ["一百九十","yìbǎi jiǔshí","một trăm chín mươi"],
+    ["，"],
+    ["比","bǐ","so với"],
+    ["只","zhǐ","chỉ"],
+    ["买","mǎi","mua"],
+    ["外套","wàitào","áo khoác"],
+    ["贵","guì","đắt hơn"],
+    ["十","shí","mười"],
+    ["元","yuán","tệ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，您算得没错。您不缺袜子的话，就只买外套吧。",
+   "py": "Duì, nín suàn de méi cuò. Nín bù quē wàzi de huà, jiù zhǐ mǎi wàitào ba.",
+   "vi": "Đúng, anh tính đúng rồi. Nếu anh không thiếu tất thì chỉ mua áo khoác thôi nhé.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["您","nín","anh"],
+    ["算","suàn","tính"],
+    ["得","de","(nối bổ ngữ)"],
+    ["没","méi","không"],
+    ["错","cuò","sai"],
+    ["。"],
+    ["您","nín","anh"],
+    ["不","bù","không"],
+    ["缺","quē","thiếu"],
+    ["袜子","wàzi","tất"],
+    ["的话","de huà","nếu…"],
+    ["，"],
+    ["就","jiù","thì"],
+    ["只","zhǐ","chỉ"],
+    ["买","mǎi","mua"],
+    ["外套","wàitào","áo khoác"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我先仔细看看。这件没有问题，就买这件蓝色的。",
+   "py": "Hǎo, wǒ xiān zǐxì kànkan. Zhè jiàn méiyǒu wèntí, jiù mǎi zhè jiàn lánsè de.",
+   "vi": "Được, tôi xem kỹ một chút đã. Chiếc này không có vấn đề gì, tôi lấy chiếc xanh lam này.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["先","xiān","trước"],
+    ["仔细","zǐxì","cẩn thận"],
+    ["看看","kànkan","xem thử"],
+    ["。"],
+    ["这","zhè","này"],
+    ["件","jiàn","chiếc (lượng từ áo)"],
+    ["没有","méiyǒu","không có"],
+    ["问题","wèntí","vấn đề"],
+    ["，"],
+    ["就","jiù","vậy thì"],
+    ["买","mǎi","mua"],
+    ["这","zhè","này"],
+    ["件","jiàn","chiếc (lượng từ áo)"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","chiếc…"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的，我帮您装好。谢谢您，欢迎下次再来！",
+   "py": "Hǎo de, wǒ bāng nín zhuāng hǎo. Xièxie nín, huānyíng xià cì zài lái!",
+   "vi": "Vâng, tôi gói lại cho anh. Cảm ơn anh, lần sau lại ghé nhé!",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["的","de","ạ"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["帮","bāng","giúp"],
+    ["您","nín","anh"],
+    ["装","zhuāng","gói"],
+    ["好","hǎo","xong"],
+    ["。"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["您","nín","anh"],
+    ["，"],
+    ["欢迎","huānyíng","hoan nghênh"],
+    ["下","xià","tiếp theo"],
+    ["次","cì","lần"],
+    ["再","zài","lại"],
+    ["来","lái","đến"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh coi trọng điều gì khi chọn áo khoác?",
+   "choices": [
+    "Áo nhẹ để đi du lịch",
+    "Áo phải màu đen",
+    "Áo thật dày",
+    "Áo có giá cao nhất"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chương trình giảm tiền của cửa hàng là gì?",
+   "choices": [
+    "Mua đủ 100 tệ giảm 20 tệ",
+    "Mua đủ 200 tệ giảm 30 tệ",
+    "Mua đủ 200 tệ giảm 20 tệ",
+    "Mua áo được tặng tất"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nếu mua áo xanh và đôi tất, sau khi giảm phải trả bao nhiêu?",
+   "choices": [
+    "180 tệ",
+    "190 tệ",
+    "210 tệ",
+    "240 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cuối cùng Minh chọn mua gì?",
+   "choices": [
+    "Áo đen và tất",
+    "Chỉ đôi tất",
+    "Áo xanh và tất",
+    "Chỉ áo khoác xanh lam"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……究竟……？",
+   "vi": "Rốt cuộc…?: nhấn mạnh điều muốn hỏi cho rõ.",
+   "line": 2
+  },
+  {
+   "zh": "首先……，然后……",
+   "vi": "Trước tiên… rồi…: trình bày các bước theo thứ tự.",
+   "line": 5
+  },
+  {
+   "zh": "A加上B……",
+   "vi": "A cộng thêm B…: nối thêm một sự vật hoặc yếu tố.",
+   "line": 8
+  },
+  {
+   "zh": "对于……来说，……",
+   "vi": "Đối với…: nêu đối tượng hoặc góc nhìn của nhận xét.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明看到商店的{广告}，想买一件旅行时穿的{外套}。他觉得轻一点儿更重要，选中了蓝色的。商店买满两百减二十，但是外套{加上}袜子，减价后仍然比只买外套贵十元。他不{缺}袜子，{仔细}看过以后，只买了蓝色的外套。",
+  "vi": "Minh thấy quảng cáo của cửa hàng và muốn mua áo khoác để mặc khi đi du lịch. Minh coi trọng áo nhẹ nên chọn chiếc xanh lam. Cửa hàng mua đủ hai trăm giảm hai mươi tệ, nhưng thêm tất vào thì sau khi giảm vẫn đắt hơn chỉ mua áo mười tệ. Minh không thiếu tất nên sau khi xem kỹ, chỉ mua áo khoác xanh lam."
+ }
+}

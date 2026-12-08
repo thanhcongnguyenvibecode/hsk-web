@@ -1,0 +1,401 @@
+{
+ "id": "q4b-19",
+ "scene": "Minh và Lý Na tập một vở kịch ngắn do Lý Na viết, kể chuyện một người thợ sửa xe đạp trong khu phố. Trước buổi diễn đầu tiên, Minh nhờ bạn giúp mình nói tự nhiên hơn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "周五就要演出了，我现在一想到观众就紧张。",
+   "py": "Zhōuwǔ jiù yào yǎnchū le, wǒ xiànzài yì xiǎngdào guānzhòng jiù jǐnzhāng.",
+   "vi": "Thứ Sáu diễn rồi, giờ cứ nghĩ đến khán giả là mình căng thẳng.",
+   "tokens": [
+    ["周五","zhōuwǔ","thứ Sáu"],
+    ["就","jiù","đã sắp"],
+    ["要","yào","sẽ"],
+    ["演出","yǎnchū","biểu diễn"],
+    ["了","le","rồi"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["现在","xiànzài","bây giờ"],
+    ["一","yì","hễ"],
+    ["想到","xiǎngdào","nghĩ đến"],
+    ["观众","guānzhòng","khán giả"],
+    ["就","jiù","thì"],
+    ["紧张","jǐnzhāng","căng thẳng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我们已经把这出话剧排了两个星期，故事和动作你都很熟了。",
+   "py": "Wǒmen yǐjīng bǎ zhè chū huàjù pái le liǎng ge xīngqī, gùshi hé dòngzuò nǐ dōu hěn shú le.",
+   "vi": "Chúng mình đã tập vở kịch này hai tuần rồi, cậu cũng rất quen với câu chuyện và động tác rồi mà.",
+   "tokens": [
+    ["我们","wǒmen","chúng mình"],
+    ["已经","yǐjīng","đã"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["这","zhè","này"],
+    ["出","chū","(lượng từ vở kịch)"],
+    ["话剧","huàjù","kịch nói"],
+    ["排","pái","tập dượt"],
+    ["了","le","(đã kéo dài)"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["星期","xīngqī","tuần"],
+    ["，"],
+    ["故事","gùshi","câu chuyện"],
+    ["和","hé","và"],
+    ["动作","dòngzuò","động tác"],
+    ["你","nǐ","cậu"],
+    ["都","dōu","đều"],
+    ["很","hěn","rất"],
+    ["熟","shú","quen thuộc"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可我一上台，不是说得太快，就是声音太小。",
+   "py": "Kě wǒ yí shàngtái, bú shì shuō de tài kuài, jiùshì shēngyīn tài xiǎo.",
+   "vi": "Nhưng cứ lên sân khấu là mình hoặc nói quá nhanh, hoặc nói nhỏ quá.",
+   "tokens": [
+    ["可","kě","nhưng"],
+    ["我","wǒ","mình"],
+    ["一","yí","hễ"],
+    ["上台","shàngtái","lên sân khấu"],
+    ["，"],
+    ["不","bú","không"],
+    ["是","shì","là"],
+    ["说","shuō","nói"],
+    ["得","de","(trợ từ bổ ngữ)"],
+    ["太","tài","quá"],
+    ["快","kuài","nhanh"],
+    ["，"],
+    ["就是","jiùshì","thì là"],
+    ["声音","shēngyīn","giọng nói"],
+    ["太","tài","quá"],
+    ["小","xiǎo","nhỏ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别急。今天能练一段是一段，先把开头练好。",
+   "py": "Bié jí. Jīntiān néng liàn yí duàn shì yí duàn, xiān bǎ kāitóu liàn hǎo.",
+   "vi": "Đừng vội. Hôm nay tập được đoạn nào hay đoạn ấy, trước tiên tập cho tốt phần mở đầu.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["急","jí","vội"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["能","néng","có thể"],
+    ["练","liàn","tập"],
+    ["一","yí","một"],
+    ["段","duàn","đoạn"],
+    ["是","shì","là"],
+    ["一","yí","một"],
+    ["段","duàn","đoạn"],
+    ["，"],
+    ["先","xiān","trước tiên"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["开头","kāitóu","phần mở đầu"],
+    ["练","liàn","tập"],
+    ["好","hǎo","cho tốt"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我把这段对话读了三遍，还是不太自然。你能帮我听听吗？",
+   "py": "Wǒ bǎ zhè duàn duìhuà dú le sān biàn, háishi bú tài zìrán. Nǐ néng bāng wǒ tīngting ma?",
+   "vi": "Mình đã đọc đoạn đối thoại này ba lần mà vẫn chưa tự nhiên lắm. Cậu nghe giúp mình được không?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["这","zhè","này"],
+    ["段","duàn","đoạn"],
+    ["对话","duìhuà","đối thoại"],
+    ["读","dú","đọc"],
+    ["了","le","đã"],
+    ["三","sān","ba"],
+    ["遍","biàn","lượt từ đầu đến cuối"],
+    ["，"],
+    ["还是","háishi","vẫn"],
+    ["不","bú","không"],
+    ["太","tài","lắm"],
+    ["自然","zìrán","tự nhiên"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["能","néng","có thể"],
+    ["帮","bāng","giúp"],
+    ["我","wǒ","mình"],
+    ["听听","tīngting","nghe thử"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然。你扮演的是修自行车的师傅，要像平时跟邻居聊天一样。",
+   "py": "Dāngrán. Nǐ bànyǎn de shì xiū zìxíngchē de shīfu, yào xiàng píngshí gēn línjū liáotiān yíyàng.",
+   "vi": "Tất nhiên. Cậu đóng vai người thợ sửa xe đạp, cứ nói như lúc thường ngày trò chuyện với hàng xóm ấy.",
+   "tokens": [
+    ["当然","dāngrán","tất nhiên"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["扮演","bànyǎn","đóng vai"],
+    ["的","de","(người mà…)"],
+    ["是","shì","là"],
+    ["修","xiū","sửa"],
+    ["自行车","zìxíngchē","xe đạp"],
+    ["的","de","(trợ từ)"],
+    ["师傅","shīfu","người thợ"],
+    ["，"],
+    ["要","yào","cần"],
+    ["像","xiàng","giống"],
+    ["平时","píngshí","thường ngày"],
+    ["跟","gēn","với"],
+    ["邻居","línjū","hàng xóm"],
+    ["聊天","liáotiān","trò chuyện"],
+    ["一样","yíyàng","như nhau"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。这是你写的作品，你最了解这个人物。",
+   "py": "Míngbai le. Zhè shì nǐ xiě de zuòpǐn, nǐ zuì liǎojiě zhè ge rénwù.",
+   "vi": "Mình hiểu rồi. Đây là tác phẩm cậu viết nên cậu hiểu nhân vật này nhất.",
+   "tokens": [
+    ["明白","míngbai","hiểu"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["你","nǐ","cậu"],
+    ["写","xiě","viết"],
+    ["的","de","(trợ từ)"],
+    ["作品","zuòpǐn","tác phẩm"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["最","zuì","nhất"],
+    ["了解","liǎojiě","hiểu"],
+    ["这","zhè","này"],
+    ["个","ge","(lượng từ)"],
+    ["人物","rénwù","nhân vật"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "作者也得听演员的意见。你可以用自己的说话方式，不用每个字都一样。",
+   "py": "Zuòzhě yě děi tīng yǎnyuán de yìjiàn. Nǐ kěyǐ yòng zìjǐ de shuōhuà fāngshì, bú yòng měi ge zì dōu yíyàng.",
+   "vi": "Tác giả cũng phải nghe ý kiến diễn viên chứ. Cậu có thể nói theo cách của mình, không cần từng chữ đều giống hệt.",
+   "tokens": [
+    ["作者","zuòzhě","tác giả"],
+    ["也","yě","cũng"],
+    ["得","děi","phải"],
+    ["听","tīng","lắng nghe"],
+    ["演员","yǎnyuán","diễn viên"],
+    ["的","de","của"],
+    ["意见","yìjiàn","ý kiến"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["可以","kěyǐ","có thể"],
+    ["用","yòng","dùng"],
+    ["自己","zìjǐ","bản thân"],
+    ["的","de","của"],
+    ["说话","shuōhuà","nói chuyện"],
+    ["方式","fāngshì","cách thức"],
+    ["，"],
+    ["不","bú","không"],
+    ["用","yòng","cần"],
+    ["每","měi","mỗi"],
+    ["个","ge","(lượng từ)"],
+    ["字","zì","chữ"],
+    ["都","dōu","đều"],
+    ["一样","yíyàng","giống nhau"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我就更有自信了。谁来整理演出要用的图片？",
+   "py": "Nà wǒ jiù gèng yǒu zìxìn le. Shéi lái zhěnglǐ yǎnchū yào yòng de túpiàn?",
+   "vi": "Vậy mình tự tin hơn rồi. Ai sẽ sắp xếp những hình ảnh dùng cho buổi diễn?",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["我","wǒ","mình"],
+    ["就","jiù","thì"],
+    ["更","gèng","hơn"],
+    ["有","yǒu","có"],
+    ["自信","zìxìn","sự tự tin"],
+    ["了","le","rồi"],
+    ["。"],
+    ["谁","shéi","ai"],
+    ["来","lái","đảm nhận"],
+    ["整理","zhěnglǐ","sắp xếp"],
+    ["演出","yǎnchū","buổi diễn"],
+    ["要","yào","cần"],
+    ["用","yòng","dùng"],
+    ["的","de","(trợ từ)"],
+    ["图片","túpiàn","hình ảnh"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "张浩负责。他还邀请了几位朋友，大家都很期待这次演出。",
+   "py": "Zhāng Hào fùzé. Tā hái yāoqǐng le jǐ wèi péngyou, dàjiā dōu hěn qīdài zhè cì yǎnchū.",
+   "vi": "Trương Hạo phụ trách. Cậu ấy còn mời mấy người bạn, mọi người đều rất mong chờ buổi diễn này.",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["负责","fùzé","phụ trách"],
+    ["。"],
+    ["他","tā","cậu ấy"],
+    ["还","hái","còn"],
+    ["邀请","yāoqǐng","mời"],
+    ["了","le","đã"],
+    ["几","jǐ","mấy"],
+    ["位","wèi","(lượng từ người)"],
+    ["朋友","péngyou","người bạn"],
+    ["，"],
+    ["大家","dàjiā","mọi người"],
+    ["都","dōu","đều"],
+    ["很","hěn","rất"],
+    ["期待","qīdài","mong chờ"],
+    ["这","zhè","này"],
+    ["次","cì","lần"],
+    ["演出","yǎnchū","buổi diễn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "希望观众喜欢我们的故事，结束时能为我们鼓掌。",
+   "py": "Xīwàng guānzhòng xǐhuan wǒmen de gùshi, jiéshù shí néng wèi wǒmen gǔzhǎng.",
+   "vi": "Mong khán giả thích câu chuyện của chúng mình và vỗ tay khi vở kịch kết thúc.",
+   "tokens": [
+    ["希望","xīwàng","hy vọng"],
+    ["观众","guānzhòng","khán giả"],
+    ["喜欢","xǐhuan","thích"],
+    ["我们","wǒmen","chúng mình"],
+    ["的","de","của"],
+    ["故事","gùshi","câu chuyện"],
+    ["，"],
+    ["结束","jiéshù","kết thúc"],
+    ["时","shí","khi"],
+    ["能","néng","có thể"],
+    ["为","wèi","cho"],
+    ["我们","wǒmen","chúng mình"],
+    ["鼓掌","gǔzhǎng","vỗ tay"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "一定会的。演完以后我们一起吃晚饭，庆祝第一次合作成功。",
+   "py": "Yídìng huì de. Yǎn wán yǐhòu wǒmen yìqǐ chī wǎnfàn, qìngzhù dì yī cì hézuò chénggōng.",
+   "vi": "Nhất định rồi. Diễn xong chúng mình cùng ăn tối để mừng lần hợp tác đầu tiên thành công nhé.",
+   "tokens": [
+    ["一定","yídìng","nhất định"],
+    ["会","huì","sẽ"],
+    ["的","de","(khẳng định)"],
+    ["。"],
+    ["演","yǎn","diễn"],
+    ["完","wán","xong"],
+    ["以后","yǐhòu","sau khi"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["吃","chī","ăn"],
+    ["晚饭","wǎnfàn","bữa tối"],
+    ["，"],
+    ["庆祝","qìngzhù","chúc mừng"],
+    ["第","dì","thứ"],
+    ["一","yī","một"],
+    ["次","cì","lần"],
+    ["合作","hézuò","hợp tác"],
+    ["成功","chénggōng","thành công"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người đã tập vở kịch này bao lâu?",
+   "choices": [
+    "Ba ngày",
+    "Một tháng",
+    "Hai tuần",
+    "Một buổi chiều"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh thường gặp vấn đề gì khi lên sân khấu?",
+   "choices": [
+    "Nói quá nhanh hoặc quá nhỏ",
+    "Quên mang quần áo diễn",
+    "Không nhớ đường lên sân khấu",
+    "Không nhìn thấy khán giả"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na khuyên Minh nói lời thoại như thế nào?",
+   "choices": [
+    "Đọc thật nhanh để đỡ quên",
+    "Tự nhiên như trò chuyện với hàng xóm",
+    "Giữ nguyên từng chữ bằng mọi giá",
+    "Hát toàn bộ lời thoại"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo phụ trách việc gì?",
+   "choices": [
+    "Viết lại toàn bộ vở kịch",
+    "Đóng vai người thợ sửa xe",
+    "Chọn quán ăn sau buổi diễn",
+    "Sắp xếp hình ảnh dùng cho buổi diễn"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "不是……，就是……",
+   "vi": "Nêu hai khả năng thường xảy ra: không phải… thì là…",
+   "line": 2
+  },
+  {
+   "zh": "动词＋一×＋是一×",
+   "vi": "Làm được phần nào hay phần ấy; chấp nhận tích lũy từng phần trong khả năng hiện tại.",
+   "line": 3
+  },
+  {
+   "zh": "主语＋把＋宾语＋动词＋了＋动量补语",
+   "vi": "Sau động từ dùng số lần thực hiện; 三遍 là ba lượt từ đầu đến cuối.",
+   "line": 4
+  },
+  {
+   "zh": "主语＋把＋宾语＋动词＋了＋时量补语",
+   "vi": "Sau động từ dùng khoảng thời gian thực hiện; 两个星期 là hai tuần.",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "阮明和李娜已经把这出{话剧}排了两个星期。阮明一上台，不是说得太快，就是声音太小。他把一段对话读了三遍，仍觉得不自然。李娜是{作者}，她建议他像跟邻居聊天一样说话。阮明因此更有{自信}了。张浩负责整理{图片}，大家都{期待}周五的演出。",
+  "vi": "Minh và Lý Na đã tập vở kịch này hai tuần. Cứ lên sân khấu, Minh hoặc nói quá nhanh, hoặc nói quá nhỏ. Minh đã đọc một đoạn đối thoại ba lần mà vẫn thấy chưa tự nhiên. Là tác giả, Lý Na gợi ý Minh nói như khi trò chuyện với hàng xóm. Nhờ vậy Minh tự tin hơn. Trương Hạo phụ trách sắp xếp hình ảnh, mọi người đều mong chờ buổi diễn thứ Sáu."
+ }
+}

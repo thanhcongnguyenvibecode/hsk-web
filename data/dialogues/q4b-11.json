@@ -1,0 +1,366 @@
+{
+ "id": "q4b-11",
+ "scene": "Sau giờ làm, Minh kể với Lý Na rằng mình muốn học đàn piano. Hai người bàn cách chọn lớp và duy trì việc luyện đàn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "下班以后我总觉得无聊，想学弹钢琴。",
+   "py": "Xiàbān yǐhòu wǒ zǒng juéde wúliáo, xiǎng xué tán gāngqín.",
+   "vi": "Tan làm mình cứ thấy chán, muốn học chơi piano.",
+   "tokens": [
+    ["下班","xiàbān","tan làm"],
+    ["以后","yǐhòu","sau khi"],
+    ["我","wǒ","mình"],
+    ["总","zǒng","cứ luôn"],
+    ["觉得","juéde","cảm thấy"],
+    ["无聊","wúliáo","buồn chán"],
+    ["，"],
+    ["想","xiǎng","muốn"],
+    ["学","xué","học"],
+    ["弹","tán","chơi đàn"],
+    ["钢琴","gāngqín","đàn piano"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！我妈妈也在学，她每周都准时去上课。",
+   "py": "Hǎo a! Wǒ māma yě zài xué, tā měi zhōu dōu zhǔnshí qù shàngkè.",
+   "vi": "Hay đấy! Mẹ mình cũng đang học, tuần nào mẹ cũng đến lớp đúng giờ.",
+   "tokens": [
+    ["好","hǎo","hay"],
+    ["啊","a","đấy"],
+    ["！"],
+    ["我","wǒ","mình"],
+    ["妈妈","māma","mẹ"],
+    ["也","yě","cũng"],
+    ["在","zài","đang"],
+    ["学","xué","học"],
+    ["，"],
+    ["她","tā","bà ấy"],
+    ["每","měi","mỗi"],
+    ["周","zhōu","tuần"],
+    ["都","dōu","đều"],
+    ["准时","zhǔnshí","đúng giờ"],
+    ["去","qù","đi"],
+    ["上课","shàngkè","học trên lớp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我都快三十岁了，现在重新开始，会不会太晚？",
+   "py": "Wǒ dōu kuài sānshí suì le, xiànzài chóngxīn kāishǐ, huì bu huì tài wǎn?",
+   "vi": "Mình sắp ba mươi tuổi rồi, giờ bắt đầu lại liệu có muộn quá không?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["都","dōu","đã"],
+    ["快","kuài","sắp"],
+    ["三十","sānshí","ba mươi"],
+    ["岁","suì","tuổi"],
+    ["了","le","rồi"],
+    ["，"],
+    ["现在","xiànzài","bây giờ"],
+    ["重新","chóngxīn","lại từ đầu"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["，"],
+    ["会","huì","có thể"],
+    ["不","bu","không (câu hỏi lặp)"],
+    ["会","huì","có thể"],
+    ["太","tài","quá"],
+    ["晚","wǎn","muộn"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不晚。即使每天只练十分钟，也能慢慢进步。",
+   "py": "Bù wǎn. Jíshǐ měitiān zhǐ liàn shí fēnzhōng, yě néng mànmàn jìnbù.",
+   "vi": "Không muộn đâu. Dù mỗi ngày chỉ tập mười phút thì vẫn có thể tiến bộ dần.",
+   "tokens": [
+    ["不","bù","không"],
+    ["晚","wǎn","muộn"],
+    ["。"],
+    ["即使","jíshǐ","dù cho"],
+    ["每天","měitiān","mỗi ngày"],
+    ["只","zhǐ","chỉ"],
+    ["练","liàn","luyện tập"],
+    ["十","shí","mười"],
+    ["分钟","fēnzhōng","phút"],
+    ["，"],
+    ["也","yě","vẫn"],
+    ["能","néng","có thể"],
+    ["慢慢","mànmàn","dần dần"],
+    ["进步","jìnbù","tiến bộ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我以前自学过，可是遇到问题就不知道怎么办。",
+   "py": "Wǒ yǐqián zìxué guo, kěshì yùdào wèntí jiù bù zhīdào zěnme bàn.",
+   "vi": "Trước đây mình từng tự học, nhưng gặp vấn đề là chẳng biết xử lý thế nào.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["以前","yǐqián","trước đây"],
+    ["自学","zìxué","tự học"],
+    ["过","guo","từng"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["遇到","yùdào","gặp"],
+    ["问题","wèntí","vấn đề"],
+    ["就","jiù","liền"],
+    ["不","bù","không"],
+    ["知道","zhīdào","biết"],
+    ["怎么","zěnme","thế nào"],
+    ["办","bàn","xử lý"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那你可以试试线下的课。目的不是考试，而是学会自己喜欢的曲子。",
+   "py": "Nà nǐ kěyǐ shìshi xiànxià de kè. Mùdì bú shì kǎoshì, ér shì xuéhuì zìjǐ xǐhuan de qǔzi.",
+   "vi": "Vậy cậu thử lớp học trực tiếp xem. Mục đích không phải để thi, mà là học chơi được những bản nhạc mình thích.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["你","nǐ","cậu"],
+    ["可以","kěyǐ","có thể"],
+    ["试试","shìshi","thử xem"],
+    ["线下","xiànxià","trực tiếp"],
+    ["的","de","(nối định ngữ)"],
+    ["课","kè","lớp học"],
+    ["。"],
+    ["目的","mùdì","mục đích"],
+    ["不","bú","không"],
+    ["是","shì","là"],
+    ["考试","kǎoshì","thi cử"],
+    ["，"],
+    ["而","ér","mà"],
+    ["是","shì","là"],
+    ["学会","xuéhuì","học được"],
+    ["自己","zìjǐ","bản thân"],
+    ["喜欢","xǐhuan","thích"],
+    ["的","de","(nối định ngữ)"],
+    ["曲子","qǔzi","bản nhạc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "就是工作忙，我也想每周去一次。",
+   "py": "Jiùshì gōngzuò máng, wǒ yě xiǎng měi zhōu qù yí cì.",
+   "vi": "Dù công việc bận, mình vẫn muốn mỗi tuần đi học một buổi.",
+   "tokens": [
+    ["就是","jiùshì","dù cho"],
+    ["工作","gōngzuò","công việc"],
+    ["忙","máng","bận"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["也","yě","vẫn"],
+    ["想","xiǎng","muốn"],
+    ["每","měi","mỗi"],
+    ["周","zhōu","tuần"],
+    ["去","qù","đi"],
+    ["一","yí","một"],
+    ["次","cì","lần"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个班周六晚上上课，老师会把练习资料放在网页上。",
+   "py": "Zhège bān zhōuliù wǎnshang shàngkè, lǎoshī huì bǎ liànxí zīliào fàng zài wǎngyè shang.",
+   "vi": "Lớp này học tối thứ Bảy, thầy sẽ đưa tài liệu luyện tập lên trang web.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["个","ge","(lượng từ)"],
+    ["班","bān","lớp"],
+    ["周六","zhōuliù","thứ Bảy"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["上课","shàngkè","học trên lớp"],
+    ["，"],
+    ["老师","lǎoshī","thầy giáo"],
+    ["会","huì","sẽ"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["练习","liànxí","luyện tập"],
+    ["资料","zīliào","tài liệu"],
+    ["放","fàng","đưa lên"],
+    ["在","zài","ở"],
+    ["网页","wǎngyè","trang web"],
+    ["上","shang","trên"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "就是说，平时在家也能练，不用每天去教室？",
+   "py": "Jiùshìshuō, píngshí zài jiā yě néng liàn, bú yòng měitiān qù jiàoshì?",
+   "vi": "Tức là ngày thường ở nhà cũng luyện được, không cần đến lớp hằng ngày à?",
+   "tokens": [
+    ["就是说","jiùshìshuō","tức là"],
+    ["，"],
+    ["平时","píngshí","ngày thường"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["也","yě","cũng"],
+    ["能","néng","có thể"],
+    ["练","liàn","luyện tập"],
+    ["，"],
+    ["不","bú","không"],
+    ["用","yòng","cần"],
+    ["每天","měitiān","mỗi ngày"],
+    ["去","qù","đến"],
+    ["教室","jiàoshì","phòng học"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。你可以用手机记录自己的练习，再听听哪里需要改。",
+   "py": "Duì. Nǐ kěyǐ yòng shǒujī jìlù zìjǐ de liànxí, zài tīngting nǎlǐ xūyào gǎi.",
+   "vi": "Đúng rồi. Cậu có thể dùng điện thoại ghi lại lúc mình tập, rồi nghe xem chỗ nào cần sửa.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["可以","kěyǐ","có thể"],
+    ["用","yòng","dùng"],
+    ["手机","shǒujī","điện thoại"],
+    ["记录","jìlù","ghi lại"],
+    ["自己","zìjǐ","bản thân"],
+    ["的","de","của"],
+    ["练习","liànxí","việc luyện tập"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["听听","tīngting","nghe thử"],
+    ["哪里","nǎlǐ","chỗ nào"],
+    ["需要","xūyào","cần"],
+    ["改","gǎi","sửa"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我先报名，再养成每天练习的习惯。",
+   "py": "Hǎo, wǒ xiān bàomíng, zài yǎngchéng měitiān liànxí de xíguàn.",
+   "vi": "Được, mình đăng ký trước, rồi tập thói quen luyện đàn mỗi ngày.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["先","xiān","trước"],
+    ["报名","bàomíng","đăng ký"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["养成","yǎngchéng","hình thành"],
+    ["每天","měitiān","mỗi ngày"],
+    ["练习","liànxí","luyện tập"],
+    ["的","de","(nối định ngữ)"],
+    ["习惯","xíguàn","thói quen"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下次来我家吧，你和我妈妈可以一起弹。",
+   "py": "Xià cì lái wǒ jiā ba, nǐ hé wǒ māma kěyǐ yìqǐ tán.",
+   "vi": "Lần sau đến nhà mình nhé, cậu và mẹ mình có thể chơi đàn cùng nhau.",
+   "tokens": [
+    ["下","xià","tiếp theo"],
+    ["次","cì","lần"],
+    ["来","lái","đến"],
+    ["我","wǒ","mình"],
+    ["家","jiā","nhà"],
+    ["吧","ba","nhé"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["和","hé","và"],
+    ["我","wǒ","mình"],
+    ["妈妈","māma","mẹ"],
+    ["可以","kěyǐ","có thể"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["弹","tán","chơi đàn"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh gặp khó khăn gì khi tự học trước đây?",
+   "choices": [
+    "Không có chỗ đặt đàn",
+    "Không thích bản nhạc nào",
+    "Gặp vấn đề thì không biết xử lý",
+    "Không tìm được tai nghe"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Theo Lý Na, mục đích của việc học đàn là gì?",
+   "choices": [
+    "Chơi được những bản nhạc mình thích",
+    "Thi lấy chứng chỉ",
+    "Trở thành giáo viên",
+    "Tham gia cuộc thi"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lớp học diễn ra khi nào?",
+   "choices": [
+    "Mỗi sáng thứ Hai",
+    "Mỗi chiều thứ Sáu",
+    "Mỗi sáng Chủ nhật",
+    "Mỗi tối thứ Bảy"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na khuyên Minh dùng điện thoại để làm gì?",
+   "choices": [
+    "Nhờ thầy điểm danh",
+    "Ghi lại lúc tập rồi nghe để sửa",
+    "Đặt mua một cây đàn",
+    "Làm bài thi trên mạng"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "即使……，也……",
+   "vi": "Dù có… thì vẫn…: nhượng bộ trước một điều kiện giả định.",
+   "line": 3
+  },
+  {
+   "zh": "就是……，也……",
+   "vi": "Dù cho… thì vẫn…: cách nói nhượng bộ trong khẩu ngữ.",
+   "line": 6
+  },
+  {
+   "zh": "不是……，而是……",
+   "vi": "Không phải… mà là…: phủ định ý trước để nêu ý đúng.",
+   "line": 5
+  },
+  {
+   "zh": "就是说，……",
+   "vi": "Tức là…: diễn đạt lại để giải thích hoặc xác nhận ý vừa nghe.",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "阮明下班后觉得无聊，想学弹{钢琴}。他以前{自学}过，但是遇到问题不知道怎么办。李娜建议他去{线下}的课，老师会把资料放在{网页}上。他还可以用手机{记录}自己的练习，慢慢养成每天练习的习惯。",
+  "vi": "Tan làm Minh thấy chán nên muốn học piano. Minh từng tự học nhưng gặp vấn đề thì không biết xử lý. Lý Na khuyên Minh học lớp trực tiếp, thầy sẽ đưa tài liệu lên trang web. Minh còn có thể dùng điện thoại ghi lại lúc tập và dần hình thành thói quen luyện đàn mỗi ngày."
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "id": "q4b-12",
+ "scene": "Lý Na chuẩn bị đón bố mẹ từ quê lên Bắc Kinh. Trong lúc chuẩn bị bữa tối, cô kể với Minh về cuộc điện thoại khiến bố hiểu lầm.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "我父母明天从老家来，我想请他们在北京多待几天。",
+   "py": "Wǒ fùmǔ míngtiān cóng lǎojiā lái, wǒ xiǎng qǐng tāmen zài Běijīng duō dāi jǐ tiān.",
+   "vi": "Ngày mai bố mẹ mình từ quê lên, mình muốn mời bố mẹ ở lại Bắc Kinh thêm vài ngày.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["父母","fùmǔ","bố mẹ"],
+    ["明天","míngtiān","ngày mai"],
+    ["从","cóng","từ"],
+    ["老家","lǎojiā","quê nhà"],
+    ["来","lái","đến"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["想","xiǎng","muốn"],
+    ["请","qǐng","mời"],
+    ["他们","tāmen","họ"],
+    ["在","zài","ở"],
+    ["北京","Běijīng","Bắc Kinh"],
+    ["多","duō","thêm"],
+    ["待","dāi","ở lại"],
+    ["几","jǐ","vài"],
+    ["天","tiān","ngày"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！你跟他们商量好住哪儿了吗？",
+   "py": "Tài hǎo le! Nǐ gēn tāmen shāngliang hǎo zhù nǎr le ma?",
+   "vi": "Tốt quá! Cậu đã bàn với bố mẹ xem ở đâu chưa?",
+   "tokens": [
+    ["太","tài","thật là"],
+    ["好","hǎo","tốt"],
+    ["了","le","(nhấn mạnh)"],
+    ["！"],
+    ["你","nǐ","cậu"],
+    ["跟","gēn","với"],
+    ["他们","tāmen","họ"],
+    ["商量","shāngliang","bàn bạc"],
+    ["好","hǎo","xong"],
+    ["住","zhù","ở"],
+    ["哪儿","nǎr","đâu"],
+    ["了","le","rồi"],
+    ["吗","ma","chưa (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "住我家。妈妈最近听力不怎么好，我想让她住得安静一点儿。",
+   "py": "Zhù wǒ jiā. Māma zuìjìn tīnglì bù zěnme hǎo, wǒ xiǎng ràng tā zhù de ānjìng yìdiǎnr.",
+   "vi": "Ở nhà mình. Gần đây mẹ nghe không được rõ lắm, mình muốn mẹ có chỗ ở yên tĩnh một chút.",
+   "tokens": [
+    ["住","zhù","ở"],
+    ["我","wǒ","mình"],
+    ["家","jiā","nhà"],
+    ["。"],
+    ["妈妈","māma","mẹ"],
+    ["最近","zuìjìn","gần đây"],
+    ["听力","tīnglì","khả năng nghe"],
+    ["不","bù","không"],
+    ["怎么","zěnme","mấy (sau 不)"],
+    ["好","hǎo","tốt"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["想","xiǎng","muốn"],
+    ["让","ràng","để"],
+    ["她","tā","bà ấy"],
+    ["住","zhù","ở"],
+    ["得","de","(nối bổ ngữ)"],
+    ["安静","ānjìng","yên tĩnh"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那晚饭也在家吃吧，你可以做他们喜欢的菜。",
+   "py": "Nà wǎnfàn yě zài jiā chī ba, nǐ kěyǐ zuò tāmen xǐhuan de cài.",
+   "vi": "Vậy bữa tối cũng ăn ở nhà nhé, cậu có thể làm những món bố mẹ thích.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["晚饭","wǎnfàn","bữa tối"],
+    ["也","yě","cũng"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["吃","chī","ăn"],
+    ["吧","ba","nhé"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["可以","kěyǐ","có thể"],
+    ["做","zuò","làm"],
+    ["他们","tāmen","họ"],
+    ["喜欢","xǐhuan","thích"],
+    ["的","de","(nối định ngữ)"],
+    ["菜","cài","món ăn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可是我今天跟爸爸说话声音太大，他以为我在生气。",
+   "py": "Kěshì wǒ jīntiān gēn bàba shuōhuà shēngyīn tài dà, tā yǐwéi wǒ zài shēngqì.",
+   "vi": "Nhưng hôm nay nói chuyện với bố mình nói to quá, bố tưởng mình đang giận.",
+   "tokens": [
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","mình"],
+    ["今天","jīntiān","hôm nay"],
+    ["跟","gēn","với"],
+    ["爸爸","bàba","bố"],
+    ["说话","shuōhuà","nói chuyện"],
+    ["声音","shēngyīn","giọng nói"],
+    ["太","tài","quá"],
+    ["大","dà","to"],
+    ["，"],
+    ["他","tā","ông ấy"],
+    ["以为","yǐwéi","tưởng rằng"],
+    ["我","wǒ","mình"],
+    ["在","zài","đang"],
+    ["生气","shēngqì","giận"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "先冷静一下。你是不是因为准备的事情太多，有点儿着急？",
+   "py": "Xiān lěngjìng yíxià. Nǐ shì bu shì yīnwèi zhǔnbèi de shìqing tài duō, yǒudiǎnr zháojí?",
+   "vi": "Bình tĩnh một chút đã. Có phải nhiều việc phải chuẩn bị quá nên cậu hơi sốt ruột không?",
+   "tokens": [
+    ["先","xiān","trước đã"],
+    ["冷静","lěngjìng","bình tĩnh"],
+    ["一下","yíxià","một chút"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["是","shì","phải"],
+    ["不","bu","không (câu hỏi lặp)"],
+    ["是","shì","phải"],
+    ["因为","yīnwèi","vì"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["的","de","(nối định ngữ)"],
+    ["事情","shìqing","việc"],
+    ["太","tài","quá"],
+    ["多","duō","nhiều"],
+    ["，"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["着急","zháojí","sốt ruột"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是啊。现在想想，我不能不向他道歉。",
+   "py": "Shì a. Xiànzài xiǎngxiang, wǒ bù néng bú xiàng tā dàoqiàn.",
+   "vi": "Đúng vậy. Giờ nghĩ lại, mình không thể không xin lỗi bố.",
+   "tokens": [
+    ["是","shì","đúng"],
+    ["啊","a","vậy"],
+    ["。"],
+    ["现在","xiànzài","bây giờ"],
+    ["想想","xiǎngxiang","nghĩ lại"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["不","bù","không"],
+    ["能","néng","thể"],
+    ["不","bú","không"],
+    ["向","xiàng","với"],
+    ["他","tā","ông ấy"],
+    ["道歉","dàoqiàn","xin lỗi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "无论多忙，都要好好说话。你爸爸一定会理解。",
+   "py": "Wúlùn duō máng, dōu yào hǎohāo shuōhuà. Nǐ bàba yídìng huì lǐjiě.",
+   "vi": "Dù bận đến đâu cũng phải nói chuyện cho đàng hoàng. Bố cậu chắc chắn sẽ hiểu.",
+   "tokens": [
+    ["无论","wúlùn","bất kể"],
+    ["多","duō","đến mức nào"],
+    ["忙","máng","bận"],
+    ["，"],
+    ["都","dōu","đều"],
+    ["要","yào","phải"],
+    ["好好","hǎohāo","cho đàng hoàng"],
+    ["说话","shuōhuà","nói chuyện"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["爸爸","bàba","bố"],
+    ["一定","yídìng","chắc chắn"],
+    ["会","huì","sẽ"],
+    ["理解","lǐjiě","thấu hiểu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我为了让他们住得舒服而准备了好几天，反倒忘了问他们的想法。",
+   "py": "Wǒ wèile ràng tāmen zhù de shūfu ér zhǔnbèi le hǎo jǐ tiān, fǎndào wàng le wèn tāmen de xiǎngfǎ.",
+   "vi": "Mình chuẩn bị mấy ngày liền để bố mẹ ở cho thoải mái, thế mà lại quên hỏi ý bố mẹ.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["为了","wèile","để"],
+    ["让","ràng","cho"],
+    ["他们","tāmen","họ"],
+    ["住","zhù","ở"],
+    ["得","de","(nối bổ ngữ)"],
+    ["舒服","shūfu","thoải mái"],
+    ["而","ér","mà"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["了","le","đã"],
+    ["好","hǎo","những (nhấn mạnh số lượng)"],
+    ["几","jǐ","mấy"],
+    ["天","tiān","ngày"],
+    ["，"],
+    ["反倒","fǎndào","thế mà lại"],
+    ["忘","wàng","quên"],
+    ["了","le","rồi"],
+    ["问","wèn","hỏi"],
+    ["他们","tāmen","họ"],
+    ["的","de","của"],
+    ["想法","xiǎngfǎ","ý kiến"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "先打个电话吧。饭菜不一定要多，味道适合他们就好。",
+   "py": "Xiān dǎ ge diànhuà ba. Fàncài bù yídìng yào duō, wèidào shìhé tāmen jiù hǎo.",
+   "vi": "Gọi điện trước đi. Món ăn không nhất thiết phải nhiều, hợp khẩu vị bố mẹ là được.",
+   "tokens": [
+    ["先","xiān","trước"],
+    ["打","dǎ","gọi"],
+    ["个","ge","(lượng từ)"],
+    ["电话","diànhuà","điện thoại"],
+    ["吧","ba","đi"],
+    ["。"],
+    ["饭菜","fàncài","các món ăn"],
+    ["不","bù","không"],
+    ["一定","yídìng","nhất thiết"],
+    ["要","yào","cần"],
+    ["多","duō","nhiều"],
+    ["，"],
+    ["味道","wèidào","hương vị"],
+    ["适合","shìhé","hợp với"],
+    ["他们","tāmen","họ"],
+    ["就","jiù","là"],
+    ["好","hǎo","được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我再买点儿鲜鱼，做个汤，喝了身体暖一点儿。",
+   "py": "Hǎo, wǒ zài mǎi diǎnr xiān yú, zuò ge tāng, hē le shēntǐ nuǎn yìdiǎnr.",
+   "vi": "Ừ, mình mua thêm ít cá tươi nấu canh, uống vào cho ấm người.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["再","zài","thêm"],
+    ["买","mǎi","mua"],
+    ["点儿","diǎnr","một ít"],
+    ["鲜","xiān","tươi"],
+    ["鱼","yú","cá"],
+    ["，"],
+    ["做","zuò","nấu"],
+    ["个","ge","(lượng từ)"],
+    ["汤","tāng","canh"],
+    ["，"],
+    ["喝","hē","uống"],
+    ["了","le","xong"],
+    ["身体","shēntǐ","cơ thể"],
+    ["暖","nuǎn","ấm"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我估计他们最开心的，就是能跟你一起吃饭。",
+   "py": "Wǒ gūjì tāmen zuì kāixīn de, jiùshì néng gēn nǐ yìqǐ chīfàn.",
+   "vi": "Mình nghĩ điều khiến bố mẹ vui nhất chính là được ăn cơm cùng cậu.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["估计","gūjì","đoán rằng"],
+    ["他们","tāmen","họ"],
+    ["最","zuì","nhất"],
+    ["开心","kāixīn","vui"],
+    ["的","de","điều…"],
+    ["，"],
+    ["就是","jiùshì","chính là"],
+    ["能","néng","có thể"],
+    ["跟","gēn","với"],
+    ["你","nǐ","cậu"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["吃饭","chīfàn","ăn cơm"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Bố mẹ Lý Na sẽ ở đâu khi lên Bắc Kinh?",
+   "choices": [
+    "Khách sạn cạnh ga",
+    "Nhà Lý Na",
+    "Nhà Minh",
+    "Nhà người quen của bố"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao bố tưởng Lý Na đang giận?",
+   "choices": [
+    "Cô từ chối đón bố",
+    "Cô quên gọi điện",
+    "Cô không muốn nấu cơm",
+    "Cô nói chuyện quá to"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na thấy mình cần làm gì sau khi nghĩ lại?",
+   "choices": [
+    "Xin lỗi bố",
+    "Đặt phòng khách sạn",
+    "Hoãn chuyến đi",
+    "Mua áo cho bố"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na định mua gì để nấu canh?",
+   "choices": [
+    "Thịt gà",
+    "Rau cải",
+    "Cá tươi",
+    "Thịt bò"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "不怎么＋形容词/动词",
+   "vi": "Không… lắm: nói mức độ thấp hoặc một việc ít xảy ra.",
+   "line": 2
+  },
+  {
+   "zh": "不能不＋动词",
+   "vi": "Không thể không…: hai lần phủ định nhấn mạnh việc cần làm.",
+   "line": 6
+  },
+  {
+   "zh": "无论……，都……",
+   "vi": "Dù… thế nào cũng…: kết quả không đổi trong mọi điều kiện.",
+   "line": 7
+  },
+  {
+   "zh": "为了……而……",
+   "vi": "Làm… để…: nêu mục đích sau 为了 và hành động sau 而.",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "李娜的{父母}明天从{老家}来，她想请他们多待几天。她准备了好几天，却因为说话声音太大，让爸爸以为她在生气。阮明劝她先{冷静}一下，她也觉得应该向爸爸{道歉}。她打算再买点儿{鲜}鱼做汤，和父母一起吃饭。",
+  "vi": "Ngày mai bố mẹ Lý Na từ quê lên, cô muốn mời bố mẹ ở lại thêm vài ngày. Cô đã chuẩn bị mấy ngày liền, nhưng vì nói to quá nên bố tưởng cô đang giận. Minh khuyên cô bình tĩnh lại, cô cũng thấy nên xin lỗi bố. Cô định mua thêm cá tươi nấu canh rồi ăn cơm cùng bố mẹ."
+ }
+}

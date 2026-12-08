@@ -1,0 +1,378 @@
+{
+ "id": "q4b-16",
+ "scene": "Minh và Lý Na đang chuẩn bị buổi trao đổi sách cũ cuối tuần. Dự báo mưa lớn khiến họ phải đổi địa điểm và cập nhật kế hoạch.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，周六的旧书交流活动还按原来的计划进行吗？",
+   "py": "Lǐ Nà, zhōuliù de jiù shū jiāoliú huódòng hái àn yuánlái de jìhuà jìnxíng ma?",
+   "vi": "Lý Na, buổi trao đổi sách cũ thứ Bảy vẫn theo kế hoạch ban đầu chứ?",
+   "tokens": [
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["，"],
+    ["周六","zhōuliù","thứ Bảy"],
+    ["的","de","(trợ từ)"],
+    ["旧","jiù","cũ"],
+    ["书","shū","sách"],
+    ["交流","jiāoliú","trao đổi"],
+    ["活动","huódòng","hoạt động"],
+    ["还","hái","vẫn"],
+    ["按","àn","theo"],
+    ["原来","yuánlái","ban đầu"],
+    ["的","de","(trợ từ)"],
+    ["计划","jìhuà","kế hoạch"],
+    ["进行","jìnxíng","diễn ra"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我本来想在公园办，天气预报却说那天有大雨。",
+   "py": "Wǒ běnlái xiǎng zài gōngyuán bàn, tiānqì yùbào què shuō nà tiān yǒu dà yǔ.",
+   "vi": "Ban đầu mình định tổ chức ở công viên, nhưng dự báo thời tiết lại nói hôm đó có mưa lớn.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["本来","běnlái","vốn định"],
+    ["想","xiǎng","muốn"],
+    ["在","zài","ở"],
+    ["公园","gōngyuán","công viên"],
+    ["办","bàn","tổ chức"],
+    ["，"],
+    ["天气","tiānqì","thời tiết"],
+    ["预报","yùbào","dự báo"],
+    ["却","què","lại"],
+    ["说","shuō","nói"],
+    ["那","nà","đó"],
+    ["天","tiān","ngày"],
+    ["有","yǒu","có"],
+    ["大","dà","lớn"],
+    ["雨","yǔ","mưa"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那场地怎么办？大家都等着这次活动呢。",
+   "py": "Nà chǎngdì zěnme bàn? Dàjiā dōu děngzhe zhè cì huódòng ne.",
+   "vi": "Vậy địa điểm thì tính sao? Mọi người đều đang mong buổi này đấy.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["场地","chǎngdì","địa điểm tổ chức"],
+    ["怎么","zěnme","thế nào"],
+    ["办","bàn","xử lý"],
+    ["？"],
+    ["大家","dàjiā","mọi người"],
+    ["都","dōu","đều"],
+    ["等","děng","chờ"],
+    ["着","zhe","(đang)"],
+    ["这","zhè","này"],
+    ["次","cì","lần"],
+    ["活动","huódòng","hoạt động"],
+    ["呢","ne","đấy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我已经把公园的预约取消了，正在联系附近的图书馆。",
+   "py": "Wǒ yǐjīng bǎ gōngyuán de yùyuē qǔxiāo le, zhèngzài liánxì fùjìn de túshūguǎn.",
+   "vi": "Mình đã hủy đặt chỗ ở công viên rồi, đang liên hệ với thư viện gần đó.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["已经","yǐjīng","đã"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["公园","gōngyuán","công viên"],
+    ["的","de","(trợ từ)"],
+    ["预约","yùyuē","việc đặt chỗ"],
+    ["取消","qǔxiāo","hủy"],
+    ["了","le","rồi"],
+    ["，"],
+    ["正在","zhèngzài","đang"],
+    ["联系","liánxì","liên hệ"],
+    ["附近","fùjìn","gần đó"],
+    ["的","de","(trợ từ)"],
+    ["图书馆","túshūguǎn","thư viện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "活动要推迟吗？我已经准备好介绍那几本小说了。",
+   "py": "Huódòng yào tuīchí ma? Wǒ yǐjīng zhǔnbèi hǎo jièshào nà jǐ běn xiǎoshuō le.",
+   "vi": "Có phải dời buổi này lại không? Mình đã sẵn sàng giới thiệu mấy cuốn tiểu thuyết đó rồi.",
+   "tokens": [
+    ["活动","huódòng","hoạt động"],
+    ["要","yào","phải"],
+    ["推迟","tuīchí","dời lại"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我","wǒ","mình"],
+    ["已经","yǐjīng","đã"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["好","hǎo","xong"],
+    ["介绍","jièshào","giới thiệu"],
+    ["那","nà","đó"],
+    ["几","jǐ","mấy"],
+    ["本","běn","(lượng từ sách)"],
+    ["小说","xiǎoshuō","tiểu thuyết"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不用，刚收到回复：图书馆同意借给我们一个房间，并且提供桌椅。",
+   "py": "Bú yòng, gāng shōudào huífù: túshūguǎn tóngyì jiè gěi wǒmen yí ge fángjiān, bìngqiě tígōng zhuōyǐ.",
+   "vi": "Không cần đâu, vừa có trả lời rồi: thư viện đồng ý cho chúng mình mượn một phòng, còn cung cấp cả bàn ghế.",
+   "tokens": [
+    ["不","bú","không"],
+    ["用","yòng","cần"],
+    ["，"],
+    ["刚","gāng","vừa"],
+    ["收到","shōudào","nhận được"],
+    ["回复","huífù","trả lời"],
+    ["："],
+    ["图书馆","túshūguǎn","thư viện"],
+    ["同意","tóngyì","đồng ý"],
+    ["借","jiè","cho mượn"],
+    ["给","gěi","cho"],
+    ["我们","wǒmen","chúng mình"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["房间","fángjiān","phòng"],
+    ["，"],
+    ["并且","bìngqiě","hơn nữa"],
+    ["提供","tígōng","cung cấp"],
+    ["桌椅","zhuōyǐ","bàn ghế"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！不过，换了地方，时间表也得调整吧？",
+   "py": "Tài hǎo le! Búguò, huàn le dìfang, shíjiānbiǎo yě děi tiáozhěng ba?",
+   "vi": "Tốt quá! Nhưng đổi địa điểm rồi thì thời gian biểu cũng phải điều chỉnh nhỉ?",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(cảm thán)"],
+    ["！"],
+    ["不过","búguò","nhưng"],
+    ["，"],
+    ["换","huàn","đổi"],
+    ["了","le","rồi"],
+    ["地方","dìfang","địa điểm"],
+    ["，"],
+    ["时间表","shíjiānbiǎo","thời gian biểu"],
+    ["也","yě","cũng"],
+    ["得","děi","phải"],
+    ["调整","tiáozhěng","điều chỉnh"],
+    ["吧","ba","nhỉ"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，早晨九点开始，下午两点结束。我今晚发详细安排。",
+   "py": "Duì, zǎochen jiǔ diǎn kāishǐ, xiàwǔ liǎng diǎn jiéshù. Wǒ jīnwǎn fā xiángxì ānpái.",
+   "vi": "Đúng, bắt đầu lúc chín giờ sáng, kết thúc lúc hai giờ chiều. Tối nay mình sẽ gửi lịch chi tiết.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["早晨","zǎochen","buổi sáng"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["，"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["两","liǎng","hai"],
+    ["点","diǎn","giờ"],
+    ["结束","jiéshù","kết thúc"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["今晚","jīnwǎn","tối nay"],
+    ["发","fā","gửi"],
+    ["详细","xiángxì","chi tiết"],
+    ["安排","ānpái","lịch sắp xếp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "说不定会有更多人参加，毕竟室内更舒服。",
+   "py": "Shuōbudìng huì yǒu gèng duō rén cānjiā, bìjìng shìnèi gèng shūfu.",
+   "vi": "Biết đâu sẽ có nhiều người tham gia hơn, dù sao ở trong nhà cũng thoải mái hơn.",
+   "tokens": [
+    ["说不定","shuōbudìng","biết đâu"],
+    ["会","huì","sẽ"],
+    ["有","yǒu","có"],
+    ["更","gèng","hơn"],
+    ["多","duō","nhiều"],
+    ["人","rén","người"],
+    ["参加","cānjiā","tham gia"],
+    ["，"],
+    ["毕竟","bìjìng","dù sao"],
+    ["室内","shìnèi","trong nhà"],
+    ["更","gèng","hơn"],
+    ["舒服","shūfu","thoải mái"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "先别增加人数，房间只能坐二十个人，安全最重要。",
+   "py": "Xiān bié zēngjiā rénshù, fángjiān zhǐ néng zuò èrshí ge rén, ānquán zuì zhòngyào.",
+   "vi": "Khoan tăng số người đã, phòng chỉ đủ chỗ cho hai mươi người, an toàn là quan trọng nhất.",
+   "tokens": [
+    ["先","xiān","trước hết"],
+    ["别","bié","đừng"],
+    ["增加","zēngjiā","tăng"],
+    ["人数","rénshù","số người"],
+    ["，"],
+    ["房间","fángjiān","phòng"],
+    ["只","zhǐ","chỉ"],
+    ["能","néng","có thể"],
+    ["坐","zuò","ngồi"],
+    ["二十","èrshí","hai mươi"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["，"],
+    ["安全","ānquán","an toàn"],
+    ["最","zuì","nhất"],
+    ["重要","zhòngyào","quan trọng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "确实。我来通知大家，免得有人跑错地方，感到失望。",
+   "py": "Quèshí. Wǒ lái tōngzhī dàjiā, miǎnde yǒu rén pǎo cuò dìfang, gǎndào shīwàng.",
+   "vi": "Đúng thật. Để mình báo mọi người, tránh có người đến nhầm chỗ rồi thất vọng.",
+   "tokens": [
+    ["确实","quèshí","đúng thật"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["来","lái","để (mình làm)"],
+    ["通知","tōngzhī","thông báo"],
+    ["大家","dàjiā","mọi người"],
+    ["，"],
+    ["免得","miǎnde","để tránh"],
+    ["有","yǒu","có"],
+    ["人","rén","người"],
+    ["跑","pǎo","đến"],
+    ["错","cuò","nhầm"],
+    ["地方","dìfang","địa điểm"],
+    ["，"],
+    ["感到","gǎndào","cảm thấy"],
+    ["失望","shīwàng","thất vọng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，等到地址确认后再发。计划变了，我们也得灵活一点儿。",
+   "py": "Hǎo, děngdào dìzhǐ quèrèn hòu zài fā. Jìhuà biàn le, wǒmen yě děi línghuó yìdiǎnr.",
+   "vi": "Ừ, đợi xác nhận địa chỉ rồi hãy gửi. Kế hoạch thay đổi thì chúng mình cũng phải linh hoạt hơn một chút.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["等到","děngdào","đợi đến khi"],
+    ["地址","dìzhǐ","địa chỉ"],
+    ["确认","quèrèn","xác nhận"],
+    ["后","hòu","sau"],
+    ["再","zài","rồi mới"],
+    ["发","fā","gửi"],
+    ["。"],
+    ["计划","jìhuà","kế hoạch"],
+    ["变","biàn","thay đổi"],
+    ["了","le","rồi"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["也","yě","cũng"],
+    ["得","děi","phải"],
+    ["灵活","línghuó","linh hoạt"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao họ phải đổi địa điểm?",
+   "choices": [
+    "Công viên quá xa",
+    "Dự báo có mưa lớn",
+    "Thư viện mời họ đến",
+    "Số người đăng ký quá đông"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Thư viện đồng ý hỗ trợ những gì?",
+   "choices": [
+    "Sách mới và đồ ăn",
+    "Xe đưa đón và nước uống",
+    "Người giới thiệu sách",
+    "Một phòng và bàn ghế"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buổi trao đổi sách dự kiến bắt đầu và kết thúc lúc nào?",
+   "choices": [
+    "Chín giờ sáng đến hai giờ chiều",
+    "Tám giờ sáng đến mười hai giờ trưa",
+    "Hai giờ đến năm giờ chiều",
+    "Chín giờ sáng đến năm giờ chiều"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Vì sao Lý Na chưa muốn tăng số người tham gia?",
+   "choices": [
+    "Chưa có đủ sách",
+    "Minh chưa chuẩn bị xong",
+    "Phòng chỉ đủ chỗ cho hai mươi người",
+    "Không ai muốn đổi địa điểm"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语＋把＋宾语＋动词＋了",
+   "vi": "Dùng 把 đưa đối tượng lên trước động từ; 了 cho biết việc xử lý đã hoàn tất.",
+   "line": 3
+  },
+  {
+   "zh": "……，并且……",
+   "vi": "Nêu thêm một ý cùng chiều, nhấn mạnh mức bổ sung: hơn nữa, còn…",
+   "line": 5
+  },
+  {
+   "zh": "说不定……",
+   "vi": "Nêu một khả năng chưa chắc chắn: biết đâu, có lẽ…",
+   "line": 8
+  },
+  {
+   "zh": "……，却……",
+   "vi": "Nêu điều trái với dự tính hoặc điều vừa nói: vậy mà, lại…",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "李娜本来想在公园办旧书交流活动，天气预报却说有大雨。她把公园的预约{取消}了，联系了图书馆。图书馆提供房间和桌椅，他们也要{调整}{时间表}。房间只能坐二十个人，所以暂时不{增加}人数。阮明准备在地址确认后{通知}大家。",
+  "vi": "Ban đầu Lý Na định tổ chức buổi trao đổi sách cũ ở công viên, nhưng dự báo có mưa lớn. Cô hủy đặt chỗ ở công viên và liên hệ với thư viện. Thư viện cung cấp phòng cùng bàn ghế, họ cũng cần điều chỉnh thời gian biểu. Phòng chỉ đủ chỗ cho hai mươi người nên tạm thời không tăng số người. Minh định báo mọi người sau khi địa chỉ được xác nhận."
+ }
+}

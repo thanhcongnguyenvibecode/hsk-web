@@ -1,0 +1,375 @@
+{
+ "id": "q4b-15",
+ "scene": "Lý Na vừa nhận được lời mời phỏng vấn cho công việc cuối tuần ở hiệu sách. Minh giúp cô tập giới thiệu bản thân trước buổi phỏng vấn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "我收到书店的短信了，明天下午去面试！",
+   "py": "Wǒ shōudào shūdiàn de duǎnxìn le, míngtiān xiàwǔ qù miànshì!",
+   "vi": "Mình nhận được tin nhắn của hiệu sách rồi, chiều mai đi phỏng vấn!",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["收到","shōudào","nhận được"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["的","de","của"],
+    ["短信","duǎnxìn","tin nhắn"],
+    ["了","le","rồi"],
+    ["，"],
+    ["明天","míngtiān","ngày mai"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["去","qù","đi"],
+    ["面试","miànshì","phỏng vấn"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！你什么时候报名的？",
+   "py": "Tài hǎo le! Nǐ shénme shíhou bàomíng de?",
+   "vi": "Tốt quá! Cậu đăng ký lúc nào vậy?",
+   "tokens": [
+    ["太","tài","thật là"],
+    ["好","hǎo","tốt"],
+    ["了","le","(nhấn mạnh)"],
+    ["！"],
+    ["你","nǐ","cậu"],
+    ["什么","shénme","nào"],
+    ["时候","shíhou","lúc"],
+    ["报名","bàomíng","đăng ký"],
+    ["的","de","(nhấn mạnh thời điểm)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "上周。我在网上填写了资料，还参加了一次笔试。",
+   "py": "Shàng zhōu. Wǒ zài wǎngshàng tiánxiě le zīliào, hái cānjiā le yí cì bǐshì.",
+   "vi": "Tuần trước. Mình điền thông tin trên mạng, còn tham gia một bài thi viết.",
+   "tokens": [
+    ["上","shàng","trước"],
+    ["周","zhōu","tuần"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["在","zài","trên"],
+    ["网上","wǎngshàng","mạng"],
+    ["填写","tiánxiě","điền"],
+    ["了","le","đã"],
+    ["资料","zīliào","thông tin"],
+    ["，"],
+    ["还","hái","còn"],
+    ["参加","cānjiā","tham gia"],
+    ["了","le","đã"],
+    ["一","yí","một"],
+    ["次","cì","lần"],
+    ["笔试","bǐshì","thi viết"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这家书店只招聘毕业生吗？",
+   "py": "Zhè jiā shūdiàn zhǐ zhāopìn bìyèshēng ma?",
+   "vi": "Hiệu sách này chỉ tuyển người đã tốt nghiệp thôi à?",
+   "tokens": [
+    ["这","zhè","này"],
+    ["家","jiā","(lượng từ cửa hàng)"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["只","zhǐ","chỉ"],
+    ["招聘","zhāopìn","tuyển dụng"],
+    ["毕业生","bìyèshēng","người đã tốt nghiệp"],
+    ["吗","ma","à (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不是，也招实习的学生。我想应聘周末的工作，积累一点儿经验。",
+   "py": "Bú shì, yě zhāo shíxí de xuésheng. Wǒ xiǎng yìngpìn zhōumò de gōngzuò, jīlěi yìdiǎnr jīngyàn.",
+   "vi": "Không, cũng nhận sinh viên thực tập. Mình muốn ứng tuyển công việc cuối tuần để tích lũy chút kinh nghiệm.",
+   "tokens": [
+    ["不","bú","không"],
+    ["是","shì","phải"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["招","zhāo","tuyển"],
+    ["实习","shíxí","thực tập"],
+    ["的","de","(nối định ngữ)"],
+    ["学生","xuésheng","sinh viên"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["想","xiǎng","muốn"],
+    ["应聘","yìngpìn","ứng tuyển"],
+    ["周末","zhōumò","cuối tuần"],
+    ["的","de","(nối định ngữ)"],
+    ["工作","gōngzuò","công việc"],
+    ["，"],
+    ["积累","jīlěi","tích lũy"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["经验","jīngyàn","kinh nghiệm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明天由谁来面试你？",
+   "py": "Míngtiān yóu shéi lái miànshì nǐ?",
+   "vi": "Ngày mai ai sẽ phỏng vấn cậu?",
+   "tokens": [
+    ["明天","míngtiān","ngày mai"],
+    ["由","yóu","do"],
+    ["谁","shéi","ai"],
+    ["来","lái","đảm nhận việc"],
+    ["面试","miànshì","phỏng vấn"],
+    ["你","nǐ","cậu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "由书店的负责人来面试。我有点儿紧张，怕答不好。",
+   "py": "Yóu shūdiàn de fùzérén lái miànshì. Wǒ yǒudiǎnr jǐnzhāng, pà dá bu hǎo.",
+   "vi": "Người phụ trách hiệu sách sẽ phỏng vấn. Mình hơi hồi hộp, sợ trả lời không tốt.",
+   "tokens": [
+    ["由","yóu","do"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["的","de","của"],
+    ["负责人","fùzérén","người phụ trách"],
+    ["来","lái","đảm nhận việc"],
+    ["面试","miànshì","phỏng vấn"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["紧张","jǐnzhāng","hồi hộp"],
+    ["，"],
+    ["怕","pà","sợ"],
+    ["答","dá","trả lời"],
+    ["不","bu","không (bổ ngữ khả năng)"],
+    ["好","hǎo","tốt"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "光看别人的答案，不如自己练一遍。来，我当负责人。",
+   "py": "Guāng kàn biérén de dá'àn, bùrú zìjǐ liàn yí biàn. Lái, wǒ dāng fùzérén.",
+   "vi": "Chỉ xem câu trả lời của người khác không bằng tự tập một lượt. Nào, mình đóng vai người phụ trách.",
+   "tokens": [
+    ["光","guāng","chỉ"],
+    ["看","kàn","xem"],
+    ["别人","biérén","người khác"],
+    ["的","de","của"],
+    ["答案","dá'àn","câu trả lời"],
+    ["，"],
+    ["不如","bùrú","không bằng"],
+    ["自己","zìjǐ","bản thân"],
+    ["练","liàn","luyện tập"],
+    ["一","yí","một"],
+    ["遍","biàn","lượt"],
+    ["。"],
+    ["来","lái","nào"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["当","dāng","đóng vai"],
+    ["负责人","fùzérén","người phụ trách"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。我刚才把自我介绍读了读，发现有段经历的时间写错了。",
+   "py": "Hǎo. Wǒ gāngcái bǎ zìwǒ jièshào dú le dú, fāxiàn yǒu duàn jīnglì de shíjiān xiě cuò le.",
+   "vi": "Được. Vừa rồi mình đọc lại phần tự giới thiệu, phát hiện ghi sai thời gian của một trải nghiệm.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["刚才","gāngcái","vừa rồi"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["自我","zìwǒ","bản thân"],
+    ["介绍","jièshào","giới thiệu"],
+    ["读","dú","đọc"],
+    ["了","le","đã"],
+    ["读","dú","đọc lại (lặp động từ)"],
+    ["，"],
+    ["发现","fāxiàn","phát hiện"],
+    ["有","yǒu","có"],
+    ["段","duàn","giai đoạn (lượng từ)"],
+    ["经历","jīnglì","trải nghiệm"],
+    ["的","de","của"],
+    ["时间","shíjiān","thời gian"],
+    ["写","xiě","viết"],
+    ["错","cuò","sai"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就改好再练。说清楚你做过什么，比说得多更重要。",
+   "py": "Nà jiù gǎi hǎo zài liàn. Shuō qīngchu nǐ zuò guo shénme, bǐ shuō de duō gèng zhòngyào.",
+   "vi": "Vậy sửa xong rồi tập. Nói rõ cậu từng làm gì quan trọng hơn nói nhiều.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["就","jiù","thì"],
+    ["改","gǎi","sửa"],
+    ["好","hǎo","xong"],
+    ["再","zài","rồi"],
+    ["练","liàn","luyện tập"],
+    ["。"],
+    ["说","shuō","nói"],
+    ["清楚","qīngchu","rõ ràng"],
+    ["你","nǐ","cậu"],
+    ["做","zuò","làm"],
+    ["过","guo","từng"],
+    ["什么","shénme","gì"],
+    ["，"],
+    ["比","bǐ","so với"],
+    ["说","shuō","nói"],
+    ["得","de","(nối bổ ngữ)"],
+    ["多","duō","nhiều"],
+    ["更","gèng","hơn"],
+    ["重要","zhòngyào","quan trọng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "上次我忘了面试时间，这次我再也不会忘了，已经记在手机里了。",
+   "py": "Shàng cì wǒ wàng le miànshì shíjiān, zhè cì wǒ zài yě bú huì wàng le, yǐjīng jì zài shǒujī lǐ le.",
+   "vi": "Lần trước mình quên giờ phỏng vấn, lần này mình sẽ không quên nữa đâu, đã ghi vào điện thoại rồi.",
+   "tokens": [
+    ["上","shàng","trước"],
+    ["次","cì","lần"],
+    ["我","wǒ","mình"],
+    ["忘","wàng","quên"],
+    ["了","le","đã"],
+    ["面试","miànshì","phỏng vấn"],
+    ["时间","shíjiān","thời gian"],
+    ["，"],
+    ["这","zhè","này"],
+    ["次","cì","lần"],
+    ["我","wǒ","mình"],
+    ["再","zài","lại nữa"],
+    ["也","yě","cũng (nhấn mạnh)"],
+    ["不","bú","không"],
+    ["会","huì","sẽ"],
+    ["忘","wàng","quên"],
+    ["了","le","nữa"],
+    ["，"],
+    ["已经","yǐjīng","đã"],
+    ["记","jì","ghi"],
+    ["在","zài","vào"],
+    ["手机","shǒujī","điện thoại"],
+    ["里","lǐ","trong"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我们开始吧。请介绍一下你自己，以及你想来书店工作的原因。",
+   "py": "Nà wǒmen kāishǐ ba. Qǐng jièshào yíxià nǐ zìjǐ, yǐjí nǐ xiǎng lái shūdiàn gōngzuò de yuányīn.",
+   "vi": "Vậy bắt đầu nhé. Bạn hãy giới thiệu một chút về bản thân và lý do muốn làm việc ở hiệu sách.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["我们","wǒmen","chúng mình"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["请","qǐng","xin mời"],
+    ["介绍","jièshào","giới thiệu"],
+    ["一下","yíxià","một chút"],
+    ["你","nǐ","bạn"],
+    ["自己","zìjǐ","bản thân"],
+    ["，"],
+    ["以及","yǐjí","và"],
+    ["你","nǐ","bạn"],
+    ["想","xiǎng","muốn"],
+    ["来","lái","đến"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["工作","gōngzuò","làm việc"],
+    ["的","de","(nối định ngữ)"],
+    ["原因","yuányīn","lý do"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lý Na được mời đến phỏng vấn khi nào?",
+   "choices": [
+    "Sáng mai",
+    "Chiều mai",
+    "Chiều nay",
+    "Sáng tuần sau"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na đã làm gì trước khi được mời phỏng vấn?",
+   "choices": [
+    "Điền thông tin trên mạng và thi viết",
+    "Làm việc ở hiệu sách một tháng",
+    "Gặp người phụ trách tại nhà",
+    "Nộp bài giới thiệu bằng video"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ai sẽ phỏng vấn Lý Na ở hiệu sách?",
+   "choices": [
+    "Minh",
+    "Một giáo viên",
+    "Một khách hàng",
+    "Người phụ trách hiệu sách"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Để tránh quên giờ phỏng vấn như lần trước, Lý Na đã làm gì?",
+   "choices": [
+    "Nhờ hiệu sách gọi lại",
+    "Đặt vé đến sớm một ngày",
+    "Ghi giờ vào điện thoại",
+    "Nhờ bố mẹ nhắc"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "再也不＋动词……",
+   "vi": "Không bao giờ… nữa: nhấn mạnh sẽ chấm dứt một hành vi hoặc tình trạng.",
+   "line": 10
+  },
+  {
+   "zh": "由＋人＋来＋动词",
+   "vi": "Do ai đảm nhận việc…: 由 giới thiệu người thực hiện.",
+   "line": 6
+  },
+  {
+   "zh": "主语＋把＋宾语＋动词＋了＋动词",
+   "vi": "Đưa tân ngữ lên trước rồi lặp động từ với 了 ở giữa, diễn tả làm thử hoặc làm một chút.",
+   "line": 8
+  },
+  {
+   "zh": "A不如B",
+   "vi": "A không bằng B: so sánh hai sự vật hoặc hai cách làm.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "李娜想{应聘}书店周末的工作。她上周在网上报名，填写资料，还参加了{笔试}。她收到{短信}，明天下午由书店的{负责人}来面试她。她读了读自我介绍，发现有段{经历}的时间写错了。阮明建议她改好再练，陪她练习面试。",
+  "vi": "Lý Na muốn ứng tuyển công việc cuối tuần ở hiệu sách. Tuần trước cô đăng ký trên mạng, điền thông tin và thi viết. Cô nhận được tin nhắn mời chiều mai đến phỏng vấn với người phụ trách hiệu sách. Khi đọc lại phần tự giới thiệu, cô phát hiện ghi sai thời gian của một trải nghiệm. Minh khuyên cô sửa xong rồi tập và giúp cô luyện phỏng vấn."
+ }
+}

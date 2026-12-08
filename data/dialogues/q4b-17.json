@@ -1,0 +1,419 @@
+{
+ "id": "q4b-17",
+ "scene": "Sau giờ làm, Minh thấy Trương Hạo mang vợt đi tập bóng bàn ở trung tâm sinh hoạt gần công ty. Minh muốn đi cùng nhưng còn ngại vì từng bị đau chân khi chạy.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，你背着球拍去哪儿？不是说今天休息吗？",
+   "py": "Zhāng Hào, nǐ bēizhe qiúpāi qù nǎr? Bú shì shuō jīntiān xiūxi ma?",
+   "vi": "Trương Hạo, cậu đeo vợt đi đâu đấy? Chẳng phải cậu nói hôm nay nghỉ sao?",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["背","bēi","đeo trên lưng"],
+    ["着","zhe","(trạng thái đang duy trì)"],
+    ["球拍","qiúpāi","vợt bóng"],
+    ["去","qù","đi"],
+    ["哪儿","nǎr","đâu"],
+    ["？"],
+    ["不","bú","không"],
+    ["是","shì","phải"],
+    ["说","shuō","nói"],
+    ["今天","jīntiān","hôm nay"],
+    ["休息","xiūxi","nghỉ ngơi"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "去操场旁边的活动中心练乒乓球。你还在写报告？你写你的吧。",
+   "py": "Qù cāochǎng pángbiān de huódòng zhōngxīn liàn pīngpāngqiú. Nǐ hái zài xiě bàogào? Nǐ xiě nǐ de ba.",
+   "vi": "Mình đến trung tâm sinh hoạt cạnh sân thể thao tập bóng bàn. Cậu vẫn đang viết báo cáo à? Cậu cứ viết tiếp đi.",
+   "tokens": [
+    ["去","qù","đi"],
+    ["操场","cāochǎng","sân thể thao"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["的","de","(trợ từ)"],
+    ["活动","huódòng","sinh hoạt"],
+    ["中心","zhōngxīn","trung tâm"],
+    ["练","liàn","tập"],
+    ["乒乓球","pīngpāngqiú","bóng bàn"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["还","hái","vẫn"],
+    ["在","zài","đang"],
+    ["写","xiě","viết"],
+    ["报告","bàogào","báo cáo"],
+    ["？"],
+    ["你","nǐ","cậu"],
+    ["写","xiě","viết"],
+    ["你","nǐ","cậu"],
+    ["的","de","(phần của mình)"],
+    ["吧","ba","đi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "快写完了。那儿也有健身房吗？我想下班后运动一下。",
+   "py": "Kuài xiě wán le. Nàr yě yǒu jiànshēnfáng ma? Wǒ xiǎng xiàbān hòu yùndòng yíxià.",
+   "vi": "Sắp viết xong rồi. Ở đó cũng có phòng tập thể dục à? Mình muốn vận động một chút sau giờ làm.",
+   "tokens": [
+    ["快","kuài","sắp"],
+    ["写","xiě","viết"],
+    ["完","wán","xong"],
+    ["了","le","rồi"],
+    ["。"],
+    ["那儿","nàr","ở đó"],
+    ["也","yě","cũng"],
+    ["有","yǒu","có"],
+    ["健身房","jiànshēnfáng","phòng tập thể dục"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我","wǒ","mình"],
+    ["想","xiǎng","muốn"],
+    ["下班","xiàbān","tan làm"],
+    ["后","hòu","sau"],
+    ["运动","yùndòng","vận động"],
+    ["一下","yíxià","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有，设备挺全的。不过我今天只练球，从公司走过去，一来一回只要二十分钟。",
+   "py": "Yǒu, shèbèi tǐng quán de. Búguò wǒ jīntiān zhǐ liàn qiú, cóng gōngsī zǒu guòqu, yì lái yì huí zhǐ yào èrshí fēnzhōng.",
+   "vi": "Có, thiết bị khá đầy đủ. Nhưng hôm nay mình chỉ tập bóng bàn. Đi bộ từ công ty đến đó, cả đi lẫn về chỉ mất hai mươi phút.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["，"],
+    ["设备","shèbèi","thiết bị"],
+    ["挺","tǐng","khá"],
+    ["全","quán","đầy đủ"],
+    ["的","de","(trợ từ)"],
+    ["。"],
+    ["不过","búguò","nhưng"],
+    ["我","wǒ","mình"],
+    ["今天","jīntiān","hôm nay"],
+    ["只","zhǐ","chỉ"],
+    ["练","liàn","tập"],
+    ["球","qiú","bóng"],
+    ["，"],
+    ["从","cóng","từ"],
+    ["公司","gōngsī","công ty"],
+    ["走","zǒu","đi bộ"],
+    ["过去","guòqu","đến đó"],
+    ["，"],
+    ["一","yì","một"],
+    ["来","lái","lượt đi"],
+    ["一","yì","một"],
+    ["回","huí","lượt về"],
+    ["只","zhǐ","chỉ"],
+    ["要","yào","cần"],
+    ["二十","èrshí","hai mươi"],
+    ["分钟","fēnzhōng","phút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "听起来不错。我怕自己动作不准确，会影响你训练。",
+   "py": "Tīng qǐlai búcuò. Wǒ pà zìjǐ dòngzuò bù zhǔnquè, huì yǐngxiǎng nǐ xùnliàn.",
+   "vi": "Nghe được đấy. Mình sợ động tác của mình chưa chuẩn, sẽ ảnh hưởng đến buổi tập của cậu.",
+   "tokens": [
+    ["听","tīng","nghe"],
+    ["起来","qǐlai","có vẻ"],
+    ["不错","búcuò","khá tốt"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["怕","pà","sợ"],
+    ["自己","zìjǐ","bản thân"],
+    ["动作","dòngzuò","động tác"],
+    ["不","bù","không"],
+    ["准确","zhǔnquè","chuẩn xác"],
+    ["，"],
+    ["会","huì","sẽ"],
+    ["影响","yǐngxiǎng","ảnh hưởng"],
+    ["你","nǐ","cậu"],
+    ["训练","xùnliàn","tập luyện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别担心，我也是从头学的。教练昨天还表扬我认真完成了每次训练。",
+   "py": "Bié dānxīn, wǒ yě shì cóngtóu xué de. Jiàoliàn zuótiān hái biǎoyáng wǒ rènzhēn wánchéng le měi cì xùnliàn.",
+   "vi": "Đừng lo, mình cũng học từ đầu mà. Hôm qua huấn luyện viên còn khen mình đã nghiêm túc hoàn thành từng buổi tập.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["担心","dānxīn","lo lắng"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["是","shì","là"],
+    ["从头","cóngtóu","từ đầu"],
+    ["学","xué","học"],
+    ["的","de","(nhấn mạnh)"],
+    ["。"],
+    ["教练","jiàoliàn","huấn luyện viên"],
+    ["昨天","zuótiān","hôm qua"],
+    ["还","hái","còn"],
+    ["表扬","biǎoyáng","khen ngợi"],
+    ["我","wǒ","mình"],
+    ["认真","rènzhēn","nghiêm túc"],
+    ["完成","wánchéng","hoàn thành"],
+    ["了","le","đã"],
+    ["每","měi","mỗi"],
+    ["次","cì","lần"],
+    ["训练","xùnliàn","buổi tập"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你进步真快！我上次跑步伤了脚，现在有点儿怕受伤。",
+   "py": "Nǐ jìnbù zhēn kuài! Wǒ shàng cì pǎobù shāng le jiǎo, xiànzài yǒudiǎnr pà shòushāng.",
+   "vi": "Cậu tiến bộ nhanh thật! Lần trước chạy bộ mình bị đau chân, giờ hơi sợ bị chấn thương.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["进步","jìnbù","tiến bộ"],
+    ["真","zhēn","thật"],
+    ["快","kuài","nhanh"],
+    ["！"],
+    ["我","wǒ","mình"],
+    ["上","shàng","trước"],
+    ["次","cì","lần"],
+    ["跑步","pǎobù","chạy bộ"],
+    ["伤","shāng","làm bị thương"],
+    ["了","le","đã"],
+    ["脚","jiǎo","chân"],
+    ["，"],
+    ["现在","xiànzài","bây giờ"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["怕","pà","sợ"],
+    ["受伤","shòushāng","bị chấn thương"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "连六十岁的新会员都能慢慢学会，更不用说你了。先跟教练学基本动作。",
+   "py": "Lián liùshí suì de xīn huìyuán dōu néng mànmàn xuéhuì, gèng bú yòng shuō nǐ le. Xiān gēn jiàoliàn xué jīběn dòngzuò.",
+   "vi": "Ngay cả hội viên mới sáu mươi tuổi còn dần học được, huống chi là cậu. Trước tiên cứ học động tác cơ bản với huấn luyện viên.",
+   "tokens": [
+    ["连","lián","ngay cả"],
+    ["六十","liùshí","sáu mươi"],
+    ["岁","suì","tuổi"],
+    ["的","de","(trợ từ)"],
+    ["新","xīn","mới"],
+    ["会员","huìyuán","hội viên"],
+    ["都","dōu","còn"],
+    ["能","néng","có thể"],
+    ["慢慢","mànmàn","dần dần"],
+    ["学会","xuéhuì","học được"],
+    ["，"],
+    ["更","gèng","càng"],
+    ["不","bú","không"],
+    ["用","yòng","cần"],
+    ["说","shuō","nói"],
+    ["你","nǐ","cậu"],
+    ["了","le","nữa"],
+    ["。"],
+    ["先","xiān","trước tiên"],
+    ["跟","gēn","với"],
+    ["教练","jiàoliàn","huấn luyện viên"],
+    ["学","xué","học"],
+    ["基本","jīběn","cơ bản"],
+    ["动作","dòngzuò","động tác"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。运动对身体有好处，但我不想只看体重的变化。",
+   "py": "Hǎo. Yùndòng duì shēntǐ yǒu hǎochù, dàn wǒ bù xiǎng zhǐ kàn tǐzhòng de biànhuà.",
+   "vi": "Ừ. Vận động có lợi cho sức khỏe, nhưng mình không muốn chỉ nhìn vào thay đổi cân nặng.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["运动","yùndòng","vận động"],
+    ["对","duì","đối với"],
+    ["身体","shēntǐ","cơ thể"],
+    ["有","yǒu","có"],
+    ["好处","hǎochù","lợi ích"],
+    ["，"],
+    ["但","dàn","nhưng"],
+    ["我","wǒ","mình"],
+    ["不","bù","không"],
+    ["想","xiǎng","muốn"],
+    ["只","zhǐ","chỉ"],
+    ["看","kàn","xem"],
+    ["体重","tǐzhòng","cân nặng"],
+    ["的","de","(trợ từ)"],
+    ["变化","biànhuà","thay đổi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，我现在睡得更好了。我还想参加公司的球队呢。",
+   "py": "Duì, wǒ xiànzài shuì de gèng hǎo le. Wǒ hái xiǎng cānjiā gōngsī de qiúduì ne.",
+   "vi": "Đúng, giờ mình ngủ ngon hơn rồi. Mình còn muốn vào đội bóng của công ty nữa.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["现在","xiànzài","bây giờ"],
+    ["睡","shuì","ngủ"],
+    ["得","de","(trợ từ bổ ngữ)"],
+    ["更","gèng","hơn"],
+    ["好","hǎo","tốt"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["还","hái","còn"],
+    ["想","xiǎng","muốn"],
+    ["参加","cānjiā","tham gia"],
+    ["公司","gōngsī","công ty"],
+    ["的","de","của"],
+    ["球队","qiúduì","đội bóng"],
+    ["呢","ne","nữa đấy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你这么鼓励我，我也想试试。等我十分钟，我们一起走。",
+   "py": "Nǐ zhème gǔlì wǒ, wǒ yě xiǎng shìshi. Děng wǒ shí fēnzhōng, wǒmen yìqǐ zǒu.",
+   "vi": "Cậu động viên thế này làm mình cũng muốn thử. Đợi mình mười phút, rồi cùng đi nhé.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["这么","zhème","như thế này"],
+    ["鼓励","gǔlì","động viên"],
+    ["我","wǒ","mình"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["想","xiǎng","muốn"],
+    ["试试","shìshi","thử xem"],
+    ["。"],
+    ["等","děng","đợi"],
+    ["我","wǒ","mình"],
+    ["十","shí","mười"],
+    ["分钟","fēnzhōng","phút"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["走","zǒu","đi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "行。我先去买两瓶水，今天练半个小时就够了。",
+   "py": "Xíng. Wǒ xiān qù mǎi liǎng píng shuǐ, jīntiān liàn bàn ge xiǎoshí jiù gòu le.",
+   "vi": "Được. Mình đi mua hai chai nước trước, hôm nay tập nửa tiếng là đủ rồi.",
+   "tokens": [
+    ["行","xíng","được"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["先","xiān","trước"],
+    ["去","qù","đi"],
+    ["买","mǎi","mua"],
+    ["两","liǎng","hai"],
+    ["瓶","píng","chai"],
+    ["水","shuǐ","nước"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["练","liàn","tập"],
+    ["半","bàn","nửa"],
+    ["个","ge","(lượng từ)"],
+    ["小时","xiǎoshí","giờ"],
+    ["就","jiù","là"],
+    ["够","gòu","đủ"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo định đi đâu sau giờ làm?",
+   "choices": [
+    "Tập bóng bàn ở trung tâm cạnh sân thể thao",
+    "Xem một giải bóng đá",
+    "Mua thẻ ở phòng tập xa nhà",
+    "Chạy bộ trong công viên"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Đi bộ từ công ty đến trung tâm rồi về mất tổng cộng bao lâu?",
+   "choices": [
+    "Mười phút",
+    "Nửa tiếng",
+    "Hai mươi phút",
+    "Một tiếng"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Huấn luyện viên khen Trương Hạo vì điều gì?",
+   "choices": [
+    "Giành giải trong cuộc thi",
+    "Giảm cân rất nhanh",
+    "Mua thiết bị cho đội",
+    "Nghiêm túc hoàn thành từng buổi tập"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Cuối cùng Minh quyết định làm gì?",
+   "choices": [
+    "Ở lại làm việc cả tối",
+    "Viết xong báo cáo rồi đi cùng sau mười phút",
+    "Đăng ký thi đấu ngay",
+    "Chỉ đến xem và không tập"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你＋动词＋你的吧",
+   "vi": "Bảo người kia cứ tiếp tục việc của họ, không cần bận tâm đến mình.",
+   "line": 1
+  },
+  {
+   "zh": "一A一B",
+   "vi": "Ghép hai hành động tương ứng thành một cặp; 一来一回 là cả lượt đi lẫn lượt về.",
+   "line": 3
+  },
+  {
+   "zh": "主语＋表扬／批评＋宾语1＋动词＋宾语2",
+   "vi": "Khen hoặc phê bình ai vì việc họ làm; người sau 表扬 vừa là tân ngữ vừa thực hiện hành động sau đó.",
+   "line": 5
+  },
+  {
+   "zh": "连……都……，更不用说……了",
+   "vi": "Ngay cả… còn… thì càng không cần nói đến…; nhấn mạnh mức độ tăng tiến.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "张浩下班后去活动中心练{乒乓球}，从公司走过去，一来一回只要二十分钟。阮明担心自己的动作不{准确}，也怕再次{受伤}。张浩说教练{表扬}过他认真完成训练，还鼓励阮明先学基本动作。阮明决定写完报告后跟他一起去，张浩则想以后参加公司的{球队}。",
+  "vi": "Sau giờ làm, Trương Hạo đến trung tâm sinh hoạt tập bóng bàn; đi bộ từ công ty đến đó rồi về chỉ mất hai mươi phút. Minh lo động tác chưa chuẩn và sợ lại bị chấn thương. Trương Hạo kể huấn luyện viên đã khen mình hoàn thành buổi tập nghiêm túc, đồng thời động viên Minh học động tác cơ bản trước. Minh quyết định viết xong báo cáo rồi đi cùng, còn Trương Hạo muốn sau này tham gia đội bóng của công ty."
+ }
+}

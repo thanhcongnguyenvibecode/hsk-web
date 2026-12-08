@@ -160,5 +160,81 @@
     "basedOn": "Q4B-16"
    }
   ]
+ },
+ {
+  "id": "q4b",
+  "title": "Giáo trình 4B",
+  "lessons": [
+   {
+    "id": "q4b-11",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 11 · Bắt đầu học đàn piano",
+    "basedOn": "Q4B-11"
+   },
+   {
+    "id": "q4b-12",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 12 · Bữa cơm đón bố mẹ",
+    "basedOn": "Q4B-12"
+   },
+   {
+    "id": "q4b-13",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 13 · Ảnh cũ đêm Nguyên tiêu",
+    "basedOn": "Q4B-13"
+   },
+   {
+    "id": "q4b-14",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 14 · Có nên mua thêm tất?",
+    "basedOn": "Q4B-14"
+   },
+   {
+    "id": "q4b-15",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Bài 15 · Tập phỏng vấn ở hiệu sách",
+    "basedOn": "Q4B-15"
+   },
+   {
+    "id": "q4b-16",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Bài 16 · Đổi chỗ trao đổi sách",
+    "basedOn": "Q4B-16"
+   },
+   {
+    "id": "q4b-17",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Bài 17 · Rủ bạn tập bóng bàn",
+    "basedOn": "Q4B-17"
+   },
+   {
+    "id": "q4b-18",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Bài 18 · Hẹn giặt đồ tận nhà",
+    "basedOn": "Q4B-18"
+   },
+   {
+    "id": "q4b-19",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Bài 19 · Tập kịch trước buổi diễn",
+    "basedOn": "Q4B-19"
+   },
+   {
+    "id": "q4b-20",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Bài 20 · Chọn chuyến bay đi biển",
+    "basedOn": "Q4B-20"
+   }
+  ]
  }
 ]

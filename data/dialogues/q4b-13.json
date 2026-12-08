@@ -1,0 +1,378 @@
+{
+ "id": "q4b-13",
+ "scene": "Sắp đến Tết Nguyên tiêu, Minh hỏi Trương Hạo về hoạt động trong khu phố. Hai người hẹn mang ảnh cũ tới buổi gặp mặt.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "元宵节快到了，你们这条街道有什么活动？",
+   "py": "Yuánxiāojié kuài dào le, nǐmen zhè tiáo jiēdào yǒu shénme huódòng?",
+   "vi": "Sắp đến Tết Nguyên tiêu rồi, khu phố cậu có hoạt động gì không?",
+   "tokens": [
+    ["元宵节","Yuánxiāojié","Tết Nguyên tiêu"],
+    ["快","kuài","sắp"],
+    ["到","dào","đến"],
+    ["了","le","rồi"],
+    ["，"],
+    ["你们","nǐmen","các cậu"],
+    ["这","zhè","này"],
+    ["条","tiáo","(lượng từ đường phố)"],
+    ["街道","jiēdào","đường phố"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["活动","huódòng","hoạt động"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有一场演出，还请大家带老照片来，聊聊童年的事。",
+   "py": "Yǒu yì chǎng yǎnchū, hái qǐng dàjiā dài lǎo zhàopiàn lái, liáoliao tóngnián de shì.",
+   "vi": "Có một buổi biểu diễn, còn mời mọi người mang ảnh cũ tới để trò chuyện về thời thơ ấu.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["一","yì","một"],
+    ["场","chǎng","buổi (lượng từ)"],
+    ["演出","yǎnchū","buổi biểu diễn"],
+    ["，"],
+    ["还","hái","còn"],
+    ["请","qǐng","mời"],
+    ["大家","dàjiā","mọi người"],
+    ["带","dài","mang"],
+    ["老","lǎo","cũ"],
+    ["照片","zhàopiàn","ảnh"],
+    ["来","lái","đến"],
+    ["，"],
+    ["聊聊","liáoliao","trò chuyện một chút"],
+    ["童年","tóngnián","thời thơ ấu"],
+    ["的","de","của"],
+    ["事","shì","chuyện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "听起来很有意思。你也参加吗？",
+   "py": "Tīng qǐlai hěn yǒu yìsi. Nǐ yě cānjiā ma?",
+   "vi": "Nghe thú vị đấy. Cậu cũng tham gia chứ?",
+   "tokens": [
+    ["听","tīng","nghe"],
+    ["起来","qǐlai","có vẻ"],
+    ["很","hěn","rất"],
+    ["有意思","yǒu yìsi","thú vị"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["也","yě","cũng"],
+    ["参加","cānjiā","tham gia"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然。作为这儿的居民，我负责给大家拍照。",
+   "py": "Dāngrán. Zuòwéi zhèr de jūmín, wǒ fùzé gěi dàjiā pāizhào.",
+   "vi": "Tất nhiên. Là người sống ở đây, mình phụ trách chụp ảnh cho mọi người.",
+   "tokens": [
+    ["当然","dāngrán","tất nhiên"],
+    ["。"],
+    ["作为","zuòwéi","với tư cách là"],
+    ["这儿","zhèr","ở đây"],
+    ["的","de","(nối định ngữ)"],
+    ["居民","jūmín","cư dân"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["负责","fùzé","phụ trách"],
+    ["给","gěi","cho"],
+    ["大家","dàjiā","mọi người"],
+    ["拍照","pāizhào","chụp ảnh"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "去年我也来过，参加的人一年比一年多。",
+   "py": "Qùnián wǒ yě lái guo, cānjiā de rén yì nián bǐ yì nián duō.",
+   "vi": "Năm ngoái mình cũng đến rồi, người tham gia năm sau đông hơn năm trước.",
+   "tokens": [
+    ["去年","qùnián","năm ngoái"],
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["来","lái","đến"],
+    ["过","guo","từng"],
+    ["，"],
+    ["参加","cānjiā","tham gia"],
+    ["的","de","(nối định ngữ)"],
+    ["人","rén","người"],
+    ["一","yì","một"],
+    ["年","nián","năm"],
+    ["比","bǐ","so với"],
+    ["一","yì","một"],
+    ["年","nián","năm"],
+    ["多","duō","nhiều hơn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是啊，今年大约有六十个人。活动六点左右开始，你早点儿来吧。",
+   "py": "Shì a, jīnnián dàyuē yǒu liùshí ge rén. Huódòng liù diǎn zuǒyòu kāishǐ, nǐ zǎo diǎnr lái ba.",
+   "vi": "Đúng vậy, năm nay khoảng sáu mươi người. Hoạt động bắt đầu khoảng sáu giờ, cậu đến sớm chút nhé.",
+   "tokens": [
+    ["是","shì","đúng"],
+    ["啊","a","vậy"],
+    ["，"],
+    ["今年","jīnnián","năm nay"],
+    ["大约","dàyuē","khoảng"],
+    ["有","yǒu","có"],
+    ["六十","liùshí","sáu mươi"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["。"],
+    ["活动","huódòng","hoạt động"],
+    ["六","liù","sáu"],
+    ["点","diǎn","giờ"],
+    ["左右","zuǒyòu","khoảng"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["早","zǎo","sớm"],
+    ["点儿","diǎnr","một chút"],
+    ["来","lái","đến"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。我怎么也没想到，一张老照片能让大家聊那么久。",
+   "py": "Hǎo. Wǒ zěnme yě méi xiǎngdào, yì zhāng lǎo zhàopiàn néng ràng dàjiā liáo nàme jiǔ.",
+   "vi": "Được. Mình chẳng ngờ một tấm ảnh cũ lại có thể khiến mọi người trò chuyện lâu đến vậy.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["怎么","zěnme","thế nào"],
+    ["也","yě","cũng"],
+    ["没","méi","không"],
+    ["想到","xiǎngdào","nghĩ đến"],
+    ["，"],
+    ["一","yì","một"],
+    ["张","zhāng","tấm (lượng từ)"],
+    ["老","lǎo","cũ"],
+    ["照片","zhàopiàn","ảnh"],
+    ["能","néng","có thể"],
+    ["让","ràng","khiến"],
+    ["大家","dàjiā","mọi người"],
+    ["聊","liáo","trò chuyện"],
+    ["那么","nàme","đến vậy"],
+    ["久","jiǔ","lâu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "照片里有很多回忆。去年有位爷爷讲了他小时候过节的故事。",
+   "py": "Zhàopiàn lǐ yǒu hěn duō huíyì. Qùnián yǒu wèi yéye jiǎng le tā xiǎoshíhou guòjié de gùshi.",
+   "vi": "Ảnh chứa nhiều kỷ niệm mà. Năm ngoái có một ông kể chuyện đón lễ hồi nhỏ.",
+   "tokens": [
+    ["照片","zhàopiàn","ảnh"],
+    ["里","lǐ","trong"],
+    ["有","yǒu","có"],
+    ["很","hěn","rất"],
+    ["多","duō","nhiều"],
+    ["回忆","huíyì","kỷ niệm"],
+    ["。"],
+    ["去年","qùnián","năm ngoái"],
+    ["有","yǒu","có"],
+    ["位","wèi","vị (lượng từ kính trọng)"],
+    ["爷爷","yéye","ông lớn tuổi"],
+    ["讲","jiǎng","kể"],
+    ["了","le","đã"],
+    ["他","tā","ông ấy"],
+    ["小时候","xiǎoshíhou","hồi nhỏ"],
+    ["过节","guòjié","đón lễ"],
+    ["的","de","(nối định ngữ)"],
+    ["故事","gùshi","câu chuyện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我还记得！他说一家人团圆，比吃什么美食都重要。",
+   "py": "Wǒ hái jìde! Tā shuō yì jiā rén tuányuán, bǐ chī shénme měishí dōu zhòngyào.",
+   "vi": "Mình còn nhớ! Ông nói cả nhà đoàn tụ quan trọng hơn được ăn bất cứ món ngon nào.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["还","hái","vẫn"],
+    ["记得","jìde","nhớ"],
+    ["！"],
+    ["他","tā","ông ấy"],
+    ["说","shuō","nói"],
+    ["一","yì","một"],
+    ["家","jiā","gia đình"],
+    ["人","rén","người"],
+    ["团圆","tuányuán","đoàn tụ"],
+    ["，"],
+    ["比","bǐ","so với"],
+    ["吃","chī","ăn"],
+    ["什么","shénme","bất cứ… nào"],
+    ["美食","měishí","món ngon"],
+    ["都","dōu","đều"],
+    ["重要","zhòngyào","quan trọng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。保留这些传统很有意义。我们还会准备热汤圆。",
+   "py": "Duì. Bǎoliú zhèxiē chuántǒng hěn yǒu yìyì. Wǒmen hái huì zhǔnbèi rè tāngyuán.",
+   "vi": "Đúng. Giữ những truyền thống này rất có ý nghĩa. Bọn mình còn sẽ chuẩn bị bánh trôi nóng nữa.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["保留","bǎoliú","giữ lại"],
+    ["这些","zhèxiē","những… này"],
+    ["传统","chuántǒng","truyền thống"],
+    ["很","hěn","rất"],
+    ["有","yǒu","có"],
+    ["意义","yìyì","ý nghĩa"],
+    ["。"],
+    ["我们","wǒmen","bọn mình"],
+    ["还","hái","còn"],
+    ["会","huì","sẽ"],
+    ["准备","zhǔnbèi","chuẩn bị"],
+    ["热","rè","nóng"],
+    ["汤圆","tāngyuán","bánh trôi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我带一张全家的照片来，也给大家讲讲越南的节日。",
+   "py": "Nà wǒ dài yì zhāng quánjiā de zhàopiàn lái, yě gěi dàjiā jiǎngjiang Yuènán de jiérì.",
+   "vi": "Vậy mình mang một tấm ảnh cả nhà tới, rồi kể cho mọi người nghe về ngày lễ ở Việt Nam.",
+   "tokens": [
+    ["那","nà","vậy"],
+    ["我","wǒ","mình"],
+    ["带","dài","mang"],
+    ["一","yì","một"],
+    ["张","zhāng","tấm (lượng từ)"],
+    ["全家","quánjiā","cả nhà"],
+    ["的","de","của"],
+    ["照片","zhàopiàn","ảnh"],
+    ["来","lái","đến"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["给","gěi","cho"],
+    ["大家","dàjiā","mọi người"],
+    ["讲讲","jiǎngjiang","kể một chút"],
+    ["越南","Yuènán","Việt Nam"],
+    ["的","de","của"],
+    ["节日","jiérì","ngày lễ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！等演出结束，我们一起吃汤圆，肯定很香。",
+   "py": "Hǎo a! Děng yǎnchū jiéshù, wǒmen yìqǐ chī tāngyuán, kěndìng hěn xiāng.",
+   "vi": "Hay đấy! Đợi biểu diễn xong mình cùng ăn bánh trôi, chắc thơm ngon lắm.",
+   "tokens": [
+    ["好","hǎo","hay"],
+    ["啊","a","đấy"],
+    ["！"],
+    ["等","děng","đợi"],
+    ["演出","yǎnchū","buổi biểu diễn"],
+    ["结束","jiéshù","kết thúc"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["吃","chī","ăn"],
+    ["汤圆","tāngyuán","bánh trôi"],
+    ["，"],
+    ["肯定","kěndìng","chắc chắn"],
+    ["很","hěn","rất"],
+    ["香","xiāng","thơm ngon"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo phụ trách việc gì trong hoạt động?",
+   "choices": [
+    "Nấu bánh trôi",
+    "Hát trên sân khấu",
+    "Bán vé vào cửa",
+    "Chụp ảnh cho mọi người"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Năm nay dự kiến có khoảng bao nhiêu người?",
+   "choices": [
+    "Hai mươi người",
+    "Một trăm người",
+    "Sáu mươi người",
+    "Ba mươi người"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hoạt động bắt đầu vào khoảng mấy giờ?",
+   "choices": [
+    "Năm giờ",
+    "Sáu giờ",
+    "Bảy giờ",
+    "Tám giờ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh định mang gì tới?",
+   "choices": [
+    "Một tấm ảnh cả nhà",
+    "Một hộp bánh trung thu",
+    "Một bộ quần áo biểu diễn",
+    "Một túi nho"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "怎么也没＋动词",
+   "vi": "Dù thế nào cũng không…; với 想到 diễn tả điều hoàn toàn không ngờ tới.",
+   "line": 6
+  },
+  {
+   "zh": "一＋量词＋比＋一＋量词＋形容词",
+   "vi": "Đơn vị sau ngày càng… hơn đơn vị trước, như năm sau đông hơn năm trước.",
+   "line": 4
+  },
+  {
+   "zh": "大约＋数量；数量＋左右",
+   "vi": "Khoảng…: 大约 đứng trước lượng ước tính, 左右 đứng sau; không dùng cả hai cho cùng một lượng.",
+   "line": 5
+  },
+  {
+   "zh": "作为＋身份，……",
+   "vi": "Với tư cách là…: nêu vai trò hoặc tư cách của người thực hiện.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "元宵节快到了，张浩住的街道准备了一场{演出}，还请大家带老照片来聊{童年}的事。张浩负责拍照，今年{大约}有六十个人参加。阮明记得去年的故事，觉得一家人{团圆}很重要。他准备带全家的照片来，也觉得保留传统很有{意义}。",
+  "vi": "Sắp đến Tết Nguyên tiêu, khu phố Trương Hạo ở tổ chức một buổi biểu diễn và mời mọi người mang ảnh cũ đến kể chuyện thời thơ ấu. Trương Hạo phụ trách chụp ảnh, năm nay dự kiến khoảng sáu mươi người tham gia. Minh nhớ câu chuyện năm ngoái và thấy cả nhà đoàn tụ rất quan trọng. Minh định mang ảnh cả nhà tới, đồng thời cũng thấy việc giữ gìn truyền thống rất có ý nghĩa."
+ }
+}
