@@ -1,6 +1,7 @@
 const NS = 'http://www.w3.org/2000/svg';
 const levels = ['chrome', 'card', 'control', 'popover'];
-const targets = '.top, .tabs, #v-home .home-card:nth-child(-n+2)';
+// Home cards hold text right under their top edge; the refracted rim mirrored it as a ghost (2026-12-08).
+const targets = '.top, .tabs';
 const desktop = matchMedia('(min-width: 901px) and (hover: hover) and (pointer: fine)');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const transparency = matchMedia('(prefers-reduced-transparency: reduce)');

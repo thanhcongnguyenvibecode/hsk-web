@@ -126,7 +126,7 @@ Shared surface aliases are implemented by the same rules as the reusable `.glass
 
 Card radius is 28px. Optical defaults: refraction 72, bezel 26px, RGB dispersion .12, light direction −60° (CSS gradient 150°), rim .95, sheen .35, shadow .35. Shadow geometry is held in `--glass-lift`; rim highlights in `--glass-edge`. The CSS backdrop uses fixed colour-field gradients on `body::before`, never fixed background attachment.
 
-`js/glass.js` optionally builds four SVG filters from the tokens and a canvas rounded-edge displacement map. Only desktop Chromium with fine pointer/hover, width ≥901px and no accessibility reductions attaches URL filters, on header, tabs and the first two home cards. Controls and long dictionary/grammar/restore rows never use real blur. Learning and grammar review cards use solid paper with no sheen. No blur is animated.
+`js/glass.js` optionally builds four SVG filters from the tokens and a canvas rounded-edge displacement map. Only desktop Chromium with fine pointer/hover, width ≥901px and no accessibility reductions attaches URL filters, on header and tabs only (home cards dropped: their rim refracted the card text into a ghost). Controls and long dictionary/grammar/restore rows never use real blur. Learning and grammar review cards use solid paper with no sheen. No blur is animated.
 
 No backdrop-filter support or reduced transparency uses `--surface-solid` and removes sheen. Reduced transparency also removes the background fields. Forced colours removes filters/shadows and uses Canvas/CanvasText with real borders. Reduced motion disables transitions, press scaling and optical refraction.
 
