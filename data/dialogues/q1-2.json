@@ -1,0 +1,393 @@
+{
+ "id": "q1-2",
+ "scene": "Minh và Trương Hạo ngồi cùng bàn ở một quán cà phê gần lớp tiếng Trung và làm quen.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你好！我叫阮明。",
+   "py": "Nǐ hǎo! Wǒ jiào Ruǎn Míng.",
+   "vi": "Chào bạn! Mình tên là Minh.",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "xin chào"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "叫",
+     "jiào",
+     "tên là"
+    ],
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Minh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你好，我叫张浩。",
+   "py": "Nǐ hǎo, wǒ jiào Zhāng Hào.",
+   "vi": "Chào bạn, mình tên là Trương Hạo.",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "xin chào"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "叫",
+     "jiào",
+     "tên là"
+    ],
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "请问，你是老师吗？",
+   "py": "Qǐngwèn, nǐ shì lǎoshī ma?",
+   "vi": "Cho mình hỏi, bạn là giáo viên phải không?",
+   "tokens": [
+    [
+     "请问",
+     "qǐngwèn",
+     "xin hỏi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "giáo viên"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不是，我是学生。你呢？",
+   "py": "Bú shì, wǒ shì xuéshēng. Nǐ ne?",
+   "vi": "Không, mình là sinh viên. Còn bạn?",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "学生",
+     "xuéshēng",
+     "sinh viên"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "呢",
+     "ne",
+     "còn… thì sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我也是学生。你认识李娜吗？",
+   "py": "Wǒ yě shì xuéshēng. Nǐ rènshi Lǐ Nà ma?",
+   "vi": "Mình cũng là sinh viên. Bạn có quen Lý Na không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "学生",
+     "xuéshēng",
+     "sinh viên"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "quen biết"
+    ],
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "认识，她是我的同学。",
+   "py": "Rènshi, tā shì wǒ de tóngxué.",
+   "vi": "Có, cô ấy là bạn học của mình.",
+   "tokens": [
+    [
+     "认识",
+     "rènshi",
+     "quen biết"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "同学",
+     "tóngxué",
+     "bạn học"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "很高兴认识你！",
+   "py": "Hěn gāoxìng rènshi nǐ!",
+   "vi": "Rất vui được làm quen với bạn!",
+   "tokens": [
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "vui"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "làm quen với"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我也很高兴！",
+   "py": "Wǒ yě hěn gāoxìng!",
+   "vi": "Mình cũng rất vui!",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "vui"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Người tự giới thiệu đầu tiên tên là gì?",
+   "choices": [
+    "Minh",
+    "Trương Hạo",
+    "Lý Na",
+    "Cô giáo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Trương Hạo là ai?",
+   "choices": [
+    "Giáo viên",
+    "Bác sĩ",
+    "Sinh viên",
+    "Người bán hàng"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh hỏi Trương Hạo có quen ai?",
+   "choices": [
+    "Mẹ của Minh",
+    "Lý Na",
+    "Chị của Minh",
+    "Thầy giáo"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na có quan hệ gì với Trương Hạo?",
+   "choices": [
+    "Chị gái",
+    "Em gái",
+    "Cô giáo",
+    "Bạn học"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语 + 叫 + 名字。",
+   "vi": "Trật tự cơ bản: chủ ngữ + động từ + tân ngữ; 叫 đứng trước tên.",
+   "line": 0
+  },
+  {
+   "zh": "主语 + 认识 + 人。",
+   "vi": "Động từ 认识 đứng sau chủ ngữ, trước người được quen biết; thêm 吗 để hỏi.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明认识张浩。阮明和张浩是{学生}。张浩{认识}李娜，李娜是他的{同学}。阮明和张浩很{高兴}。",
+  "vi": "Minh làm quen với Trương Hạo. Minh và Trương Hạo là sinh viên. Trương Hạo quen Lý Na, cô ấy là bạn học của Hạo. Minh và Hạo đều rất vui."
+ }
+}

@@ -1,0 +1,438 @@
+{
+ "id": "q1-4",
+ "scene": "Minh và Trương Hạo trò chuyện về anh chị em và số người trong gia đình.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，你家有几口人？",
+   "py": "Zhāng Hào, nǐ jiā yǒu jǐ kǒu rén?",
+   "vi": "Trương Hạo, nhà bạn có mấy người?",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "家",
+     "jiā",
+     "gia đình; nhà"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "口",
+     "kǒu",
+     "người (lượng từ thành viên gia đình)"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "五口人。爸爸、妈妈、两个妹妹和我。",
+   "py": "Wǔ kǒu rén. Bàba, māma, liǎng ge mèimei hé wǒ.",
+   "vi": "Năm người. Bố, mẹ, hai em gái và mình.",
+   "tokens": [
+    [
+     "五",
+     "wǔ",
+     "năm"
+    ],
+    [
+     "口",
+     "kǒu",
+     "người (lượng từ thành viên gia đình)"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "。"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "bố"
+    ],
+    [
+     "、"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mẹ"
+    ],
+    [
+     "、"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "个",
+     "ge",
+     "người (lượng từ)"
+    ],
+    [
+     "妹妹",
+     "mèimei",
+     "em gái"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你有哥哥吗？",
+   "py": "Nǐ yǒu gēge ma?",
+   "vi": "Bạn có anh trai không?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "anh trai"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我没有哥哥。你呢？",
+   "py": "Wǒ méiyǒu gēge. Nǐ ne?",
+   "vi": "Mình không có anh trai. Còn bạn?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "anh trai"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "呢",
+     "ne",
+     "còn… thì sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我有一个哥哥。",
+   "py": "Wǒ yǒu yí ge gēge.",
+   "vi": "Mình có một anh trai.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "người (lượng từ)"
+    ],
+    [
+     "哥哥",
+     "gēge",
+     "anh trai"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "他今年多大？",
+   "py": "Tā jīnnián duō dà?",
+   "vi": "Năm nay anh ấy bao nhiêu tuổi?",
+   "tokens": [
+    [
+     "他",
+     "tā",
+     "anh ấy"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "năm nay"
+    ],
+    [
+     "多",
+     "duō",
+     "bao nhiêu (hỏi mức độ)"
+    ],
+    [
+     "大",
+     "dà",
+     "lớn tuổi"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "二十二岁。你的妹妹呢？",
+   "py": "Èrshí'èr suì. Nǐ de mèimei ne?",
+   "vi": "Hai mươi hai tuổi. Còn các em gái của bạn?",
+   "tokens": [
+    [
+     "二十二",
+     "èrshí'èr",
+     "hai mươi hai"
+    ],
+    [
+     "岁",
+     "suì",
+     "tuổi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "妹妹",
+     "mèimei",
+     "em gái"
+    ],
+    [
+     "呢",
+     "ne",
+     "còn… thì sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "一个十岁，一个十二岁。",
+   "py": "Yí ge shí suì, yí ge shí'èr suì.",
+   "vi": "Một em mười tuổi, một em mười hai tuổi.",
+   "tokens": [
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "người (lượng từ)"
+    ],
+    [
+     "十",
+     "shí",
+     "mười"
+    ],
+    [
+     "岁",
+     "suì",
+     "tuổi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "người (lượng từ)"
+    ],
+    [
+     "十二",
+     "shí'èr",
+     "mười hai"
+    ],
+    [
+     "岁",
+     "suì",
+     "tuổi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Gia đình Trương Hạo có mấy người?",
+   "choices": [
+    "Hai người",
+    "Ba người",
+    "Bốn người",
+    "Năm người"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Trương Hạo có anh trai không?",
+   "choices": [
+    "Có một anh trai",
+    "Không có anh trai",
+    "Có hai anh trai",
+    "Có ba anh trai"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Anh trai của Minh năm nay bao nhiêu tuổi?",
+   "choices": [
+    "Mười hai tuổi",
+    "Hai mươi tuổi",
+    "Hai mươi hai tuổi",
+    "Ba mươi hai tuổi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hai em gái của Trương Hạo bao nhiêu tuổi?",
+   "choices": [
+    "Mười tuổi và mười hai tuổi",
+    "Tám tuổi và mười tuổi",
+    "Mười hai tuổi và hai mươi tuổi",
+    "Cả hai đều mười tuổi"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语 + 有／没有 + 人或物。",
+   "vi": "有 biểu thị có người hoặc vật; phủ định bằng 没有, không dùng 不有.",
+   "line": 3
+  },
+  {
+   "zh": "二 + 十 + 二",
+   "vi": "Ghép hàng chục rồi hàng đơn vị để đọc 22; dùng 二 trong số đếm, 两 trước lượng từ như 两个 ở dòng 2.",
+   "line": 6
+  },
+  {
+   "zh": "A……，B呢？",
+   "vi": "Dùng 呢 để hỏi lại người kia cùng một nội dung.",
+   "line": 3
+  },
+  {
+   "zh": "数字 + 个／口 + 名词",
+   "vi": "Số đứng trước lượng từ và danh từ: 两个妹妹; 口 dùng đếm thành viên gia đình.",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "张浩家有{五}口人，他有{两}个{妹妹}，没有{哥哥}。阮明有一个哥哥，今年{二十二}岁。",
+  "vi": "Gia đình Trương Hạo có năm người. Hạo có hai em gái, không có anh trai. Minh có một anh trai, năm nay hai mươi hai tuổi."
+ }
+}

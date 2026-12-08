@@ -1,0 +1,173 @@
+{
+ "id": "q1-11",
+ "scene": "Minh hỏi Trương Hạo về em trai của Hạo và rủ cậu ấy cùng đi mua sách vào buổi chiều.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你弟弟是不是大学生？",
+   "py": "Nǐ dìdi shì bu shì dàxuéshēng?",
+   "vi": "Em trai bạn có phải là sinh viên không?",
+   "tokens": [
+    ["你","nǐ","bạn"],
+    ["弟弟","dìdi","em trai"],
+    ["是","shì","là"],
+    ["不","bu","không (hỏi chính phản)"],
+    ["是","shì","là"],
+    ["大学生","dàxuéshēng","sinh viên đại học"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是，他在大学学医。",
+   "py": "Shì, tā zài dàxué xué yī.",
+   "vi": "Đúng, em mình học y ở trường đại học.",
+   "tokens": [
+    ["是","shì","đúng"],
+    ["，"],
+    ["他","tā","em ấy"],
+    ["在","zài","ở"],
+    ["大学","dàxué","trường đại học"],
+    ["学","xué","học"],
+    ["医","yī","y học"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "他现在忙不忙？",
+   "py": "Tā xiànzài máng bu máng?",
+   "vi": "Bây giờ em ấy có bận không?",
+   "tokens": [
+    ["他","tā","em ấy"],
+    ["现在","xiànzài","bây giờ"],
+    ["忙","máng","bận"],
+    ["不","bu","không (hỏi chính phản)"],
+    ["忙","máng","bận"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "他正在读书呢。",
+   "py": "Tā zhèngzài dúshū ne.",
+   "vi": "Em ấy đang đọc sách.",
+   "tokens": [
+    ["他","tā","em ấy"],
+    ["正在","zhèngzài","đang"],
+    ["读书","dúshū","đọc sách"],
+    ["呢","ne","(nhấn mạnh đang diễn ra)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我下午要去书店。他去不去？",
+   "py": "Wǒ xiàwǔ yào qù shūdiàn. Tā qù bu qù?",
+   "vi": "Chiều nay mình định đi hiệu sách. Em ấy có đi không?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["要","yào","định"],
+    ["去","qù","đi"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["。"],
+    ["他","tā","em ấy"],
+    ["去","qù","đi"],
+    ["不","bu","không (hỏi chính phản)"],
+    ["去","qù","đi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "去。他要买一本书。",
+   "py": "Qù. Tā yào mǎi yì běn shū.",
+   "vi": "Có. Em ấy muốn mua một cuốn sách.",
+   "tokens": [
+    ["去","qù","có đi"],
+    ["。"],
+    ["他","tā","em ấy"],
+    ["要","yào","muốn"],
+    ["买","mǎi","mua"],
+    ["一","yì","một"],
+    ["本","běn","cuốn"],
+    ["书","shū","sách"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Em trai Trương Hạo là ai?",
+   "choices": [
+    "Giáo viên",
+    "Sinh viên đại học",
+    "Bác sĩ đang làm việc",
+    "Nhân viên bán hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Em trai Trương Hạo học ngành gì?",
+   "choices": [
+    "Âm nhạc",
+    "Tiếng Trung",
+    "Máy tính",
+    "Y"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lúc hai người nói chuyện, em trai Trương Hạo đang làm gì?",
+   "choices": [
+    "Đọc sách",
+    "Ngủ",
+    "Lái xe",
+    "Ăn trưa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chiều nay Minh định đi đâu?",
+   "choices": [
+    "Bệnh viện",
+    "Siêu thị",
+    "Hiệu sách",
+    "Rạp chiếu phim"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "是 + 不 + 是……？",
+   "vi": "Lặp động từ với 不 ở giữa để hỏi chính phản; tính từ cũng dùng được, như 忙不忙.",
+   "line": 0
+  },
+  {
+   "zh": "正在 + 动词 + 呢",
+   "vi": "正在 đứng trước động từ để nói việc đang diễn ra; 呢 ở cuối nhấn mạnh trạng thái đó.",
+   "line": 3
+  },
+  {
+   "zh": "要 + 动词",
+   "vi": "要 đứng trước động từ để diễn tả mong muốn hoặc dự định.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "张浩的{弟弟}是{大学生}，在{大学}学{医}。他{正在}读书，下午要和阮明去书店买一本{书}。",
+  "vi": "Em trai Trương Hạo là sinh viên, học y ở trường đại học. Cậu ấy đang đọc sách, buổi chiều sẽ cùng Minh đến hiệu sách mua một cuốn sách."
+ }
+}

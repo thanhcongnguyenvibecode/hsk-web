@@ -1,0 +1,419 @@
+{
+ "id": "q1-7",
+ "scene": "Minh rủ Lý Na đi xem phim. Hai người đối chiếu giờ học để chọn giờ gặp.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，现在几点？",
+   "py": "Lǐ Nà, xiànzài jǐ diǎn?",
+   "vi": "Lý Na, bây giờ mấy giờ rồi?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下午两点十分。",
+   "py": "Xiàwǔ liǎng diǎn shí fēn.",
+   "vi": "Hai giờ mười chiều.",
+   "tokens": [
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "十",
+     "shí",
+     "mười"
+    ],
+    [
+     "分",
+     "fēn",
+     "phút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我们三点去看电影吧。",
+   "py": "Wǒmen sān diǎn qù kàn diànyǐng ba.",
+   "vi": "Ba giờ chúng mình đi xem phim nhé.",
+   "tokens": [
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "电影",
+     "diànyǐng",
+     "phim"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我三点还有课呢。",
+   "py": "Wǒ sān diǎn hái yǒu kè ne.",
+   "vi": "Ba giờ mình vẫn còn có giờ học mà.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn còn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "课",
+     "kè",
+     "giờ học"
+    ],
+    [
+     "呢",
+     "ne",
+     "mà (nhấn mạnh thực tế)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你几点下课？",
+   "py": "Nǐ jǐ diǎn xiàkè?",
+   "vi": "Bạn mấy giờ tan học?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "下课",
+     "xiàkè",
+     "tan học"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "四点半。你下午忙吗？",
+   "py": "Sì diǎn bàn. Nǐ xiàwǔ máng ma?",
+   "vi": "Bốn giờ rưỡi. Chiều nay bạn bận không?",
+   "tokens": [
+    [
+     "四",
+     "sì",
+     "bốn"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "半",
+     "bàn",
+     "rưỡi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "忙",
+     "máng",
+     "bận"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不忙。我们五点见吧。",
+   "py": "Bù máng. Wǒmen wǔ diǎn jiàn ba.",
+   "vi": "Không bận. Chúng mình gặp nhau lúc năm giờ nhé.",
+   "tokens": [
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "忙",
+     "máng",
+     "bận"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "五",
+     "wǔ",
+     "năm"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "见",
+     "jiàn",
+     "gặp"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我们去电影院看电影。",
+   "py": "Hǎo, wǒmen qù diànyǐngyuàn kàn diànyǐng.",
+   "vi": "Được, chúng mình đến rạp xem phim.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được; tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "电影院",
+     "diànyǐngyuàn",
+     "rạp chiếu phim"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "电影",
+     "diànyǐng",
+     "phim"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người muốn cùng làm gì?",
+   "choices": [
+    "Đi mua sữa",
+    "Nấu cơm",
+    "Đi học",
+    "Xem phim"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Lý Na không đi lúc ba giờ?",
+   "choices": [
+    "Còn có giờ học",
+    "Đang đi làm",
+    "Muốn nghỉ ở nhà",
+    "Phải đi siêu thị"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na tan học lúc mấy giờ?",
+   "choices": [
+    "Ba giờ",
+    "Bốn giờ rưỡi",
+    "Năm giờ",
+    "Hai giờ mười"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cuối cùng hai người hẹn gặp lúc nào?",
+   "choices": [
+    "Ba giờ chiều",
+    "Bốn giờ chiều",
+    "Năm giờ chiều",
+    "Sáu giờ tối"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……点……分／……点半",
+   "vi": "Nói giờ rồi phút; 半 sau 点 là rưỡi. Thêm buổi trước giờ để xác định thời gian.",
+   "line": 1
+  },
+  {
+   "zh": "……吧。",
+   "vi": "吧 ở cuối câu làm lời gợi ý hoặc đề nghị nhẹ nhàng.",
+   "line": 6
+  },
+  {
+   "zh": "主语 + 时间 + 副词 + 动词",
+   "vi": "Trạng ngữ đứng trước vị ngữ: 三点 trước 还有课; 还 đứng trước 有.",
+   "line": 3
+  },
+  {
+   "zh": "陈述句 + 呢。",
+   "vi": "呢 cuối câu khẳng định nhấn mạnh một thực tế, ở đây là vẫn còn giờ học.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "李娜下午三点还有{课}。她四点半{下课}，阮明下午不忙。他们五点{见}，去{电影院}看{电影}。",
+  "vi": "Ba giờ chiều Lý Na vẫn còn có giờ học. Cô tan học lúc bốn giờ rưỡi, Minh buổi chiều không bận. Hai người gặp nhau lúc năm giờ rồi đến rạp xem phim."
+ }
+}

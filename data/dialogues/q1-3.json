@@ -1,0 +1,407 @@
+{
+ "id": "q1-3",
+ "scene": "Giờ nghỉ ở lớp tiếng Trung, Minh và Lý Na hỏi thăm quê quán và người dạy Minh.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，你是哪国人？",
+   "py": "Lǐ Nà, nǐ shì nǎ guó rén?",
+   "vi": "Lý Na, bạn là người nước nào?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "哪",
+     "nǎ",
+     "nào"
+    ],
+    [
+     "国",
+     "guó",
+     "nước"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我是中国人。你呢？",
+   "py": "Wǒ shì Zhōngguó rén. Nǐ ne?",
+   "vi": "Mình là người Trung Quốc. Còn bạn?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "呢",
+     "ne",
+     "còn… thì sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我是越南人。",
+   "py": "Wǒ shì Yuènán rén.",
+   "vi": "Mình là người Việt Nam.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你是学生吗？",
+   "py": "Nǐ shì xuéshēng ma?",
+   "vi": "Bạn là sinh viên phải không?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "学生",
+     "xuéshēng",
+     "sinh viên"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是，我学习中文。",
+   "py": "Shì, wǒ xuéxí Zhōngwén.",
+   "vi": "Đúng vậy, mình học tiếng Trung.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "đúng vậy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "学习",
+     "xuéxí",
+     "học"
+    ],
+    [
+     "中文",
+     "Zhōngwén",
+     "tiếng Trung"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你的老师是张浩吗？",
+   "py": "Nǐ de lǎoshī shì Zhāng Hào ma?",
+   "vi": "Thầy của bạn là Trương Hạo phải không?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "thầy giáo"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不是。我的老师是他姐姐。",
+   "py": "Bú shì. Wǒ de lǎoshī shì tā jiějie.",
+   "vi": "Không. Cô giáo của mình là chị gái của Hạo.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "cô giáo"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "他",
+     "tā",
+     "anh ấy"
+    ],
+    [
+     "姐姐",
+     "jiějie",
+     "chị gái"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我认识她，她工作很忙。",
+   "py": "Wǒ rènshi tā, tā gōngzuò hěn máng.",
+   "vi": "Mình quen cô ấy, cô ấy rất bận công việc.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "quen biết"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "công việc"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "忙",
+     "máng",
+     "bận"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lý Na là người nước nào?",
+   "choices": [
+    "Việt Nam",
+    "Thái Lan",
+    "Trung Quốc",
+    "Pháp"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh đang học ngôn ngữ nào?",
+   "choices": [
+    "Tiếng Trung",
+    "Tiếng Pháp",
+    "Tiếng Việt",
+    "Tiếng Thái"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ai là cô giáo của Minh?",
+   "choices": [
+    "Lý Na",
+    "Mẹ của Lý Na",
+    "Em gái của Trương Hạo",
+    "Chị gái của Trương Hạo"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na nói gì về công việc của cô giáo?",
+   "choices": [
+    "Cô đã nghỉ làm",
+    "Cô rất bận",
+    "Cô không bận",
+    "Cô chưa có việc"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语 + 是／不是 + 名词。",
+   "vi": "是 xác nhận danh tính; thêm 不 trước 是 để phủ định.",
+   "line": 6
+  },
+  {
+   "zh": "人 + 的 + 名词",
+   "vi": "的 nối người sở hữu với danh từ; có thể lược 的 trong quan hệ thân thuộc như 他姐姐.",
+   "line": 6
+  },
+  {
+   "zh": "陈述句 + 吗？",
+   "vi": "Thêm 吗 cuối câu trần thuật để hỏi có hay không.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "李娜是{中国}人，阮明是{越南}人。阮明学习{中文}，他的老师是张浩的{姐姐}。李娜认识她，她工作很{忙}。",
+  "vi": "Lý Na là người Trung Quốc, Minh là người Việt Nam. Minh học tiếng Trung, cô giáo của Minh là chị gái của Trương Hạo. Lý Na quen cô ấy; cô rất bận công việc."
+ }
+}

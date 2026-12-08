@@ -1,0 +1,206 @@
+{
+ "id": "q1-13",
+ "scene": "Minh ghé một quán nhỏ ăn sáng. Món Minh hỏi đầu tiên đã hết nên Minh chọn món khác.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "服务员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "我可以在这儿吃早饭吗？",
+   "py": "Wǒ kěyǐ zài zhèr chī zǎofàn ma?",
+   "vi": "Tôi có thể ăn sáng ở đây không?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["可以","kěyǐ","có thể"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["吃","chī","ăn"],
+    ["早饭","zǎofàn","bữa sáng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。您要什么？",
+   "py": "Kěyǐ. Nín yào shénme?",
+   "vi": "Được ạ. Anh muốn dùng gì?",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["。"],
+    ["您","nín","anh"],
+    ["要","yào","muốn dùng"],
+    ["什么","shénme","gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "请给我一个面包。",
+   "py": "Qǐng gěi wǒ yí ge miànbāo.",
+   "vi": "Cho tôi một chiếc bánh mì.",
+   "tokens": [
+    ["请","qǐng","xin"],
+    ["给","gěi","cho"],
+    ["我","wǒ","tôi"],
+    ["一","yí","một"],
+    ["个","ge","chiếc"],
+    ["面包","miànbāo","bánh mì"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对不起，面包没有了。",
+   "py": "Duìbuqǐ, miànbāo méiyǒu le.",
+   "vi": "Xin lỗi anh, bánh mì hết rồi.",
+   "tokens": [
+    ["对不起","duìbuqǐ","xin lỗi"],
+    ["，"],
+    ["面包","miànbāo","bánh mì"],
+    ["没有","méiyǒu","không còn"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我再看一下。那给我两个鸡蛋吧。",
+   "py": "Wǒ zài kàn yíxià. Nà gěi wǒ liǎng ge jīdàn ba.",
+   "vi": "Để tôi xem thêm chút. Vậy cho tôi hai quả trứng gà nhé.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["再","zài","thêm lần nữa"],
+    ["看","kàn","xem"],
+    ["一下","yíxià","một chút"],
+    ["。"],
+    ["那","nà","vậy"],
+    ["给","gěi","cho"],
+    ["我","wǒ","tôi"],
+    ["两","liǎng","hai"],
+    ["个","ge","quả"],
+    ["鸡蛋","jīdàn","trứng gà"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的。您喝什么？",
+   "py": "Hǎo de. Nín hē shénme?",
+   "vi": "Vâng. Anh uống gì ạ?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["的","de","(trợ từ xác nhận)"],
+    ["。"],
+    ["您","nín","anh"],
+    ["喝","hē","uống"],
+    ["什么","shénme","gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "一杯茶。鸡蛋多少钱一个？",
+   "py": "Yì bēi chá. Jīdàn duōshao qián yí ge?",
+   "vi": "Một cốc trà. Trứng gà bao nhiêu tiền một quả?",
+   "tokens": [
+    ["一","yì","một"],
+    ["杯","bēi","cốc"],
+    ["茶","chá","trà"],
+    ["。"],
+    ["鸡蛋","jīdàn","trứng gà"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["一","yí","một"],
+    ["个","ge","quả"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "两块钱一个。",
+   "py": "Liǎng kuài qián yí ge.",
+   "vi": "Hai tệ một quả.",
+   "tokens": [
+    ["两","liǎng","hai"],
+    ["块","kuài","tệ"],
+    ["钱","qián","tiền"],
+    ["一","yí","một"],
+    ["个","ge","quả"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Quán đã hết món gì?",
+   "choices": [
+    "Trà",
+    "Trứng gà",
+    "Bánh mì",
+    "Sủi cảo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh đổi sang gọi bao nhiêu quả trứng gà?",
+   "choices": [
+    "Hai quả",
+    "Một quả",
+    "Ba quả",
+    "Bốn quả"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Minh chọn đồ uống gì?",
+   "choices": [
+    "Nước nóng",
+    "Sữa",
+    "Cà phê",
+    "Trà"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Một quả trứng gà giá bao nhiêu?",
+   "choices": [
+    "Một tệ",
+    "Hai tệ",
+    "Ba tệ",
+    "Bốn tệ"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "可以 + 动词",
+   "vi": "Dùng 可以 để hỏi hoặc nói việc có được phép làm hay không.",
+   "line": 0
+  },
+  {
+   "zh": "动词 + 一下",
+   "vi": "一下 sau động từ diễn tả làm thử hoặc làm trong thời gian ngắn.",
+   "line": 4
+  },
+  {
+   "zh": "给 + 人 + 东西",
+   "vi": "给 nhận hai tân ngữ: người nhận trước, vật được đưa sau.",
+   "line": 2
+  }
+ ],
+ "retell": {
+  "zh": "阮明在小店吃{早饭}。他想吃{面包}，面包没有了。他再看{一下}，要两个{鸡蛋}和一杯{茶}。鸡蛋两块钱一个。",
+  "vi": "Minh ăn sáng ở quán nhỏ. Minh muốn ăn bánh mì nhưng bánh mì đã hết. Minh xem thêm một chút rồi gọi hai quả trứng gà và một cốc trà. Trứng gà giá hai tệ một quả."
+ }
+}

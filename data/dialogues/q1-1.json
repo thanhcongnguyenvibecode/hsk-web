@@ -1,0 +1,289 @@
+{
+ "id": "q1-1",
+ "scene": "Ở cửa lớp, Minh gặp cô giáo để nhận lại quyển sách.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "老师",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "老师，您好！",
+   "py": "Lǎoshī, nín hǎo!",
+   "vi": "Em chào cô ạ!",
+   "tokens": [
+    [
+     "老师",
+     "lǎoshī",
+     "cô giáo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "cô (kính trọng)"
+    ],
+    [
+     "好",
+     "hǎo",
+     "khỏe; tốt (dùng để chào)"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "阮明，你好！",
+   "py": "Ruǎn Míng, nǐ hǎo!",
+   "vi": "Chào Minh!",
+   "tokens": [
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Minh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你好",
+     "nǐ hǎo",
+     "xin chào"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这是我的书吗？",
+   "py": "Zhè shì wǒ de shū ma?",
+   "vi": "Đây là sách của em phải không ạ?",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "吗",
+     "ma",
+     "phải không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是，你的书。",
+   "py": "Shì, nǐ de shū.",
+   "vi": "Đúng rồi, sách của em.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "đúng vậy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢老师！",
+   "py": "Xièxie lǎoshī!",
+   "vi": "Em cảm ơn cô!",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "cô giáo"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不客气。",
+   "py": "Bú kèqi.",
+   "vi": "Không có gì.",
+   "tokens": [
+    [
+     "不客气",
+     "bú kèqi",
+     "không có gì"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "老师，再见！",
+   "py": "Lǎoshī, zàijiàn!",
+   "vi": "Em chào cô, em về ạ!",
+   "tokens": [
+    [
+     "老师",
+     "lǎoshī",
+     "cô giáo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再见",
+     "zàijiàn",
+     "tạm biệt"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "再见！",
+   "py": "Zàijiàn!",
+   "vi": "Chào em!",
+   "tokens": [
+    [
+     "再见",
+     "zàijiàn",
+     "tạm biệt"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh chào ai ở đầu cuộc trò chuyện?",
+   "choices": [
+    "Mẹ",
+    "Cô giáo",
+    "Bạn cùng phòng",
+    "Người bán hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh hỏi về đồ vật nào?",
+   "choices": [
+    "Điện thoại",
+    "Máy tính",
+    "Cốc",
+    "Quyển sách"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Quyển sách là của ai?",
+   "choices": [
+    "Minh",
+    "Cô giáo",
+    "Lý Na",
+    "Trương Hạo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cô giáo đáp lại lời cảm ơn thế nào?",
+   "choices": [
+    "Xin lỗi",
+    "Hẹn ngày mai",
+    "Không có gì",
+    "Chúc ngủ ngon"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你好！／您好！",
+   "vi": "Chào bằng 你好; dùng 您好 với người cần thể hiện sự kính trọng.",
+   "line": 0
+  },
+  {
+   "zh": "谢谢……！",
+   "vi": "Cảm ơn người được nhắc tới sau 谢谢.",
+   "line": 4
+  },
+  {
+   "zh": "不客气。",
+   "vi": "Đáp lại lời cảm ơn: không có gì.",
+   "line": 5
+  },
+  {
+   "zh": "……，再见！",
+   "vi": "Gọi người nghe rồi nói lời tạm biệt.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明对{老师}说：“您好！”老师说：“{你好}！”这是阮明的书。阮明说：“{谢谢}老师！”老师说：“{不客气}。”他们说{再见}。",
+  "vi": "Minh kính cẩn chào cô giáo, cô chào lại Minh. Đây là quyển sách của Minh. Minh cảm ơn cô, cô đáp không có gì. Hai cô trò chào tạm biệt."
+ }
+}

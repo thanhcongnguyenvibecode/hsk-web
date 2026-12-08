@@ -1,0 +1,182 @@
+{
+ "id": "q1-14",
+ "scene": "Buổi chiều, Trương Hạo hỏi Minh về buổi học tiếng Trung. Hai người kể những việc mình đã làm trong ngày.",
+ "speakers": {
+  "A": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "B": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你上午上课了吗？",
+   "py": "Nǐ shàngwǔ shàngkè le ma?",
+   "vi": "Sáng nay bạn có đi học không?",
+   "tokens": [
+    ["你","nǐ","bạn"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["上课","shàngkè","vào học"],
+    ["了","le","(việc đã xảy ra)"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "上了。我写了五个汉字。",
+   "py": "Shàng le. Wǒ xiě le wǔ ge Hànzì.",
+   "vi": "Có. Mình đã viết năm chữ Hán.",
+   "tokens": [
+    ["上","shàng","học (lược 课)"],
+    ["了","le","đã"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["写","xiě","viết"],
+    ["了","le","(hành động hoàn thành)"],
+    ["五","wǔ","năm"],
+    ["个","ge","(lượng từ)"],
+    ["汉字","Hànzì","chữ Hán"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这些字你都会写吗？",
+   "py": "Zhèxiē zì nǐ dōu huì xiě ma?",
+   "vi": "Bạn biết viết tất cả những chữ này chứ?",
+   "tokens": [
+    ["这些","zhèxiē","những... này"],
+    ["字","zì","chữ"],
+    ["你","nǐ","bạn"],
+    ["都","dōu","đều"],
+    ["会","huì","biết"],
+    ["写","xiě","viết"],
+    ["吗","ma","chứ (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "都会。中午我还读了书。",
+   "py": "Dōu huì. Zhōngwǔ wǒ hái dú le shū.",
+   "vi": "Mình biết viết hết. Buổi trưa mình còn đọc sách nữa.",
+   "tokens": [
+    ["都","dōu","tất cả"],
+    ["会","huì","biết"],
+    ["。"],
+    ["中午","zhōngwǔ","buổi trưa"],
+    ["我","wǒ","mình"],
+    ["还","hái","còn"],
+    ["读","dú","đọc"],
+    ["了","le","(hành động hoàn thành)"],
+    ["书","shū","sách"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我中午没读书。我听了中文歌。",
+   "py": "Wǒ zhōngwǔ méi dúshū. Wǒ tīng le Zhōngwén gē.",
+   "vi": "Trưa nay mình không đọc sách. Mình đã nghe nhạc tiếng Trung.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["中午","zhōngwǔ","buổi trưa"],
+    ["没","méi","đã không"],
+    ["读书","dúshū","đọc sách"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["听","tīng","nghe"],
+    ["了","le","(hành động hoàn thành)"],
+    ["中文","Zhōngwén","tiếng Trung"],
+    ["歌","gē","bài hát"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我也爱听。我们明天听吧。",
+   "py": "Wǒ yě ài tīng. Wǒmen míngtiān tīng ba.",
+   "vi": "Mình cũng thích nghe. Mai chúng mình nghe nhé.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["爱","ài","thích"],
+    ["听","tīng","nghe"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["明天","míngtiān","ngày mai"],
+    ["听","tīng","nghe"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Sáng nay Minh đã viết bao nhiêu chữ Hán?",
+   "choices": [
+    "Ba chữ",
+    "Năm chữ",
+    "Hai chữ",
+    "Mười chữ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh biết viết những chữ vừa học đến mức nào?",
+   "choices": [
+    "Chưa biết viết chữ nào",
+    "Chỉ biết viết một chữ",
+    "Biết viết tất cả",
+    "Chỉ biết viết hai chữ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Buổi trưa Minh đã làm gì?",
+   "choices": [
+    "Đi mua sách",
+    "Ngủ",
+    "Xem phim",
+    "Đọc sách"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Buổi trưa Trương Hạo đã làm gì?",
+   "choices": [
+    "Nghe nhạc tiếng Trung",
+    "Đọc sách",
+    "Đi học",
+    "Mua đồ"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "动词 + 了 + 宾语",
+   "vi": "了 sau động từ đánh dấu hành động đã xảy ra hoặc hoàn thành; phủ định dùng 没 + động từ.",
+   "line": 1
+  },
+  {
+   "zh": "读书 → 读 + 了 + 书",
+   "vi": "Với từ ly hợp, có thể chèn 了 giữa phần động từ và tân ngữ; 读书 thành 读了书.",
+   "line": 3
+  },
+  {
+   "zh": "……都 + 谓语",
+   "vi": "都 đứng trước vị ngữ, bao quát toàn bộ đối tượng đã nêu.",
+   "line": 2
+  }
+ ],
+ "retell": {
+  "zh": "阮明上午上了课，写了五个{汉字}。这些字他{都}会写。他{中午}读了{书}。张浩没读书，他{听}了中文歌。",
+  "vi": "Buổi sáng Minh đã đi học và viết năm chữ Hán. Minh biết viết tất cả những chữ này. Buổi trưa Minh đọc sách. Trương Hạo không đọc sách mà nghe nhạc tiếng Trung."
+ }
+}

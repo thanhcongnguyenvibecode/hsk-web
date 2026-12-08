@@ -1,0 +1,394 @@
+{
+ "id": "q1-6",
+ "scene": "Trương Hạo định mua bữa tối cho mình và mẹ. Minh gặp Hạo trước nhà và muốn đi cùng.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，你去哪儿？",
+   "py": "Zhāng Hào, nǐ qù nǎr?",
+   "vi": "Trương Hạo, bạn đi đâu thế?",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我去超市买晚饭。",
+   "py": "Wǒ qù chāoshì mǎi wǎnfàn.",
+   "vi": "Mình đi siêu thị mua đồ ăn tối.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "超市",
+     "chāoshì",
+     "siêu thị"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "晚饭",
+     "wǎnfàn",
+     "bữa tối"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你想吃什么？",
+   "py": "Nǐ xiǎng chī shénme?",
+   "vi": "Bạn muốn ăn gì?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我想吃包子。妈妈想吃米饭。",
+   "py": "Wǒ xiǎng chī bāozi. Māma xiǎng chī mǐfàn.",
+   "vi": "Mình muốn ăn bánh bao. Mẹ mình muốn ăn cơm.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "包子",
+     "bāozi",
+     "bánh bao"
+    ],
+    [
+     "。"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mẹ"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "cơm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我也想买些东西。",
+   "py": "Wǒ yě xiǎng mǎi xiē dōngxi.",
+   "vi": "Mình cũng muốn mua ít đồ.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "些",
+     "xiē",
+     "một ít"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "đồ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。我们怎么去？",
+   "py": "Hǎo. Wǒmen zěnme qù?",
+   "vi": "Được. Chúng mình đi bằng gì?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được; tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "bằng cách nào"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "坐出租车去吧。",
+   "py": "Zuò chūzūchē qù ba.",
+   "vi": "Đi taxi nhé.",
+   "tokens": [
+    [
+     "坐",
+     "zuò",
+     "đi (bằng phương tiện)"
+    ],
+    [
+     "出租车",
+     "chūzūchē",
+     "taxi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我还想买些牛奶。",
+   "py": "Hǎo, wǒ hái xiǎng mǎi xiē niúnǎi.",
+   "vi": "Được, mình còn muốn mua ít sữa nữa.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được; tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "些",
+     "xiē",
+     "một ít"
+    ],
+    [
+     "牛奶",
+     "niúnǎi",
+     "sữa bò"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo định đi đâu mua bữa tối?",
+   "choices": [
+    "Nhà hàng",
+    "Trường học",
+    "Siêu thị",
+    "Hiệu sách"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trương Hạo muốn ăn gì?",
+   "choices": [
+    "Mì sợi",
+    "Cơm",
+    "Sủi cảo",
+    "Bánh bao"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Mẹ của Trương Hạo muốn ăn gì?",
+   "choices": [
+    "Cơm",
+    "Bánh bao",
+    "Mì sợi",
+    "Sủi cảo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hai người chọn cách đi nào?",
+   "choices": [
+    "Đi bộ",
+    "Đi taxi",
+    "Đi xe đạp",
+    "Đi xe buýt"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "主语 + 想 + 动词。",
+   "vi": "想 đứng trước động từ để nói mong muốn hoặc dự định.",
+   "line": 3
+  },
+  {
+   "zh": "去 + 地点 + 动词 + 宾语",
+   "vi": "Câu liên động: đi đến một nơi để làm việc gì.",
+   "line": 1
+  },
+  {
+   "zh": "坐 + 交通工具 + 去",
+   "vi": "Câu liên động: nêu phương tiện rồi nói hành động đi.",
+   "line": 6
+  },
+  {
+   "zh": "主语 + 怎么 + 动词？",
+   "vi": "怎么 đứng trước động từ để hỏi cách làm hoặc cách di chuyển.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "张浩想去{超市}买晚饭。他想吃{包子}，妈妈想吃{米饭}。阮明也想买些东西。他们坐{出租车}去。张浩还想买些{牛奶}。",
+  "vi": "Trương Hạo muốn đi siêu thị mua bữa tối. Hạo muốn ăn bánh bao, mẹ muốn ăn cơm. Minh cũng muốn mua ít đồ. Hai người đi taxi. Hạo còn muốn mua ít sữa."
+ }
+}

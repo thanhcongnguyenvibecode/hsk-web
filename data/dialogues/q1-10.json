@@ -1,0 +1,200 @@
+{
+ "id": "q1-10",
+ "scene": "Minh chọn hai chiếc cốc ở cửa hàng và hỏi giá từng loại.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "售货员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "这边的杯子多少钱一个？",
+   "py": "Zhèbian de bēizi duōshao qián yí ge?",
+   "vi": "Cốc bên này bao nhiêu tiền một chiếc?",
+   "tokens": [
+    ["这边","zhèbian","bên này"],
+    ["的","de","(trợ từ)"],
+    ["杯子","bēizi","cốc"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["一","yí","một"],
+    ["个","ge","chiếc"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "八块五毛一个。",
+   "py": "Bā kuài wǔ máo yí ge.",
+   "vi": "Tám tệ rưỡi một chiếc.",
+   "tokens": [
+    ["八","bā","tám"],
+    ["块","kuài","tệ"],
+    ["五","wǔ","năm"],
+    ["毛","máo","hào (0,1 tệ)"],
+    ["一","yí","một"],
+    ["个","ge","chiếc"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那些呢？",
+   "py": "Nàxiē ne?",
+   "vi": "Còn những chiếc kia thì sao?",
+   "tokens": [
+    ["那些","nàxiē","những chiếc kia"],
+    ["呢","ne","thì sao"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "六块一个，很便宜。",
+   "py": "Liù kuài yí ge, hěn piányi.",
+   "vi": "Sáu tệ một chiếc, rẻ lắm.",
+   "tokens": [
+    ["六","liù","sáu"],
+    ["块","kuài","tệ"],
+    ["一","yí","một"],
+    ["个","ge","chiếc"],
+    ["，"],
+    ["很","hěn","rất"],
+    ["便宜","piányi","rẻ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我想买两个。这个怎么样？",
+   "py": "Wǒ xiǎng mǎi liǎng ge. Zhège zěnmeyàng?",
+   "vi": "Tôi muốn mua hai chiếc. Chiếc này thế nào?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["两","liǎng","hai"],
+    ["个","ge","chiếc"],
+    ["。"],
+    ["这个","zhège","chiếc này"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "很好看，也不贵。",
+   "py": "Hěn hǎokàn, yě bú guì.",
+   "vi": "Đẹp lắm, cũng không đắt.",
+   "tokens": [
+    ["很","hěn","rất"],
+    ["好看","hǎokàn","đẹp"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["不","bú","không"],
+    ["贵","guì","đắt"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我买两个六块的。",
+   "py": "Hǎo, wǒ mǎi liǎng ge liù kuài de.",
+   "vi": "Được, tôi mua hai chiếc loại sáu tệ.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["买","mǎi","mua"],
+    ["两","liǎng","hai"],
+    ["个","ge","chiếc"],
+    ["六","liù","sáu"],
+    ["块","kuài","tệ"],
+    ["的","de","loại (lược danh từ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "一共十二块钱。",
+   "py": "Yígòng shí'èr kuài qián.",
+   "vi": "Tổng cộng mười hai tệ.",
+   "tokens": [
+    ["一共","yígòng","tổng cộng"],
+    ["十二","shí'èr","mười hai"],
+    ["块","kuài","tệ"],
+    ["钱","qián","tiền"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Loại cốc Minh hỏi đầu tiên giá bao nhiêu một chiếc?",
+   "choices": [
+    "Sáu tệ",
+    "Mười hai tệ",
+    "Tám tệ rưỡi",
+    "Năm tệ rưỡi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Người bán nhận xét chiếc cốc Minh hỏi ý kiến thế nào?",
+   "choices": [
+    "Đẹp và không đắt",
+    "Đẹp nhưng đắt",
+    "Quá nhỏ",
+    "Không đẹp"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Minh quyết định mua bao nhiêu chiếc cốc?",
+   "choices": [
+    "Một chiếc",
+    "Bốn chiếc",
+    "Ba chiếc",
+    "Hai chiếc"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Tổng số tiền Minh phải trả là bao nhiêu?",
+   "choices": [
+    "Sáu tệ",
+    "Mười hai tệ",
+    "Mười bảy tệ",
+    "Tám tệ rưỡi"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "数词 + 块 + 数词 + 毛",
+   "vi": "Nói giá theo thứ tự tệ rồi hào; 八块五毛 là 8,5 tệ.",
+   "line": 1
+  },
+  {
+   "zh": "（主语）+ 很／不 + 形容词",
+   "vi": "Tính từ làm vị ngữ, không cần 是; có thể thêm 很 hoặc 不.",
+   "line": 5
+  },
+  {
+   "zh": "……怎么样？",
+   "vi": "Hỏi ý kiến hoặc đánh giá về một người hay một vật.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明想买{杯子}。这边的八块五毛一个，那些六{块}一个，很{便宜}。售货员说杯子很好看，也不{贵}。阮明买两个六块的，{一共}十二块钱。",
+  "vi": "Minh muốn mua cốc. Loại bên này tám tệ rưỡi một chiếc, loại bên kia sáu tệ một chiếc, rất rẻ. Người bán nói cốc đẹp và không đắt. Minh mua hai chiếc loại sáu tệ, tổng cộng mười hai tệ."
+ }
+}

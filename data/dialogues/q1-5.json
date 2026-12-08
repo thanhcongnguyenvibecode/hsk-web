@@ -1,0 +1,415 @@
+{
+ "id": "q1-5",
+ "scene": "Vào một ngày Chủ nhật, Minh sang nhà Lý Na; hai người bàn chuyện tự nấu ăn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，今天几月几号？",
+   "py": "Lǐ Nà, jīntiān jǐ yuè jǐ hào?",
+   "vi": "Lý Na, hôm nay là ngày mấy tháng mấy?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "月",
+     "yuè",
+     "tháng"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "号",
+     "hào",
+     "ngày"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "今天十二月六号，星期日。",
+   "py": "Jīntiān shí'èr yuè liù hào, xīngqīrì.",
+   "vi": "Hôm nay là ngày sáu tháng mười hai, Chủ nhật.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "十二",
+     "shí'èr",
+     "mười hai"
+    ],
+    [
+     "月",
+     "yuè",
+     "tháng"
+    ],
+    [
+     "六",
+     "liù",
+     "sáu"
+    ],
+    [
+     "号",
+     "hào",
+     "ngày"
+    ],
+    [
+     "，"
+    ],
+    [
+     "星期日",
+     "xīngqīrì",
+     "Chủ nhật"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你今天休息吗？",
+   "py": "Nǐ jīntiān xiūxi ma?",
+   "vi": "Hôm nay bạn được nghỉ à?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "休息",
+     "xiūxi",
+     "nghỉ"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "休息。我想做饭。",
+   "py": "Xiūxi. Wǒ xiǎng zuò fàn.",
+   "vi": "Được nghỉ. Mình muốn nấu ăn.",
+   "tokens": [
+    [
+     "休息",
+     "xiūxi",
+     "nghỉ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "做饭",
+     "zuò fàn",
+     "nấu ăn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你会做饺子吗？",
+   "py": "Nǐ huì zuò jiǎozi ma?",
+   "vi": "Bạn biết làm sủi cảo không?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "会",
+     "huì",
+     "biết (kỹ năng)"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "会。我还会做面条儿。",
+   "py": "Huì. Wǒ hái huì zuò miàntiaor.",
+   "vi": "Biết chứ. Mình còn biết làm mì nữa.",
+   "tokens": [
+    [
+     "会",
+     "huì",
+     "biết (kỹ năng)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "会",
+     "huì",
+     "biết (kỹ năng)"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "面条儿",
+     "miàntiaor",
+     "mì sợi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我不会做饺子。我会做菜。",
+   "py": "Wǒ bú huì zuò jiǎozi. Wǒ huì zuò cài.",
+   "vi": "Mình không biết làm sủi cảo. Mình biết nấu các món ăn.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "会",
+     "huì",
+     "biết (kỹ năng)"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm; nấu"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "会",
+     "huì",
+     "biết (kỹ năng)"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm; nấu"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我们做饺子和菜。",
+   "py": "Hǎo, wǒmen zuò jiǎozi hé cài.",
+   "vi": "Được, mình cùng làm sủi cảo và nấu thêm món ăn nhé.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được; tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm; nấu"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hôm nay là ngày nào?",
+   "choices": [
+    "Ngày mười hai tháng sáu",
+    "Ngày sáu tháng mười hai",
+    "Ngày sáu tháng hai",
+    "Ngày hai tháng sáu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hôm nay là thứ mấy?",
+   "choices": [
+    "Chủ nhật",
+    "Thứ hai",
+    "Thứ sáu",
+    "Thứ bảy"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ngoài sủi cảo, Lý Na còn biết làm gì?",
+   "choices": [
+    "Bánh bao",
+    "Bánh ngọt",
+    "Kem",
+    "Mì sợi"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh chưa biết làm món nào?",
+   "choices": [
+    "Món rau",
+    "Mì sợi",
+    "Sủi cảo",
+    "Cơm rang"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……月……号，星期……",
+   "vi": "Nói thời gian từ đơn vị lớn đến nhỏ: tháng rồi ngày, sau đó có thể thêm thứ.",
+   "line": 1
+  },
+  {
+   "zh": "今天 + 日期。",
+   "vi": "Cụm danh từ chỉ ngày làm vị ngữ, không cần 是 sau 今天.",
+   "line": 1
+  },
+  {
+   "zh": "主语 + 会／不会 + 动词。",
+   "vi": "会 nói kỹ năng đã học được; 不会 là chưa biết làm.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "十二月六号是{星期日}。李娜{休息}，她会{做饭}，会做{饺子}和面条儿。阮明会做{菜}，他们一起做饭。",
+  "vi": "Ngày sáu tháng mười hai là Chủ nhật. Lý Na được nghỉ; cô biết nấu ăn, biết làm sủi cảo và mì. Minh biết nấu các món ăn, hai người cùng vào bếp."
+ }
+}

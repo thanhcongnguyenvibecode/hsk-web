@@ -1,0 +1,430 @@
+{
+ "id": "q1-8",
+ "scene": "Minh ở trường, mượn điện thoại gọi Lý Na để hỏi chiếc điện thoại bỏ quên ở nhà cô.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，我的手机在你家吗？",
+   "py": "Lǐ Nà, wǒ de shǒujī zài nǐ jiā ma?",
+   "vi": "Lý Na, điện thoại của mình có ở nhà bạn không?",
+   "tokens": [
+    [
+     "李娜",
+     "Lǐ Nà",
+     "Lý Na"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại di động"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "家",
+     "jiā",
+     "nhà"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "在。手机在房间的桌子上。",
+   "py": "Zài. Shǒujī zài fángjiān de zhuōzi shang.",
+   "vi": "Có. Điện thoại ở trên bàn trong phòng.",
+   "tokens": [
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "。"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại di động"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "phòng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trong"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我在学校上课。你能来吗？",
+   "py": "Wǒ zài xuéxiào shàngkè. Nǐ néng lái ma?",
+   "vi": "Mình học ở trường. Bạn đến được không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "trường học"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "học trên lớp"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "能。我十二点到。",
+   "py": "Néng. Wǒ shí'èr diǎn dào.",
+   "vi": "Được. Mình đến lúc mười hai giờ.",
+   "tokens": [
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "十二",
+     "shí'èr",
+     "mười hai"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你在学校吃午饭吗？",
+   "py": "Nǐ zài xuéxiào chī wǔfàn ma?",
+   "vi": "Bạn ăn trưa ở trường à?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "trường học"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "午饭",
+     "wǔfàn",
+     "bữa trưa"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。我们在哪儿见？",
+   "py": "Duì. Wǒmen zài nǎr jiàn?",
+   "vi": "Đúng rồi. Chúng mình gặp nhau ở đâu?",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "见",
+     "jiàn",
+     "gặp"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "在学校前见吧。",
+   "py": "Zài xuéxiào qián jiàn ba.",
+   "vi": "Gặp nhau phía trước trường nhé.",
+   "tokens": [
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "trường học"
+    ],
+    [
+     "前",
+     "qián",
+     "phía trước"
+    ],
+    [
+     "见",
+     "jiàn",
+     "gặp"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我带手机去。",
+   "py": "Hǎo, wǒ dài shǒujī qù.",
+   "vi": "Được, mình sẽ mang điện thoại đến.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được; tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "带",
+     "dài",
+     "mang theo"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại di động"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Điện thoại của Minh ở đâu trong nhà Lý Na?",
+   "choices": [
+    "Trên bàn trong phòng",
+    "Dưới ghế",
+    "Ngoài cửa",
+    "Dưới bàn"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na đến lúc mấy giờ?",
+   "choices": [
+    "Mười giờ",
+    "Mười một giờ",
+    "Hai giờ chiều",
+    "Mười hai giờ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na sẽ ăn trưa ở đâu?",
+   "choices": [
+    "Ở nhà",
+    "Ở trường",
+    "Ở siêu thị",
+    "Ở hiệu sách"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai người hẹn gặp ở đâu?",
+   "choices": [
+    "Sau trường",
+    "Trong phòng học",
+    "Phía trước trường",
+    "Trước nhà Lý Na"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "名词 + 上／前",
+   "vi": "Từ phương vị đứng sau danh từ: 桌子上 là trên bàn; 学校前 là phía trước trường.",
+   "line": 1
+  },
+  {
+   "zh": "主语 + 在 + 地点 + 动词",
+   "vi": "在 dẫn địa điểm của hành động, đặt trước động từ chính.",
+   "line": 4
+  },
+  {
+   "zh": "主语 + 能 + 动词 + 吗？",
+   "vi": "能 hỏi có điều kiện hoặc khả năng thực hiện hành động hay không.",
+   "line": 2
+  }
+ ],
+ "retell": {
+  "zh": "阮明的手机在李娜家，在房间的{桌子}上。阮明在{学校}上课。李娜十二点{到}，带手机去。她在学校吃{午饭}。他们在学校{前}见。",
+  "vi": "Điện thoại của Minh ở nhà Lý Na, trên bàn trong phòng. Minh học ở trường. Lý Na đến lúc mười hai giờ và mang điện thoại theo. Cô ăn trưa ở trường. Hai người gặp nhau phía trước trường."
+ }
+}

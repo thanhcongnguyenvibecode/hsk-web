@@ -1,0 +1,211 @@
+{
+ "id": "q1-9",
+ "scene": "Minh và Lý Na đang xem cuốn sách mới của Minh và bàn chỗ đọc sách vào sáng mai.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "明天我们在哪儿读书？",
+   "py": "Míngtiān wǒmen zài nǎr dúshū?",
+   "vi": "Ngày mai chúng mình đọc sách ở đâu?",
+   "tokens": [
+    ["明天","míngtiān","ngày mai"],
+    ["我们","wǒmen","chúng mình"],
+    ["在","zài","ở"],
+    ["哪儿","nǎr","đâu"],
+    ["读书","dúshū","đọc sách"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我家前边有一个书店。",
+   "py": "Wǒ jiā qiánbian yǒu yí ge shūdiàn.",
+   "vi": "Trước nhà mình có một hiệu sách.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["家","jiā","nhà"],
+    ["前边","qiánbian","phía trước"],
+    ["有","yǒu","có"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["书店","shūdiàn","hiệu sách"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "书店外边有椅子吗？",
+   "py": "Shūdiàn wàibian yǒu yǐzi ma?",
+   "vi": "Bên ngoài hiệu sách có ghế không?",
+   "tokens": [
+    ["书店","shūdiàn","hiệu sách"],
+    ["外边","wàibian","bên ngoài"],
+    ["有","yǒu","có"],
+    ["椅子","yǐzi","ghế"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有。我们上午九点在那儿见吧。",
+   "py": "Yǒu. Wǒmen shàngwǔ jiǔ diǎn zài nàr jiàn ba.",
+   "vi": "Có. Chúng mình gặp nhau ở đó lúc chín giờ sáng nhé.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["在","zài","ở"],
+    ["那儿","nàr","đó"],
+    ["见","jiàn","gặp"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。我有一本新书。",
+   "py": "Hǎo. Wǒ yǒu yì běn xīn shū.",
+   "vi": "Được. Mình có một cuốn sách mới.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["有","yǒu","có"],
+    ["一","yì","một"],
+    ["本","běn","cuốn"],
+    ["新","xīn","mới"],
+    ["书","shū","sách"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这是你的第一本中文书吗？",
+   "py": "Zhè shì nǐ de dì yī běn Zhōngwén shū ma?",
+   "vi": "Đây là cuốn sách tiếng Trung đầu tiên của bạn à?",
+   "tokens": [
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["你","nǐ","bạn"],
+    ["的","de","của"],
+    ["第","dì","thứ (số thứ tự)"],
+    ["一","yī","một"],
+    ["本","běn","cuốn"],
+    ["中文","Zhōngwén","tiếng Trung"],
+    ["书","shū","sách"],
+    ["吗","ma","à (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不是，是第二本。",
+   "py": "Bú shì, shì dì èr běn.",
+   "vi": "Không, là cuốn thứ hai.",
+   "tokens": [
+    ["不","bú","không"],
+    ["是","shì","là"],
+    ["，"],
+    ["是","shì","là"],
+    ["第","dì","thứ (số thứ tự)"],
+    ["二","èr","hai"],
+    ["本","běn","cuốn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我们明天上午在那儿学习。",
+   "py": "Hǎo, wǒmen míngtiān shàngwǔ zài nàr xuéxí.",
+   "vi": "Được, sáng mai chúng mình học ở đó.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["明天","míngtiān","ngày mai"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["在","zài","ở"],
+    ["那儿","nàr","đó"],
+    ["学习","xuéxí","học"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hiệu sách ở đâu?",
+   "choices": [
+    "Trước nhà Lý Na",
+    "Trong trường",
+    "Sau bệnh viện",
+    "Cạnh nhà Minh"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Ghế ở đâu?",
+   "choices": [
+    "Trong nhà Minh",
+    "Bên ngoài hiệu sách",
+    "Trong lớp học",
+    "Trước rạp chiếu phim"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai bạn hẹn gặp lúc mấy giờ sáng mai?",
+   "choices": [
+    "Bảy giờ",
+    "Tám giờ",
+    "Chín giờ",
+    "Mười giờ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Cuốn sách mới là cuốn sách tiếng Trung thứ mấy của Minh?",
+   "choices": [
+    "Thứ năm",
+    "Thứ ba",
+    "Thứ nhất",
+    "Thứ hai"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "地点 + 有 + 人／物",
+   "vi": "Nêu người hoặc vật có ở một nơi; phủ định dùng 没有.",
+   "line": 1
+  },
+  {
+   "zh": "时间 + 在 + 地点 + 动词",
+   "vi": "Khi cùng làm trạng ngữ, thời gian đứng trước nơi chốn.",
+   "line": 7
+  },
+  {
+   "zh": "第 + 数词 + 量词 + 名词",
+   "vi": "Đặt 第 trước số để chỉ thứ tự: 第一本 là cuốn thứ nhất.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "李娜家{前边}有一个书店，书店{外边}有{椅子}。阮明有一本新的中文{书}，是他的第二本。两个人明天上午九点在那儿见，要在那儿{学习}。",
+  "vi": "Trước nhà Lý Na có một hiệu sách, bên ngoài có ghế. Minh có một cuốn sách tiếng Trung mới, là cuốn thứ hai của Minh. Hai người hẹn gặp ở đó lúc chín giờ sáng mai để học."
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "q1-12",
+ "scene": "Minh và Lý Na đang đi bộ thì trời bắt đầu mưa. Hai người bàn xem có tiếp tục đi mua đồ không.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "下雨了！",
+   "py": "Xià yǔ le!",
+   "vi": "Mưa rồi!",
+   "tokens": [
+    ["下雨","xià yǔ","trời mưa"],
+    ["了","le","rồi (tình huống mới)"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "太冷了！",
+   "py": "Tài lěng le!",
+   "vi": "Lạnh quá!",
+   "tokens": [
+    ["太","tài","quá"],
+    ["冷","lěng","lạnh"],
+    ["了","le","(trợ từ cảm thán)"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我也觉得冷。我们回家吧。",
+   "py": "Wǒ yě juéde lěng. Wǒmen huí jiā ba.",
+   "vi": "Mình cũng thấy lạnh. Chúng mình về nhà nhé.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["觉得","juéde","cảm thấy"],
+    ["冷","lěng","lạnh"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["回","huí","về"],
+    ["家","jiā","nhà"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。你家有热水吗？",
+   "py": "Hǎo. Nǐ jiā yǒu rè shuǐ ma?",
+   "vi": "Được. Nhà bạn có nước nóng không?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["你","nǐ","bạn"],
+    ["家","jiā","nhà"],
+    ["有","yǒu","có"],
+    ["热","rè","nóng"],
+    ["水","shuǐ","nước"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有。我们喝一点儿热水。",
+   "py": "Yǒu. Wǒmen hē yìdiǎnr rè shuǐ.",
+   "vi": "Có. Chúng mình uống chút nước nóng.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["喝","hē","uống"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["热","rè","nóng"],
+    ["水","shuǐ","nước"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你还去商店吗？",
+   "py": "Nǐ hái qù shāngdiàn ma?",
+   "vi": "Bạn còn đi cửa hàng không?",
+   "tokens": [
+    ["你","nǐ","bạn"],
+    ["还","hái","còn"],
+    ["去","qù","đi"],
+    ["商店","shāngdiàn","cửa hàng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不去了。今天在家休息。",
+   "py": "Bú qù le. Jīntiān zài jiā xiūxi.",
+   "vi": "Không đi nữa. Hôm nay mình ở nhà nghỉ.",
+   "tokens": [
+    ["不","bú","không"],
+    ["去","qù","đi"],
+    ["了","le","nữa (thay đổi dự định)"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["休息","xiūxi","nghỉ ngơi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，明天再去吧。",
+   "py": "Hǎo, míngtiān zài qù ba.",
+   "vi": "Được, để mai đi nhé.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["明天","míngtiān","ngày mai"],
+    ["再","zài","rồi mới"],
+    ["去","qù","đi"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Thời tiết vừa thay đổi thế nào?",
+   "choices": [
+    "Trời có tuyết",
+    "Trời nóng lên",
+    "Trời hết mưa",
+    "Trời bắt đầu mưa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh đề nghị hai người đi đâu?",
+   "choices": [
+    "Đến trường",
+    "Đến bệnh viện",
+    "Về nhà",
+    "Ra hiệu sách"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh đề nghị uống gì?",
+   "choices": [
+    "Trà",
+    "Nước nóng",
+    "Sữa",
+    "Cà phê"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai người định khi nào mới đi cửa hàng?",
+   "choices": [
+    "Ngày mai",
+    "Chiều nay",
+    "Ngay bây giờ",
+    "Tối nay"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "下雨了！",
+   "vi": "Câu không chia thành chủ ngữ và vị ngữ, dùng để nói hiện tượng thời tiết.",
+   "line": 0
+  },
+  {
+   "zh": "不 + 动词 + 了",
+   "vi": "了 cuối câu báo thay đổi; 不去了 nghĩa là không đi nữa, khác dự định trước.",
+   "line": 6
+  },
+  {
+   "zh": "太 + 形容词 + 了",
+   "vi": "Cảm thán mức độ cao: 太冷了 nghĩa là lạnh quá.",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "{下雨}了，阮明和李娜觉得很{冷}。他们要{回}家，喝一点儿热{水}。阮明今天在家休息，不去商店了，明天{再}去。",
+  "vi": "Trời bắt đầu mưa, Minh và Lý Na thấy rất lạnh. Hai người định về nhà uống chút nước nóng. Hôm nay Minh ở nhà nghỉ, không đi cửa hàng nữa, để ngày mai mới đi."
+ }
+}

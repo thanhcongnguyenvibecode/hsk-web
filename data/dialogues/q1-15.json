@@ -1,0 +1,209 @@
+{
+ "id": "q1-15",
+ "scene": "Em gái Minh sắp đến Bắc Kinh chơi. Minh kể với Lý Na về việc đón em và bữa ăn ngày mai.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "明天我妹妹坐飞机来北京。",
+   "py": "Míngtiān wǒ mèimei zuò fēijī lái Běijīng.",
+   "vi": "Ngày mai em gái mình đi máy bay đến Bắc Kinh.",
+   "tokens": [
+    ["明天","míngtiān","ngày mai"],
+    ["我","wǒ","mình"],
+    ["妹妹","mèimei","em gái"],
+    ["坐","zuò","đi (phương tiện)"],
+    ["飞机","fēijī","máy bay"],
+    ["来","lái","đến"],
+    ["北京","Běijīng","Bắc Kinh"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "她几点到机场？",
+   "py": "Tā jǐ diǎn dào jīchǎng?",
+   "vi": "Em ấy đến sân bay lúc mấy giờ?",
+   "tokens": [
+    ["她","tā","em ấy"],
+    ["几","jǐ","mấy"],
+    ["点","diǎn","giờ"],
+    ["到","dào","đến"],
+    ["机场","jīchǎng","sân bay"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "下午两点。她要住我家。",
+   "py": "Xiàwǔ liǎng diǎn. Tā yào zhù wǒ jiā.",
+   "vi": "Hai giờ chiều. Em ấy sẽ ở nhà mình.",
+   "tokens": [
+    ["下午","xiàwǔ","buổi chiều"],
+    ["两","liǎng","hai"],
+    ["点","diǎn","giờ"],
+    ["。"],
+    ["她","tā","em ấy"],
+    ["要","yào","sẽ"],
+    ["住","zhù","ở"],
+    ["我","wǒ","mình"],
+    ["家","jiā","nhà"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你有时间去接她吗？",
+   "py": "Nǐ yǒu shíjiān qù jiē tā ma?",
+   "vi": "Bạn có thời gian đi đón em ấy không?",
+   "tokens": [
+    ["你","nǐ","bạn"],
+    ["有","yǒu","có"],
+    ["时间","shíjiān","thời gian"],
+    ["去","qù","đi"],
+    ["接","jiē","đón"],
+    ["她","tā","em ấy"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有。我去接她，还要和她去吃饭。",
+   "py": "Yǒu. Wǒ qù jiē tā, hái yào hé tā qù chī fàn.",
+   "vi": "Có. Mình đi đón em ấy, còn định cùng em ấy đi ăn nữa.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["去","qù","đi"],
+    ["接","jiē","đón"],
+    ["她","tā","em ấy"],
+    ["，"],
+    ["还","hái","còn"],
+    ["要","yào","định"],
+    ["和","hé","cùng"],
+    ["她","tā","em ấy"],
+    ["去","qù","đi"],
+    ["吃","chī","ăn"],
+    ["饭","fàn","cơm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。她爱吃什么？",
+   "py": "Hǎo. Tā ài chī shénme?",
+   "vi": "Được đấy. Em ấy thích ăn gì?",
+   "tokens": [
+    ["好","hǎo","được đấy"],
+    ["。"],
+    ["她","tā","em ấy"],
+    ["爱","ài","thích"],
+    ["吃","chī","ăn"],
+    ["什么","shénme","gì"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "她爱吃面条儿，也爱吃饺子。",
+   "py": "Tā ài chī miàntiaor, yě ài chī jiǎozi.",
+   "vi": "Em ấy thích ăn mì, cũng thích ăn sủi cảo.",
+   "tokens": [
+    ["她","tā","em ấy"],
+    ["爱","ài","thích"],
+    ["吃","chī","ăn"],
+    ["面条儿","miàntiaor","mì"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["爱","ài","thích"],
+    ["吃","chī","ăn"],
+    ["饺子","jiǎozi","sủi cảo"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我也爱吃饺子。明天我们一起吃吧。",
+   "py": "Wǒ yě ài chī jiǎozi. Míngtiān wǒmen yìqǐ chī ba.",
+   "vi": "Mình cũng thích ăn sủi cảo. Mai chúng mình ăn cùng nhau nhé.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["爱","ài","thích"],
+    ["吃","chī","ăn"],
+    ["饺子","jiǎozi","sủi cảo"],
+    ["。"],
+    ["明天","míngtiān","ngày mai"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["吃","chī","ăn"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Em gái Minh đến Bắc Kinh bằng phương tiện gì?",
+   "choices": [
+    "Máy bay",
+    "Tàu hỏa",
+    "Ô tô",
+    "Xe buýt"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Em gái Minh đến sân bay lúc nào?",
+   "choices": [
+    "Chín giờ sáng mai",
+    "Hai giờ chiều nay",
+    "Sáu giờ tối mai",
+    "Hai giờ chiều mai"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Em gái Minh sẽ ở đâu?",
+   "choices": [
+    "Nhà Lý Na",
+    "Nhà Minh",
+    "Khách sạn",
+    "Trường học"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Em gái Minh thích ăn hai món nào?",
+   "choices": [
+    "Cơm và bánh mì",
+    "Bánh bao và trứng gà",
+    "Mì và sủi cảo",
+    "Trứng gà và mì"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……，还／也……",
+   "vi": "Nối hai vế song song bằng 还 hoặc 也 để bổ sung hành động hay sở thích.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明的妹妹明天坐{飞机}来{北京}，下午两点到{机场}。她要{住}阮明家。阮明要去{接}她，还要和她去吃饭。她{爱}吃面条儿，也爱吃饺子。李娜想和他们一起吃。",
+  "vi": "Em gái Minh sẽ đi máy bay đến Bắc Kinh ngày mai, đến sân bay lúc hai giờ chiều và ở nhà Minh. Minh sẽ đi đón em rồi cùng em đi ăn. Em gái Minh thích mì và sủi cảo. Lý Na muốn ăn cùng hai người."
+ }
+}
