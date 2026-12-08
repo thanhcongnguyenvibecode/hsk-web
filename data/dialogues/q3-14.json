@@ -273,7 +273,7 @@
    "s": "B",
    "zh": "先在网站上找，再看每本书的照片，然后选你要的。",
    "py": "Xiān zài wǎngzhàn shang zhǎo, zài kàn měi běn shū de zhàopiàn, ránhòu xuǎn nǐ yào de.",
-   "vi": "Tìm trên trang web trước, rồi xem ảnh từng cuốn sách, sau đó chọn cuốn bạn cần.",
+   "vi": "Tìm trên trang web trước, rồi xem ảnh từng cuốn sách, sau đó chọn cuốn cậu cần.",
    "tokens": [
     [
      "先",
@@ -354,7 +354,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "要",
@@ -364,7 +364,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(cuốn sách)"
     ],
     [
      "。"
@@ -457,7 +457,7 @@
    "s": "B",
    "zh": "那你最好早点去图书馆，下午要上课。",
    "py": "Nà nǐ zuìhǎo zǎodiǎn qù túshūguǎn, xiàwǔ yào shàngkè.",
-   "vi": "Vậy bạn nên đến thư viện sớm một chút, buổi chiều còn phải vào học.",
+   "vi": "Vậy cậu nên đến thư viện sớm một chút, buổi chiều còn phải vào học.",
    "tokens": [
     [
      "那",
@@ -467,7 +467,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "最好",
@@ -515,7 +515,7 @@
   {
    "s": "A",
    "zh": "我怕在大家面前讲不好。",
-   "py": "Wǒ pà zài dàjiā miànqián jiǎng bù hǎo.",
+   "py": "Wǒ pà zài dàjiā miànqián jiǎng bu hǎo.",
    "vi": "Mình sợ kể không tốt trước mọi người.",
    "tokens": [
     [
@@ -550,8 +550,8 @@
     ],
     [
      "不",
-     "bù",
-     "không"
+     "bu",
+     "không thể"
     ],
     [
      "好",
@@ -567,7 +567,7 @@
    "s": "B",
    "zh": "怕什么啊？你先练习，我帮你录视频。最后再一起看看哪里要改。",
    "py": "Pà shénme a? Nǐ xiān liànxí, wǒ bāng nǐ lù shìpín. Zuìhòu zài yìqǐ kànkan nǎlǐ yào gǎi.",
-   "vi": "Sợ gì chứ? Bạn cứ tập trước, mình quay video giúp. Cuối cùng chúng mình cùng xem cần sửa chỗ nào.",
+   "vi": "Sợ gì chứ? Cậu cứ tập trước, mình quay video giúp. Cuối cùng chúng mình cùng xem cần sửa chỗ nào.",
    "tokens": [
     [
      "怕",
@@ -590,7 +590,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -618,7 +618,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "录",

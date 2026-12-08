@@ -367,9 +367,9 @@
   },
   {
    "s": "B",
-   "zh": "这个比那个大一点儿，喝水用它很好。",
-   "py": "Zhè ge bǐ nà ge dà yìdiǎnr, hē shuǐ yòng tā hěn hǎo.",
-   "vi": "Chiếc này lớn hơn chiếc kia một chút, dùng uống nước thì thích lắm.",
+   "zh": "这个比那个大一点儿，用它喝水很方便。",
+   "py": "Zhè ge bǐ nà ge dà yìdiǎnr, yòng tā hē shuǐ hěn fāngbiàn.",
+   "vi": "Chiếc này lớn hơn chiếc kia một chút, dùng để uống nước rất tiện.",
    "tokens": [
     [
      "这",
@@ -410,16 +410,6 @@
      "，"
     ],
     [
-     "喝",
-     "hē",
-     "uống"
-    ],
-    [
-     "水",
-     "shuǐ",
-     "nước"
-    ],
-    [
      "用",
      "yòng",
      "dùng"
@@ -430,14 +420,24 @@
      "nó"
     ],
     [
+     "喝",
+     "hē",
+     "uống"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
      "很",
      "hěn",
      "rất"
     ],
     [
-     "好",
-     "hǎo",
-     "tốt"
+     "方便",
+     "fāngbiàn",
+     "tiện"
     ],
     [
      "。"

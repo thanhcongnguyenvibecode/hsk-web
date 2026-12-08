@@ -16,12 +16,12 @@
    "s": "A",
    "zh": "你在看关于什么动物的视频？这只黑白的真可爱。",
    "py": "Nǐ zài kàn guānyú shénme dòngwù de shìpín? Zhè zhī hēibái de zhēn kě'ài.",
-   "vi": "Bạn đang xem video về con vật gì thế? Con có màu đen trắng này đáng yêu thật.",
+   "vi": "Cậu đang xem video về con vật gì thế? Con có màu đen trắng này đáng yêu thật.",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "在",
@@ -100,7 +100,7 @@
    "s": "B",
    "zh": "是大熊猫。我周末拍的，你看，它一会儿吃竹子，一会儿玩球。",
    "py": "Shì dàxióngmāo. Wǒ zhōumò pāi de, nǐ kàn, tā yíhuìr chī zhúzi, yíhuìr wán qiú.",
-   "vi": "Là gấu trúc lớn. Mình quay hồi cuối tuần đấy; bạn xem, nó lúc thì ăn trúc, lúc thì chơi bóng.",
+   "vi": "Là gấu trúc lớn. Mình quay hồi cuối tuần đấy; cậu xem, nó lúc thì ăn trúc, lúc thì chơi bóng.",
    "tokens": [
     [
      "是",
@@ -141,7 +141,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "看",
@@ -218,7 +218,7 @@
     [
      "没有",
      "méiyǒu",
-     "không có; chưa"
+     "không bằng (so sánh)"
     ],
     [
      "它",

@@ -131,9 +131,9 @@
   },
   {
    "s": "B",
-   "zh": "对，不过我们主要是锻炼身体，得到好成绩不是最重要的。",
-   "py": "Duì, búguò wǒmen zhǔyào shì duànliàn shēntǐ, dédào hǎo chéngjì bú shì zuì zhòngyào de.",
-   "vi": "Đúng, nhưng mục đích chính của mình là rèn luyện sức khỏe, đạt thành tích tốt không phải điều quan trọng nhất.",
+   "zh": "对，不过我们主要是锻炼身体，取得好成绩不是最重要的。",
+   "py": "Duì, búguò wǒmen zhǔyào shì duànliàn shēntǐ, qǔdé hǎo chéngjì bú shì zuì zhòngyào de.",
+   "vi": "Đúng, nhưng mục đích chính của chúng mình là rèn luyện sức khỏe, đạt thành tích tốt không phải điều quan trọng nhất.",
    "tokens": [
     ["对","duì","đúng"],
     ["，"],
@@ -144,7 +144,7 @@
     ["锻炼","duànliàn","rèn luyện"],
     ["身体","shēntǐ","sức khỏe"],
     ["，"],
-    ["得到","dédào","đạt được"],
+    ["取得","qǔdé","đạt được"],
     ["好","hǎo","tốt"],
     ["成绩","chéngjì","thành tích"],
     ["不","bú","không"],
@@ -262,7 +262,7 @@
   }
  ],
  "retell": {
-  "zh": "张浩每天到{球场}练习，为了参加下个月的网球{比赛}。阮明也想参加，可是接不住球，心里很{紧张}。张浩让他慢慢练，说锻炼身体比{成绩}重要。阮明又试了一次，终于接住了球。他相信多{练习}就会越打越好。",
-  "vi": "Trương Hạo đến sân tập mỗi ngày để tham gia cuộc thi tennis tháng sau. Minh cũng muốn tham gia nhưng chưa đỡ được bóng nên rất hồi hộp. Trương Hạo bảo Minh tập từ từ và nói sức khỏe quan trọng hơn thành tích. Minh thử thêm một lần, cuối cùng đã đỡ được bóng. Minh tin rằng tập nhiều thì sẽ càng đánh càng tốt."
+  "zh": "张浩每天到{球场}练习，为了参加下个月的网球{比赛}。阮明也想参加，可是接不住球，心里很{紧张}。张浩让他慢慢练，说锻炼身体比{成绩}重要。阮明又试了一次，终于接住了球。张浩说，多{练习}就会越打越好。",
+  "vi": "Trương Hạo đến sân tập mỗi ngày để tham gia cuộc thi tennis tháng sau. Minh cũng muốn tham gia nhưng chưa đỡ được bóng nên rất hồi hộp. Trương Hạo bảo Minh tập từ từ và nói việc rèn luyện sức khỏe quan trọng hơn thành tích. Minh thử thêm một lần, cuối cùng đã đỡ được bóng. Trương Hạo nói rằng tập nhiều thì sẽ càng đánh càng tốt."
  }
 }

@@ -104,12 +104,12 @@
    "s": "A",
    "zh": "你今天休息吗？",
    "py": "Nǐ jīntiān xiūxi ma?",
-   "vi": "Hôm nay bạn được nghỉ à?",
+   "vi": "Hôm nay cậu được nghỉ à?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "今天",
@@ -135,7 +135,7 @@
    "s": "B",
    "zh": "休息。我想做饭。",
    "py": "Xiūxi. Wǒ xiǎng zuò fàn.",
-   "vi": "Được nghỉ. Mình muốn nấu ăn.",
+   "vi": "Mình được nghỉ. Mình muốn nấu ăn.",
    "tokens": [
     [
      "休息",
@@ -169,12 +169,12 @@
    "s": "A",
    "zh": "你会做饺子吗？",
    "py": "Nǐ huì zuò jiǎozi ma?",
-   "vi": "Bạn biết làm sủi cảo không?",
+   "vi": "Cậu biết làm sủi cảo không?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "会",
@@ -308,7 +308,7 @@
    "s": "B",
    "zh": "好，我们做饺子和菜。",
    "py": "Hǎo, wǒmen zuò jiǎozi hé cài.",
-   "vi": "Được, mình cùng làm sủi cảo và nấu thêm món ăn nhé.",
+   "vi": "Được, chúng mình cùng làm sủi cảo và nấu thêm món ăn nhé.",
    "tokens": [
     [
      "好",

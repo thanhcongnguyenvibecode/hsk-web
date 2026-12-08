@@ -25,8 +25,8 @@
    "s": "B",
    "zh": "那咱们各点各的。我想吃辣子鸡，你点清淡的面条，怎么样？",
    "py": "Nà zánmen gè diǎn gè de. Wǒ xiǎng chī làzǐjī, nǐ diǎn qīngdàn de miàntiáo, zěnmeyàng?",
-   "vi": "Vậy mỗi người gọi món riêng. Mình muốn ăn gà xào ớt khô, bạn gọi mì thanh đạm nhé, được không?",
-   "tokens": [["那","nà","vậy"],["咱们","zánmen","chúng ta"],["各","gè","mỗi người"],["点","diǎn","gọi món"],["各","gè","của riêng mình"],["的","de","phần (lược danh từ)"],["。"],["我","wǒ","mình"],["想","xiǎng","muốn"],["吃","chī","ăn"],["辣子鸡","làzǐjī","gà xào ớt khô"],["，"],["你","nǐ","bạn"],["点","diǎn","gọi món"],["清淡","qīngdàn","thanh đạm"],["的","de","(trợ từ)"],["面条","miàntiáo","mì"],["，"],["怎么样","zěnmeyàng","thế nào"],["？"]]
+   "vi": "Vậy mỗi người gọi món riêng. Mình muốn ăn gà xào ớt khô, cậu gọi mì thanh đạm nhé, được không?",
+   "tokens": [["那","nà","vậy"],["咱们","zánmen","chúng ta"],["各","gè","mỗi người"],["点","diǎn","gọi món"],["各","gè","của riêng mình"],["的","de","phần (lược danh từ)"],["。"],["我","wǒ","mình"],["想","xiǎng","muốn"],["吃","chī","ăn"],["辣子鸡","làzǐjī","gà xào ớt khô"],["，"],["你","nǐ","cậu"],["点","diǎn","gọi món"],["清淡","qīngdàn","thanh đạm"],["的","de","(trợ từ)"],["面条","miàntiáo","mì"],["，"],["怎么样","zěnmeyàng","thế nào"],["？"]]
   },
   {
    "s": "A",
@@ -81,15 +81,15 @@
    "s": "C",
    "zh": "那我去叫服务员，给自己点一份饺子，再告诉他你们要吃什么。",
    "py": "Nà wǒ qù jiào fúwùyuán, gěi zìjǐ diǎn yí fèn jiǎozi, zài gàosu tā nǐmen yào chī shénme.",
-   "vi": "Vậy mình gọi nhân viên, gọi một phần sủi cảo cho mình rồi nói với anh ấy các bạn muốn ăn gì.",
-   "tokens": [["那","nà","vậy"],["我","wǒ","mình"],["去","qù","đi"],["叫","jiào","gọi"],["服务员","fúwùyuán","nhân viên phục vụ"],["，"],["给","gěi","cho"],["自己","zìjǐ","bản thân"],["点","diǎn","gọi món"],["一","yí","một"],["份","fèn","phần (lượng từ)"],["饺子","jiǎozi","sủi cảo"],["，"],["再","zài","rồi"],["告诉","gàosu","nói cho"],["他","tā","anh ấy"],["你们","nǐmen","các bạn"],["要","yào","muốn"],["吃","chī","ăn"],["什么","shénme","gì"],["。"]]
+   "vi": "Vậy mình gọi nhân viên, gọi một phần sủi cảo cho mình rồi nói với anh ấy hai cậu muốn ăn gì.",
+   "tokens": [["那","nà","vậy"],["我","wǒ","mình"],["去","qù","đi"],["叫","jiào","gọi"],["服务员","fúwùyuán","nhân viên phục vụ"],["，"],["给","gěi","cho"],["自己","zìjǐ","bản thân"],["点","diǎn","gọi món"],["一","yí","một"],["份","fèn","phần (lượng từ)"],["饺子","jiǎozi","sủi cảo"],["，"],["再","zài","rồi"],["告诉","gàosu","nói cho"],["他","tā","anh ấy"],["你们","nǐmen","hai cậu"],["要","yào","muốn"],["吃","chī","ăn"],["什么","shénme","gì"],["。"]]
   }
  ],
  "questions": [
   { "q": "Vì sao Minh không dám ăn cay?", "choices": ["Không thích thịt gà", "Bụng đang khó chịu", "Sợ món ăn đắt", "Đã ăn cay buổi sáng"], "answer": 1 },
   { "q": "Theo nhân viên, cả nhóm phải đợi ít nhất bao lâu?", "choices": ["Năm phút", "Mười phút", "Mười lăm phút", "Hai mươi phút"], "answer": 3 },
   { "q": "Cả nhóm chọn chỗ ngồi ở đâu?", "choices": ["Ngoài cửa", "Trên tầng hai", "Cạnh cửa sổ", "Gần bếp"], "answer": 2 },
-  { "q": "Ai nói sẽ mời cả nhóm bữa trưa hôm nay?", "choices": ["Lý Na", "Minh", "Trương Hạo", "Mỗi người tự trả tiền"], "answer": 0 }
+  { "q": "Cả nhóm định trả tiền lúc nào?", "choices": ["Sau khi ăn xong", "Ngay khi vào quán", "Trước khi gọi món", "Ngay khi món ăn được mang ra"], "answer": 0 }
  ],
  "patterns": [
   { "zh": "至少……", "vi": "Ít nhất …; nêu giới hạn thấp nhất về số lượng hoặc thời gian.", "line": 4 },
@@ -98,7 +98,7 @@
   { "zh": "等……再……", "vi": "Đợi đến khi … rồi mới …; xác định việc xảy ra trước và sau.", "line": 8 }
  ],
  "retell": {
-  "zh": "张浩安排大家一起吃{午餐}。阮明肚子不舒服，不敢吃辣的，所以大家各点各的。服务员说{至少}要等二十分钟，他们先找{座位}。靠窗的桌子够大，他们还打算合点一碗{汤}。李娜说等大家吃完再{付}钱，今天她请客，阮明打算下次请大家。",
+  "zh": "张浩安排大家一起吃{午餐}。阮明肚子不舒服，不敢吃辣的，所以大家各点各的。服务员说{至少}要等二十分钟，他们先找{座位}。靠窗的桌子够大，他们还打算一起点一碗{汤}。李娜说等大家吃完再{付}钱，今天她请客，阮明打算下次请大家。",
   "vi": "Trương Hạo sắp xếp cho cả nhóm ăn trưa. Minh khó chịu trong bụng, không dám ăn cay nên mọi người chọn món riêng. Nhân viên nói phải đợi ít nhất hai mươi phút, họ tìm chỗ ngồi trước. Bàn cạnh cửa sổ khá lớn, họ còn định gọi chung một bát canh. Lý Na nói ăn xong mới trả tiền, hôm nay cô mời; Minh dự định mời mọi người lần sau."
  }
 }

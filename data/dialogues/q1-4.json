@@ -16,7 +16,7 @@
    "s": "A",
    "zh": "张浩，你家有几口人？",
    "py": "Zhāng Hào, nǐ jiā yǒu jǐ kǒu rén?",
-   "vi": "Trương Hạo, nhà bạn có mấy người?",
+   "vi": "Trương Hạo, nhà cậu có mấy người?",
    "tokens": [
     [
      "张浩",
@@ -29,7 +29,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "家",
@@ -135,12 +135,12 @@
    "s": "A",
    "zh": "你有哥哥吗？",
    "py": "Nǐ yǒu gēge ma?",
-   "vi": "Bạn có anh trai không?",
+   "vi": "Cậu có anh trai không?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "有",
@@ -166,7 +166,7 @@
    "s": "B",
    "zh": "我没有哥哥。你呢？",
    "py": "Wǒ méiyǒu gēge. Nǐ ne?",
-   "vi": "Mình không có anh trai. Còn bạn?",
+   "vi": "Mình không có anh trai. Còn cậu?",
    "tokens": [
     [
      "我",
@@ -189,7 +189,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "呢",
@@ -272,7 +272,7 @@
    "s": "A",
    "zh": "二十二岁。你的妹妹呢？",
    "py": "Èrshí'èr suì. Nǐ de mèimei ne?",
-   "vi": "Hai mươi hai tuổi. Còn các em gái của bạn?",
+   "vi": "Hai mươi hai tuổi. Còn các em gái của cậu?",
    "tokens": [
     [
      "二十二",
@@ -290,7 +290,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "的",
@@ -432,7 +432,7 @@
   }
  ],
  "retell": {
-  "zh": "张浩家有{五}口人，他有{两}个{妹妹}，没有{哥哥}。阮明有一个哥哥，今年{二十二}岁。",
-  "vi": "Gia đình Trương Hạo có năm người. Hạo có hai em gái, không có anh trai. Minh có một anh trai, năm nay hai mươi hai tuổi."
+  "zh": "张浩家有{五}口人，他有{两}个{妹妹}，没有{哥哥}。阮明有一个哥哥，哥哥今年{二十二}岁。",
+  "vi": "Gia đình Trương Hạo có năm người. Hạo có hai em gái, không có anh trai. Minh có một anh trai. Anh ấy năm nay hai mươi hai tuổi."
  }
 }

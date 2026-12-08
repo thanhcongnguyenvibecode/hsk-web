@@ -17,8 +17,8 @@
    "s": "B",
    "zh": "太好了！你选好专业了吗？",
    "py": "Tài hǎo le! Nǐ xuǎn hǎo zhuānyè le ma?",
-   "vi": "Tốt quá! Bạn chọn ngành học xong chưa?",
-   "tokens": [["太","tài","quá"],["好","hǎo","tốt"],["了","le","rồi"],["！"],["你","nǐ","bạn"],["选","xuǎn","chọn"],["好","hǎo","xong"],["专业","zhuānyè","ngành học"],["了","le","rồi"],["吗","ma","chưa (hỏi)"],["？"]]
+   "vi": "Tốt quá! Cậu chọn ngành học xong chưa?",
+   "tokens": [["太","tài","quá"],["好","hǎo","tốt"],["了","le","rồi"],["！"],["你","nǐ","cậu"],["选","xuǎn","chọn"],["好","hǎo","xong"],["专业","zhuānyè","ngành học"],["了","le","rồi"],["吗","ma","chưa (hỏi)"],["？"]]
   },
   {
    "s": "A",
@@ -31,8 +31,8 @@
    "s": "B",
    "zh": "你可以先听两节课。要是觉得太难，就换一门。",
    "py": "Nǐ kěyǐ xiān tīng liǎng jié kè. Yàoshi juéde tài nán, jiù huàn yì mén.",
-   "vi": "Bạn có thể nghe thử hai tiết trước. Nếu thấy khó quá thì đổi môn khác.",
-   "tokens": [["你","nǐ","bạn"],["可以","kěyǐ","có thể"],["先","xiān","trước"],["听","tīng","nghe"],["两","liǎng","hai"],["节","jié","tiết (lượng từ)"],["课","kè","bài giảng"],["。"],["要是","yàoshi","nếu"],["觉得","juéde","cảm thấy"],["太","tài","quá"],["难","nán","khó"],["，"],["就","jiù","thì"],["换","huàn","đổi"],["一","yì","một"],["门","mén","môn (lượng từ)"],["。"]]
+   "vi": "Cậu có thể nghe thử hai tiết trước. Nếu thấy khó quá thì đổi môn khác.",
+   "tokens": [["你","nǐ","cậu"],["可以","kěyǐ","có thể"],["先","xiān","trước"],["听","tīng","nghe"],["两","liǎng","hai"],["节","jié","tiết (lượng từ)"],["课","kè","bài giảng"],["。"],["要是","yàoshi","nếu"],["觉得","juéde","cảm thấy"],["太","tài","quá"],["难","nán","khó"],["，"],["就","jiù","thì"],["换","huàn","đổi"],["一","yì","một"],["门","mén","môn (lượng từ)"],["。"]]
   },
   {
    "s": "A",
@@ -59,8 +59,8 @@
    "s": "B",
    "zh": "别着急，随着朋友越来越多，你会慢慢习惯的。",
    "py": "Bié zháojí, suízhe péngyou yuè lái yuè duō, nǐ huì mànmàn xíguàn de.",
-   "vi": "Đừng sốt ruột, khi có ngày càng nhiều bạn bè, bạn sẽ dần quen thôi.",
-   "tokens": [["别","bié","đừng"],["着急","zháojí","sốt ruột"],["，"],["随着","suízhe","cùng với"],["朋友","péngyou","bạn bè"],["越来越","yuè lái yuè","ngày càng"],["多","duō","nhiều"],["，"],["你","nǐ","bạn"],["会","huì","sẽ"],["慢慢","mànmàn","dần dần"],["习惯","xíguàn","quen"],["的","de","thôi (khẳng định)"],["。"]]
+   "vi": "Đừng sốt ruột, khi có ngày càng nhiều bạn bè, cậu sẽ dần quen thôi.",
+   "tokens": [["别","bié","đừng"],["着急","zháojí","sốt ruột"],["，"],["随着","suízhe","cùng với"],["朋友","péngyou","bạn bè"],["越来越","yuè lái yuè","ngày càng"],["多","duō","nhiều"],["，"],["你","nǐ","cậu"],["会","huì","sẽ"],["慢慢","mànmàn","dần dần"],["习惯","xíguàn","quen"],["的","de","thôi (khẳng định)"],["。"]]
   },
   {
    "s": "A",

@@ -16,11 +16,11 @@
    "s": "A",
    "zh": "你上午上课了吗？",
    "py": "Nǐ shàngwǔ shàngkè le ma?",
-   "vi": "Sáng nay bạn có đi học không?",
+   "vi": "Sáng nay cậu có đi học không?",
    "tokens": [
-    ["你","nǐ","bạn"],
+    ["你","nǐ","cậu"],
     ["上午","shàngwǔ","buổi sáng"],
-    ["上课","shàngkè","vào học"],
+    ["上课","shàngkè","học trên lớp"],
     ["了","le","(việc đã xảy ra)"],
     ["吗","ma","không (hỏi)"],
     ["？"]
@@ -48,11 +48,11 @@
    "s": "A",
    "zh": "这些字你都会写吗？",
    "py": "Zhèxiē zì nǐ dōu huì xiě ma?",
-   "vi": "Bạn biết viết tất cả những chữ này chứ?",
+   "vi": "Cậu biết viết tất cả những chữ này chứ?",
    "tokens": [
     ["这些","zhèxiē","những... này"],
     ["字","zì","chữ"],
-    ["你","nǐ","bạn"],
+    ["你","nǐ","cậu"],
     ["都","dōu","đều"],
     ["会","huì","biết"],
     ["写","xiě","viết"],

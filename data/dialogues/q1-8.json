@@ -16,7 +16,7 @@
    "s": "A",
    "zh": "李娜，我的手机在你家吗？",
    "py": "Lǐ Nà, wǒ de shǒujī zài nǐ jiā ma?",
-   "vi": "Lý Na, điện thoại của mình có ở nhà bạn không?",
+   "vi": "Lý Na, điện thoại của mình có ở nhà cậu không?",
    "tokens": [
     [
      "李娜",
@@ -49,7 +49,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "家",
@@ -68,8 +68,8 @@
   },
   {
    "s": "B",
-   "zh": "在。手机在房间的桌子上。",
-   "py": "Zài. Shǒujī zài fángjiān de zhuōzi shang.",
+   "zh": "在。手机在房间里的桌子上。",
+   "py": "Zài. Shǒujī zài fángjiān li de zhuōzi shang.",
    "vi": "Có. Điện thoại ở trên bàn trong phòng.",
    "tokens": [
     [
@@ -96,9 +96,14 @@
      "phòng"
     ],
     [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
      "的",
      "de",
-     "của; trong"
+     "trợ từ nối định ngữ với danh từ"
     ],
     [
      "桌子",
@@ -119,7 +124,7 @@
    "s": "A",
    "zh": "我在学校上课。你能来吗？",
    "py": "Wǒ zài xuéxiào shàngkè. Nǐ néng lái ma?",
-   "vi": "Mình học ở trường. Bạn đến được không?",
+   "vi": "Mình học ở trường. Cậu đến được không?",
    "tokens": [
     [
      "我",
@@ -147,7 +152,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "能",
@@ -212,12 +217,12 @@
    "s": "A",
    "zh": "你在学校吃午饭吗？",
    "py": "Nǐ zài xuéxiào chī wǔfàn ma?",
-   "vi": "Bạn ăn trưa ở trường à?",
+   "vi": "Cậu ăn trưa ở trường à?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "在",
@@ -424,7 +429,7 @@
   }
  ],
  "retell": {
-  "zh": "阮明的手机在李娜家，在房间的{桌子}上。阮明在{学校}上课。李娜十二点{到}，带手机去。她在学校吃{午饭}。他们在学校{前}见。",
+  "zh": "阮明的手机在李娜家，在房间里的{桌子}上。阮明在{学校}上课。李娜十二点{到}，带手机去。她在学校吃{午饭}。他们在学校{前}见。",
   "vi": "Điện thoại của Minh ở nhà Lý Na, trên bàn trong phòng. Minh học ở trường. Lý Na đến lúc mười hai giờ và mang điện thoại theo. Cô ăn trưa ở trường. Hai người gặp nhau phía trước trường."
  }
 }

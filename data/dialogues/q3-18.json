@@ -108,7 +108,7 @@
    "s": "B",
    "zh": "好啊。刚才阿姨还问我，你什么时候去她家过节。",
    "py": "Hǎo a. Gāngcái āyí hái wèn wǒ, nǐ shénme shíhou qù tā jiā guòjié.",
-   "vi": "Hay đấy. Vừa nãy cô còn hỏi mình khi nào bạn đến nhà cô ăn Tết.",
+   "vi": "Hay đấy. Vừa nãy cô còn hỏi mình khi nào cậu đến nhà cô ăn Tết.",
    "tokens": [
     [
      "好",
@@ -154,7 +154,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "什么",
@@ -195,7 +195,7 @@
    "s": "A",
    "zh": "我刚刚给她打了电话，说好明天去。你能教我怎样包饺子吗？",
    "py": "Wǒ gānggāng gěi tā dǎ le diànhuà, shuōhǎo míngtiān qù. Nǐ néng jiāo wǒ zěnyàng bāo jiǎozi ma?",
-   "vi": "Mình vừa gọi cho cô, hẹn ngày mai đến. Bạn dạy mình cách gói sủi cảo được không?",
+   "vi": "Mình vừa gọi cho cô, hẹn ngày mai đến. Cậu dạy mình cách gói sủi cảo được không?",
    "tokens": [
     [
      "我",
@@ -256,7 +256,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "能",
@@ -302,7 +302,7 @@
    "s": "B",
    "zh": "可以。你先看我包一个，再自己试试。",
    "py": "Kěyǐ. Nǐ xiān kàn wǒ bāo yí ge, zài zìjǐ shìshi.",
-   "vi": "Được. Bạn xem mình gói một cái trước, rồi tự thử nhé.",
+   "vi": "Được. Cậu xem mình gói một cái trước, rồi tự thử nhé.",
    "tokens": [
     [
      "可以",
@@ -315,7 +315,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -447,8 +447,8 @@
   {
    "s": "B",
    "zh": "三十多个吧。只要你慢慢包，就不容易破。",
-   "py": "Sānshí duō ge ba. Zhǐyào nǐ mànmàn bāo, jiù bú róngyì pò.",
-   "vi": "Hơn ba mươi cái nhé. Chỉ cần bạn gói từ từ thì sẽ không dễ bị rách.",
+   "py": "Sānshí duō ge ba. Zhǐyào nǐ mànmàn bāo, jiù bù róngyì pò.",
+   "vi": "Hơn ba mươi cái nhé. Chỉ cần cậu gói từ từ thì sẽ không dễ bị rách.",
    "tokens": [
     [
      "三十",
@@ -481,7 +481,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "慢慢",
@@ -503,7 +503,7 @@
     ],
     [
      "不",
-     "bú",
+     "bù",
      "không"
     ],
     [
@@ -821,7 +821,7 @@
    "s": "B",
    "zh": "行。他们收到你做的饺子，一定很高兴。",
    "py": "Xíng. Tāmen shōudào nǐ zuò de jiǎozi, yídìng hěn gāoxìng.",
-   "vi": "Được. Nhận được sủi cảo bạn làm, chắc chắn cô chú sẽ rất vui.",
+   "vi": "Được. Nhận được sủi cảo cậu làm, chắc chắn cô chú sẽ rất vui.",
    "tokens": [
     [
      "行",
@@ -844,7 +844,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "做",
@@ -929,8 +929,8 @@
  ],
  "patterns": [
   {
-   "zh": "大概……／数量＋多＋量词",
-   "vi": "Nêu số lượng hoặc thời gian ước chừng; 三十多个 là hơn ba mươi cái.",
+   "zh": "数量＋多＋量词",
+   "vi": "Nêu số lượng ước chừng; 三十多个 là hơn ba mươi cái.",
    "line": 5
   },
   {

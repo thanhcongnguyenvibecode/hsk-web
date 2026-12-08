@@ -159,7 +159,7 @@
    "s": "A",
    "zh": "好，先上我的吧。朋友来了再选，他不喝饮料。",
    "py": "Hǎo, xiān shàng wǒ de ba. Péngyou lái le zài xuǎn, tā bù hē yǐnliào.",
-   "vi": "Được, mang phần của tôi lên trước nhé. Bạn tôi đến rồi mới chọn món, bạn ấy không uống đồ uống.",
+   "vi": "Được, mang phần của tôi lên trước nhé. Bạn tôi đến rồi mới chọn món, bạn ấy không uống nước giải khát.",
    "tokens": [
     ["好","hǎo","được"],
     ["，"],
@@ -178,7 +178,7 @@
     ["他","tā","bạn ấy"],
     ["不","bù","không"],
     ["喝","hē","uống"],
-    ["饮料","yǐnliào","đồ uống"],
+    ["饮料","yǐnliào","nước giải khát"],
     ["。"]
    ]
   },
@@ -263,6 +263,6 @@
  ],
  "retell": {
   "zh": "阮明走了很多路，又饿又渴。他看了{菜单}，点了一{碗}鸡肉面和一杯热水。他要了一个{勺子}，还请服务员为朋友再拿一双{筷子}。他的朋友来了再选菜，不喝{饮料}。热水不用钱。",
-  "vi": "Đi bộ nhiều nên Minh vừa đói vừa khát. Xem thực đơn xong, Minh gọi một bát mì gà và một cốc nước nóng. Minh xin một cái thìa và nhờ phục vụ lấy thêm một đôi đũa cho bạn. Bạn đến rồi mới chọn món và không uống đồ uống. Nước nóng không mất tiền."
+  "vi": "Đi bộ nhiều nên Minh vừa đói vừa khát. Xem thực đơn xong, Minh gọi một bát mì gà và một cốc nước nóng. Minh xin một cái thìa và nhờ phục vụ lấy thêm một đôi đũa cho bạn. Bạn đến rồi mới chọn món và không uống nước giải khát. Nước nóng không mất tiền."
  }
 }

@@ -104,11 +104,11 @@
   {
    "s": "B",
    "zh": "都一点了，快进来！我准备了面条。",
-   "py": "Dōu yì diǎn le, kuài jìnlái! Wǒ zhǔnbèi le miàntiáo.",
+   "py": "Dōu yī diǎn le, kuài jìnlái! Wǒ zhǔnbèi le miàntiáo.",
    "vi": "Đã một giờ rồi, vào nhanh đi! Tớ chuẩn bị mì rồi.",
    "tokens": [
     ["都","dōu","đã tận"],
-    ["一","yì","một"],
+    ["一","yī","một"],
     ["点","diǎn","giờ"],
     ["了","le","rồi"],
     ["，"],

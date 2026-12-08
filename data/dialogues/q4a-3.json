@@ -17,8 +17,8 @@
    "s": "B",
    "zh": "你在这个软件里查过快递吗？",
    "py": "Nǐ zài zhège ruǎnjiàn lǐ chá guo kuàidì ma?",
-   "vi": "Bạn đã tra thông tin giao hàng trong ứng dụng này chưa?",
-   "tokens": [["你","nǐ","bạn"],["在","zài","trong"],["这个","zhège","này"],["软件","ruǎnjiàn","ứng dụng"],["里","lǐ","bên trong"],["查","chá","tra cứu"],["过","guo","đã từng"],["快递","kuàidì","chuyển phát nhanh"],["吗","ma","chưa (hỏi)"],["？"]]
+   "vi": "Cậu đã tra thông tin giao hàng trong ứng dụng này chưa?",
+   "tokens": [["你","nǐ","cậu"],["在","zài","trong"],["这个","zhège","này"],["软件","ruǎnjiàn","ứng dụng"],["里","lǐ","bên trong"],["查","chá","tra cứu"],["过","guo","đã từng"],["快递","kuàidì","chuyển phát nhanh"],["吗","ma","chưa (hỏi)"],["？"]]
   },
   {
    "s": "A",
@@ -31,7 +31,7 @@
    "s": "B",
    "zh": "那就好。这个软件不仅能购物，还能直接跟店家聊天。",
    "py": "Nà jiù hǎo. Zhège ruǎnjiàn bùjǐn néng gòuwù, hái néng zhíjiē gēn diànjiā liáotiān.",
-   "vi": "Vậy thì tốt. Ứng dụng này không chỉ dùng để mua sắm mà còn có thể trò chuyện trực tiếp với cửa hàng.",
+   "vi": "Vậy thì tốt. Ứng dụng này không chỉ dùng để mua sắm mà còn để trò chuyện trực tiếp với cửa hàng.",
    "tokens": [["那","nà","vậy"],["就","jiù","thì"],["好","hǎo","tốt"],["。"],["这个","zhège","này"],["软件","ruǎnjiàn","ứng dụng"],["不仅","bùjǐn","không chỉ"],["能","néng","có thể"],["购物","gòuwù","mua sắm"],["，"],["还","hái","còn"],["能","néng","có thể"],["直接","zhíjiē","trực tiếp"],["跟","gēn","với"],["店家","diànjiā","cửa hàng"],["聊天","liáotiān","trò chuyện"],["。"]]
   },
   {
@@ -73,8 +73,8 @@
    "s": "B",
    "zh": "那你先问清楚大概几点到，别一直在家等。",
    "py": "Nà nǐ xiān wèn qīngchu dàgài jǐ diǎn dào, bié yìzhí zài jiā děng.",
-   "vi": "Vậy bạn hỏi rõ khoảng mấy giờ hàng đến trước đi, đừng cứ ở nhà chờ mãi.",
-   "tokens": [["那","nà","vậy"],["你","nǐ","bạn"],["先","xiān","trước"],["问","wèn","hỏi"],["清楚","qīngchu","rõ"],["大概","dàgài","khoảng"],["几","jǐ","mấy"],["点","diǎn","giờ"],["到","dào","đến"],["，"],["别","bié","đừng"],["一直","yìzhí","suốt"],["在","zài","ở"],["家","jiā","nhà"],["等","děng","đợi"],["。"]]
+   "vi": "Vậy cậu hỏi rõ khoảng mấy giờ hàng đến trước đi, đừng cứ ở nhà chờ mãi.",
+   "tokens": [["那","nà","vậy"],["你","nǐ","cậu"],["先","xiān","trước"],["问","wèn","hỏi"],["清楚","qīngchu","rõ"],["大概","dàgài","khoảng"],["几","jǐ","mấy"],["点","diǎn","giờ"],["到","dào","đến"],["，"],["别","bié","đừng"],["一直","yìzhí","suốt"],["在","zài","ở"],["家","jiā","nhà"],["等","děng","đợi"],["。"]]
   }
  ],
  "questions": [
@@ -91,6 +91,6 @@
  ],
  "retell": {
   "zh": "阮明{网购}了一盏台灯。他查{快递}时发现地址写错了，于是联系店家改了地址。张浩告诉他，这个{软件}还能直接跟店家聊天，也能用手机{扫码}支付。张浩提醒他不要随便把{密码}告诉别人。阮明选了今晚收货。",
-  "vi": "Minh mua một chiếc đèn bàn trên mạng. Khi tra thông tin giao hàng, Minh phát hiện ghi sai địa chỉ nên đã liên hệ cửa hàng để đổi. Trương Hạo cho biết ứng dụng này còn có thể trò chuyện trực tiếp với cửa hàng và dùng điện thoại quét mã thanh toán. Trương Hạo nhắc Minh không tùy tiện nói mật khẩu cho người khác. Minh chọn nhận hàng tối nay."
+  "vi": "Minh mua một chiếc đèn bàn trên mạng. Khi tra thông tin giao hàng, Minh phát hiện ghi sai địa chỉ nên đã liên hệ cửa hàng để đổi. Trương Hạo cho biết có thể dùng ứng dụng này để trò chuyện trực tiếp với cửa hàng và dùng điện thoại quét mã thanh toán. Trương Hạo nhắc Minh không tùy tiện nói mật khẩu cho người khác. Minh chọn nhận hàng tối nay."
  }
 }

@@ -90,7 +90,7 @@
    "s": "B",
    "zh": "好啊！客人几点到？我能帮你做什么？",
    "py": "Hǎo a! Kèrén jǐ diǎn dào? Wǒ néng bāng nǐ zuò shénme?",
-   "vi": "Hay đấy! Mấy giờ khách đến? Mình giúp bạn làm gì được?",
+   "vi": "Hay đấy! Mấy giờ khách đến? Mình giúp cậu làm gì được?",
    "tokens": [
     [
      "好",
@@ -146,7 +146,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "做",
@@ -167,7 +167,7 @@
    "s": "A",
    "zh": "七点。你先把盘子拿出来，再把水果放在桌子上吧。",
    "py": "Qī diǎn. Nǐ xiān bǎ pánzi ná chūlai, zài bǎ shuǐguǒ fàng zài zhuōzi shang ba.",
-   "vi": "Bảy giờ. Bạn lấy đĩa ra trước rồi đặt trái cây lên bàn nhé.",
+   "vi": "Bảy giờ. Cậu lấy đĩa ra trước rồi đặt trái cây lên bàn nhé.",
    "tokens": [
     [
      "七",
@@ -185,7 +185,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -264,7 +264,7 @@
    "s": "B",
    "zh": "好。这道菜的做法跟饭店的不同，要加辣椒吗？",
    "py": "Hǎo. Zhè dào cài de zuòfǎ gēn fàndiàn de bùtóng, yào jiā làjiāo ma?",
-   "vi": "Được. Cách làm món này khác ở nhà hàng, có cần thêm ớt không?",
+   "vi": "Được. Cách làm món này khác với cách làm ở nhà hàng, có cần thêm ớt không?",
    "tokens": [
     [
      "好",
@@ -312,7 +312,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(cách làm)"
     ],
     [
      "不同",
@@ -520,7 +520,7 @@
    "s": "A",
    "zh": "把苹果切成小块就行。我把菜做好，你帮我端出去吧。",
    "py": "Bǎ píngguǒ qiē chéng xiǎo kuài jiù xíng. Wǒ bǎ cài zuò hǎo, nǐ bāng wǒ duān chūqu ba.",
-   "vi": "Cắt táo thành miếng nhỏ là được. Mình làm xong món ăn thì bạn bưng ra giúp mình nhé.",
+   "vi": "Cắt táo thành miếng nhỏ là được. Mình làm xong món ăn thì cậu bưng ra giúp mình nhé.",
    "tokens": [
     [
      "把",
@@ -588,7 +588,7 @@
     [
      "好",
      "hǎo",
-     "tốt; được"
+     "xong"
     ],
     [
      "，"
@@ -596,7 +596,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "帮",
@@ -632,7 +632,7 @@
    "s": "B",
    "zh": "放心。等客人来了，我们可以一边吃饭一边聊天儿。",
    "py": "Fàngxīn. Děng kèrén lái le, wǒmen kěyǐ yìbiān chīfàn yìbiān liáotiānr.",
-   "vi": "Yên tâm. Khi khách đến, chúng mình vừa ăn vừa trò chuyện được rồi.",
+   "vi": "Yên tâm. Khi khách đến, chúng mình có thể vừa ăn vừa trò chuyện.",
    "tokens": [
     [
      "放心",
@@ -704,7 +704,7 @@
    "s": "A",
    "zh": "对了，我得把你的名字告诉他们。他们还不认识你。",
    "py": "Duì le, wǒ děi bǎ nǐ de míngzi gàosu tāmen. Tāmen hái bú rènshi nǐ.",
-   "vi": "À, mình phải nói tên bạn cho họ biết. Họ chưa quen bạn.",
+   "vi": "À, mình phải nói tên cậu cho họ biết. Họ chưa quen cậu.",
    "tokens": [
     [
      "对",
@@ -737,7 +737,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "的",
@@ -785,7 +785,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "。"

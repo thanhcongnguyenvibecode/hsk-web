@@ -36,7 +36,7 @@
     [
      "在",
      "zài",
-     "ở; đang"
+     "vào"
     ],
     [
      "上午",
@@ -64,7 +64,7 @@
     [
      "让",
      "ràng",
-     "để; cho"
+     "bảo"
     ],
     [
      "我",
@@ -281,7 +281,7 @@
    "s": "B",
    "zh": "好，我把新地点发到同事的邮箱里。你去试试那里的笔记本电脑。",
    "py": "Hǎo, wǒ bǎ xīn dìdiǎn fā dào tóngshì de yóuxiāng lǐ. Nǐ qù shìshi nàlǐ de bǐjìběn diànnǎo.",
-   "vi": "Được, mình gửi địa điểm mới vào hộp thư của các đồng nghiệp. Bạn thử chiếc máy tính xách tay ở đó nhé.",
+   "vi": "Được, mình gửi địa điểm mới vào hộp thư của các đồng nghiệp. Cậu thử chiếc máy tính xách tay ở đó nhé.",
    "tokens": [
     [
      "好",
@@ -347,7 +347,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "去",
@@ -432,12 +432,12 @@
    "s": "B",
    "zh": "你先把这条线接好，再试一次。",
    "py": "Nǐ xiān bǎ zhè tiáo xiàn jiē hǎo, zài shì yí cì.",
-   "vi": "Bạn cắm chắc dây này trước rồi thử lại một lần nhé.",
+   "vi": "Cậu cắm chắc dây này trước rồi thử lại một lần nhé.",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -472,7 +472,7 @@
     [
      "好",
      "hǎo",
-     "tốt; được"
+     "xong; đạt yêu cầu"
     ],
     [
      "，"
@@ -718,7 +718,7 @@
    "s": "B",
    "zh": "好，我再把时间和地点发给经理。",
    "py": "Hǎo, wǒ zài bǎ shíjiān hé dìdiǎn fā gěi jīnglǐ.",
-   "vi": "Được, mình gửi lại giờ và địa điểm cho quản lý.",
+   "vi": "Được, mình sẽ gửi giờ và địa điểm cho quản lý.",
    "tokens": [
     [
      "好",
@@ -736,7 +736,7 @@
     [
      "再",
      "zài",
-     "lại; rồi"
+     "tiếp đó"
     ],
     [
      "把",
@@ -811,7 +811,7 @@
    "answer": 1
   },
   {
-   "q": "Trương Hạo sẽ gửi lại thông tin cho ai ở cuối cuộc trò chuyện?",
+   "q": "Trương Hạo sẽ gửi thông tin cho ai ở cuối cuộc trò chuyện?",
    "choices": [
     "Khách hàng",
     "Người bán máy tính",

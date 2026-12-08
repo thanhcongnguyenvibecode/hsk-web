@@ -29,8 +29,7 @@
     ["你","nǐ","cậu"],
     ["帮","bāng","giúp"],
     ["我","wǒ","tớ"],
-    ["看","kàn","xem"],
-    ["看","kan","một chút"],
+    ["看看","kànkan","xem thử"],
     ["。"]
    ]
   },
@@ -186,7 +185,7 @@
   },
   {
    "q": "Chiếc đồng hồ nào rẻ hơn?",
-   "choices": ["Chiếc bên trái","Chiếc bên phải","Hai chiếc bằng giá","Không chiếc nào được bán"],
+   "choices": ["Chiếc bên trái","Chiếc bên phải","Hai chiếc bằng giá","Chưa so sánh giá hai chiếc"],
    "answer": 0
   },
   {

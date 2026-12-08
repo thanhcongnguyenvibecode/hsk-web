@@ -64,9 +64,9 @@
    "s": "B",
    "zh": "你有时间去接她吗？",
    "py": "Nǐ yǒu shíjiān qù jiē tā ma?",
-   "vi": "Bạn có thời gian đi đón em ấy không?",
+   "vi": "Cậu có thời gian đi đón em ấy không?",
    "tokens": [
-    ["你","nǐ","bạn"],
+    ["你","nǐ","cậu"],
     ["有","yǒu","có"],
     ["时间","shíjiān","thời gian"],
     ["去","qù","đi"],

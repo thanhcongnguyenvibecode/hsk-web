@@ -96,11 +96,11 @@
    "s": "B",
    "zh": "这是你的第一本中文书吗？",
    "py": "Zhè shì nǐ de dì yī běn Zhōngwén shū ma?",
-   "vi": "Đây là cuốn sách tiếng Trung đầu tiên của bạn à?",
+   "vi": "Đây là cuốn sách tiếng Trung đầu tiên của cậu à?",
    "tokens": [
     ["这","zhè","đây"],
     ["是","shì","là"],
-    ["你","nǐ","bạn"],
+    ["你","nǐ","cậu"],
     ["的","de","của"],
     ["第","dì","thứ (số thứ tự)"],
     ["一","yī","một"],

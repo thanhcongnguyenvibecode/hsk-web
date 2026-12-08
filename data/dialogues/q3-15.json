@@ -36,7 +36,7 @@
     [
      "带",
      "dài",
-     "mang theo"
+     "đưa đi"
     ],
     [
      "爸爸",
@@ -448,7 +448,7 @@
    "s": "B",
    "zh": "对，从你家出发，不一会儿就能到河边。",
    "py": "Duì, cóng nǐ jiā chūfā, bù yíhuìr jiù néng dào hébiān.",
-   "vi": "Đúng rồi, từ nhà bạn đi chẳng mấy chốc là đến bờ sông.",
+   "vi": "Đúng rồi, từ nhà cậu đi chẳng mấy chốc là đến bờ sông.",
    "tokens": [
     [
      "对",
@@ -466,7 +466,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "家",
@@ -579,7 +579,7 @@
    "s": "B",
    "zh": "要过一次。你陪着他们慢慢走，过了马路就是那条河。",
    "py": "Yào guò yí cì. Nǐ péi zhe tāmen mànmàn zǒu, guò le mǎlù jiù shì nà tiáo hé.",
-   "vi": "Cần qua đường một lần. Bạn đi cùng bố mẹ từ từ nhé, qua đường là đến con sông đó.",
+   "vi": "Cần qua đường một lần. Cậu đi cùng bố mẹ từ từ nhé, qua đường là đến con sông đó.",
    "tokens": [
     [
      "要",
@@ -607,7 +607,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "陪",

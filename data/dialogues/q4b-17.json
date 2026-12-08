@@ -1,6 +1,6 @@
 {
  "id": "q4b-17",
- "scene": "Sau giờ làm, Minh thấy Trương Hạo mang vợt đi tập bóng bàn ở trung tâm sinh hoạt gần công ty. Minh muốn đi cùng nhưng còn ngại vì từng bị đau chân khi chạy.",
+ "scene": "Sau giờ làm, Minh thấy Trương Hạo mang vợt đi tập bóng bàn ở trung tâm sinh hoạt gần công ty. Minh muốn đi cùng nhưng còn ngại vì từng bị thương ở chân khi chạy.",
  "speakers": {
   "A": {
    "name": "阮明",
@@ -185,7 +185,7 @@
    "s": "A",
    "zh": "你进步真快！我上次跑步伤了脚，现在有点儿怕受伤。",
    "py": "Nǐ jìnbù zhēn kuài! Wǒ shàng cì pǎobù shāng le jiǎo, xiànzài yǒudiǎnr pà shòushāng.",
-   "vi": "Cậu tiến bộ nhanh thật! Lần trước chạy bộ mình bị đau chân, giờ hơi sợ bị chấn thương.",
+   "vi": "Cậu tiến bộ nhanh thật! Lần trước chạy bộ mình bị thương ở chân, giờ hơi sợ bị chấn thương.",
    "tokens": [
     ["你","nǐ","cậu"],
     ["进步","jìnbù","tiến bộ"],
@@ -270,7 +270,7 @@
    "s": "B",
    "zh": "对，我现在睡得更好了。我还想参加公司的球队呢。",
    "py": "Duì, wǒ xiànzài shuì de gèng hǎo le. Wǒ hái xiǎng cānjiā gōngsī de qiúduì ne.",
-   "vi": "Đúng, giờ mình ngủ ngon hơn rồi. Mình còn muốn vào đội bóng của công ty nữa.",
+   "vi": "Đúng, giờ mình ngủ ngon hơn rồi. Mình còn muốn vào đội bóng bàn của công ty nữa.",
    "tokens": [
     ["对","duì","đúng"],
     ["，"],
@@ -288,7 +288,7 @@
     ["参加","cānjiā","tham gia"],
     ["公司","gōngsī","công ty"],
     ["的","de","của"],
-    ["球队","qiúduì","đội bóng"],
+    ["球队","qiúduì","đội bóng bàn"],
     ["呢","ne","nữa đấy"],
     ["。"]
    ]
@@ -414,6 +414,6 @@
  ],
  "retell": {
   "zh": "张浩下班后去活动中心练{乒乓球}，从公司走过去，一来一回只要二十分钟。阮明担心自己的动作不{准确}，也怕再次{受伤}。张浩说教练{表扬}过他认真完成训练，还鼓励阮明先学基本动作。阮明决定写完报告后跟他一起去，张浩则想以后参加公司的{球队}。",
-  "vi": "Sau giờ làm, Trương Hạo đến trung tâm sinh hoạt tập bóng bàn; đi bộ từ công ty đến đó rồi về chỉ mất hai mươi phút. Minh lo động tác chưa chuẩn và sợ lại bị chấn thương. Trương Hạo kể huấn luyện viên đã khen mình hoàn thành buổi tập nghiêm túc, đồng thời động viên Minh học động tác cơ bản trước. Minh quyết định viết xong báo cáo rồi đi cùng, còn Trương Hạo muốn sau này tham gia đội bóng của công ty."
+  "vi": "Sau giờ làm, Trương Hạo đến trung tâm sinh hoạt tập bóng bàn; đi bộ từ công ty đến đó rồi về chỉ mất hai mươi phút. Minh lo động tác chưa chuẩn và sợ lại bị chấn thương. Trương Hạo kể huấn luyện viên đã khen mình hoàn thành buổi tập nghiêm túc, đồng thời động viên Minh học động tác cơ bản trước. Minh quyết định viết xong báo cáo rồi đi cùng, còn Trương Hạo muốn sau này tham gia đội bóng bàn của công ty."
  }
 }

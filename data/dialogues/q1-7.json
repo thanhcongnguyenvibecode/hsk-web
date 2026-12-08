@@ -132,7 +132,7 @@
    "s": "B",
    "zh": "我三点还有课呢。",
    "py": "Wǒ sān diǎn hái yǒu kè ne.",
-   "vi": "Ba giờ mình vẫn còn có giờ học mà.",
+   "vi": "Ba giờ mình vẫn còn giờ học mà.",
    "tokens": [
     [
      "我",
@@ -178,12 +178,12 @@
    "s": "A",
    "zh": "你几点下课？",
    "py": "Nǐ jǐ diǎn xiàkè?",
-   "vi": "Bạn mấy giờ tan học?",
+   "vi": "Mấy giờ cậu tan học?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "几",
@@ -209,7 +209,7 @@
    "s": "B",
    "zh": "四点半。你下午忙吗？",
    "py": "Sì diǎn bàn. Nǐ xiàwǔ máng ma?",
-   "vi": "Bốn giờ rưỡi. Chiều nay bạn bận không?",
+   "vi": "Bốn giờ rưỡi. Chiều nay cậu bận không?",
    "tokens": [
     [
      "四",
@@ -232,7 +232,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "下午",
@@ -414,6 +414,6 @@
  ],
  "retell": {
   "zh": "李娜下午三点还有{课}。她四点半{下课}，阮明下午不忙。他们五点{见}，去{电影院}看{电影}。",
-  "vi": "Ba giờ chiều Lý Na vẫn còn có giờ học. Cô tan học lúc bốn giờ rưỡi, Minh buổi chiều không bận. Hai người gặp nhau lúc năm giờ rồi đến rạp xem phim."
+  "vi": "Ba giờ chiều Lý Na vẫn còn giờ học. Cô tan học lúc bốn giờ rưỡi. Minh không bận vào buổi chiều. Hai người gặp nhau lúc năm giờ rồi đến rạp xem phim."
  }
 }

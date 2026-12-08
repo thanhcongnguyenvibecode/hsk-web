@@ -16,12 +16,12 @@
    "s": "A",
    "zh": "你的笔记能借我看看吗？我想复习今天的课。",
    "py": "Nǐ de bǐjì néng jiè wǒ kànkan ma? Wǒ xiǎng fùxí jīntiān de kè.",
-   "vi": "Bạn cho mình mượn ghi chép xem một chút được không? Mình muốn ôn lại bài hôm nay.",
+   "vi": "Cậu cho mình mượn ghi chép xem một chút được không? Mình muốn ôn lại bài hôm nay.",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "的",
@@ -41,7 +41,7 @@
     [
      "借",
      "jiè",
-     "mượn"
+     "cho mượn"
     ],
     [
      "我",
@@ -100,7 +100,7 @@
    "s": "B",
    "zh": "当然可以。老师的要求都在第一页，你先把这页看一遍。",
    "py": "Dāngrán kěyǐ. Lǎoshī de yāoqiú dōu zài dì yī yè, nǐ xiān bǎ zhè yè kàn yí biàn.",
-   "vi": "Tất nhiên rồi. Yêu cầu của cô đều ở trang đầu, bạn đọc qua trang này một lượt trước nhé.",
+   "vi": "Tất nhiên rồi. Yêu cầu của cô đều ở trang đầu, cậu đọc qua trang này một lượt trước nhé.",
    "tokens": [
     [
      "当然",
@@ -161,7 +161,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -207,7 +207,7 @@
    "s": "A",
    "zh": "这两个句子我还不明白。你能再讲一遍吗？",
    "py": "Zhè liǎng ge jùzi wǒ hái bù míngbai. Nǐ néng zài jiǎng yí biàn ma?",
-   "vi": "Hai câu này mình vẫn chưa hiểu. Bạn giải thích lại một lượt được không?",
+   "vi": "Hai câu này mình vẫn chưa hiểu. Cậu giải thích lại một lượt được không?",
    "tokens": [
     [
      "这",
@@ -255,7 +255,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "能",
@@ -296,7 +296,7 @@
    "s": "B",
    "zh": "行，我把句子写在黑板上，你看得更清楚。",
    "py": "Xíng, wǒ bǎ jùzi xiě zài hēibǎn shang, nǐ kàn de gèng qīngchu.",
-   "vi": "Được, mình viết câu lên bảng cho bạn nhìn rõ hơn.",
+   "vi": "Được, mình viết câu lên bảng cho cậu nhìn rõ hơn.",
    "tokens": [
     [
      "行",
@@ -347,7 +347,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "看",
@@ -442,12 +442,12 @@
    "s": "B",
    "zh": "你先把这两句读一遍，再把作业写完。",
    "py": "Nǐ xiān bǎ zhè liǎng jù dú yí biàn, zài bǎ zuòyè xiě wán.",
-   "vi": "Bạn đọc hai câu này một lượt trước, rồi làm xong bài tập nhé.",
+   "vi": "Cậu đọc hai câu này một lượt trước, rồi làm xong bài tập nhé.",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "先",
@@ -526,7 +526,7 @@
    "s": "A",
    "zh": "好。写完以后，我把笔记还给你。",
    "py": "Hǎo. Xiě wán yǐhòu, wǒ bǎ bǐjì huán gěi nǐ.",
-   "vi": "Được. Viết xong mình trả lại ghi chép cho bạn.",
+   "vi": "Được. Làm xong bài tập mình trả lại ghi chép cho cậu.",
    "tokens": [
     [
      "好",
@@ -582,7 +582,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "。"
@@ -593,7 +593,7 @@
    "s": "B",
    "zh": "不着急，明天给我就行。每天这样练习，能提高你的汉语水平。",
    "py": "Bù zháojí, míngtiān gěi wǒ jiù xíng. Měitiān zhèyàng liànxí, néng tígāo nǐ de Hànyǔ shuǐpíng.",
-   "vi": "Không vội đâu, mai đưa mình cũng được. Luyện tập thế này mỗi ngày sẽ nâng cao trình độ tiếng Trung của bạn.",
+   "vi": "Không vội đâu, mai đưa mình cũng được. Luyện tập thế này mỗi ngày sẽ nâng cao trình độ tiếng Trung của cậu.",
    "tokens": [
     [
      "不",
@@ -667,7 +667,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "的",
@@ -755,7 +755,7 @@
   }
  ],
  "retell": {
-  "zh": "阮明借李娜的{笔记}来{复习}。老师的{要求}在第一页。阮明有两个句子不明白，李娜把句子写在{黑板}上。他看清楚以后，准备读句子、写{作业}，明天再还笔记。",
-  "vi": "Minh mượn ghi chép của Lý Na để ôn tập. Yêu cầu của cô ở trang đầu. Có hai câu Minh chưa hiểu nên Lý Na viết lên bảng. Sau khi nhìn rõ, Minh định đọc câu, làm bài tập và hôm sau trả ghi chép."
+  "zh": "阮明借李娜的{笔记}来{复习}。老师的{要求}在第一页。阮明有两个句子不明白，李娜把句子写在{黑板}上。他明白以后，准备读句子、写{作业}，明天再还笔记。",
+  "vi": "Minh mượn ghi chép của Lý Na để ôn tập. Yêu cầu của cô ở trang đầu. Có hai câu Minh chưa hiểu nên Lý Na viết lên bảng. Sau khi hiểu bài, Minh định đọc câu, làm bài tập và hôm sau trả ghi chép."
  }
 }

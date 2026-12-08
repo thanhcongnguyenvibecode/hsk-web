@@ -90,7 +90,7 @@
    "s": "B",
    "zh": "别这样说。你不是已经查过词典了吗？错在哪里？",
    "py": "Bié zhèyàng shuō. Nǐ bú shì yǐjīng chá guo cídiǎn le ma? Cuò zài nǎlǐ?",
-   "vi": "Đừng nói thế. Chẳng phải bạn đã tra từ điển rồi sao? Sai ở chỗ nào?",
+   "vi": "Đừng nói thế. Chẳng phải cậu đã tra từ điển rồi sao? Sai ở chỗ nào?",
    "tokens": [
     [
      "别",
@@ -113,7 +113,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "不",
@@ -180,9 +180,9 @@
   },
   {
    "s": "A",
-   "zh": "每个词我都认识，可是句子的意思没看清楚。",
-   "py": "Měi ge cí wǒ dōu rènshi, kěshì jùzi de yìsi méi kàn qīngchu.",
-   "vi": "Từ nào mình cũng biết, nhưng mình chưa đọc kỹ nghĩa của câu.",
+   "zh": "每个词我都认识，可是句子的意思没看明白。",
+   "py": "Měi ge cí wǒ dōu rènshi, kěshì jùzi de yìsi méi kàn míngbai.",
+   "vi": "Từ nào mình cũng biết, nhưng mình chưa hiểu nghĩa của cả câu.",
    "tokens": [
     [
      "每",
@@ -248,9 +248,9 @@
      "xem"
     ],
     [
-     "清楚",
-     "qīngchu",
-     "rõ"
+     "明白",
+     "míngbai",
+     "hiểu"
     ],
     [
      "。"
@@ -261,7 +261,7 @@
    "s": "B",
    "zh": "这种问题很常见。你不但要查词，而且要把整句读完。",
    "py": "Zhè zhǒng wèntí hěn chángjiàn. Nǐ búdàn yào chá cí, érqiě yào bǎ zhěng jù dú wán.",
-   "vi": "Lỗi kiểu này rất hay gặp. Bạn không những phải tra từ mà còn phải đọc hết cả câu.",
+   "vi": "Lỗi kiểu này rất hay gặp. Cậu không những phải tra từ mà còn phải đọc hết cả câu.",
    "tokens": [
     [
      "这",
@@ -294,7 +294,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "不但",
@@ -363,7 +363,7 @@
    "s": "A",
    "zh": "我同意。只查词还不够，我得向你学习。",
    "py": "Wǒ tóngyì. Zhǐ chá cí hái bú gòu, wǒ děi xiàng nǐ xuéxí.",
-   "vi": "Mình đồng ý. Chỉ tra từ vẫn chưa đủ, mình phải học hỏi bạn.",
+   "vi": "Mình đồng ý. Chỉ tra từ vẫn chưa đủ, mình phải học hỏi cậu.",
    "tokens": [
     [
      "我",
@@ -429,7 +429,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "学习",
@@ -573,7 +573,7 @@
     [
      "老师",
      "lǎoshī",
-     "thầy cô"
+     "thầy"
     ],
     [
      "会不会",
@@ -619,7 +619,7 @@
    "s": "B",
    "zh": "不会。老师希望我们继续问，比如今天这道题，你就可以去问他。",
    "py": "Bú huì. Lǎoshī xīwàng wǒmen jìxù wèn, bǐrú jīntiān zhè dào tí, nǐ jiù kěyǐ qù wèn tā.",
-   "vi": "Không đâu. Thầy muốn chúng mình tiếp tục đặt câu hỏi; chẳng hạn câu hôm nay, bạn có thể đến hỏi thầy.",
+   "vi": "Không đâu. Thầy muốn chúng mình tiếp tục đặt câu hỏi; chẳng hạn câu hôm nay, cậu có thể đến hỏi thầy.",
    "tokens": [
     [
      "不",
@@ -637,7 +637,7 @@
     [
      "老师",
      "lǎoshī",
-     "thầy cô"
+     "thầy"
     ],
     [
      "希望",
@@ -693,7 +693,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "就",
@@ -718,7 +718,7 @@
     [
      "他",
      "tā",
-     "anh ấy"
+     "thầy"
     ],
     [
      "。"

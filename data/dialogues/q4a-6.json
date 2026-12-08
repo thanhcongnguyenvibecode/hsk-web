@@ -54,9 +54,9 @@
   },
   {
    "s": "A",
-   "zh": "夜里醒了三次，早上也觉得难受。谢谢你陪我来。",
-   "py": "Yèli xǐng le sān cì, zǎoshang yě juéde nánshòu. Xièxie nǐ péi wǒ lái.",
-   "vi": "Ban đêm mình tỉnh giấc ba lần, sáng cũng thấy khó chịu. Cảm ơn cậu đã đến cùng mình.",
+   "zh": "夜里醒了三次，早上也觉得难受。谢谢你来陪我。",
+   "py": "Yèli xǐng le sān cì, zǎoshang yě juéde nánshòu. Xièxie nǐ lái péi wǒ.",
+   "vi": "Ban đêm mình tỉnh giấc ba lần, sáng cũng thấy khó chịu. Cảm ơn cậu đã đến đây với mình.",
    "tokens": [
     ["夜里","yèli","ban đêm"],
     ["醒","xǐng","tỉnh giấc"],
@@ -71,9 +71,9 @@
     ["。"],
     ["谢谢","xièxie","cảm ơn"],
     ["你","nǐ","cậu"],
-    ["陪","péi","đi cùng"],
-    ["我","wǒ","mình"],
     ["来","lái","đến"],
+    ["陪","péi","ở cùng"],
+    ["我","wǒ","mình"],
     ["。"]
    ]
   },

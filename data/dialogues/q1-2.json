@@ -16,7 +16,7 @@
    "s": "A",
    "zh": "你好！我叫阮明。",
    "py": "Nǐ hǎo! Wǒ jiào Ruǎn Míng.",
-   "vi": "Chào bạn! Mình tên là Minh.",
+   "vi": "Chào anh! Tôi tên là Minh.",
    "tokens": [
     [
      "你好",
@@ -29,7 +29,7 @@
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "叫",
@@ -50,7 +50,7 @@
    "s": "B",
    "zh": "你好，我叫张浩。",
    "py": "Nǐ hǎo, wǒ jiào Zhāng Hào.",
-   "vi": "Chào bạn, mình tên là Trương Hạo.",
+   "vi": "Chào anh, tôi tên là Trương Hạo.",
    "tokens": [
     [
      "你好",
@@ -63,7 +63,7 @@
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "叫",
@@ -84,7 +84,7 @@
    "s": "A",
    "zh": "请问，你是老师吗？",
    "py": "Qǐngwèn, nǐ shì lǎoshī ma?",
-   "vi": "Cho mình hỏi, bạn là giáo viên phải không?",
+   "vi": "Cho tôi hỏi, anh là giáo viên phải không?",
    "tokens": [
     [
      "请问",
@@ -97,7 +97,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "anh"
     ],
     [
      "是",
@@ -123,7 +123,7 @@
    "s": "B",
    "zh": "不是，我是学生。你呢？",
    "py": "Bú shì, wǒ shì xuéshēng. Nǐ ne?",
-   "vi": "Không, mình là sinh viên. Còn bạn?",
+   "vi": "Không, tôi là sinh viên. Còn anh?",
    "tokens": [
     [
      "不",
@@ -141,7 +141,7 @@
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "是",
@@ -159,7 +159,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "anh"
     ],
     [
      "呢",
@@ -175,12 +175,12 @@
    "s": "A",
    "zh": "我也是学生。你认识李娜吗？",
    "py": "Wǒ yě shì xuéshēng. Nǐ rènshi Lǐ Nà ma?",
-   "vi": "Mình cũng là sinh viên. Bạn có quen Lý Na không?",
+   "vi": "Tôi cũng là sinh viên. Anh có quen Lý Na không?",
    "tokens": [
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "也",
@@ -203,7 +203,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "anh"
     ],
     [
      "认识",
@@ -229,7 +229,7 @@
    "s": "B",
    "zh": "认识，她是我的同学。",
    "py": "Rènshi, tā shì wǒ de tóngxué.",
-   "vi": "Có, cô ấy là bạn học của mình.",
+   "vi": "Có, cô ấy là bạn học của tôi.",
    "tokens": [
     [
      "认识",
@@ -252,7 +252,7 @@
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "的",
@@ -273,7 +273,7 @@
    "s": "A",
    "zh": "很高兴认识你！",
    "py": "Hěn gāoxìng rènshi nǐ!",
-   "vi": "Rất vui được làm quen với bạn!",
+   "vi": "Rất vui được làm quen với anh!",
    "tokens": [
     [
      "很",
@@ -293,7 +293,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "anh"
     ],
     [
      "！"
@@ -304,12 +304,12 @@
    "s": "B",
    "zh": "我也很高兴！",
    "py": "Wǒ yě hěn gāoxìng!",
-   "vi": "Mình cũng rất vui!",
+   "vi": "Tôi cũng rất vui!",
    "tokens": [
     [
      "我",
      "wǒ",
-     "mình"
+     "tôi"
     ],
     [
      "也",
@@ -381,7 +381,7 @@
    "line": 0
   },
   {
-   "zh": "主语 + 认识 + 人。",
+   "zh": "主语 + 认识 + 人 + 吗？",
    "vi": "Động từ 认识 đứng sau chủ ngữ, trước người được quen biết; thêm 吗 để hỏi.",
    "line": 4
   }

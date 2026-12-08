@@ -171,8 +171,8 @@
   },
   {
    "s": "A",
-   "zh": "还有一点儿。你手里拿着书吗？",
-   "py": "Hái yǒu yìdiǎnr. Nǐ shǒu lǐ ná zhe shū ma?",
+   "zh": "还有一点儿疼。你手里拿着书吗？",
+   "py": "Hái yǒu yìdiǎnr téng. Nǐ shǒu lǐ ná zhe shū ma?",
    "vi": "Vẫn còn hơi đau. Cậu đang cầm sách trong tay à?",
    "tokens": [
     [
@@ -189,6 +189,11 @@
      "一点儿",
      "yìdiǎnr",
      "một chút"
+    ],
+    [
+     "疼",
+     "téng",
+     "đau"
     ],
     [
      "。"
@@ -627,7 +632,7 @@
   }
  ],
  "retell": {
-  "zh": "阮明今天头{疼}，没有去上课。李娜来看他，手里拿着一本他{最}喜欢看的书。阮明现在{身体}不舒服，想{明天}再看。他昨天看书看得太晚了，李娜请他早点儿{休息}。",
-  "vi": "Hôm nay Minh đau đầu nên không đi học. Lý Na đến thăm, cầm theo quyển sách Minh thích đọc nhất. Giờ Minh không khỏe nên muốn để mai đọc. Hôm qua Minh đọc sách đến quá khuya, Lý Na nhắc Minh nghỉ sớm một chút."
+  "zh": "阮明今天头{疼}，没有去上课。李娜来看他，手里拿着一本他{最}喜欢看的书。阮明现在{身体}不舒服，李娜让他{明天}再看。他昨天看书看得太晚了，李娜请他早点儿{休息}。",
+  "vi": "Hôm nay Minh đau đầu nên không đi học. Lý Na đến thăm, cầm theo quyển sách Minh thích đọc nhất. Giờ Minh không khỏe nên Lý Na bảo Minh để mai đọc. Hôm qua Minh đọc sách đến quá khuya, Lý Na nhắc Minh nghỉ sớm một chút."
  }
 }

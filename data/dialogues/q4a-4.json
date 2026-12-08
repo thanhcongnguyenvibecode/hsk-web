@@ -1,6 +1,6 @@
 {
  "id": "q4a-4",
- "scene": "Minh gặp Lý Na đang mang một thùng sách nặng đến hoạt động ở trường. Hai người bàn cách đi lại và tìm chỗ sạc điện thoại.",
+ "scene": "Minh gặp Lý Na đang mang một thùng sách nặng đến trường để phục vụ một hoạt động. Hai người bàn cách đi lại và tìm chỗ sạc điện thoại.",
  "speakers": {
   "A": { "name": "阮明", "voice": "zh-CN-YunxiNeural" },
   "B": { "name": "李娜", "voice": "zh-CN-XiaoxiaoNeural" }
@@ -10,22 +10,22 @@
    "s": "A",
    "zh": "李娜，这箱书你一个人提得了吗？",
    "py": "Lǐ Nà, zhè xiāng shū nǐ yí ge rén tí de liǎo ma?",
-   "vi": "Lý Na, thùng sách này một mình bạn có xách nổi không?",
-   "tokens": [["李娜","Lǐ Nà","Lý Na"],["，"],["这","zhè","này"],["箱","xiāng","thùng (lượng từ)"],["书","shū","sách"],["你","nǐ","bạn"],["一","yí","một"],["个","ge","người (lượng từ)"],["人","rén","người"],["提","tí","xách"],["得","de","có thể (bổ ngữ khả năng)"],["了","liǎo","nổi (bổ ngữ khả năng)"],["吗","ma","không (hỏi)"],["？"]]
+   "vi": "Lý Na, thùng sách này một mình cậu có xách nổi không?",
+   "tokens": [["李娜","Lǐ Nà","Lý Na"],["，"],["这","zhè","này"],["箱","xiāng","thùng (lượng từ)"],["书","shū","sách"],["你","nǐ","cậu"],["一","yí","một"],["个","ge","người (lượng từ)"],["人","rén","người"],["提","tí","xách"],["得","de","có thể (bổ ngữ khả năng)"],["了","liǎo","nổi (bổ ngữ khả năng)"],["吗","ma","không (hỏi)"],["？"]]
   },
   {
    "s": "B",
    "zh": "太重了，我提不了。你能帮我送到学校吗？",
    "py": "Tài zhòng le, wǒ tí bu liǎo. Nǐ néng bāng wǒ sòng dào xuéxiào ma?",
-   "vi": "Nặng quá, mình xách không nổi. Bạn giúp mình mang đến trường được không?",
-   "tokens": [["太","tài","quá"],["重","zhòng","nặng"],["了","le","(trợ từ cảm thán)"],["，"],["我","wǒ","mình"],["提","tí","xách"],["不","bu","không (bổ ngữ khả năng)"],["了","liǎo","nổi (bổ ngữ khả năng)"],["。"],["你","nǐ","bạn"],["能","néng","có thể"],["帮","bāng","giúp"],["我","wǒ","mình"],["送","sòng","mang đi"],["到","dào","đến"],["学校","xuéxiào","trường học"],["吗","ma","không (hỏi)"],["？"]]
+   "vi": "Nặng quá, mình xách không nổi. Cậu giúp mình mang đến trường được không?",
+   "tokens": [["太","tài","quá"],["重","zhòng","nặng"],["了","le","(trợ từ cảm thán)"],["，"],["我","wǒ","mình"],["提","tí","xách"],["不","bu","không (bổ ngữ khả năng)"],["了","liǎo","nổi (bổ ngữ khả năng)"],["。"],["你","nǐ","cậu"],["能","néng","có thể"],["帮","bāng","giúp"],["我","wǒ","mình"],["送","sòng","mang đi"],["到","dào","đến"],["学校","xuéxiào","trường học"],["吗","ma","không (hỏi)"],["？"]]
   },
   {
    "s": "A",
    "zh": "当然。你想怎么过去？",
    "py": "Dāngrán. Nǐ xiǎng zěnme guòqu?",
-   "vi": "Tất nhiên rồi. Bạn muốn đi bằng cách nào?",
-   "tokens": [["当然","dāngrán","tất nhiên"],["。"],["你","nǐ","bạn"],["想","xiǎng","muốn"],["怎么","zěnme","bằng cách nào"],["过去","guòqu","đi đến đó"],["？"]]
+   "vi": "Tất nhiên rồi. Cậu muốn đi bằng cách nào?",
+   "tokens": [["当然","dāngrán","tất nhiên"],["。"],["你","nǐ","cậu"],["想","xiǎng","muốn"],["怎么","zěnme","bằng cách nào"],["过去","guòqu","đi đến đó"],["？"]]
   },
   {
    "s": "B",
@@ -36,10 +36,10 @@
   },
   {
    "s": "A",
-   "zh": "这里能免费充电。不过打车可能慢，再说现在路上很堵。",
-   "py": "Zhèlǐ néng miǎnfèi chōngdiàn. Búguò dǎchē kěnéng màn, zàishuō xiànzài lùshang hěn dǔ.",
-   "vi": "Ở đây sạc miễn phí được. Nhưng đi taxi có thể chậm, hơn nữa giờ đường đang tắc lắm.",
-   "tokens": [["这里","zhèlǐ","ở đây"],["能","néng","có thể"],["免费","miǎnfèi","miễn phí"],["充电","chōngdiàn","sạc điện"],["。"],["不过","búguò","nhưng"],["打车","dǎchē","đi taxi"],["可能","kěnéng","có thể"],["慢","màn","chậm"],["，"],["再说","zàishuō","hơn nữa"],["现在","xiànzài","bây giờ"],["路上","lùshang","trên đường"],["很","hěn","rất"],["堵","dǔ","tắc"],["。"]]
+   "zh": "这里能免费充电。不过打车比较贵，再说现在路上很堵。",
+   "py": "Zhèlǐ néng miǎnfèi chōngdiàn. Búguò dǎchē bǐjiào guì, zàishuō xiànzài lùshang hěn dǔ.",
+   "vi": "Ở đây sạc miễn phí được. Nhưng đi taxi khá đắt, hơn nữa giờ đường đang tắc lắm.",
+   "tokens": [["这里","zhèlǐ","ở đây"],["能","néng","có thể"],["免费","miǎnfèi","miễn phí"],["充电","chōngdiàn","sạc điện"],["。"],["不过","búguò","nhưng"],["打车","dǎchē","đi taxi"],["比较","bǐjiào","khá"],["贵","guì","đắt"],["，"],["再说","zàishuō","hơn nữa"],["现在","xiànzài","bây giờ"],["路上","lùshang","trên đường"],["很","hěn","rất"],["堵","dǔ","tắc"],["。"]]
   },
   {
    "s": "B",
@@ -66,22 +66,22 @@
    "s": "A",
    "zh": "好。你先联系老师，我去看看电梯在哪儿。",
    "py": "Hǎo. Nǐ xiān liánxì lǎoshī, wǒ qù kànkan diàntī zài nǎr.",
-   "vi": "Được. Bạn liên hệ giáo viên trước đi, mình đi xem thang máy ở đâu.",
-   "tokens": [["好","hǎo","được"],["。"],["你","nǐ","bạn"],["先","xiān","trước"],["联系","liánxì","liên hệ"],["老师","lǎoshī","giáo viên"],["，"],["我","wǒ","mình"],["去","qù","đi"],["看看","kànkan","xem thử"],["电梯","diàntī","thang máy"],["在","zài","ở"],["哪儿","nǎr","đâu"],["。"]]
+   "vi": "Được. Cậu liên hệ giáo viên trước đi, mình đi xem thang máy ở đâu.",
+   "tokens": [["好","hǎo","được"],["。"],["你","nǐ","cậu"],["先","xiān","trước"],["联系","liánxì","liên hệ"],["老师","lǎoshī","giáo viên"],["，"],["我","wǒ","mình"],["去","qù","đi"],["看看","kànkan","xem thử"],["电梯","diàntī","thang máy"],["在","zài","ở"],["哪儿","nǎr","đâu"],["。"]]
   },
   {
    "s": "B",
    "zh": "联系好了，老师在学校门口等我们。真感谢你！",
    "py": "Liánxì hǎo le, lǎoshī zài xuéxiào ménkǒu děng wǒmen. Zhēn gǎnxiè nǐ!",
-   "vi": "Liên hệ xong rồi, giáo viên sẽ đợi chúng ta ở cổng trường. Cảm ơn bạn nhiều!",
-   "tokens": [["联系","liánxì","liên hệ"],["好","hǎo","xong"],["了","le","rồi"],["，"],["老师","lǎoshī","giáo viên"],["在","zài","ở"],["学校","xuéxiào","trường học"],["门口","ménkǒu","cổng"],["等","děng","đợi"],["我们","wǒmen","chúng ta"],["。"],["真","zhēn","thật sự"],["感谢","gǎnxiè","cảm ơn"],["你","nǐ","bạn"],["！"]]
+   "vi": "Liên hệ xong rồi, giáo viên sẽ đợi chúng mình ở cổng trường. Cảm ơn cậu nhiều!",
+   "tokens": [["联系","liánxì","liên hệ"],["好","hǎo","xong"],["了","le","rồi"],["，"],["老师","lǎoshī","giáo viên"],["在","zài","ở"],["学校","xuéxiào","trường học"],["门口","ménkǒu","cổng"],["等","děng","đợi"],["我们","wǒmen","chúng mình"],["。"],["真","zhēn","thật sự"],["感谢","gǎnxiè","cảm ơn"],["你","nǐ","cậu"],["！"]]
   },
   {
    "s": "A",
    "zh": "不客气，朋友之间应该互相帮助。我们一起提吧。",
    "py": "Bú kèqi, péngyou zhījiān yīnggāi hùxiāng bāngzhù. Wǒmen yìqǐ tí ba.",
-   "vi": "Đừng khách sáo, bạn bè nên giúp đỡ nhau mà. Chúng ta cùng xách nhé.",
-   "tokens": [["不客气","bú kèqi","đừng khách sáo"],["，"],["朋友","péngyou","bạn bè"],["之间","zhījiān","giữa"],["应该","yīnggāi","nên"],["互相","hùxiāng","lẫn nhau"],["帮助","bāngzhù","giúp đỡ"],["。"],["我们","wǒmen","chúng ta"],["一起","yìqǐ","cùng nhau"],["提","tí","xách"],["吧","ba","nhé"],["。"]]
+   "vi": "Đừng khách sáo, bạn bè nên giúp đỡ nhau mà. Chúng mình cùng xách nhé.",
+   "tokens": [["不客气","bú kèqi","đừng khách sáo"],["，"],["朋友","péngyou","bạn bè"],["之间","zhījiān","giữa"],["应该","yīnggāi","nên"],["互相","hùxiāng","lẫn nhau"],["帮助","bāngzhù","giúp đỡ"],["。"],["我们","wǒmen","chúng mình"],["一起","yìqǐ","cùng nhau"],["提","tí","xách"],["吧","ba","nhé"],["。"]]
   }
  ],
  "questions": [

@@ -16,7 +16,7 @@
    "s": "A",
    "zh": "张浩，你去哪儿？",
    "py": "Zhāng Hào, nǐ qù nǎr?",
-   "vi": "Trương Hạo, bạn đi đâu thế?",
+   "vi": "Trương Hạo, cậu đi đâu thế?",
    "tokens": [
     [
      "张浩",
@@ -29,7 +29,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "去",
@@ -86,12 +86,12 @@
    "s": "A",
    "zh": "你想吃什么？",
    "py": "Nǐ xiǎng chī shénme?",
-   "vi": "Bạn muốn ăn gì?",
+   "vi": "Cậu muốn ăn gì?",
    "tokens": [
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "想",

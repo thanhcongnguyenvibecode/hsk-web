@@ -154,7 +154,7 @@
     ["饭","fàn","cơm"],
     ["，"],
     ["再","zài","rồi"],
-    ["工作","gōngzuò","công việc"],
+    ["工作","gōngzuò","làm việc"],
     ["。"],
     ["周末","zhōumò","cuối tuần"],
     ["一起","yìqǐ","cùng nhau"],
@@ -192,7 +192,7 @@
    "line": 1
   },
   {
-   "zh": "ABAB／A一A",
+   "zh": "ABAB",
    "vi": "Lặp động từ để nói làm trong chốc lát, với giọng nhẹ nhàng.",
    "line": 2
   },

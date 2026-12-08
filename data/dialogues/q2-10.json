@@ -86,9 +86,9 @@
   },
   {
    "s": "B",
-   "zh": "有。你的词学得怎么样？",
-   "py": "Yǒu. Nǐ de cí xué de zěnmeyàng?",
-   "vi": "Có chứ. Cậu học từ vựng thế nào rồi?",
+   "zh": "有。这些词你学得怎么样？",
+   "py": "Yǒu. Zhèxiē cí nǐ xué de zěnmeyàng?",
+   "vi": "Có chứ. Những từ này cậu học thế nào rồi?",
    "tokens": [
     [
      "有",
@@ -99,19 +99,19 @@
      "。"
     ],
     [
-     "你",
-     "nǐ",
-     "cậu"
-    ],
-    [
-     "的",
-     "de",
-     "của"
+     "这些",
+     "zhèxiē",
+     "những…này"
     ],
     [
      "词",
      "cí",
      "từ vựng"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
     ],
     [
      "学",
@@ -580,7 +580,7 @@
    "line": 3
   },
   {
-   "zh": "时间＋就要……了；快要……了",
+   "zh": "时间＋就要……了",
    "vi": "Diễn tả việc sắp xảy ra; có mốc thời gian cụ thể như 明天 thì dùng 就要……了.",
    "line": 0
   }

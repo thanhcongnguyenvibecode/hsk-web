@@ -1,6 +1,6 @@
 {
  "id": "q3-12",
- "scene": "Minh và Lý Na định đến công viên chụp lá mùa thu, nhưng trời đổi mưa khi họ đang chuẩn bị.",
+ "scene": "Minh và Lý Na định đến công viên chụp lá mùa thu, nhưng trời chuyển mưa khi họ đang chuẩn bị.",
  "speakers": {
   "A": {
    "name": "阮明",
@@ -146,7 +146,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(lá cây)"
     ],
     [
      "，"
@@ -169,7 +169,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(lá cây)"
     ],
     [
      "。"
@@ -180,7 +180,7 @@
    "s": "A",
    "zh": "出门前，我们或者带伞，或者带雨衣。你觉得呢？",
    "py": "Chūmén qián, wǒmen huòzhě dài sǎn, huòzhě dài yǔyī. Nǐ juéde ne?",
-   "vi": "Trước khi ra ngoài, chúng mình mang ô hoặc áo mưa nhé. Bạn thấy sao?",
+   "vi": "Trước khi ra ngoài, chúng mình mang ô hoặc áo mưa nhé. Cậu thấy sao?",
    "tokens": [
     [
      "出门",
@@ -239,7 +239,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "觉得",
@@ -259,7 +259,7 @@
   {
    "s": "B",
    "zh": "带雨衣吧。拍照的时候，拿着伞不方便。",
-   "py": "Dài yǔyī ba. Pāizhào de shíhou, ná zhe sǎn bú fāngbiàn.",
+   "py": "Dài yǔyī ba. Pāizhào de shíhou, ná zhe sǎn bù fāngbiàn.",
    "vi": "Mang áo mưa đi. Lúc chụp ảnh mà cầm ô thì không tiện.",
    "tokens": [
     [
@@ -301,7 +301,7 @@
     [
      "拿",
      "ná",
-     "lấy"
+     "cầm"
     ],
     [
      "着",
@@ -315,7 +315,7 @@
     ],
     [
      "不",
-     "bú",
+     "bù",
      "không"
     ],
     [
@@ -405,7 +405,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(chiếc áo mưa)"
     ],
     [
      "。"
@@ -416,7 +416,7 @@
    "s": "B",
    "zh": "那大的给你，小的我穿。你看，外面下起雨来了。",
    "py": "Nà dà de gěi nǐ, xiǎo de wǒ chuān. Nǐ kàn, wàimian xià qǐ yǔ lái le.",
-   "vi": "Vậy chiếc lớn cho bạn, chiếc nhỏ mình mặc. Bạn nhìn kìa, bên ngoài bắt đầu mưa rồi.",
+   "vi": "Vậy chiếc lớn cho cậu, chiếc nhỏ mình mặc. Cậu nhìn kìa, bên ngoài bắt đầu mưa rồi.",
    "tokens": [
     [
      "那",
@@ -431,7 +431,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(chiếc áo mưa)"
     ],
     [
      "给",
@@ -441,7 +441,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "，"
@@ -454,7 +454,7 @@
     [
      "的",
      "de",
-     "của; trợ từ bổ nghĩa"
+     "(chiếc áo mưa)"
     ],
     [
      "我",
@@ -472,7 +472,7 @@
     [
      "你",
      "nǐ",
-     "bạn"
+     "cậu"
     ],
     [
      "看",
