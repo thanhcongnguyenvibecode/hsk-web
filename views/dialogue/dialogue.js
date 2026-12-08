@@ -134,10 +134,10 @@ function renderList() {
   }
 }
 
-// Four segments, one per step; finished ones fill from red (step 1) to green (step 4).
+// One continuous bar: the finished part grows left to right and its colour moves from red (1 step) to green (all 4).
 function progressBar(done) {
   const label = done ? `Đã xong ${done}/4 bước` : 'Chưa bắt đầu';
-  return `<span class="dialogue-bar" role="img" aria-label="${label}">${steps.map((name, i) =>
+  return `<span class="dialogue-bar" data-done="${done}" role="img" aria-label="${label}">${steps.map((name, i) =>
     `<span class="dialogue-seg${i < done ? ' done' : ''}" aria-hidden="true">${name}</span>`).join('')}</span>`;
 }
 

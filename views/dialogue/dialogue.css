@@ -6,13 +6,14 @@
 :where(#v-dialogue) .dialogue-lesson{display:flex;align-items:center;gap:var(--space-3);width:100%;text-align:left;white-space:normal}
 :where(#v-dialogue) .dialogue-lesson>span:last-child{flex:1}
 :where(#v-dialogue) .dialogue-lesson small{display:block;color:var(--mut);margin-top:var(--space-1)}
-:where(#v-dialogue) .dialogue-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:var(--space-2);border-radius:var(--radius-pill);overflow:hidden}
-:where(#v-dialogue) .dialogue-seg{padding:2px 0;background:var(--seg-track);color:var(--mut);font-size:var(--text-2xs);font-weight:600;line-height:1.5;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+:where(#v-dialogue) .dialogue-bar{--fill:transparent;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--space-2);border-radius:var(--radius-pill);overflow:hidden;
+  background:linear-gradient(90deg,var(--fill),color-mix(in srgb,var(--fill) 78%,var(--seg-shade))) 0 0/calc(var(--done,0) * 25%) 100% no-repeat,var(--seg-track)}
+:where(#v-dialogue) .dialogue-bar[data-done='1']{--done:1;--fill:var(--seg-1)}
+:where(#v-dialogue) .dialogue-bar[data-done='2']{--done:2;--fill:var(--seg-2)}
+:where(#v-dialogue) .dialogue-bar[data-done='3']{--done:3;--fill:var(--seg-3)}
+:where(#v-dialogue) .dialogue-bar[data-done='4']{--done:4;--fill:var(--seg-4)}
+:where(#v-dialogue) .dialogue-seg{padding:2px 0;color:var(--mut);font-size:var(--text-2xs);font-weight:600;line-height:1.5;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 :where(#v-dialogue) .dialogue-seg.done{color:var(--seg-ink)}
-:where(#v-dialogue) .dialogue-seg.done:nth-child(1){background:var(--seg-1)}
-:where(#v-dialogue) .dialogue-seg.done:nth-child(2){background:var(--seg-2)}
-:where(#v-dialogue) .dialogue-seg.done:nth-child(3){background:var(--seg-3)}
-:where(#v-dialogue) .dialogue-seg.done:nth-child(4){background:var(--seg-4)}
 :where(#v-dialogue) .dialogue-heading{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;margin-bottom:var(--space-4)}
 :where(#v-dialogue) .dialogue-heading h2{flex:1;margin:0}
 :where(#v-dialogue) .dialogue-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-1);margin-bottom:var(--space-4)}
