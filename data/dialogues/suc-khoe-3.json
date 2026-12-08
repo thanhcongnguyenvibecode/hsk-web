@@ -1,0 +1,420 @@
+{
+ "id": "suc-khoe-3",
+ "scene": "Minh bị đau dạ dày, lần đầu tự đi bệnh viện: hỏi y tá cách đăng ký khám, buổi chiều khám xong thì ra quầy lấy thuốc.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "护士",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "药剂师",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我第一次来这儿看病，不知道该怎么挂号。",
+   "py": "Nín hǎo, wǒ dì-yī cì lái zhèr kànbìng, bù zhīdào gāi zěnme guàhào.",
+   "vi": "Chào chị, tôi đến đây khám lần đầu, không biết đăng ký khám thế nào.",
+   "tokens": [
+    ["您好","nín hǎo","chào chị"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["第一次","dì-yī cì","lần đầu"],
+    ["来","lái","đến"],
+    ["这儿","zhèr","đây"],
+    ["看病","kànbìng","khám bệnh"],
+    ["，"],
+    ["不","bù","không"],
+    ["知道","zhīdào","biết"],
+    ["该","gāi","nên"],
+    ["怎么","zěnme","thế nào"],
+    ["挂号","guàhào","đăng ký khám"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "现在都是在手机上挂号。您扫一下墙上的二维码，填好姓名和护照号就行。",
+   "py": "Xiànzài dōu shì zài shǒujī shang guàhào. Nín sǎo yíxià qiáng shang de èrwéimǎ, tián hǎo xìngmíng hé hùzhàohào jiù xíng.",
+   "vi": "Bây giờ đều đăng ký trên điện thoại. Anh quét mã QR trên tường, điền họ tên và số hộ chiếu là được.",
+   "tokens": [
+    ["现在","xiànzài","bây giờ"],
+    ["都","dōu","đều"],
+    ["是","shì","là"],
+    ["在","zài","trên"],
+    ["手机","shǒujī","điện thoại"],
+    ["上","shang","trên"],
+    ["挂号","guàhào","đăng ký khám"],
+    ["。"],
+    ["您","nín","anh"],
+    ["扫","sǎo","quét"],
+    ["一下","yíxià","một chút"],
+    ["墙","qiáng","tường"],
+    ["上","shang","trên"],
+    ["的","de","(trợ từ)"],
+    ["二维码","èrwéimǎ","mã QR"],
+    ["，"],
+    ["填","tián","điền"],
+    ["好","hǎo","xong"],
+    ["姓名","xìngmíng","họ tên"],
+    ["和","hé","và"],
+    ["护照号","hùzhàohào","số hộ chiếu"],
+    ["就","jiù","là"],
+    ["行","xíng","được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我胃疼了好几天了，吃东西以后更疼。应该挂哪个科？",
+   "py": "Wǒ wèi téng le hǎo jǐ tiān le, chī dōngxi yǐhòu gèng téng. Yīnggāi guà nǎge kē?",
+   "vi": "Tôi đau dạ dày mấy ngày liền rồi, ăn xong càng đau. Nên đăng ký khoa nào?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["胃","wèi","dạ dày"],
+    ["疼","téng","đau"],
+    ["了","le","(trợ từ)"],
+    ["好几天","hǎo jǐ tiān","mấy ngày liền"],
+    ["了","le","rồi"],
+    ["，"],
+    ["吃","chī","ăn"],
+    ["东西","dōngxi","đồ"],
+    ["以后","yǐhòu","sau khi"],
+    ["更","gèng","càng"],
+    ["疼","téng","đau"],
+    ["。"],
+    ["应该","yīnggāi","nên"],
+    ["挂","guà","đăng ký"],
+    ["哪个","nǎge","nào"],
+    ["科","kē","khoa"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "挂消化内科。今天上午的号已经挂满了，下午两点以后还有。",
+   "py": "Guà xiāohuà nèikē. Jīntiān shàngwǔ de hào yǐjīng guà mǎn le, xiàwǔ liǎng diǎn yǐhòu hái yǒu.",
+   "vi": "Đăng ký khoa tiêu hoá. Số buổi sáng hôm nay hết rồi, sau hai giờ chiều vẫn còn.",
+   "tokens": [
+    ["挂","guà","đăng ký"],
+    ["消化内科","xiāohuà nèikē","khoa tiêu hoá"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["的","de","(trợ từ)"],
+    ["号","hào","số"],
+    ["已经","yǐjīng","đã"],
+    ["挂满","guà mǎn","hết số"],
+    ["了","le","rồi"],
+    ["，"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["两点","liǎng diǎn","hai giờ"],
+    ["以后","yǐhòu","sau"],
+    ["还有","hái yǒu","vẫn còn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "要等这么久啊？可是我下午还得上班。",
+   "py": "Yào děng zhème jiǔ a? Kěshì wǒ xiàwǔ hái děi shàngbān.",
+   "vi": "Phải đợi lâu thế à? Nhưng chiều tôi còn phải đi làm.",
+   "tokens": [
+    ["要","yào","phải"],
+    ["等","děng","đợi"],
+    ["这么","zhème","như thế này"],
+    ["久","jiǔ","lâu"],
+    ["啊","a","à"],
+    ["？"],
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","tôi"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["还","hái","còn"],
+    ["得","děi","phải"],
+    ["上班","shàngbān","đi làm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那您只能请个假了。身体是最重要的，再说胃病拖久了会更麻烦。",
+   "py": "Nà nín zhǐ néng qǐng ge jià le. Shēntǐ shì zuì zhòngyào de, zàishuō wèibìng tuō jiǔ le huì gèng máfan.",
+   "vi": "Vậy anh đành xin nghỉ thôi. Sức khoẻ là quan trọng nhất, hơn nữa bệnh dạ dày để lâu sẽ càng phiền.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["您","nín","anh"],
+    ["只能","zhǐ néng","chỉ có thể"],
+    ["请","qǐng","xin"],
+    ["个","ge","(lượng từ)"],
+    ["假","jià","nghỉ"],
+    ["了","le","thôi"],
+    ["。"],
+    ["身体","shēntǐ","sức khoẻ"],
+    ["是","shì","là"],
+    ["最","zuì","nhất"],
+    ["重要","zhòngyào","quan trọng"],
+    ["的","de","(trợ từ)"],
+    ["，"],
+    ["再说","zàishuō","hơn nữa"],
+    ["胃病","wèibìng","bệnh dạ dày"],
+    ["拖","tuō","kéo dài"],
+    ["久","jiǔ","lâu"],
+    ["了","le","(trợ từ)"],
+    ["会","huì","sẽ"],
+    ["更","gèng","càng"],
+    ["麻烦","máfan","phiền phức"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你好，这是医生开的药方。我刚才已经在手机上交过费了。",
+   "py": "Nǐ hǎo, zhè shì yīshēng kāi de yàofāng. Wǒ gāngcái yǐjīng zài shǒujī shang jiāo guo fèi le.",
+   "vi": "Chào anh, đây là đơn thuốc bác sĩ kê. Tôi vừa trả tiền trên điện thoại rồi.",
+   "tokens": [
+    ["你好","nǐ hǎo","chào anh"],
+    ["，"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["医生","yīshēng","bác sĩ"],
+    ["开","kāi","kê"],
+    ["的","de","(trợ từ)"],
+    ["药方","yàofāng","đơn thuốc"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["刚才","gāngcái","vừa nãy"],
+    ["已经","yǐjīng","đã"],
+    ["在","zài","trên"],
+    ["手机","shǒujī","điện thoại"],
+    ["上","shang","trên"],
+    ["交","jiāo","nộp"],
+    ["过","guo","(trợ từ)"],
+    ["费","fèi","phí"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "好，请稍等。……这是你的药，一共两种。白色的这种每天早上空腹吃一片。",
+   "py": "Hǎo, qǐng shāoděng. … Zhè shì nǐ de yào, yígòng liǎng zhǒng. Báisè de zhè zhǒng měitiān zǎoshang kōngfù chī yí piàn.",
+   "vi": "Được, anh đợi chút. … Đây là thuốc của anh, tổng cộng hai loại. Loại màu trắng này mỗi sáng uống một viên lúc bụng đói.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["请","qǐng","xin"],
+    ["稍等","shāoděng","đợi một chút"],
+    ["。"],
+    ["……"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["你的","nǐ de","của anh"],
+    ["药","yào","thuốc"],
+    ["，"],
+    ["一共","yígòng","tổng cộng"],
+    ["两","liǎng","hai"],
+    ["种","zhǒng","loại"],
+    ["。"],
+    ["白色","báisè","màu trắng"],
+    ["的","de","(cái…)"],
+    ["这","zhè","này"],
+    ["种","zhǒng","loại"],
+    ["每天","měitiān","mỗi ngày"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["空腹","kōngfù","lúc bụng đói"],
+    ["吃","chī","uống"],
+    ["一","yí","một"],
+    ["片","piàn","viên"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "空腹是什么意思？",
+   "py": "Kōngfù shì shénme yìsi?",
+   "vi": "\"空腹\" nghĩa là gì ạ?",
+   "tokens": [
+    ["空腹","kōngfù","lúc bụng đói"],
+    ["是","shì","là"],
+    ["什么","shénme","gì"],
+    ["意思","yìsi","ý nghĩa"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "就是吃早饭以前，肚子里什么都没有的时候。另外这种黄色的，三顿饭以后各吃一粒。",
+   "py": "Jiùshì chī zǎofàn yǐqián, dùzi li shénme dōu méiyǒu de shíhou. Lìngwài zhè zhǒng huángsè de, sān dùn fàn yǐhòu gè chī yí lì.",
+   "vi": "Tức là trước bữa sáng, lúc trong bụng chưa có gì. Ngoài ra loại màu vàng này, sau ba bữa mỗi bữa uống một viên.",
+   "tokens": [
+    ["就是","jiùshì","tức là"],
+    ["吃","chī","ăn"],
+    ["早饭","zǎofàn","bữa sáng"],
+    ["以前","yǐqián","trước khi"],
+    ["，"],
+    ["肚子","dùzi","bụng"],
+    ["里","li","trong"],
+    ["什么","shénme","gì"],
+    ["都","dōu","cũng"],
+    ["没有","méiyǒu","không có"],
+    ["的","de","(trợ từ)"],
+    ["时候","shíhou","lúc"],
+    ["。"],
+    ["另外","lìngwài","ngoài ra"],
+    ["这","zhè","này"],
+    ["种","zhǒng","loại"],
+    ["黄色","huángsè","màu vàng"],
+    ["的","de","(cái…)"],
+    ["，"],
+    ["三","sān","ba"],
+    ["顿","dùn","bữa"],
+    ["饭","fàn","cơm"],
+    ["以后","yǐhòu","sau"],
+    ["各","gè","mỗi"],
+    ["吃","chī","uống"],
+    ["一","yí","một"],
+    ["粒","lì","viên"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "白的早上空腹一片，黄的饭后一粒。我能不能写下来？我怕记不住。",
+   "py": "Bái de zǎoshang kōngfù yí piàn, huáng de fàn hòu yí lì. Wǒ néng bu néng xiě xiàlai? Wǒ pà jì bu zhù.",
+   "vi": "Trắng: sáng lúc bụng đói một viên, vàng: sau bữa ăn một viên. Tôi ghi lại được không? Tôi sợ không nhớ được.",
+   "tokens": [
+    ["白","bái","trắng"],
+    ["的","de","(cái…)"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["空腹","kōngfù","lúc bụng đói"],
+    ["一","yí","một"],
+    ["片","piàn","viên"],
+    ["，"],
+    ["黄","huáng","vàng"],
+    ["的","de","(cái…)"],
+    ["饭后","fàn hòu","sau bữa ăn"],
+    ["一","yí","một"],
+    ["粒","lì","viên"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["能不能","néng bu néng","có thể không"],
+    ["写","xiě","viết"],
+    ["下来","xiàlai","lại"],
+    ["？"],
+    ["我","wǒ","tôi"],
+    ["怕","pà","sợ"],
+    ["记不住","jì bu zhù","không nhớ được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "不用写，用法都印在药盒上了。吃药期间别喝咖啡，一周以后回来复查。",
+   "py": "Búyòng xiě, yòngfǎ dōu yìn zài yàohé shang le. Chī yào qījiān bié hē kāfēi, yì zhōu yǐhòu huílai fùchá.",
+   "vi": "Không cần ghi, cách dùng đã in trên hộp thuốc rồi. Trong thời gian uống thuốc đừng uống cà phê, một tuần sau quay lại tái khám.",
+   "tokens": [
+    ["不用","búyòng","không cần"],
+    ["写","xiě","viết"],
+    ["，"],
+    ["用法","yòngfǎ","cách dùng"],
+    ["都","dōu","đều"],
+    ["印","yìn","in"],
+    ["在","zài","trên"],
+    ["药盒","yàohé","hộp thuốc"],
+    ["上","shang","trên"],
+    ["了","le","rồi"],
+    ["。"],
+    ["吃药","chī yào","uống thuốc"],
+    ["期间","qījiān","trong thời gian"],
+    ["别","bié","đừng"],
+    ["喝","hē","uống"],
+    ["咖啡","kāfēi","cà phê"],
+    ["，"],
+    ["一周","yì zhōu","một tuần"],
+    ["以后","yǐhòu","sau"],
+    ["回来","huílai","quay lại"],
+    ["复查","fùchá","tái khám"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh đăng ký khám bằng cách nào?",
+   "choices": [
+    "Xếp hàng ở quầy",
+    "Quét mã QR trên tường bằng điện thoại",
+    "Gọi điện thoại",
+    "Bác sĩ đăng ký giúp"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh bị đau ở đâu?",
+   "choices": [
+    "Đau đầu",
+    "Đau dạ dày",
+    "Đau răng",
+    "Đau lưng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh phải đợi đến chiều?",
+   "choices": [
+    "Bác sĩ nghỉ buổi sáng",
+    "Số buổi sáng đã hết",
+    "Phải xét nghiệm trước",
+    "Minh đến muộn"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Thuốc màu trắng uống thế nào?",
+   "choices": [
+    "Sau ba bữa, mỗi bữa một viên",
+    "Mỗi sáng một viên lúc bụng đói",
+    "Trước khi ngủ",
+    "Khi đau thì uống"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "不知道该怎么……",
+   "vi": "Không biết nên … thế nào",
+   "line": 0
+  },
+  {
+   "zh": "……了好几天了",
+   "vi": "… mấy ngày liền rồi",
+   "line": 2
+  },
+  {
+   "zh": "应该挂哪个科？",
+   "vi": "Nên đăng ký khoa nào?",
+   "line": 2
+  },
+  {
+   "zh": "……是什么意思？",
+   "vi": "… nghĩa là gì?",
+   "line": 8
+  },
+  {
+   "zh": "我怕记不住",
+   "vi": "Tôi sợ không nhớ được",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "阮明{胃}疼了好几天了。他第一次去医院，在手机上{挂号}，挂了消化内科。上午的号已经{挂满}了，他只好请假下午去。拿药的时候，白色的药要早上{空腹}吃，黄色的饭后吃。一周以后他还要回来{复查}。",
+  "vi": "Minh đau dạ dày mấy ngày liền. Lần đầu đi bệnh viện, Minh đăng ký khám trên điện thoại, chọn khoa tiêu hoá. Số buổi sáng đã hết nên Minh đành xin nghỉ để khám buổi chiều. Lúc lấy thuốc: thuốc trắng uống buổi sáng lúc bụng đói, thuốc vàng uống sau bữa ăn. Một tuần sau Minh còn phải quay lại tái khám."
+ }
+}

@@ -7,7 +7,7 @@ import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
 import { resetPractice, resumePractice } from '../views/practice/practice.js';
-import { resumeDialogue, stopDialogue } from '../views/dialogue/dialogue.js';
+import { refreshDialogue, resumeDialogue, stopDialogue } from '../views/dialogue/dialogue.js';
 import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/grammar.js';
 import { closeWord } from './word-popover.js';
 import { initHome, renderHome } from '../views/home/home.js';
@@ -105,7 +105,7 @@ showTab(tabFromHash(), { push: false });
 
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
-    initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged }) => {
+    initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged, dialogueChanged }) => {
       if (accountChanged) closeWord();
       if (accountChanged || cfgChanged) {
         if (!$('#v-practice').hidden) stopAudio();
@@ -119,6 +119,7 @@ if (firebaseConfig) {
         refreshLearn(cardsChanged);
         if (grammarChanged) refreshGrammar();
       }
+      if (accountChanged || dialogueChanged) refreshDialogue({ accountChanged });
       if (!$('#v-dict').hidden) renderDict();
       renderHome();
     });

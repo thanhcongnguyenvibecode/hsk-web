@@ -1,0 +1,284 @@
+{
+ "id": "xa-giao-1",
+ "scene": "Minh mới chuyển đến khu chung cư. Ở dưới sảnh, Minh gặp cô Vương sống ở tầng dưới.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "王阿姨",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "你好！你是新搬来的吧？以前没见过你。",
+   "py": "Nǐ hǎo! Nǐ shì xīn bānlai de ba? Yǐqián méi jiànguo nǐ.",
+   "vi": "Chào cậu! Cậu mới chuyển đến phải không? Trước đây chưa gặp cậu.",
+   "tokens": [
+    ["你好","nǐ hǎo","chào cậu"],
+    ["！"],
+    ["你","nǐ","cậu"],
+    ["是","shì","là"],
+    ["新","xīn","mới"],
+    ["搬来","bānlai","chuyển đến"],
+    ["的","de","(trợ từ)"],
+    ["吧","ba","phải không"],
+    ["？"],
+    ["以前","yǐqián","trước đây"],
+    ["没","méi","chưa"],
+    ["见过","jiànguo","từng gặp"],
+    ["你","nǐ","cậu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是的，我上个星期刚搬来，住在五楼。我叫阮明，是越南人。",
+   "py": "Shì de, wǒ shàng ge xīngqī gāng bānlai, zhù zài wǔ lóu. Wǒ jiào Ruǎn Míng, shì Yuènánrén.",
+   "vi": "Vâng, tuần trước cháu mới chuyển đến, ở tầng năm. Cháu tên là Nguyễn Minh, người Việt Nam.",
+   "tokens": [
+    ["是的","shì de","vâng"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["上个星期","shàng ge xīngqī","tuần trước"],
+    ["刚","gāng","vừa"],
+    ["搬来","bānlai","chuyển đến"],
+    ["，"],
+    ["住在","zhù zài","ở tại"],
+    ["五楼","wǔ lóu","tầng năm"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["叫","jiào","tên là"],
+    ["阮明","Ruǎn Míng","Nguyễn Minh"],
+    ["，"],
+    ["是","shì","là"],
+    ["越南人","Yuènánrén","người Việt Nam"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "越南人？你的汉语说得真好！我姓王，住在你楼下。",
+   "py": "Yuènánrén? Nǐ de Hànyǔ shuō de zhēn hǎo! Wǒ xìng Wáng, zhù zài nǐ lóuxià.",
+   "vi": "Người Việt Nam à? Cậu nói tiếng Trung giỏi thật! Cô họ Vương, ở tầng dưới nhà cậu.",
+   "tokens": [
+    ["越南人","Yuènánrén","người Việt Nam"],
+    ["？"],
+    ["你的","nǐ de","của cậu"],
+    ["汉语","Hànyǔ","tiếng Hán"],
+    ["说","shuō","nói"],
+    ["得","de","(trợ từ)"],
+    ["真","zhēn","thật"],
+    ["好","hǎo","giỏi"],
+    ["！"],
+    ["我","wǒ","tôi"],
+    ["姓","xìng","họ"],
+    ["王","Wáng","Vương"],
+    ["，"],
+    ["住在","zhù zài","ở tại"],
+    ["你","nǐ","cậu"],
+    ["楼下","lóuxià","tầng dưới"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "哪里哪里，我还在学习呢。王阿姨，以后请多关照！",
+   "py": "Nǎli nǎli, wǒ hái zài xuéxí ne. Wáng āyí, yǐhòu qǐng duō guānzhào!",
+   "vi": "Đâu có ạ, cháu vẫn đang học. Cô Vương, sau này mong cô giúp đỡ nhiều!",
+   "tokens": [
+    ["哪里哪里","nǎli nǎli","đâu có"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["还","hái","vẫn"],
+    ["在","zài","đang"],
+    ["学习","xuéxí","học"],
+    ["呢","ne","(trợ từ)"],
+    ["。"],
+    ["王阿姨","Wáng āyí","cô Vương"],
+    ["，"],
+    ["以后","yǐhòu","sau này"],
+    ["请","qǐng","xin"],
+    ["多","duō","nhiều"],
+    ["关照","guānzhào","giúp đỡ"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别客气。你一个人在这儿，有什么不方便的就来找我。",
+   "py": "Bié kèqi. Nǐ yí ge rén zài zhèr, yǒu shénme bù fāngbiàn de jiù lái zhǎo wǒ.",
+   "vi": "Đừng khách sáo. Cậu ở đây một mình, có gì bất tiện cứ đến tìm cô.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["客气","kèqi","khách sáo"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["一个人","yí ge rén","một mình"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["，"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["不","bù","không"],
+    ["方便","fāngbiàn","tiện"],
+    ["的","de","(chuyện…)"],
+    ["就","jiù","thì"],
+    ["来","lái","đến"],
+    ["找","zhǎo","tìm"],
+    ["我","wǒ","tôi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太感谢了！对了，附近有没有好一点儿的菜市场？",
+   "py": "Tài gǎnxiè le! Duì le, fùjìn yǒu méiyǒu hǎo yìdiǎnr de càishìchǎng?",
+   "vi": "Cảm ơn cô nhiều lắm! À, gần đây có chợ nào tốt không ạ?",
+   "tokens": [
+    ["太","tài","quá"],
+    ["感谢","gǎnxiè","cảm ơn"],
+    ["了","le","(trợ từ)"],
+    ["！"],
+    ["对了","duì le","à phải rồi"],
+    ["，"],
+    ["附近","fùjìn","gần đây"],
+    ["有没有","yǒu méiyǒu","có không"],
+    ["好","hǎo","tốt"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["的","de","(trợ từ)"],
+    ["菜市场","càishìchǎng","chợ"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有啊，出了小区往左走，十分钟就到。明天早上我正好要去，你跟我一起去吧。",
+   "py": "Yǒu a, chū le xiǎoqū wǎng zuǒ zǒu, shí fēnzhōng jiù dào. Míngtiān zǎoshang wǒ zhènghǎo yào qù, nǐ gēn wǒ yìqǐ qù ba.",
+   "vi": "Có chứ, ra khỏi khu đi về bên trái, mười phút là tới. Sáng mai cô cũng định đi, cậu đi cùng cô nhé.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["啊","a","chứ"],
+    ["，"],
+    ["出","chū","ra"],
+    ["了","le","(trợ từ)"],
+    ["小区","xiǎoqū","khu chung cư"],
+    ["往","wǎng","về phía"],
+    ["左","zuǒ","trái"],
+    ["走","zǒu","đi"],
+    ["，"],
+    ["十","shí","mười"],
+    ["分钟","fēnzhōng","phút"],
+    ["就","jiù","là"],
+    ["到","dào","đến"],
+    ["。"],
+    ["明天","míngtiān","ngày mai"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["我","wǒ","tôi"],
+    ["正好","zhènghǎo","vừa hay"],
+    ["要","yào","sẽ"],
+    ["去","qù","đi"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["跟","gēn","với"],
+    ["我","wǒ","tôi"],
+    ["一起","yìqǐ","cùng"],
+    ["去","qù","đi"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好啊！那明天早上见。",
+   "py": "Hǎo a! Nà míngtiān zǎoshang jiàn.",
+   "vi": "Vâng ạ! Vậy sáng mai gặp cô.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["啊","a","ạ"],
+    ["！"],
+    ["那","nà","vậy thì"],
+    ["明天","míngtiān","ngày mai"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["见","jiàn","gặp"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh chuyển đến khi nào?",
+   "choices": [
+    "Hôm qua",
+    "Tuần trước",
+    "Tháng trước",
+    "Năm ngoái"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cô Vương ở đâu?",
+   "choices": [
+    "Tầng năm",
+    "Tầng dưới nhà Minh",
+    "Toà bên cạnh",
+    "Tầng trên nhà Minh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh hỏi cô Vương về chỗ nào?",
+   "choices": [
+    "Siêu thị",
+    "Chợ gần đây",
+    "Ga tàu điện",
+    "Bệnh viện"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Sáng mai hai người làm gì?",
+   "choices": [
+    "Cùng đi chợ",
+    "Cùng ăn sáng",
+    "Cùng đi làm",
+    "Cùng dọn nhà"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你是新搬来的吧？",
+   "vi": "Bạn mới chuyển đến phải không?",
+   "line": 0
+  },
+  {
+   "zh": "你的汉语说得真好！",
+   "vi": "Bạn nói tiếng Trung giỏi thật!",
+   "line": 2
+  },
+  {
+   "zh": "哪里哪里",
+   "vi": "Đâu có (khiêm tốn khi được khen)",
+   "line": 3
+  },
+  {
+   "zh": "以后请多关照",
+   "vi": "Sau này mong được giúp đỡ nhiều",
+   "line": 3
+  },
+  {
+   "zh": "有什么不方便的就来找我",
+   "vi": "Có gì bất tiện cứ đến tìm tôi",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明上个星期刚{搬来}，住在五楼。他认识了住在楼下的{王阿姨}。王阿姨说他的{汉语}说得真好，还让他有什么不方便的就来找她。阮明问附近有没有{菜市场}，王阿姨说明天早上带他一起去。",
+  "vi": "Tuần trước Minh mới chuyển đến, ở tầng năm. Minh làm quen với cô Vương ở tầng dưới. Cô Vương khen Minh nói tiếng Trung giỏi, còn dặn có gì bất tiện cứ tìm cô. Minh hỏi gần đây có chợ không, cô Vương nói sáng mai dẫn Minh đi cùng."
+ }
+}

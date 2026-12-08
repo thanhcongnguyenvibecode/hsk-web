@@ -1,0 +1,410 @@
+{
+ "id": "xa-giao-3",
+ "scene": "Minh đã hẹn với Lý Na thứ bảy đi Trường Thành, nhưng công ty bất ngờ bắt làm thêm. Minh gọi cho Na để xin lỗi và đổi lịch.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，周六去长城的事，我可能去不了了，真不好意思。",
+   "py": "Lǐ Nà, zhōuliù qù Chángchéng de shì, wǒ kěnéng qù bu liǎo le, zhēn bù hǎoyìsi.",
+   "vi": "Lý Na, chuyện thứ bảy đi Trường Thành, có lẽ mình không đi được rồi, ngại quá.",
+   "tokens": [
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["，"],
+    ["周六","zhōuliù","thứ bảy"],
+    ["去","qù","đi"],
+    ["长城","Chángchéng","Trường Thành"],
+    ["的","de","(trợ từ)"],
+    ["事","shì","việc"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["可能","kěnéng","có lẽ"],
+    ["去不了","qù bu liǎo","không đi được"],
+    ["了","le","rồi"],
+    ["，"],
+    ["真","zhēn","thật"],
+    ["不好意思","bù hǎoyìsi","ngại quá"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "啊？我们不是说好了吗？车票我都买好了。出什么事了？",
+   "py": "Á? Wǒmen bú shì shuō hǎo le ma? Chēpiào wǒ dōu mǎi hǎo le. Chū shénme shì le?",
+   "vi": "Hả? Chẳng phải mình hẹn rồi sao? Vé xe mình mua xong cả rồi. Có chuyện gì vậy?",
+   "tokens": [
+    ["啊","á","hả"],
+    ["？"],
+    ["我们","wǒmen","chúng ta"],
+    ["不是","bú shì","chẳng phải"],
+    ["说好","shuō hǎo","đã hẹn"],
+    ["了","le","rồi"],
+    ["吗","ma","sao"],
+    ["？"],
+    ["车票","chēpiào","vé xe"],
+    ["我","wǒ","tôi"],
+    ["都","dōu","đều"],
+    ["买","mǎi","mua"],
+    ["好","hǎo","xong"],
+    ["了","le","rồi"],
+    ["。"],
+    ["出","chū","xảy ra"],
+    ["什么","shénme","gì"],
+    ["事","shì","chuyện"],
+    ["了","le","rồi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "公司突然通知周六要加班，有个客户的项目下周一就要交，经理让我们几个人都留下来。",
+   "py": "Gōngsī tūrán tōngzhī zhōuliù yào jiābān, yǒu ge kèhù de xiàngmù xià zhōuyī jiù yào jiāo, jīnglǐ ràng wǒmen jǐ ge rén dōu liú xiàlai.",
+   "vi": "Công ty đột nhiên báo thứ bảy phải làm thêm, có dự án của một khách hàng thứ hai tuần sau phải nộp, quản lý bảo mấy người bọn mình đều phải ở lại.",
+   "tokens": [
+    ["公司","gōngsī","công ty"],
+    ["突然","tūrán","đột nhiên"],
+    ["通知","tōngzhī","thông báo"],
+    ["周六","zhōuliù","thứ bảy"],
+    ["要","yào","phải"],
+    ["加班","jiābān","làm thêm giờ"],
+    ["，"],
+    ["有","yǒu","có"],
+    ["个","ge","(lượng từ)"],
+    ["客户","kèhù","khách hàng"],
+    ["的","de","của"],
+    ["项目","xiàngmù","dự án"],
+    ["下周一","xià zhōuyī","thứ hai tuần sau"],
+    ["就","jiù","đã"],
+    ["要","yào","phải"],
+    ["交","jiāo","nộp"],
+    ["，"],
+    ["经理","jīnglǐ","quản lý"],
+    ["让","ràng","bảo"],
+    ["我们","wǒmen","chúng tôi"],
+    ["几","jǐ","mấy"],
+    ["个","ge","(lượng từ)"],
+    ["人","rén","người"],
+    ["都","dōu","đều"],
+    ["留下来","liú xiàlai","ở lại"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "真是计划没有变化快。那你周日有空吗？我们改成周日去怎么样？",
+   "py": "Zhēn shì jìhuà méiyǒu biànhuà kuài. Nà nǐ zhōurì yǒu kòng ma? Wǒmen gǎichéng zhōurì qù zěnmeyàng?",
+   "vi": "Đúng là kế hoạch không nhanh bằng thay đổi. Vậy chủ nhật cậu rảnh không? Mình đổi sang chủ nhật đi được không?",
+   "tokens": [
+    ["真是","zhēn shì","thật là"],
+    ["计划","jìhuà","kế hoạch"],
+    ["没有","méiyǒu","không bằng"],
+    ["变化","biànhuà","thay đổi"],
+    ["快","kuài","nhanh"],
+    ["。"],
+    ["那","nà","vậy thì"],
+    ["你","nǐ","cậu"],
+    ["周日","zhōurì","chủ nhật"],
+    ["有空","yǒu kòng","rảnh"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我们","wǒmen","chúng ta"],
+    ["改成","gǎichéng","đổi thành"],
+    ["周日","zhōurì","chủ nhật"],
+    ["去","qù","đi"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "周日应该没问题，不过说不定周六做不完，周日还得接着干。",
+   "py": "Zhōurì yīnggāi méi wèntí, búguò shuōbudìng zhōuliù zuò bu wán, zhōurì hái děi jiēzhe gàn.",
+   "vi": "Chủ nhật chắc không sao, nhưng biết đâu thứ bảy làm không xong, chủ nhật còn phải làm tiếp.",
+   "tokens": [
+    ["周日","zhōurì","chủ nhật"],
+    ["应该","yīnggāi","chắc là"],
+    ["没问题","méi wèntí","không vấn đề"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["说不定","shuōbudìng","biết đâu"],
+    ["周六","zhōuliù","thứ bảy"],
+    ["做不完","zuò bu wán","làm không xong"],
+    ["，"],
+    ["周日","zhōurì","chủ nhật"],
+    ["还","hái","còn"],
+    ["得","děi","phải"],
+    ["接着","jiēzhe","tiếp tục"],
+    ["干","gàn","làm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那这样吧，我先把周六的车票退了，等你确定了时间再买。反正长城一直在那儿，又跑不了。",
+   "py": "Nà zhèyàng ba, wǒ xiān bǎ zhōuliù de chēpiào tuì le, děng nǐ quèdìng le shíjiān zài mǎi. Fǎnzhèng Chángchéng yìzhí zài nàr, yòu pǎo bu liǎo.",
+   "vi": "Vậy thế này, mình trả vé thứ bảy trước, đợi cậu chốt thời gian rồi mua lại. Dù sao Trường Thành vẫn ở đó, có chạy đi đâu được.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["这样","zhèyàng","như thế này"],
+    ["吧","ba","đi"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["先","xiān","trước"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["周六","zhōuliù","thứ bảy"],
+    ["的","de","của"],
+    ["车票","chēpiào","vé xe"],
+    ["退","tuì","trả"],
+    ["了","le","(trợ từ)"],
+    ["，"],
+    ["等","děng","đợi"],
+    ["你","nǐ","cậu"],
+    ["确定","quèdìng","xác định"],
+    ["了","le","(trợ từ)"],
+    ["时间","shíjiān","thời gian"],
+    ["再","zài","rồi"],
+    ["买","mǎi","mua"],
+    ["。"],
+    ["反正","fǎnzhèng","dù sao"],
+    ["长城","Chángchéng","Trường Thành"],
+    ["一直","yìzhí","luôn"],
+    ["在","zài","ở"],
+    ["那儿","nàr","đó"],
+    ["，"],
+    ["又","yòu","(nhấn mạnh)"],
+    ["跑不了","pǎo bu liǎo","không chạy mất được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "哈哈，你说得对。退票要手续费吗？要是要的话，我来出。",
+   "py": "Hāhā, nǐ shuō de duì. Tuìpiào yào shǒuxùfèi ma? Yàoshi yào dehuà, wǒ lái chū.",
+   "vi": "Haha, cậu nói đúng. Trả vé có mất phí không? Nếu mất thì để mình trả.",
+   "tokens": [
+    ["哈哈","hāhā","haha"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["说","shuō","nói"],
+    ["得","de","(trợ từ)"],
+    ["对","duì","đúng"],
+    ["。"],
+    ["退票","tuìpiào","trả vé"],
+    ["要","yào","mất"],
+    ["手续费","shǒuxùfèi","phí thủ tục"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["要是","yàoshi","nếu"],
+    ["要","yào","mất"],
+    ["的话","dehuà","nếu"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["来","lái","(đảm nhận)"],
+    ["出","chū","trả"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "提前两天退是免费的，别担心。不过我本来还约了小美，我得跟她说一声。",
+   "py": "Tíqián liǎng tiān tuì shì miǎnfèi de, bié dānxīn. Búguò wǒ běnlái hái yuē le Xiǎoměi, wǒ děi gēn tā shuō yì shēng.",
+   "vi": "Trả trước hai ngày thì miễn phí, đừng lo. Nhưng mình còn hẹn cả Tiểu Mỹ, phải báo cô ấy một tiếng.",
+   "tokens": [
+    ["提前","tíqián","trước"],
+    ["两天","liǎng tiān","hai ngày"],
+    ["退","tuì","trả"],
+    ["是","shì","là"],
+    ["免费","miǎnfèi","miễn phí"],
+    ["的","de","(trợ từ)"],
+    ["，"],
+    ["别","bié","đừng"],
+    ["担心","dānxīn","lo lắng"],
+    ["。"],
+    ["不过","búguò","nhưng"],
+    ["我","wǒ","tôi"],
+    ["本来","běnlái","vốn dĩ"],
+    ["还","hái","còn"],
+    ["约","yuē","hẹn"],
+    ["了","le","(trợ từ)"],
+    ["小美","Xiǎoměi","Tiểu Mỹ"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["得","děi","phải"],
+    ["跟","gēn","với"],
+    ["她","tā","cô ấy"],
+    ["说","shuō","nói"],
+    ["一声","yì shēng","một tiếng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "都怪我，给你们添麻烦了。这样吧，下次去的时候，午饭我请客。",
+   "py": "Dōu guài wǒ, gěi nǐmen tiān máfan le. Zhèyàng ba, xià cì qù de shíhou, wǔfàn wǒ qǐngkè.",
+   "vi": "Tại mình cả, làm phiền các cậu rồi. Thế này nhé, lần sau đi thì bữa trưa mình mời.",
+   "tokens": [
+    ["都","dōu","đều"],
+    ["怪","guài","trách"],
+    ["我","wǒ","tôi"],
+    ["，"],
+    ["给","gěi","cho"],
+    ["你们","nǐmen","các cậu"],
+    ["添","tiān","thêm"],
+    ["麻烦","máfan","phiền phức"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这样","zhèyàng","như thế này"],
+    ["吧","ba","đi"],
+    ["，"],
+    ["下次","xià cì","lần sau"],
+    ["去","qù","đi"],
+    ["的","de","(trợ từ)"],
+    ["时候","shíhou","lúc"],
+    ["，"],
+    ["午饭","wǔfàn","bữa trưa"],
+    ["我","wǒ","tôi"],
+    ["请客","qǐngkè","mời"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这可是你说的！我本来想周末好好放松一下，现在却只能在家看电视了。",
+   "py": "Zhè kě shì nǐ shuō de! Wǒ běnlái xiǎng zhōumò hǎohǎo fàngsōng yíxià, xiànzài què zhǐ néng zài jiā kàn diànshì le.",
+   "vi": "Cậu nói đấy nhé! Mình định cuối tuần thư giãn một chút, giờ lại chỉ ở nhà xem ti vi.",
+   "tokens": [
+    ["这","zhè","đây"],
+    ["可","kě","là"],
+    ["是","shì","là"],
+    ["你","nǐ","cậu"],
+    ["说","shuō","nói"],
+    ["的","de","(nhấn mạnh)"],
+    ["！"],
+    ["我","wǒ","tôi"],
+    ["本来","běnlái","vốn định"],
+    ["想","xiǎng","muốn"],
+    ["周末","zhōumò","cuối tuần"],
+    ["好好","hǎohǎo","thật tốt"],
+    ["放松","fàngsōng","thư giãn"],
+    ["一下","yíxià","một chút"],
+    ["，"],
+    ["现在","xiànzài","bây giờ"],
+    ["却","què","lại"],
+    ["只能","zhǐ néng","chỉ có thể"],
+    ["在家","zài jiā","ở nhà"],
+    ["看","kàn","xem"],
+    ["电视","diànshì","ti vi"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "别这么说嘛。等我忙完了，一定陪你们好好玩儿一天。",
+   "py": "Bié zhème shuō ma. Děng wǒ máng wán le, yídìng péi nǐmen hǎohǎo wánr yì tiān.",
+   "vi": "Đừng nói thế mà. Đợi mình xong việc, nhất định đi chơi với các cậu trọn một ngày.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["这么","zhème","như vậy"],
+    ["说","shuō","nói"],
+    ["嘛","ma","mà"],
+    ["。"],
+    ["等","děng","đợi"],
+    ["我","wǒ","tôi"],
+    ["忙","máng","bận"],
+    ["完","wán","xong"],
+    ["了","le","(trợ từ)"],
+    ["，"],
+    ["一定","yídìng","nhất định"],
+    ["陪","péi","đi cùng"],
+    ["你们","nǐmen","các cậu"],
+    ["好好","hǎohǎo","thật vui"],
+    ["玩儿","wánr","chơi"],
+    ["一天","yì tiān","một ngày"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh không đi Trường Thành thứ bảy được?",
+   "choices": [
+    "Bị ốm",
+    "Công ty bắt làm thêm giờ",
+    "Hết vé",
+    "Trời mưa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na đề xuất gì đầu tiên?",
+   "choices": [
+    "Huỷ hẳn chuyến đi",
+    "Đổi sang chủ nhật",
+    "Đi một mình",
+    "Đi tuần sau"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trả vé có mất phí không?",
+   "choices": [
+    "Mất 10%",
+    "Trả trước hai ngày thì miễn phí",
+    "Không trả được",
+    "Minh phải trả phí"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh hứa gì?",
+   "choices": [
+    "Mua vé mới",
+    "Lần sau mời bữa trưa",
+    "Mời đi xem phim",
+    "Mua quà"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "我可能去不了了",
+   "vi": "Có lẽ tôi không đi được rồi",
+   "line": 0
+  },
+  {
+   "zh": "我们不是说好了吗？",
+   "vi": "Chẳng phải mình đã hẹn rồi sao?",
+   "line": 1
+  },
+  {
+   "zh": "我先把……退了，等……再……",
+   "vi": "Tôi trả … trước, đợi … rồi …",
+   "line": 5
+  },
+  {
+   "zh": "给你们添麻烦了",
+   "vi": "Làm phiền các bạn rồi",
+   "line": 8
+  },
+  {
+   "zh": "本来……，现在却……",
+   "vi": "Vốn định …, giờ lại …",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "阮明本来和李娜{周六}去长城，可是公司突然让他{加班}。李娜先把车票{退}了，等他确定了时间再买。提前两天退票是{免费}的。阮明说下次去的时候，{午饭}他请客。",
+  "vi": "Minh vốn hẹn với Lý Na thứ bảy đi Trường Thành, nhưng công ty đột nhiên bắt Minh làm thêm. Lý Na trả vé xe trước, đợi Minh chốt thời gian rồi mua lại. Trả vé trước hai ngày thì miễn phí. Minh nói lần sau đi, bữa trưa Minh mời."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": "cho-o-1",
+ "scene": "Minh đến khách sạn đã đặt trên mạng và làm thủ tục nhận phòng ở quầy lễ tân.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "前台",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，欢迎入住。请问有预订吗？",
+   "py": "Nín hǎo, huānyíng rùzhù. Qǐngwèn yǒu yùdìng ma?",
+   "vi": "Xin chào, chào mừng anh đến khách sạn. Anh có đặt phòng trước không ạ?",
+   "tokens": [
+    ["您好","nín hǎo","xin chào"],
+    ["，"],
+    ["欢迎","huānyíng","chào mừng"],
+    ["入住","rùzhù","nhận phòng"],
+    ["。"],
+    ["请问","qǐngwèn","xin hỏi"],
+    ["有","yǒu","có"],
+    ["预订","yùdìng","đặt trước"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有，我在网上订了一个大床房，住两个晚上。我叫阮明。",
+   "py": "Yǒu, wǒ zài wǎngshang dìng le yí ge dàchuángfáng, zhù liǎng ge wǎnshang. Wǒ jiào Ruǎn Míng.",
+   "vi": "Có, tôi đặt trên mạng một phòng giường đôi, ở hai đêm. Tôi tên là Nguyễn Minh.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["在","zài","trên"],
+    ["网上","wǎngshang","mạng"],
+    ["订","dìng","đặt"],
+    ["了","le","(trợ từ)"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["大床房","dàchuángfáng","phòng giường đôi"],
+    ["，"],
+    ["住","zhù","ở"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["晚上","wǎnshang","đêm"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["叫","jiào","tên là"],
+    ["阮明","Ruǎn Míng","Nguyễn Minh"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的，请给我看一下您的护照。",
+   "py": "Hǎo de, qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+   "vi": "Vâng, anh cho tôi xem hộ chiếu.",
+   "tokens": [
+    ["好的","hǎo de","vâng"],
+    ["，"],
+    ["请","qǐng","xin"],
+    ["给","gěi","cho"],
+    ["我","wǒ","tôi"],
+    ["看","kàn","xem"],
+    ["一下","yíxià","một chút"],
+    ["您的","nín de","của anh"],
+    ["护照","hùzhào","hộ chiếu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "给你。房间里能上网吗？",
+   "py": "Gěi nǐ. Fángjiān li néng shàngwǎng ma?",
+   "vi": "Đây ạ. Trong phòng có mạng không?",
+   "tokens": [
+    ["给","gěi","đưa"],
+    ["你","nǐ","chị"],
+    ["。"],
+    ["房间","fángjiān","phòng"],
+    ["里","li","trong"],
+    ["能","néng","có thể"],
+    ["上网","shàngwǎng","lên mạng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "能，无线网密码在房卡后面。您的房间是八一二，在八楼，电梯在右边。",
+   "py": "Néng, wúxiànwǎng mìmǎ zài fángkǎ hòumiàn. Nín de fángjiān shì bā yāo èr, zài bā lóu, diàntī zài yòubian.",
+   "vi": "Có ạ, mật khẩu mạng không dây ở mặt sau thẻ phòng. Phòng của anh là 812, ở tầng tám, thang máy bên phải.",
+   "tokens": [
+    ["能","néng","được"],
+    ["，"],
+    ["无线网","wúxiànwǎng","mạng không dây"],
+    ["密码","mìmǎ","mật khẩu"],
+    ["在","zài","ở"],
+    ["房卡","fángkǎ","thẻ phòng"],
+    ["后面","hòumiàn","mặt sau"],
+    ["。"],
+    ["您的","nín de","của anh"],
+    ["房间","fángjiān","phòng"],
+    ["是","shì","là"],
+    ["八一二","bā yāo èr","812"],
+    ["，"],
+    ["在","zài","ở"],
+    ["八楼","bā lóu","tầng tám"],
+    ["，"],
+    ["电梯","diàntī","thang máy"],
+    ["在","zài","ở"],
+    ["右边","yòubian","bên phải"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "早饭几点开始？在哪儿吃？",
+   "py": "Zǎofàn jǐ diǎn kāishǐ? Zài nǎr chī?",
+   "vi": "Bữa sáng mấy giờ bắt đầu? Ăn ở đâu?",
+   "tokens": [
+    ["早饭","zǎofàn","bữa sáng"],
+    ["几点","jǐ diǎn","mấy giờ"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["？"],
+    ["在","zài","ở"],
+    ["哪儿","nǎr","đâu"],
+    ["吃","chī","ăn"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "早上七点到十点，在二楼餐厅。退房时间是中午十二点以前。",
+   "py": "Zǎoshang qī diǎn dào shí diǎn, zài èr lóu cāntīng. Tuìfáng shíjiān shì zhōngwǔ shí'èr diǎn yǐqián.",
+   "vi": "Từ bảy đến mười giờ sáng, ở nhà ăn tầng hai. Trả phòng trước mười hai giờ trưa.",
+   "tokens": [
+    ["早上","zǎoshang","buổi sáng"],
+    ["七点","qī diǎn","bảy giờ"],
+    ["到","dào","đến"],
+    ["十点","shí diǎn","mười giờ"],
+    ["，"],
+    ["在","zài","ở"],
+    ["二楼","èr lóu","tầng hai"],
+    ["餐厅","cāntīng","nhà ăn"],
+    ["。"],
+    ["退房","tuìfáng","trả phòng"],
+    ["时间","shíjiān","thời gian"],
+    ["是","shì","là"],
+    ["中午","zhōngwǔ","buổi trưa"],
+    ["十二点","shí'èr diǎn","mười hai giờ"],
+    ["以前","yǐqián","trước"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了，谢谢！",
+   "py": "Míngbai le, xièxie!",
+   "vi": "Tôi hiểu rồi, cảm ơn chị!",
+   "tokens": [
+    ["明白","míngbai","hiểu"],
+    ["了","le","rồi"],
+    ["，"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh đặt phòng gì, ở mấy đêm?",
+   "choices": [
+    "Phòng hai giường, một đêm",
+    "Phòng giường đôi, hai đêm",
+    "Phòng đơn, ba đêm",
+    "Phòng gia đình, hai đêm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mật khẩu mạng không dây ở đâu?",
+   "choices": [
+    "Trên tường",
+    "Mặt sau thẻ phòng",
+    "Ở quầy lễ tân",
+    "Trong thang máy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bữa sáng ở đâu, lúc nào?",
+   "choices": [
+    "Tầng hai, 7–10 giờ",
+    "Tầng tám, 6–9 giờ",
+    "Tầng một, 7–11 giờ",
+    "Không có bữa sáng"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Phải trả phòng trước mấy giờ?",
+   "choices": [
+    "10 giờ",
+    "11 giờ",
+    "12 giờ trưa",
+    "2 giờ chiều"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "请问有预订吗？",
+   "vi": "Xin hỏi có đặt trước không?",
+   "line": 0
+  },
+  {
+   "zh": "我在网上订了……",
+   "vi": "Tôi đã đặt … trên mạng",
+   "line": 1
+  },
+  {
+   "zh": "……能上网吗？",
+   "vi": "… có mạng không?",
+   "line": 3
+  },
+  {
+   "zh": "……几点开始？在哪儿……？",
+   "vi": "… mấy giờ bắt đầu? … ở đâu?",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "阮明在网上订了一个{大床房}，住两个晚上。办入住的时候，他给前台看了{护照}。无线网{密码}在房卡后面。早饭在二楼{餐厅}，中午十二点以前要{退房}。",
+  "vi": "Minh đặt trên mạng một phòng giường đôi, ở hai đêm. Lúc nhận phòng, Minh đưa hộ chiếu cho lễ tân. Mật khẩu mạng không dây ở mặt sau thẻ phòng. Bữa sáng ở nhà ăn tầng hai, trước mười hai giờ trưa phải trả phòng."
+ }
+}

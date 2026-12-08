@@ -1,0 +1,324 @@
+{
+ "id": "suc-khoe-2",
+ "scene": "Minh vào phòng khám. Bác sĩ hỏi bệnh và dặn cách uống thuốc.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "医生",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "请坐。哪儿不舒服？",
+   "py": "Qǐng zuò. Nǎr bù shūfu?",
+   "vi": "Mời ngồi. Anh thấy khó chịu ở đâu?",
+   "tokens": [
+    ["请","qǐng","xin mời"],
+    ["坐","zuò","ngồi"],
+    ["。"],
+    ["哪儿","nǎr","chỗ nào"],
+    ["不","bù","không"],
+    ["舒服","shūfu","dễ chịu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我从前天开始咳嗽，嗓子疼，今天早上还发烧了。",
+   "py": "Wǒ cóng qiántiān kāishǐ késou, sǎngzi téng, jīntiān zǎoshang hái fāshāo le.",
+   "vi": "Tôi bắt đầu ho từ hôm kia, đau họng, sáng nay còn bị sốt.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["从","cóng","từ"],
+    ["前天","qiántiān","hôm kia"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["咳嗽","késou","ho"],
+    ["，"],
+    ["嗓子","sǎngzi","họng"],
+    ["疼","téng","đau"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["还","hái","còn"],
+    ["发烧","fāshāo","sốt"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "张开嘴，我看看……嗓子有点儿红。最高烧到多少度？",
+   "py": "Zhāngkāi zuǐ, wǒ kànkan… sǎngzi yǒudiǎnr hóng. Zuìgāo shāo dào duōshao dù?",
+   "vi": "Há miệng ra tôi xem… Họng hơi đỏ. Sốt cao nhất bao nhiêu độ?",
+   "tokens": [
+    ["张开","zhāngkāi","mở ra"],
+    ["嘴","zuǐ","miệng"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["看看","kànkan","xem"],
+    ["……"],
+    ["嗓子","sǎngzi","họng"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["红","hóng","đỏ"],
+    ["。"],
+    ["最高","zuìgāo","cao nhất"],
+    ["烧","shāo","sốt"],
+    ["到","dào","đến"],
+    ["多少","duōshao","bao nhiêu"],
+    ["度","dù","độ"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "三十八度五。吃了退烧药以后好一点儿了。",
+   "py": "Sānshíbā dù wǔ. Chī le tuìshāoyào yǐhòu hǎo yìdiǎnr le.",
+   "vi": "Ba mươi tám độ năm. Uống thuốc hạ sốt xong thì đỡ hơn một chút.",
+   "tokens": [
+    ["三十八度五","sānshíbā dù wǔ","38,5 độ"],
+    ["。"],
+    ["吃","chī","uống"],
+    ["了","le","(trợ từ)"],
+    ["退烧药","tuìshāoyào","thuốc hạ sốt"],
+    ["以后","yǐhòu","sau khi"],
+    ["好","hǎo","đỡ"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有没有对什么药过敏？",
+   "py": "Yǒu méiyǒu duì shénme yào guòmǐn?",
+   "vi": "Anh có dị ứng với thuốc gì không?",
+   "tokens": [
+    ["有没有","yǒu méiyǒu","có hay không"],
+    ["对","duì","với"],
+    ["什么","shénme","gì"],
+    ["药","yào","thuốc"],
+    ["过敏","guòmǐn","dị ứng"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "没有。医生，我这个病严重吗？需要打针吗？",
+   "py": "Méiyǒu. Yīshēng, wǒ zhège bìng yánzhòng ma? Xūyào dǎzhēn ma?",
+   "vi": "Không ạ. Bác sĩ, bệnh của tôi có nặng không? Có cần tiêm không?",
+   "tokens": [
+    ["没有","méiyǒu","không"],
+    ["。"],
+    ["医生","yīshēng","bác sĩ"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["这个","zhège","này"],
+    ["病","bìng","bệnh"],
+    ["严重","yánzhòng","nghiêm trọng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["需要","xūyào","cần"],
+    ["打针","dǎzhēn","tiêm"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不用担心，是一般的感冒，不用打针。我给你开点儿药，回去按时吃。",
+   "py": "Búyòng dānxīn, shì yìbān de gǎnmào, búyòng dǎzhēn. Wǒ gěi nǐ kāi diǎnr yào, huíqu ànshí chī.",
+   "vi": "Đừng lo, chỉ là cảm thông thường, không cần tiêm. Tôi kê cho anh ít thuốc, về nhà uống đúng giờ.",
+   "tokens": [
+    ["不用","búyòng","không cần"],
+    ["担心","dānxīn","lo lắng"],
+    ["，"],
+    ["是","shì","là"],
+    ["一般","yìbān","thông thường"],
+    ["的","de","(trợ từ)"],
+    ["感冒","gǎnmào","cảm"],
+    ["，"],
+    ["不用","búyòng","không cần"],
+    ["打针","dǎzhēn","tiêm"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["给","gěi","cho"],
+    ["你","nǐ","anh"],
+    ["开","kāi","kê"],
+    ["点儿","diǎnr","một ít"],
+    ["药","yào","thuốc"],
+    ["，"],
+    ["回去","huíqu","về nhà"],
+    ["按时","ànshí","đúng giờ"],
+    ["吃","chī","uống"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这药怎么吃？饭前吃还是饭后吃？",
+   "py": "Zhè yào zěnme chī? Fàn qián chī háishi fàn hòu chī?",
+   "vi": "Thuốc này uống thế nào? Uống trước hay sau bữa ăn?",
+   "tokens": [
+    ["这","zhè","này"],
+    ["药","yào","thuốc"],
+    ["怎么","zěnme","thế nào"],
+    ["吃","chī","uống"],
+    ["？"],
+    ["饭前","fàn qián","trước bữa ăn"],
+    ["吃","chī","uống"],
+    ["还是","háishi","hay là"],
+    ["饭后","fàn hòu","sau bữa ăn"],
+    ["吃","chī","uống"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "饭后吃，一天三次，一次两片。这几天多喝水，别吃辣的，也别喝酒。",
+   "py": "Fàn hòu chī, yì tiān sān cì, yí cì liǎng piàn. Zhè jǐ tiān duō hē shuǐ, bié chī là de, yě bié hējiǔ.",
+   "vi": "Uống sau bữa ăn, ngày ba lần, mỗi lần hai viên. Mấy ngày này uống nhiều nước, đừng ăn cay, cũng đừng uống rượu.",
+   "tokens": [
+    ["饭后","fàn hòu","sau bữa ăn"],
+    ["吃","chī","uống"],
+    ["，"],
+    ["一天","yì tiān","một ngày"],
+    ["三次","sān cì","ba lần"],
+    ["，"],
+    ["一次","yí cì","mỗi lần"],
+    ["两片","liǎng piàn","hai viên"],
+    ["。"],
+    ["这","zhè","này"],
+    ["几天","jǐ tiān","mấy ngày"],
+    ["多","duō","nhiều"],
+    ["喝","hē","uống"],
+    ["水","shuǐ","nước"],
+    ["，"],
+    ["别","bié","đừng"],
+    ["吃","chī","ăn"],
+    ["辣","là","cay"],
+    ["的","de","(đồ…)"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["别","bié","đừng"],
+    ["喝酒","hējiǔ","uống rượu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好的，我记住了。要是三天以后还不好呢？",
+   "py": "Hǎo de, wǒ jìzhù le. Yàoshi sān tiān yǐhòu hái bù hǎo ne?",
+   "vi": "Vâng, tôi nhớ rồi. Nếu ba ngày sau vẫn chưa khỏi thì sao ạ?",
+   "tokens": [
+    ["好的","hǎo de","vâng"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["记住","jìzhù","nhớ"],
+    ["了","le","rồi"],
+    ["。"],
+    ["要是","yàoshi","nếu"],
+    ["三天","sān tiān","ba ngày"],
+    ["以后","yǐhòu","sau"],
+    ["还","hái","vẫn"],
+    ["不","bù","không"],
+    ["好","hǎo","khỏi"],
+    ["呢","ne","thì sao"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那就再来医院检查一下。",
+   "py": "Nà jiù zài lái yīyuàn jiǎnchá yíxià.",
+   "vi": "Thì anh quay lại bệnh viện kiểm tra.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["就","jiù","thì"],
+    ["再","zài","lại"],
+    ["来","lái","đến"],
+    ["医院","yīyuàn","bệnh viện"],
+    ["检查","jiǎnchá","kiểm tra"],
+    ["一下","yíxià","một chút"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh bắt đầu ho từ khi nào?",
+   "choices": [
+    "Hôm qua",
+    "Hôm kia",
+    "Tuần trước",
+    "Sáng nay"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh có phải tiêm không?",
+   "choices": [
+    "Có, tiêm một mũi",
+    "Không, chỉ là cảm thông thường",
+    "Phải truyền dịch",
+    "Bác sĩ chưa quyết định"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Thuốc uống thế nào?",
+   "choices": [
+    "Trước bữa ăn, ngày hai lần",
+    "Sau bữa ăn, ngày ba lần, mỗi lần hai viên",
+    "Trước khi ngủ, một viên",
+    "Khi sốt mới uống"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Mấy ngày này Minh không nên làm gì?",
+   "choices": [
+    "Uống nhiều nước",
+    "Ăn cay và uống rượu",
+    "Ngủ sớm",
+    "Ăn hoa quả"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "哪儿不舒服？",
+   "vi": "Khó chịu ở đâu?",
+   "line": 0
+  },
+  {
+   "zh": "从……开始……",
+   "vi": "Bắt đầu … từ …",
+   "line": 1
+  },
+  {
+   "zh": "有没有对什么药过敏？",
+   "vi": "Có dị ứng với thuốc gì không?",
+   "line": 4
+  },
+  {
+   "zh": "饭前吃还是饭后吃？",
+   "vi": "Uống trước hay sau bữa ăn?",
+   "line": 7
+  },
+  {
+   "zh": "一天三次，一次两片",
+   "vi": "Ngày ba lần, mỗi lần hai viên",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "阮明从前天开始{咳嗽}，嗓子疼，还{发烧}了。医生说是一般的感冒，不用{打针}。药要饭后吃，一天{三次}，一次两片。这几天他不能吃辣的，也不能{喝酒}。",
+  "vi": "Minh ho từ hôm kia, đau họng, còn bị sốt. Bác sĩ nói là cảm thông thường, không cần tiêm. Thuốc uống sau bữa ăn, ngày ba lần, mỗi lần hai viên. Mấy ngày này Minh không được ăn cay, cũng không được uống rượu."
+ }
+}

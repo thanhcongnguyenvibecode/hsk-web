@@ -5,6 +5,7 @@ import { LEVELS, levelOf, levelSize } from '../../js/data.js';
 import { counts, streak, today, savedWord } from '../../js/srs.js';
 import { loadGrammarIndex, grammarDue, grammarNew, grammarState } from '../../js/grammar.js';
 import { renderStats } from '../learn/learn.js';
+import { dialogueCounts } from '../dialogue/dialogue.js';
 
 const view = $('#v-home');
 const DAY_MS = 86400000;
@@ -148,11 +149,12 @@ export function renderHome() {
   const bookDue = wordBookDue();
   const wordDue = words.due - bookDue;
   const grammar = grammarCounts();
+  const dialogue = dialogueCounts();
   const days = streak();
 
   const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
-  const allDone = !wordWork && !bookDue && grammar.fresh !== null && !grammarWork;
+  const allDone = !wordWork && !bookDue && grammar.fresh !== null && !grammarWork && !dialogue.due;
   const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
   $('#home-greeting').innerHTML = `<div><p class="home-date">${weekdays[date.getUTCDay()]}, ${dayLabel(d)}</p>
@@ -180,6 +182,10 @@ export function renderHome() {
   $('#home-practice-nums').innerHTML = nums([meta.days[d]?.p || 0, 'câu đã luyện']);
   $('#home-practice').classList.toggle('home-suggest', allDone);
   $('#home-practice button').classList.toggle('pri', allDone);
+
+  $('#home-dialogue-nums').innerHTML = nums([dialogue.due, 'mẫu câu cần ôn', true],
+    `<b>${dialogue.completed}</b>${dialogue.total == null ? '' : ` / ${dialogue.total}`} bài đã xong`);
+  setButton($('#home-dialogue-go'), dialogue.due, 'Ôn mẫu câu', 'Mở hội thoại');
 
   $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 

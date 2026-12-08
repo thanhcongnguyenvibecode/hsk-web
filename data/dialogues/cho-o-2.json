@@ -1,0 +1,326 @@
+{
+ "id": "cho-o-2",
+ "scene": "Minh đi xem một căn hộ cho thuê, chủ nhà là anh Lưu. Hai người nói chuyện tiền thuê và mặc cả.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "房东",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "这就是我要出租的房子，一室一厅，家具家电都是齐的。",
+   "py": "Zhè jiù shì wǒ yào chūzū de fángzi, yí shì yì tīng, jiājù jiādiàn dōu shì qí de.",
+   "vi": "Đây là căn nhà tôi cho thuê, một phòng ngủ một phòng khách, đồ nội thất và đồ điện đầy đủ cả.",
+   "tokens": [
+    ["这","zhè","đây"],
+    ["就是","jiù shì","chính là"],
+    ["我","wǒ","tôi"],
+    ["要","yào","muốn"],
+    ["出租","chūzū","cho thuê"],
+    ["的","de","(trợ từ)"],
+    ["房子","fángzi","căn nhà"],
+    ["，"],
+    ["一室一厅","yí shì yì tīng","một phòng ngủ một phòng khách"],
+    ["，"],
+    ["家具","jiājù","đồ nội thất"],
+    ["家电","jiādiàn","đồ điện gia dụng"],
+    ["都","dōu","đều"],
+    ["是","shì","là"],
+    ["齐","qí","đầy đủ"],
+    ["的","de","(trợ từ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "房间挺干净的，阳光也不错。一个月租金多少？",
+   "py": "Fángjiān tǐng gānjìng de, yángguāng yě búcuò. Yí ge yuè zūjīn duōshao?",
+   "vi": "Phòng khá sạch, nắng cũng tốt. Tiền thuê một tháng bao nhiêu ạ?",
+   "tokens": [
+    ["房间","fángjiān","phòng"],
+    ["挺","tǐng","khá"],
+    ["干净","gānjìng","sạch"],
+    ["的","de","(trợ từ)"],
+    ["，"],
+    ["阳光","yángguāng","ánh nắng"],
+    ["也","yě","cũng"],
+    ["不错","búcuò","tốt"],
+    ["。"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["月","yuè","tháng"],
+    ["租金","zūjīn","tiền thuê"],
+    ["多少","duōshao","bao nhiêu"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "四千五，押一付三。水电费、网费自己交。",
+   "py": "Sìqiān wǔ, yā yī fù sān. Shuǐdiànfèi, wǎngfèi zìjǐ jiāo.",
+   "vi": "Bốn nghìn rưỡi, cọc một trả ba. Tiền điện nước, tiền mạng tự trả.",
+   "tokens": [
+    ["四千五","sìqiān wǔ","bốn nghìn rưỡi"],
+    ["，"],
+    ["押一付三","yā yī fù sān","cọc một, trả ba"],
+    ["。"],
+    ["水电费","shuǐdiànfèi","tiền điện nước"],
+    ["、"],
+    ["网费","wǎngfèi","tiền mạng"],
+    ["自己","zìjǐ","tự mình"],
+    ["交","jiāo","nộp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "押一付三是什么意思？",
+   "py": "Yā yī fù sān shì shénme yìsi?",
+   "vi": "\"Cọc một trả ba\" nghĩa là gì ạ?",
+   "tokens": [
+    ["押一付三","yā yī fù sān","cọc một, trả ba"],
+    ["是","shì","là"],
+    ["什么","shénme","gì"],
+    ["意思","yìsi","ý nghĩa"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "就是先交一个月的押金，房租三个月付一次。你退房的时候，房子没问题的话，押金全退给你。",
+   "py": "Jiùshì xiān jiāo yí ge yuè de yājīn, fángzū sān ge yuè fù yí cì. Nǐ tuìfáng de shíhou, fángzi méi wèntí dehuà, yājīn quán tuì gěi nǐ.",
+   "vi": "Tức là trước tiên đóng một tháng tiền cọc, tiền nhà ba tháng trả một lần. Lúc cậu trả nhà, nếu nhà không có vấn đề gì thì tiền cọc trả lại cậu đủ.",
+   "tokens": [
+    ["就是","jiùshì","tức là"],
+    ["先","xiān","trước"],
+    ["交","jiāo","nộp"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["月","yuè","tháng"],
+    ["的","de","(trợ từ)"],
+    ["押金","yājīn","tiền cọc"],
+    ["，"],
+    ["房租","fángzū","tiền nhà"],
+    ["三","sān","ba"],
+    ["个","ge","(lượng từ)"],
+    ["月","yuè","tháng"],
+    ["付","fù","trả"],
+    ["一","yí","một"],
+    ["次","cì","lần"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["退房","tuìfáng","trả nhà"],
+    ["的","de","(trợ từ)"],
+    ["时候","shíhou","lúc"],
+    ["，"],
+    ["房子","fángzi","căn nhà"],
+    ["没","méi","không"],
+    ["问题","wèntí","vấn đề"],
+    ["的话","dehuà","nếu"],
+    ["，"],
+    ["押金","yājīn","tiền cọc"],
+    ["全","quán","toàn bộ"],
+    ["退","tuì","trả lại"],
+    ["给","gěi","cho"],
+    ["你","nǐ","cậu"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。这儿离地铁站远吗？我每天要坐地铁上班。",
+   "py": "Míngbai le. Zhèr lí dìtiězhàn yuǎn ma? Wǒ měitiān yào zuò dìtiě shàngbān.",
+   "vi": "Tôi hiểu rồi. Ở đây cách ga tàu điện có xa không? Ngày nào tôi cũng đi tàu điện đi làm.",
+   "tokens": [
+    ["明白","míngbai","hiểu"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这儿","zhèr","đây"],
+    ["离","lí","cách"],
+    ["地铁站","dìtiězhàn","ga tàu điện"],
+    ["远","yuǎn","xa"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我","wǒ","tôi"],
+    ["每天","měitiān","mỗi ngày"],
+    ["要","yào","phải"],
+    ["坐","zuò","đi"],
+    ["地铁","dìtiě","tàu điện"],
+    ["上班","shàngbān","đi làm"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不远，走路五分钟。楼下就有超市和饭馆，生活很方便。",
+   "py": "Bù yuǎn, zǒulù wǔ fēnzhōng. Lóuxià jiù yǒu chāoshì hé fànguǎn, shēnghuó hěn fāngbiàn.",
+   "vi": "Không xa, đi bộ năm phút. Ngay dưới nhà có siêu thị và quán ăn, sinh hoạt rất tiện.",
+   "tokens": [
+    ["不","bù","không"],
+    ["远","yuǎn","xa"],
+    ["，"],
+    ["走路","zǒulù","đi bộ"],
+    ["五","wǔ","năm"],
+    ["分钟","fēnzhōng","phút"],
+    ["。"],
+    ["楼下","lóuxià","dưới lầu"],
+    ["就","jiù","ngay"],
+    ["有","yǒu","có"],
+    ["超市","chāoshì","siêu thị"],
+    ["和","hé","và"],
+    ["饭馆","fànguǎn","quán ăn"],
+    ["，"],
+    ["生活","shēnghuó","sinh hoạt"],
+    ["很","hěn","rất"],
+    ["方便","fāngbiàn","tiện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "房子是不错，不过四千五有点儿超过我的预算了。四千行吗？",
+   "py": "Fángzi shì búcuò, búguò sìqiān wǔ yǒudiǎnr chāoguò wǒ de yùsuàn le. Sìqiān xíng ma?",
+   "vi": "Nhà thì tốt, nhưng bốn nghìn rưỡi hơi vượt ngân sách của tôi. Bốn nghìn được không ạ?",
+   "tokens": [
+    ["房子","fángzi","căn nhà"],
+    ["是","shì","thì"],
+    ["不错","búcuò","tốt"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["四千五","sìqiān wǔ","bốn nghìn rưỡi"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["超过","chāoguò","vượt quá"],
+    ["我的","wǒ de","của tôi"],
+    ["预算","yùsuàn","ngân sách"],
+    ["了","le","rồi"],
+    ["。"],
+    ["四千","sìqiān","bốn nghìn"],
+    ["行","xíng","được"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "四千太低了。要是你签一年合同，我给你算四千三。",
+   "py": "Sìqiān tài dī le. Yàoshi nǐ qiān yì nián hétong, wǒ gěi nǐ suàn sìqiān sān.",
+   "vi": "Bốn nghìn thấp quá. Nếu cậu ký hợp đồng một năm, tôi tính cậu bốn nghìn ba.",
+   "tokens": [
+    ["四千","sìqiān","bốn nghìn"],
+    ["太","tài","quá"],
+    ["低","dī","thấp"],
+    ["了","le","rồi"],
+    ["。"],
+    ["要是","yàoshi","nếu"],
+    ["你","nǐ","cậu"],
+    ["签","qiān","ký"],
+    ["一年","yì nián","một năm"],
+    ["合同","hétong","hợp đồng"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["给","gěi","cho"],
+    ["你","nǐ","cậu"],
+    ["算","suàn","tính"],
+    ["四千三","sìqiān sān","bốn nghìn ba"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，那就这么定了。我什么时候能搬进来？",
+   "py": "Hǎo, nà jiù zhème dìng le. Wǒ shénme shíhou néng bān jìnlai?",
+   "vi": "Được, vậy quyết định thế nhé. Khi nào tôi chuyển vào được?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["就","jiù","cứ"],
+    ["这么","zhème","như vậy"],
+    ["定","dìng","quyết định"],
+    ["了","le","(trợ từ)"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["什么","shénme","gì"],
+    ["时候","shíhou","lúc"],
+    ["能","néng","có thể"],
+    ["搬","bān","chuyển"],
+    ["进来","jìnlai","vào"],
+    ["？"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Căn nhà có mấy phòng?",
+   "choices": [
+    "Một phòng ngủ một phòng khách",
+    "Hai phòng ngủ",
+    "Chỉ một phòng",
+    "Ba phòng"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "\"Cọc một trả ba\" nghĩa là gì?",
+   "choices": [
+    "Cọc ba tháng, trả một tháng",
+    "Cọc một tháng, tiền nhà ba tháng trả một lần",
+    "Trả trước một năm",
+    "Không cần cọc"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Từ nhà đến ga tàu điện bao xa?",
+   "choices": [
+    "Đi bộ 5 phút",
+    "Đi bộ 15 phút",
+    "Phải đi xe buýt",
+    "Rất xa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cuối cùng giá thuê là bao nhiêu?",
+   "choices": [
+    "4.500 tệ",
+    "4.000 tệ",
+    "4.300 tệ nếu ký hợp đồng một năm",
+    "4.200 tệ"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……挺……的，……也不错",
+   "vi": "… khá …, … cũng tốt",
+   "line": 1
+  },
+  {
+   "zh": "……的话，……",
+   "vi": "Nếu … thì …",
+   "line": 4
+  },
+  {
+   "zh": "……是不错，不过……",
+   "vi": "… thì tốt, nhưng …",
+   "line": 7
+  },
+  {
+   "zh": "要是……，我给你算……",
+   "vi": "Nếu …, tôi tính cho bạn …",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "阮明去看房，房子{一室一厅}，又干净又方便，离{地铁站}走路五分钟。房东要四千五，{押一付三}。阮明觉得超过了他的{预算}。最后房东说，签一年{合同}的话，算他四千三。",
+  "vi": "Minh đi xem nhà, căn nhà một phòng ngủ một phòng khách, vừa sạch vừa tiện, đi bộ năm phút đến ga tàu điện. Chủ nhà lấy bốn nghìn rưỡi, cọc một trả ba. Minh thấy vượt ngân sách. Cuối cùng chủ nhà nói nếu ký hợp đồng một năm thì tính bốn nghìn ba."
+ }
+}

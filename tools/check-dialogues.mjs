@@ -35,6 +35,7 @@ for (const topic of index) {
   for (const meta of topic.lessons) {
     const where = meta.id;
     if (!LEVELS.includes(meta.level)) fail(where, `level lạ: ${meta.level}`);
+    if (!Number.isInteger(meta.hsk) || meta.hsk < 1 || meta.hsk > 9) fail(where, `thiếu cấp HSK 3.0 (hsk): ${meta.hsk}`);
     const file = join(dir, meta.id + '.json');
     if (!existsSync(file)) { fail(where, 'thiếu tệp bài'); continue; }
     let lesson;

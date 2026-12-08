@@ -1,0 +1,237 @@
+{
+ "id": "mua-sam-1",
+ "scene": "Minh đi chợ mua dưa hấu, hỏi giá và mặc cả với chị chủ sạp.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "老板",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "老板，这西瓜怎么卖？",
+   "py": "Lǎobǎn, zhè xīguā zěnme mài?",
+   "vi": "Chị chủ ơi, dưa hấu này bán thế nào?",
+   "tokens": [
+    ["老板","lǎobǎn","chủ sạp"],
+    ["，"],
+    ["这","zhè","này"],
+    ["西瓜","xīguā","dưa hấu"],
+    ["怎么","zěnme","thế nào"],
+    ["卖","mài","bán"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "三块五一斤。今天的西瓜个个都很甜。",
+   "py": "Sān kuài wǔ yì jīn. Jīntiān de xīguā gègè dōu hěn tián.",
+   "vi": "Ba tệ rưỡi một cân. Dưa hôm nay quả nào cũng ngọt.",
+   "tokens": [
+    ["三块五","sān kuài wǔ","ba tệ rưỡi"],
+    ["一","yì","một"],
+    ["斤","jīn","cân (nửa kg)"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["的","de","(trợ từ)"],
+    ["西瓜","xīguā","dưa hấu"],
+    ["个个","gègè","quả nào cũng"],
+    ["都","dōu","đều"],
+    ["很","hěn","rất"],
+    ["甜","tián","ngọt"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有点儿贵，三块一斤行不行？",
+   "py": "Yǒudiǎnr guì, sān kuài yì jīn xíng bu xíng?",
+   "vi": "Hơi đắt, ba tệ một cân được không?",
+   "tokens": [
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["贵","guì","đắt"],
+    ["，"],
+    ["三块","sān kuài","ba tệ"],
+    ["一","yì","một"],
+    ["斤","jīn","cân"],
+    ["行不行","xíng bu xíng","được không"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你要是买一个整的，就算你三块二。",
+   "py": "Nǐ yàoshi mǎi yí ge zhěng de, jiù suàn nǐ sān kuài èr.",
+   "vi": "Nếu anh mua nguyên quả thì chị tính ba tệ hai.",
+   "tokens": [
+    ["你","nǐ","anh"],
+    ["要是","yàoshi","nếu"],
+    ["买","mǎi","mua"],
+    ["一","yí","một"],
+    ["个","ge","(lượng từ)"],
+    ["整","zhěng","nguyên"],
+    ["的","de","(quả…)"],
+    ["，"],
+    ["就","jiù","thì"],
+    ["算","suàn","tính"],
+    ["你","nǐ","anh"],
+    ["三块二","sān kuài èr","ba tệ hai"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好吧，那我要这个。再来两斤香蕉。",
+   "py": "Hǎo ba, nà wǒ yào zhège. Zài lái liǎng jīn xiāngjiāo.",
+   "vi": "Thôi được, vậy tôi lấy quả này. Thêm hai cân chuối nữa.",
+   "tokens": [
+    ["好吧","hǎo ba","thôi được"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["要","yào","lấy"],
+    ["这个","zhège","quả này"],
+    ["。"],
+    ["再","zài","thêm"],
+    ["来","lái","cho"],
+    ["两","liǎng","hai"],
+    ["斤","jīn","cân"],
+    ["香蕉","xiāngjiāo","chuối"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "西瓜八斤，香蕉两斤，一共三十一块六。给你算三十块吧。",
+   "py": "Xīguā bā jīn, xiāngjiāo liǎng jīn, yígòng sānshíyī kuài liù. Gěi nǐ suàn sānshí kuài ba.",
+   "vi": "Dưa tám cân, chuối hai cân, tổng cộng ba mươi mốt tệ sáu. Tính anh ba mươi tệ thôi.",
+   "tokens": [
+    ["西瓜","xīguā","dưa hấu"],
+    ["八","bā","tám"],
+    ["斤","jīn","cân"],
+    ["，"],
+    ["香蕉","xiāngjiāo","chuối"],
+    ["两","liǎng","hai"],
+    ["斤","jīn","cân"],
+    ["，"],
+    ["一共","yígòng","tổng cộng"],
+    ["三十一块六","sānshíyī kuài liù","ba mươi mốt tệ sáu"],
+    ["。"],
+    ["给","gěi","cho"],
+    ["你","nǐ","anh"],
+    ["算","suàn","tính"],
+    ["三十","sānshí","ba mươi"],
+    ["块","kuài","tệ"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢老板！可以扫码吗？",
+   "py": "Xièxie lǎobǎn! Kěyǐ sǎo mǎ ma?",
+   "vi": "Cảm ơn chị! Quét mã được không?",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["老板","lǎobǎn","chủ sạp"],
+    ["！"],
+    ["可以","kěyǐ","có thể"],
+    ["扫码","sǎo mǎ","quét mã"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，二维码在这儿。下次再来啊！",
+   "py": "Kěyǐ, èrwéimǎ zài zhèr. Xià cì zài lái a!",
+   "vi": "Được, mã QR ở đây. Lần sau lại đến nhé!",
+   "tokens": [
+    ["可以","kěyǐ","được"],
+    ["，"],
+    ["二维码","èrwéimǎ","mã QR"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["。"],
+    ["下次","xià cì","lần sau"],
+    ["再","zài","lại"],
+    ["来","lái","đến"],
+    ["啊","a","nhé"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lúc đầu dưa hấu giá bao nhiêu một cân?",
+   "choices": [
+    "3 tệ",
+    "3 tệ rưỡi",
+    "3 tệ hai",
+    "5 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao chủ sạp bớt giá dưa?",
+   "choices": [
+    "Minh mua nguyên quả",
+    "Minh là khách quen",
+    "Dưa không ngọt",
+    "Sạp sắp đóng cửa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Minh mua thêm gì?",
+   "choices": [
+    "Táo",
+    "Hai cân chuối",
+    "Nho",
+    "Không mua thêm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cuối cùng Minh trả bao nhiêu?",
+   "choices": [
+    "31 tệ 6",
+    "30 tệ",
+    "25 tệ 6",
+    "35 tệ"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……怎么卖？",
+   "vi": "… bán thế nào?",
+   "line": 0
+  },
+  {
+   "zh": "有点儿贵，……行不行？",
+   "vi": "Hơi đắt, … được không?",
+   "line": 2
+  },
+  {
+   "zh": "你要是……，就算你……",
+   "vi": "Nếu anh …, thì tính anh …",
+   "line": 3
+  },
+  {
+   "zh": "一共……",
+   "vi": "Tổng cộng …",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "阮明在市场买{西瓜}。老板说三块五一斤，阮明觉得有点儿{贵}。因为他买了一个整的，老板算他三块二。他还买了两斤{香蕉}，一共三十一块六，老板只收了{三十}块。他用手机{扫码}付了钱。",
+  "vi": "Minh đi chợ mua dưa hấu. Chủ sạp nói ba tệ rưỡi một cân, Minh thấy hơi đắt. Vì Minh mua nguyên quả nên chủ sạp tính ba tệ hai. Minh mua thêm hai cân chuối, tổng cộng ba mươi mốt tệ sáu, chủ sạp chỉ lấy ba mươi tệ. Minh quét mã bằng điện thoại để trả tiền."
+ }
+}

@@ -68,12 +68,12 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v26`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v27`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
-  - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X}`. Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
+  - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X, D}` (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
   - Mỗi thẻ SRS là `[due, ivl, ease, reps, lap, ts]`. Khi gộp dữ liệu giữa hai máy, bản có `ts` mới hơn được giữ.
 - **Âm thanh câu:** `no7z/hsk-sentences-audio` bản v1.2.2. jsDelivr từ chối gói này vì quá 50MB (403 "Package size exceeded") với file chưa nằm sẵn trong cache của nó, nên `playSentence` (js/audio.js) thử lần lượt: jsDelivr → `raw.githubusercontent.com/no7z/hsk-sentences-audio/v1.2.2/` → tốc độ còn lại (thường/chậm) → giọng đọc của máy. `sw.js` cache âm thanh từ cả hai nguồn.
 - **Âm từ vựng:** chỉ có giọng đọc của máy (speechSynthesis). Máy không có giọng tiếng Trung thì lật thẻ phát câu ví dụ đầu tiên thay thế (`sayWord` trong learn.js); `speak()` báo toast thay vì im lặng.
@@ -133,8 +133,9 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Phase 4 (hội thoại), đang làm (2026-12-08):**
   - Chủ repo đã có bộ giáo trình 新HSK教程 1, 2, 3, 4A, 4B (HSK 3.0, FLTRP). PDF và chữ OCR để ngoài repo vì có bản quyền (máy nhà: `D:\Claude Workspace\Content\Tài liệu HSK\`); sách bài tập và audio ở baulchino.com/new-hsk-books-2026 (trang cá nhân, không phải NXB).
   - Đã đọc hết và ghi chép: [docs/hsk30-course/](docs/hsk30-course/README.md) có tóm tắt từng quyển và `vocab-hsk30-course.json` (1.726 từ, pinyin, nghĩa Việt). Chốt hướng: theo khung giáo trình (chủ đề, từ, ngữ pháp từng bài) nhưng **tự soạn lời thoại và nhân vật**, âm thanh `edge-tts`; không đưa câu chữ/audio của sách vào repo.
-  - **Bản thử P4-2 xong (2026-12-08, chưa deploy):** tab Hội thoại (`#hoi-thoai`), Từ điển chuyển thành nút kính lúp trên header. 6 bài trong `data/dialogues/` (Đi lại, Ăn uống × Dễ/Vừa/Khó), âm thanh edge-tts trong `data/dialogues/audio/`, tiến độ ở `localStorage['hsk-dialogue']` (chưa đồng bộ, chưa đưa mẫu câu vào SRS). Thêm/sửa bài: xem [p4-2a-noi-dung.result.md](docs/briefs/p4-2a-noi-dung.result.md); kiểm tra bằng `node tools/check-dialogues.mjs`.
-  - **Việc tiếp theo:** chủ repo dùng thử trên điện thoại rồi quyết định: soạn thêm chủ đề, đồng bộ tiến độ, đưa mẫu câu vào SRS.
+  - **P4-2 bản thử (2026-12-08, chưa deploy):** tab Hội thoại (`#hoi-thoai`), Từ điển là nút kính lúp trên header.
+  - **P4-3 (2026-12-08, chưa deploy):** 18 bài trong `data/dialogues/` (6 chủ đề: Đi lại, Ăn uống, Mua sắm, Sức khoẻ, Chỗ ở, Xã giao × Dễ/Vừa/Khó). Mỗi bài có cấp HSK 3.0 (`hsk` trong `index.json`, theo quyển giáo trình bám theo: Q3 → 3, Q4A/Q4B → 4); danh sách gom theo cấp, chỉ mở sẵn cấp đang học như tab Ngữ pháp. Tiến độ và thẻ mẫu câu nằm trong store (`D`) và đồng bộ Firebase; hoàn thành bài thì mẫu câu vào SRS, ôn ở đầu tab Hội thoại; Tổng quan có thẻ Hội thoại. Thêm/sửa bài: xem [p4-2a-noi-dung.result.md](docs/briefs/p4-2a-noi-dung.result.md); kiểm tra bằng `node tools/check-dialogues.mjs`.
+  - **Việc tiếp theo có thể làm:** thêm chủ đề (sân bay, ngân hàng, công sở…), cấp khó hơn (HSK 5), đưa câu kể lại thành bài nghe chép.
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
 - **Tạm gác:**
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) và ngữ pháp cấp 5–6 (đã có trong `grammar_points.json` của no7z: cấp 5 có 71 điểm, cấp 6 có 66 điểm); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).

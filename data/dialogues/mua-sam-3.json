@@ -1,0 +1,433 @@
+{
+ "id": "mua-sam-3",
+ "scene": "Đôi giày Minh mua trên mạng bị nhỏ. Minh gọi cho bộ phận chăm sóc khách hàng để đổi hoặc trả.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "客服",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，很高兴为您服务，请问有什么可以帮您的？",
+   "py": "Nín hǎo, hěn gāoxìng wèi nín fúwù, qǐngwèn yǒu shénme kěyǐ bāng nín de?",
+   "vi": "Xin chào, rất vui được phục vụ anh, xin hỏi tôi có thể giúp gì ạ?",
+   "tokens": [
+    ["您好","nín hǎo","xin chào"],
+    ["，"],
+    ["很","hěn","rất"],
+    ["高兴","gāoxìng","vui"],
+    ["为","wèi","được"],
+    ["您","nín","anh"],
+    ["服务","fúwù","phục vụ"],
+    ["，"],
+    ["请问","qǐngwèn","xin hỏi"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["可以","kěyǐ","có thể"],
+    ["帮","bāng","giúp"],
+    ["您","nín","anh"],
+    ["的","de","(trợ từ)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你好。我上周在网上买了一双运动鞋，昨天刚收到，可是穿着太小了。",
+   "py": "Nǐ hǎo. Wǒ shàng zhōu zài wǎngshang mǎi le yì shuāng yùndòngxié, zuótiān gāng shōudào, kěshì chuān zhe tài xiǎo le.",
+   "vi": "Chào bạn. Tuần trước tôi mua một đôi giày thể thao trên mạng, hôm qua mới nhận, nhưng mang vào thì nhỏ quá.",
+   "tokens": [
+    ["你好","nǐ hǎo","chào bạn"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["上周","shàng zhōu","tuần trước"],
+    ["在","zài","trên"],
+    ["网上","wǎngshang","mạng"],
+    ["买","mǎi","mua"],
+    ["了","le","(trợ từ)"],
+    ["一","yì","một"],
+    ["双","shuāng","đôi"],
+    ["运动鞋","yùndòngxié","giày thể thao"],
+    ["，"],
+    ["昨天","zuótiān","hôm qua"],
+    ["刚","gāng","vừa"],
+    ["收到","shōudào","nhận được"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["穿","chuān","mang"],
+    ["着","zhe","(trợ từ)"],
+    ["太","tài","quá"],
+    ["小","xiǎo","nhỏ"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "非常抱歉。请问您买的是多大号的？是想换货还是退货？",
+   "py": "Fēicháng bàoqiàn. Qǐngwèn nín mǎi de shì duō dà hào de? Shì xiǎng huàn huò háishi tuì huò?",
+   "vi": "Thành thật xin lỗi anh. Anh mua cỡ số mấy ạ? Anh muốn đổi hàng hay trả hàng?",
+   "tokens": [
+    ["非常","fēicháng","vô cùng"],
+    ["抱歉","bàoqiàn","xin lỗi"],
+    ["。"],
+    ["请问","qǐngwèn","xin hỏi"],
+    ["您","nín","anh"],
+    ["买","mǎi","mua"],
+    ["的","de","(trợ từ)"],
+    ["是","shì","là"],
+    ["多大","duō dà","cỡ bao nhiêu"],
+    ["号","hào","số"],
+    ["的","de","(trợ từ)"],
+    ["？"],
+    ["是","shì","là"],
+    ["想","xiǎng","muốn"],
+    ["换货","huàn huò","đổi hàng"],
+    ["还是","háishi","hay là"],
+    ["退货","tuì huò","trả hàng"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我买的是四十二号的。我是按照网上的尺码表选的，没想到还是小了。能换成四十三号的吗？",
+   "py": "Wǒ mǎi de shì sìshí'èr hào de. Wǒ shì ànzhào wǎngshang de chǐmǎbiǎo xuǎn de, méi xiǎngdào háishi xiǎo le. Néng huànchéng sìshísān hào de ma?",
+   "vi": "Tôi mua số 42. Tôi chọn theo bảng cỡ trên mạng, không ngờ vẫn nhỏ. Đổi sang số 43 được không?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["买","mǎi","mua"],
+    ["的","de","(trợ từ)"],
+    ["是","shì","là"],
+    ["四十二号","sìshí'èr hào","số 42"],
+    ["的","de","(trợ từ)"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["按照","ànzhào","theo"],
+    ["网上","wǎngshang","trên mạng"],
+    ["的","de","của"],
+    ["尺码表","chǐmǎbiǎo","bảng cỡ"],
+    ["选","xuǎn","chọn"],
+    ["的","de","(nhấn mạnh)"],
+    ["，"],
+    ["没想到","méi xiǎngdào","không ngờ"],
+    ["还是","háishi","vẫn"],
+    ["小","xiǎo","nhỏ"],
+    ["了","le","rồi"],
+    ["。"],
+    ["能","néng","có thể"],
+    ["换成","huànchéng","đổi thành"],
+    ["四十三号","sìshísān hào","số 43"],
+    ["的","de","(trợ từ)"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我帮您查一下……很遗憾，四十三号的已经卖完了，至少要等两个星期才有货。",
+   "py": "Wǒ bāng nín chá yíxià… hěn yíhàn, sìshísān hào de yǐjīng mài wán le, zhìshǎo yào děng liǎng ge xīngqī cái yǒu huò.",
+   "vi": "Để tôi kiểm tra… Rất tiếc, số 43 đã bán hết, ít nhất phải đợi hai tuần mới có hàng.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["帮","bāng","giúp"],
+    ["您","nín","anh"],
+    ["查","chá","kiểm tra"],
+    ["一下","yíxià","một chút"],
+    ["……"],
+    ["很","hěn","rất"],
+    ["遗憾","yíhàn","tiếc"],
+    ["，"],
+    ["四十三号","sìshísān hào","số 43"],
+    ["的","de","(cái…)"],
+    ["已经","yǐjīng","đã"],
+    ["卖完","mài wán","bán hết"],
+    ["了","le","rồi"],
+    ["，"],
+    ["至少","zhìshǎo","ít nhất"],
+    ["要","yào","phải"],
+    ["等","děng","đợi"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["星期","xīngqī","tuần"],
+    ["才","cái","mới"],
+    ["有货","yǒu huò","có hàng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "两个星期太久了。那我还是退货吧。运费谁出？",
+   "py": "Liǎng ge xīngqī tài jiǔ le. Nà wǒ háishi tuì huò ba. Yùnfèi shéi chū?",
+   "vi": "Hai tuần lâu quá. Vậy tôi trả hàng thôi. Phí gửi hàng ai trả?",
+   "tokens": [
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["星期","xīngqī","tuần"],
+    ["太","tài","quá"],
+    ["久","jiǔ","lâu"],
+    ["了","le","rồi"],
+    ["。"],
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["还是","háishi","vẫn nên"],
+    ["退货","tuì huò","trả hàng"],
+    ["吧","ba","thôi"],
+    ["。"],
+    ["运费","yùnfèi","phí vận chuyển"],
+    ["谁","shéi","ai"],
+    ["出","chū","trả"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这双鞋支持七天无理由退货，而且您买了运费险，退货运费不用您出。",
+   "py": "Zhè shuāng xié zhīchí qī tiān wú lǐyóu tuì huò, érqiě nín mǎi le yùnfèixiǎn, tuì huò yùnfèi búyòng nín chū.",
+   "vi": "Đôi giày này được trả trong bảy ngày không cần lý do, hơn nữa anh đã mua bảo hiểm phí vận chuyển, nên anh không phải trả phí gửi trả.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["双","shuāng","đôi"],
+    ["鞋","xié","giày"],
+    ["支持","zhīchí","hỗ trợ"],
+    ["七天","qī tiān","bảy ngày"],
+    ["无理由","wú lǐyóu","không cần lý do"],
+    ["退货","tuì huò","trả hàng"],
+    ["，"],
+    ["而且","érqiě","hơn nữa"],
+    ["您","nín","anh"],
+    ["买","mǎi","mua"],
+    ["了","le","(trợ từ)"],
+    ["运费险","yùnfèixiǎn","bảo hiểm phí vận chuyển"],
+    ["，"],
+    ["退货","tuì huò","trả hàng"],
+    ["运费","yùnfèi","phí vận chuyển"],
+    ["不用","búyòng","không cần"],
+    ["您","nín","anh"],
+    ["出","chū","trả"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了。那我要怎么寄回去？",
+   "py": "Tài hǎo le. Nà wǒ yào zěnme jì huíqu?",
+   "vi": "Tốt quá. Vậy tôi gửi trả thế nào?",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(trợ từ)"],
+    ["。"],
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["要","yào","phải"],
+    ["怎么","zěnme","thế nào"],
+    ["寄","jì","gửi"],
+    ["回去","huíqu","trở lại"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "您在订单里点申请退货，选好原因以后，快递员会上门取件。",
+   "py": "Nín zài dìngdān li diǎn shēnqǐng tuì huò, xuǎn hǎo yuányīn yǐhòu, kuàidìyuán huì shàngmén qǔ jiàn.",
+   "vi": "Anh vào đơn hàng bấm yêu cầu trả hàng, chọn lý do xong thì nhân viên giao hàng sẽ đến tận nhà lấy.",
+   "tokens": [
+    ["您","nín","anh"],
+    ["在","zài","ở"],
+    ["订单","dìngdān","đơn hàng"],
+    ["里","li","trong"],
+    ["点","diǎn","bấm"],
+    ["申请","shēnqǐng","yêu cầu"],
+    ["退货","tuì huò","trả hàng"],
+    ["，"],
+    ["选","xuǎn","chọn"],
+    ["好","hǎo","xong"],
+    ["原因","yuányīn","lý do"],
+    ["以后","yǐhòu","sau khi"],
+    ["，"],
+    ["快递员","kuàidìyuán","nhân viên giao hàng"],
+    ["会","huì","sẽ"],
+    ["上门","shàngmén","đến tận nhà"],
+    ["取件","qǔ jiàn","lấy hàng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "鞋盒我已经扔了，用别的盒子包装可以吗？",
+   "py": "Xiéhé wǒ yǐjīng rēng le, yòng biéde hézi bāozhuāng kěyǐ ma?",
+   "vi": "Hộp giày tôi vứt rồi, đóng bằng hộp khác có được không?",
+   "tokens": [
+    ["鞋盒","xiéhé","hộp giày"],
+    ["我","wǒ","tôi"],
+    ["已经","yǐjīng","đã"],
+    ["扔","rēng","vứt"],
+    ["了","le","rồi"],
+    ["，"],
+    ["用","yòng","dùng"],
+    ["别的","biéde","khác"],
+    ["盒子","hézi","hộp"],
+    ["包装","bāozhuāng","đóng gói"],
+    ["可以","kěyǐ","được"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "恐怕不行。鞋盒也是商品的一部分，没有鞋盒的话，商家可能会拒绝退货。",
+   "py": "Kǒngpà bùxíng. Xiéhé yě shì shāngpǐn de yí bùfen, méiyǒu xiéhé dehuà, shāngjiā kěnéng huì jùjué tuì huò.",
+   "vi": "E rằng không được. Hộp giày cũng là một phần của sản phẩm, không có hộp thì người bán có thể từ chối nhận trả.",
+   "tokens": [
+    ["恐怕","kǒngpà","e rằng"],
+    ["不行","bùxíng","không được"],
+    ["。"],
+    ["鞋盒","xiéhé","hộp giày"],
+    ["也","yě","cũng"],
+    ["是","shì","là"],
+    ["商品","shāngpǐn","hàng hoá"],
+    ["的","de","của"],
+    ["一部分","yí bùfen","một phần"],
+    ["，"],
+    ["没有","méiyǒu","không có"],
+    ["鞋盒","xiéhé","hộp giày"],
+    ["的话","dehuà","nếu"],
+    ["，"],
+    ["商家","shāngjiā","người bán"],
+    ["可能","kěnéng","có thể"],
+    ["会","huì","sẽ"],
+    ["拒绝","jùjué","từ chối"],
+    ["退货","tuì huò","trả hàng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "啊？那我得赶紧下楼去垃圾桶找找，说不定还在。",
+   "py": "Á? Nà wǒ děi gǎnjǐn xià lóu qù lājītǒng zhǎozhao, shuōbudìng hái zài.",
+   "vi": "Hả? Vậy tôi phải xuống thùng rác dưới nhà tìm ngay, biết đâu vẫn còn.",
+   "tokens": [
+    ["啊","á","hả"],
+    ["？"],
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["得","děi","phải"],
+    ["赶紧","gǎnjǐn","mau chóng"],
+    ["下楼","xià lóu","xuống lầu"],
+    ["去","qù","đi"],
+    ["垃圾桶","lājītǒng","thùng rác"],
+    ["找找","zhǎozhao","tìm thử"],
+    ["，"],
+    ["说不定","shuōbudìng","biết đâu"],
+    ["还","hái","vẫn"],
+    ["在","zài","còn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的。退货申请提交以后，钱会在三到五个工作日内退回您的账户。",
+   "py": "Hǎo de. Tuì huò shēnqǐng tíjiāo yǐhòu, qián huì zài sān dào wǔ ge gōngzuòrì nèi tuìhuí nín de zhànghù.",
+   "vi": "Vâng. Sau khi gửi yêu cầu trả hàng, tiền sẽ được hoàn về tài khoản của anh trong ba đến năm ngày làm việc.",
+   "tokens": [
+    ["好的","hǎo de","vâng"],
+    ["。"],
+    ["退货","tuì huò","trả hàng"],
+    ["申请","shēnqǐng","yêu cầu"],
+    ["提交","tíjiāo","gửi đi"],
+    ["以后","yǐhòu","sau khi"],
+    ["，"],
+    ["钱","qián","tiền"],
+    ["会","huì","sẽ"],
+    ["在","zài","trong"],
+    ["三到五","sān dào wǔ","ba đến năm"],
+    ["个","ge","(lượng từ)"],
+    ["工作日","gōngzuòrì","ngày làm việc"],
+    ["内","nèi","trong vòng"],
+    ["退回","tuìhuí","hoàn lại"],
+    ["您的","nín de","của anh"],
+    ["账户","zhànghù","tài khoản"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Đôi giày có vấn đề gì?",
+   "choices": [
+    "Sai màu",
+    "Quá nhỏ",
+    "Bị hỏng",
+    "Giao muộn"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh không đổi sang số 43?",
+   "choices": [
+    "Không thích kiểu khác",
+    "Số 43 hết hàng, phải đợi ít nhất hai tuần",
+    "Phải trả thêm tiền",
+    "Cửa hàng không cho đổi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ai trả phí gửi hàng trả lại?",
+   "choices": [
+    "Minh",
+    "Người bán",
+    "Bảo hiểm phí vận chuyển Minh đã mua",
+    "Hai bên chia đôi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh định làm gì sau cuộc gọi?",
+   "choices": [
+    "Mua đôi khác",
+    "Xuống thùng rác tìm hộp giày",
+    "Gửi hàng ngay",
+    "Gọi cho người bán"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "是……还是……？",
+   "vi": "Là … hay …?",
+   "line": 2
+  },
+  {
+   "zh": "没想到……",
+   "vi": "Không ngờ …",
+   "line": 3
+  },
+  {
+   "zh": "至少要……才……",
+   "vi": "Ít nhất phải … mới …",
+   "line": 4
+  },
+  {
+   "zh": "恐怕不行",
+   "vi": "E rằng không được",
+   "line": 10
+  },
+  {
+   "zh": "说不定……",
+   "vi": "Biết đâu …",
+   "line": 11
+  }
+ ],
+ "retell": {
+  "zh": "阮明在网上买了一双{运动鞋}，可是穿着太小了。四十三号的已经{卖完}了，所以他决定{退货}。因为他买了{运费险}，运费不用他出。不过{鞋盒}已经被他扔了，他得赶紧去找。",
+  "vi": "Minh mua một đôi giày thể thao trên mạng nhưng mang vào thì quá nhỏ. Số 43 đã hết hàng nên Minh quyết định trả hàng. Vì đã mua bảo hiểm phí vận chuyển nên Minh không phải trả phí gửi. Nhưng hộp giày Minh đã vứt, Minh phải đi tìm ngay."
+ }
+}

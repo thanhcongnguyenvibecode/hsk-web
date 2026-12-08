@@ -1,0 +1,407 @@
+{
+ "id": "cho-o-3",
+ "scene": "Tối mùa hè, điều hoà nhà Minh hỏng, ống nước nhà vệ sinh bị rò. Minh gọi cho chủ nhà. Đêm đó tầng trên lại mở nhạc rất to.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "房东",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "C": {
+   "name": "邻居",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "刘先生，您好，我是住在三零二的阮明。不好意思这么晚给您打电话。",
+   "py": "Liú xiānsheng, nín hǎo, wǒ shì zhù zài sān líng èr de Ruǎn Míng. Bù hǎoyìsi zhème wǎn gěi nín dǎ diànhuà.",
+   "vi": "Anh Lưu, chào anh, tôi là Minh ở phòng 302. Xin lỗi đã gọi cho anh muộn thế này.",
+   "tokens": [
+    ["刘先生","Liú xiānsheng","anh Lưu"],
+    ["，"],
+    ["您好","nín hǎo","chào anh"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["住在","zhù zài","ở tại"],
+    ["三零二","sān líng èr","phòng 302"],
+    ["的","de","(trợ từ)"],
+    ["阮明","Ruǎn Míng","Minh"],
+    ["。"],
+    ["不好意思","bù hǎoyìsi","xin lỗi"],
+    ["这么","zhème","như thế này"],
+    ["晚","wǎn","muộn"],
+    ["给","gěi","cho"],
+    ["您","nín","anh"],
+    ["打电话","dǎ diànhuà","gọi điện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没事儿。怎么了？房子有什么问题吗？",
+   "py": "Méi shìr. Zěnme le? Fángzi yǒu shénme wèntí ma?",
+   "vi": "Không sao. Có chuyện gì thế? Nhà có vấn đề gì à?",
+   "tokens": [
+    ["没事儿","méi shìr","không sao"],
+    ["。"],
+    ["怎么了","zěnme le","sao vậy"],
+    ["？"],
+    ["房子","fángzi","căn nhà"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["问题","wèntí","vấn đề"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "空调突然坏了，开了半天也不制冷。而且卫生间的水管好像漏水了，地上全是水。",
+   "py": "Kōngtiáo tūrán huài le, kāi le bàntiān yě bú zhìlěng. Érqiě wèishēngjiān de shuǐguǎn hǎoxiàng lòushuǐ le, dìshang quán shì shuǐ.",
+   "vi": "Điều hoà đột nhiên hỏng, bật mãi cũng không lạnh. Hơn nữa ống nước nhà vệ sinh hình như bị rò, sàn toàn là nước.",
+   "tokens": [
+    ["空调","kōngtiáo","điều hoà"],
+    ["突然","tūrán","đột nhiên"],
+    ["坏","huài","hỏng"],
+    ["了","le","rồi"],
+    ["，"],
+    ["开","kāi","bật"],
+    ["了","le","(trợ từ)"],
+    ["半天","bàntiān","mãi"],
+    ["也","yě","cũng"],
+    ["不","bú","không"],
+    ["制冷","zhìlěng","làm lạnh"],
+    ["。"],
+    ["而且","érqiě","hơn nữa"],
+    ["卫生间","wèishēngjiān","nhà vệ sinh"],
+    ["的","de","của"],
+    ["水管","shuǐguǎn","ống nước"],
+    ["好像","hǎoxiàng","hình như"],
+    ["漏水","lòushuǐ","rò nước"],
+    ["了","le","rồi"],
+    ["，"],
+    ["地上","dìshang","dưới sàn"],
+    ["全","quán","toàn"],
+    ["是","shì","là"],
+    ["水","shuǐ","nước"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "哎呀，你先把卫生间的总水阀关上，就在洗手池下面。",
+   "py": "Āiyā, nǐ xiān bǎ wèishēngjiān de zǒng shuǐfá guānshang, jiù zài xǐshǒuchí xiàmiàn.",
+   "vi": "Ôi, cậu khoá van nước tổng của nhà vệ sinh trước đã, ngay dưới bồn rửa tay.",
+   "tokens": [
+    ["哎呀","āiyā","ôi"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["先","xiān","trước hết"],
+    ["把","bǎ","(đưa tân ngữ lên trước)"],
+    ["卫生间","wèishēngjiān","nhà vệ sinh"],
+    ["的","de","của"],
+    ["总","zǒng","tổng"],
+    ["水阀","shuǐfá","van nước"],
+    ["关上","guānshang","đóng lại"],
+    ["，"],
+    ["就","jiù","ngay"],
+    ["在","zài","ở"],
+    ["洗手池","xǐshǒuchí","bồn rửa tay"],
+    ["下面","xiàmiàn","bên dưới"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我已经关上了。那空调呢？这么热的天，没有空调真睡不着。",
+   "py": "Hǎo, wǒ yǐjīng guānshang le. Nà kōngtiáo ne? Zhème rè de tiān, méiyǒu kōngtiáo zhēn shuì bu zháo.",
+   "vi": "Vâng, tôi khoá rồi. Còn điều hoà thì sao? Trời nóng thế này, không có điều hoà thật không ngủ được.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["已经","yǐjīng","đã"],
+    ["关上","guānshang","đóng lại"],
+    ["了","le","rồi"],
+    ["。"],
+    ["那","nà","vậy"],
+    ["空调","kōngtiáo","điều hoà"],
+    ["呢","ne","thì sao"],
+    ["？"],
+    ["这么","zhème","như thế này"],
+    ["热","rè","nóng"],
+    ["的","de","(trợ từ)"],
+    ["天","tiān","trời"],
+    ["，"],
+    ["没有","méiyǒu","không có"],
+    ["空调","kōngtiáo","điều hoà"],
+    ["真","zhēn","thật"],
+    ["睡不着","shuì bu zháo","không ngủ được"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这么晚了，师傅肯定不来了。明天上午我让修理师傅过去，修理费我来出。你今晚先开电风扇将就一下吧。",
+   "py": "Zhème wǎn le, shīfu kěndìng bù lái le. Míngtiān shàngwǔ wǒ ràng xiūlǐ shīfu guòqu, xiūlǐfèi wǒ lái chū. Nǐ jīnwǎn xiān kāi diànfēngshàn jiāngjiu yíxià ba.",
+   "vi": "Muộn thế này thợ chắc chắn không đến đâu. Sáng mai tôi bảo thợ sửa qua, tiền sửa tôi trả. Tối nay cậu tạm bật quạt chịu khó một chút nhé.",
+   "tokens": [
+    ["这么","zhème","như thế này"],
+    ["晚","wǎn","muộn"],
+    ["了","le","rồi"],
+    ["，"],
+    ["师傅","shīfu","thợ"],
+    ["肯定","kěndìng","chắc chắn"],
+    ["不","bù","không"],
+    ["来","lái","đến"],
+    ["了","le","(trợ từ)"],
+    ["。"],
+    ["明天","míngtiān","ngày mai"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["我","wǒ","tôi"],
+    ["让","ràng","bảo"],
+    ["修理","xiūlǐ","sửa chữa"],
+    ["师傅","shīfu","thợ"],
+    ["过去","guòqu","qua đó"],
+    ["，"],
+    ["修理费","xiūlǐfèi","tiền sửa"],
+    ["我","wǒ","tôi"],
+    ["来","lái","(đảm nhận)"],
+    ["出","chū","trả"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["今晚","jīnwǎn","tối nay"],
+    ["先","xiān","tạm"],
+    ["开","kāi","bật"],
+    ["电风扇","diànfēngshàn","quạt điện"],
+    ["将就","jiāngjiu","tạm chịu"],
+    ["一下","yíxià","một chút"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好的，那我明天上午在家等着。谢谢您！",
+   "py": "Hǎo de, nà wǒ míngtiān shàngwǔ zài jiā děng zhe. Xièxie nín!",
+   "vi": "Vâng, vậy sáng mai tôi ở nhà đợi. Cảm ơn anh!",
+   "tokens": [
+    ["好的","hǎo de","vâng"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["明天","míngtiān","ngày mai"],
+    ["上午","shàngwǔ","buổi sáng"],
+    ["在家","zài jiā","ở nhà"],
+    ["等","děng","đợi"],
+    ["着","zhe","(trợ từ)"],
+    ["。"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["您","nín","anh"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "谁呀？这么晚了有什么事？",
+   "py": "Shéi ya? Zhème wǎn le yǒu shénme shì?",
+   "vi": "Ai đấy? Muộn thế này có việc gì vậy?",
+   "tokens": [
+    ["谁","shéi","ai"],
+    ["呀","ya","đấy"],
+    ["？"],
+    ["这么","zhème","như thế này"],
+    ["晚","wǎn","muộn"],
+    ["了","le","rồi"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["事","shì","việc"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "您好，我是楼下三零二的。你们家的音乐声音有点儿大，我明天一早还要上班……",
+   "py": "Nín hǎo, wǒ shì lóuxià sān líng èr de. Nǐmen jiā de yīnyuè shēngyīn yǒudiǎnr dà, wǒ míngtiān yìzǎo hái yào shàngbān…",
+   "vi": "Chào chị, tôi ở phòng 302 tầng dưới. Nhạc nhà chị hơi to, sáng sớm mai tôi còn phải đi làm…",
+   "tokens": [
+    ["您好","nín hǎo","chào chị"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["是","shì","là"],
+    ["楼下","lóuxià","tầng dưới"],
+    ["三零二","sān líng èr","phòng 302"],
+    ["的","de","(trợ từ)"],
+    ["。"],
+    ["你们","nǐmen","các chị"],
+    ["家","jiā","nhà"],
+    ["的","de","của"],
+    ["音乐","yīnyuè","âm nhạc"],
+    ["声音","shēngyīn","âm thanh"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["大","dà","to"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["明天","míngtiān","ngày mai"],
+    ["一早","yìzǎo","sáng sớm"],
+    ["还","hái","còn"],
+    ["要","yào","phải"],
+    ["上班","shàngbān","đi làm"],
+    ["……"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "哎哟，真对不起！今天是我女儿的生日，朋友们来家里玩儿，没注意时间。我马上让他们小点儿声。",
+   "py": "Āiyō, zhēn duìbuqǐ! Jīntiān shì wǒ nǚ'ér de shēngrì, péngyoumen lái jiā li wánr, méi zhùyì shíjiān. Wǒ mǎshàng ràng tāmen xiǎo diǎnr shēng.",
+   "vi": "Ối, thật xin lỗi! Hôm nay sinh nhật con gái tôi, các bạn nó đến nhà chơi, không để ý giờ giấc. Tôi bảo chúng nó nhỏ tiếng lại ngay.",
+   "tokens": [
+    ["哎哟","āiyō","ối"],
+    ["，"],
+    ["真","zhēn","thật"],
+    ["对不起","duìbuqǐ","xin lỗi"],
+    ["！"],
+    ["今天","jīntiān","hôm nay"],
+    ["是","shì","là"],
+    ["我","wǒ","tôi"],
+    ["女儿","nǚ'ér","con gái"],
+    ["的","de","của"],
+    ["生日","shēngrì","sinh nhật"],
+    ["，"],
+    ["朋友们","péngyoumen","các bạn"],
+    ["来","lái","đến"],
+    ["家","jiā","nhà"],
+    ["里","li","trong"],
+    ["玩儿","wánr","chơi"],
+    ["，"],
+    ["没","méi","không"],
+    ["注意","zhùyì","để ý"],
+    ["时间","shíjiān","thời gian"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["马上","mǎshàng","ngay"],
+    ["让","ràng","bảo"],
+    ["他们","tāmen","họ"],
+    ["小","xiǎo","nhỏ"],
+    ["点儿","diǎnr","một chút"],
+    ["声","shēng","tiếng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "没关系，祝您女儿生日快乐！",
+   "py": "Méi guānxi, zhù nín nǚ'ér shēngrì kuàilè!",
+   "vi": "Không sao ạ, chúc con gái chị sinh nhật vui vẻ!",
+   "tokens": [
+    ["没关系","méi guānxi","không sao"],
+    ["，"],
+    ["祝","zhù","chúc"],
+    ["您","nín","chị"],
+    ["女儿","nǚ'ér","con gái"],
+    ["生日","shēngrì","sinh nhật"],
+    ["快乐","kuàilè","vui vẻ"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "谢谢你这么理解。改天请你上来吃蛋糕！",
+   "py": "Xièxie nǐ zhème lǐjiě. Gǎitiān qǐng nǐ shànglai chī dàngāo!",
+   "vi": "Cảm ơn cậu đã thông cảm. Hôm khác mời cậu lên ăn bánh gato!",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["你","nǐ","cậu"],
+    ["这么","zhème","như vậy"],
+    ["理解","lǐjiě","thông cảm"],
+    ["。"],
+    ["改天","gǎitiān","hôm khác"],
+    ["请","qǐng","mời"],
+    ["你","nǐ","cậu"],
+    ["上来","shànglai","lên đây"],
+    ["吃","chī","ăn"],
+    ["蛋糕","dàngāo","bánh gato"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Nhà Minh hỏng những gì?",
+   "choices": [
+    "Máy giặt và tủ lạnh",
+    "Điều hoà và ống nước nhà vệ sinh",
+    "Đèn và cửa",
+    "Bình nóng lạnh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chủ nhà bảo Minh làm gì trước tiên?",
+   "choices": [
+    "Gọi thợ",
+    "Khoá van nước tổng dưới bồn rửa tay",
+    "Mở cửa sổ",
+    "Ra khách sạn ngủ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ai trả tiền sửa?",
+   "choices": [
+    "Minh",
+    "Chủ nhà",
+    "Chia đôi",
+    "Thợ sửa miễn phí"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao nhà tầng trên ồn?",
+   "choices": [
+    "Đang sửa nhà",
+    "Tổ chức sinh nhật con gái",
+    "Xem bóng đá",
+    "Chuyển nhà"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "不好意思这么晚给您打电话",
+   "vi": "Xin lỗi đã gọi cho anh/chị muộn thế này",
+   "line": 0
+  },
+  {
+   "zh": "你先把……关上",
+   "vi": "Bạn đóng … lại trước đã",
+   "line": 3
+  },
+  {
+   "zh": "……费我来出",
+   "vi": "Tiền … để tôi trả",
+   "line": 5
+  },
+  {
+   "zh": "……声音有点儿大",
+   "vi": "… hơi to",
+   "line": 8
+  },
+  {
+   "zh": "我马上让他们……",
+   "vi": "Tôi bảo họ … ngay",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "阮明家的{空调}坏了，卫生间的水管也{漏水}了。房东让他先把总水阀关上，明天上午让{修理}师傅过去，修理费房东出。晚上楼上邻居家的{音乐}声音太大，原来是她女儿过{生日}。",
+  "vi": "Điều hoà nhà Minh hỏng, ống nước nhà vệ sinh cũng rò. Chủ nhà bảo Minh khoá van nước tổng trước, sáng mai cho thợ sửa đến, tiền sửa chủ nhà trả. Buổi tối nhạc nhà hàng xóm tầng trên quá to, hoá ra là sinh nhật con gái chị ấy."
+ }
+}

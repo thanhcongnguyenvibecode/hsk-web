@@ -1,0 +1,334 @@
+{
+ "id": "xa-giao-2",
+ "scene": "Đồng nghiệp Trương Hạo mời Minh đến nhà ăn cơm tối. Minh mang theo quà.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "阮明，快请进！不用换鞋，直接进来吧。",
+   "py": "Ruǎn Míng, kuài qǐng jìn! Búyòng huàn xié, zhíjiē jìnlai ba.",
+   "vi": "Minh, mời vào! Không cần thay giày, cứ vào đi.",
+   "tokens": [
+    ["阮明","Ruǎn Míng","Minh"],
+    ["，"],
+    ["快","kuài","mau"],
+    ["请进","qǐng jìn","mời vào"],
+    ["！"],
+    ["不用","búyòng","không cần"],
+    ["换","huàn","thay"],
+    ["鞋","xié","giày"],
+    ["，"],
+    ["直接","zhíjiē","cứ thế"],
+    ["进来","jìnlai","vào"],
+    ["吧","ba","đi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "张浩，打扰了。这是我从越南带来的咖啡，一点儿小心意。",
+   "py": "Zhāng Hào, dǎrǎo le. Zhè shì wǒ cóng Yuènán dàilai de kāfēi, yìdiǎnr xiǎo xīnyì.",
+   "vi": "Trương Hạo, làm phiền cậu rồi. Đây là cà phê mình mang từ Việt Nam sang, chút lòng thành.",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["，"],
+    ["打扰","dǎrǎo","làm phiền"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["我","wǒ","tôi"],
+    ["从","cóng","từ"],
+    ["越南","Yuènán","Việt Nam"],
+    ["带来","dàilai","mang đến"],
+    ["的","de","(trợ từ)"],
+    ["咖啡","kāfēi","cà phê"],
+    ["，"],
+    ["一点儿","yìdiǎnr","chút"],
+    ["小","xiǎo","nhỏ"],
+    ["心意","xīnyì","tấm lòng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你太客气了，来就来吧，还带什么礼物！快坐，菜马上就好。",
+   "py": "Nǐ tài kèqi le, lái jiù lái ba, hái dài shénme lǐwù! Kuài zuò, cài mǎshàng jiù hǎo.",
+   "vi": "Cậu khách sáo quá, đến chơi là được rồi, còn mang quà làm gì! Ngồi đi, đồ ăn xong ngay đây.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["太","tài","quá"],
+    ["客气","kèqi","khách sáo"],
+    ["了","le","rồi"],
+    ["，"],
+    ["来","lái","đến"],
+    ["就","jiù","thì"],
+    ["来","lái","đến"],
+    ["吧","ba","thôi"],
+    ["，"],
+    ["还","hái","còn"],
+    ["带","dài","mang"],
+    ["什么","shénme","gì"],
+    ["礼物","lǐwù","quà"],
+    ["！"],
+    ["快","kuài","mau"],
+    ["坐","zuò","ngồi"],
+    ["，"],
+    ["菜","cài","đồ ăn"],
+    ["马上","mǎshàng","ngay"],
+    ["就","jiù","sẽ"],
+    ["好","hǎo","xong"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好香啊！这些菜都是你做的？",
+   "py": "Hǎo xiāng a! Zhèxiē cài dōu shì nǐ zuò de?",
+   "vi": "Thơm quá! Mấy món này đều do cậu nấu à?",
+   "tokens": [
+    ["好","hǎo","thật"],
+    ["香","xiāng","thơm"],
+    ["啊","a","quá"],
+    ["！"],
+    ["这些","zhèxiē","những"],
+    ["菜","cài","món"],
+    ["都","dōu","đều"],
+    ["是","shì","là"],
+    ["你","nǐ","cậu"],
+    ["做","zuò","nấu"],
+    ["的","de","(nhấn mạnh)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我哪儿会做饭啊，都是我爱人做的。我只会煮饺子。",
+   "py": "Wǒ nǎr huì zuòfàn a, dōu shì wǒ àiren zuò de. Wǒ zhǐ huì zhǔ jiǎozi.",
+   "vi": "Mình đâu biết nấu, đều là vợ mình nấu đấy. Mình chỉ biết luộc sủi cảo thôi.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["哪儿","nǎr","đâu"],
+    ["会","huì","biết"],
+    ["做饭","zuòfàn","nấu cơm"],
+    ["啊","a","chứ"],
+    ["，"],
+    ["都","dōu","đều"],
+    ["是","shì","là"],
+    ["我","wǒ","tôi"],
+    ["爱人","àiren","vợ"],
+    ["做","zuò","nấu"],
+    ["的","de","(nhấn mạnh)"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["只","zhǐ","chỉ"],
+    ["会","huì","biết"],
+    ["煮","zhǔ","luộc"],
+    ["饺子","jiǎozi","sủi cảo"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我就不客气了。",
+   "py": "Nà wǒ jiù bú kèqi le.",
+   "vi": "Vậy mình không khách sáo nữa nhé.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["我","wǒ","tôi"],
+    ["就","jiù","cứ"],
+    ["不","bú","không"],
+    ["客气","kèqi","khách sáo"],
+    ["了","le","nữa"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "尝尝这个红烧肉，这是我爱人的拿手菜。",
+   "py": "Chángchang zhège hóngshāoròu, zhè shì wǒ àiren de náshǒucài.",
+   "vi": "Nếm thử món thịt kho này đi, đây là món ruột của vợ mình.",
+   "tokens": [
+    ["尝尝","chángchang","nếm thử"],
+    ["这个","zhège","món này"],
+    ["红烧肉","hóngshāoròu","thịt kho tàu"],
+    ["，"],
+    ["这","zhè","đây"],
+    ["是","shì","là"],
+    ["我","wǒ","tôi"],
+    ["爱人","àiren","vợ"],
+    ["的","de","của"],
+    ["拿手菜","náshǒucài","món ruột"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "嗯，太好吃了！又香又不油腻，比饭馆做的还好吃。",
+   "py": "Ǹg, tài hǎochī le! Yòu xiāng yòu bù yóunì, bǐ fànguǎn zuò de hái hǎochī.",
+   "vi": "Ừm, ngon quá! Vừa thơm vừa không ngấy, còn ngon hơn quán nấu.",
+   "tokens": [
+    ["嗯","ǹg","ừm"],
+    ["，"],
+    ["太","tài","quá"],
+    ["好吃","hǎochī","ngon"],
+    ["了","le","(trợ từ)"],
+    ["！"],
+    ["又","yòu","vừa"],
+    ["香","xiāng","thơm"],
+    ["又","yòu","vừa"],
+    ["不","bù","không"],
+    ["油腻","yóunì","ngấy"],
+    ["，"],
+    ["比","bǐ","so với"],
+    ["饭馆","fànguǎn","quán ăn"],
+    ["做","zuò","nấu"],
+    ["的","de","(món…)"],
+    ["还","hái","còn"],
+    ["好吃","hǎochī","ngon"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "喜欢就多吃点儿。来，我们干一杯，欢迎你来我家做客！",
+   "py": "Xǐhuan jiù duō chī diǎnr. Lái, wǒmen gān yì bēi, huānyíng nǐ lái wǒ jiā zuòkè!",
+   "vi": "Thích thì ăn nhiều vào. Nào, mình cạn một ly, chào mừng cậu đến nhà mình chơi!",
+   "tokens": [
+    ["喜欢","xǐhuan","thích"],
+    ["就","jiù","thì"],
+    ["多","duō","nhiều"],
+    ["吃","chī","ăn"],
+    ["点儿","diǎnr","một chút"],
+    ["。"],
+    ["来","lái","nào"],
+    ["，"],
+    ["我们","wǒmen","chúng ta"],
+    ["干","gān","cạn"],
+    ["一","yì","một"],
+    ["杯","bēi","ly"],
+    ["，"],
+    ["欢迎","huānyíng","chào mừng"],
+    ["你","nǐ","cậu"],
+    ["来","lái","đến"],
+    ["我","wǒ","tôi"],
+    ["家","jiā","nhà"],
+    ["做客","zuòkè","làm khách"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "干杯！谢谢你们的热情招待。下次你们一定要来我那儿，我做越南菜给你们吃。",
+   "py": "Gānbēi! Xièxie nǐmen de rèqíng zhāodài. Xià cì nǐmen yídìng yào lái wǒ nàr, wǒ zuò Yuènán cài gěi nǐmen chī.",
+   "vi": "Cạn ly! Cảm ơn hai bạn đã tiếp đãi nhiệt tình. Lần sau nhất định phải đến chỗ mình, mình nấu món Việt cho các bạn ăn.",
+   "tokens": [
+    ["干杯","gānbēi","cạn ly"],
+    ["！"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["你们","nǐmen","các bạn"],
+    ["的","de","(trợ từ)"],
+    ["热情","rèqíng","nhiệt tình"],
+    ["招待","zhāodài","tiếp đãi"],
+    ["。"],
+    ["下次","xià cì","lần sau"],
+    ["你们","nǐmen","các bạn"],
+    ["一定","yídìng","nhất định"],
+    ["要","yào","phải"],
+    ["来","lái","đến"],
+    ["我","wǒ","tôi"],
+    ["那儿","nàr","chỗ"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["做","zuò","nấu"],
+    ["越南菜","Yuènán cài","món Việt"],
+    ["给","gěi","cho"],
+    ["你们","nǐmen","các bạn"],
+    ["吃","chī","ăn"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh mang quà gì đến?",
+   "choices": [
+    "Trà",
+    "Cà phê từ Việt Nam",
+    "Hoa quả",
+    "Rượu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ai nấu các món ăn?",
+   "choices": [
+    "Trương Hạo",
+    "Vợ Trương Hạo",
+    "Mẹ Trương Hạo",
+    "Gọi từ nhà hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh nhận xét món thịt kho thế nào?",
+   "choices": [
+    "Hơi mặn",
+    "Thơm, không ngấy, ngon hơn quán",
+    "Quá ngọt",
+    "Quá cay"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lần sau Minh hẹn làm gì?",
+   "choices": [
+    "Mời họ đến ăn món Việt",
+    "Đi nhà hàng",
+    "Mang thêm cà phê",
+    "Học nấu thịt kho"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "打扰了",
+   "vi": "Làm phiền rồi",
+   "line": 1
+  },
+  {
+   "zh": "一点儿小心意",
+   "vi": "Chút lòng thành",
+   "line": 1
+  },
+  {
+   "zh": "你太客气了",
+   "vi": "Bạn khách sáo quá",
+   "line": 2
+  },
+  {
+   "zh": "这是……的拿手菜",
+   "vi": "Đây là món ruột của …",
+   "line": 6
+  },
+  {
+   "zh": "谢谢你们的热情招待",
+   "vi": "Cảm ơn các bạn đã tiếp đãi nhiệt tình",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "张浩请阮明去家里{做客}。阮明带了从越南带来的{咖啡}。菜都是张浩的{爱人}做的，阮明最喜欢{红烧肉}，又香又不油腻。吃完饭，阮明说下次要做{越南菜}给他们吃。",
+  "vi": "Trương Hạo mời Minh đến nhà chơi. Minh mang cà phê từ Việt Nam sang. Các món đều do vợ Trương Hạo nấu, Minh thích nhất món thịt kho, vừa thơm vừa không ngấy. Ăn xong, Minh nói lần sau sẽ nấu món Việt cho họ ăn."
+ }
+}

@@ -18,3 +18,7 @@ Claude làm (2026-12-08).
 
 ## Sửa một dòng
 Sửa thẳng trong JSON (`zh`, `py`, `vi`, `tokens` cùng lúc), chạy `node tools/check-dialogues.mjs`, rồi xoá `audio/<bài>/<n>.mp3` và `<n>-slow.mp3` của dòng đó, chạy lại `node tools/build-dialogue-audio.mjs <bài>`.
+
+## Bổ sung P4-3 (2026-12-08)
+- Thêm 12 bài: `mua-sam-1..3`, `suc-khoe-1..3`, `cho-o-1..3`, `xa-giao-1..3` (tỉ lệ từ trong danh sách 82–99%). Tổng 18 bài, 366 tệp âm thanh, 13,5 MB.
+- `index.json`: mỗi bài có `hsk` (cấp HSK 3.0 theo quyển giáo trình: Q3 → 3, Q4A/Q4B → 4). Hiện có HSK 3: 8 bài, HSK 4: 10 bài. Bài mới phải có `hsk`; `check-dialogues.mjs` báo lỗi nếu thiếu.

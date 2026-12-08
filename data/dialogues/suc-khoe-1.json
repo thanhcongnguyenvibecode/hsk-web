@@ -1,0 +1,258 @@
+{
+ "id": "suc-khoe-1",
+ "scene": "Sáng nay Minh thấy mệt. Lý Na gặp Minh trước giờ học và hỏi thăm.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "阮明，你脸色不太好，怎么了？",
+   "py": "Ruǎn Míng, nǐ liǎnsè bú tài hǎo, zěnme le?",
+   "vi": "Minh, sắc mặt cậu không tốt lắm, sao vậy?",
+   "tokens": [
+    ["阮明","Ruǎn Míng","Minh"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["脸色","liǎnsè","sắc mặt"],
+    ["不太","bú tài","không lắm"],
+    ["好","hǎo","tốt"],
+    ["，"],
+    ["怎么了","zěnme le","sao vậy"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我头疼，嗓子也疼，好像发烧了。",
+   "py": "Wǒ tóuténg, sǎngzi yě téng, hǎoxiàng fāshāo le.",
+   "vi": "Mình đau đầu, họng cũng đau, hình như bị sốt rồi.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["头疼","tóuténg","đau đầu"],
+    ["，"],
+    ["嗓子","sǎngzi","họng"],
+    ["也","yě","cũng"],
+    ["疼","téng","đau"],
+    ["，"],
+    ["好像","hǎoxiàng","hình như"],
+    ["发烧","fāshāo","sốt"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我摸摸……真的有点儿烫。你量体温了吗？",
+   "py": "Wǒ mōmo… zhēn de yǒudiǎnr tàng. Nǐ liáng tǐwēn le ma?",
+   "vi": "Để mình sờ thử… Đúng là hơi nóng. Cậu đo nhiệt độ chưa?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["摸摸","mōmo","sờ thử"],
+    ["……"],
+    ["真的","zhēn de","thật sự"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["烫","tàng","nóng"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["量","liáng","đo"],
+    ["体温","tǐwēn","nhiệt độ"],
+    ["了","le","(trợ từ)"],
+    ["吗","ma","chưa"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "量了，三十八度二。昨天晚上淋了雨，可能感冒了。",
+   "py": "Liáng le, sānshíbā dù èr. Zuótiān wǎnshang lín le yǔ, kěnéng gǎnmào le.",
+   "vi": "Đo rồi, ba mươi tám độ hai. Tối qua mình dầm mưa, chắc là bị cảm.",
+   "tokens": [
+    ["量","liáng","đo"],
+    ["了","le","rồi"],
+    ["，"],
+    ["三十八度二","sānshíbā dù èr","38,2 độ"],
+    ["。"],
+    ["昨天","zuótiān","hôm qua"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["淋","lín","dầm"],
+    ["了","le","(trợ từ)"],
+    ["雨","yǔ","mưa"],
+    ["，"],
+    ["可能","kěnéng","có lẽ"],
+    ["感冒","gǎnmào","cảm"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你别去上课了，我送你去医院看看吧。",
+   "py": "Nǐ bié qù shàngkè le, wǒ sòng nǐ qù yīyuàn kànkan ba.",
+   "vi": "Cậu đừng đi học nữa, mình đưa cậu đi viện khám nhé.",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["别","bié","đừng"],
+    ["去","qù","đi"],
+    ["上课","shàngkè","học"],
+    ["了","le","nữa"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["送","sòng","đưa"],
+    ["你","nǐ","cậu"],
+    ["去","qù","đến"],
+    ["医院","yīyuàn","bệnh viện"],
+    ["看看","kànkan","khám xem"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不用了，只是小感冒，多喝点儿热水，睡一觉就好了。",
+   "py": "Búyòng le, zhǐshì xiǎo gǎnmào, duō hē diǎnr rèshuǐ, shuì yí jiào jiù hǎo le.",
+   "vi": "Không cần đâu, chỉ là cảm nhẹ, uống nhiều nước nóng, ngủ một giấc là khỏi.",
+   "tokens": [
+    ["不用","búyòng","không cần"],
+    ["了","le","đâu"],
+    ["，"],
+    ["只是","zhǐshì","chỉ là"],
+    ["小","xiǎo","nhẹ"],
+    ["感冒","gǎnmào","cảm"],
+    ["，"],
+    ["多","duō","nhiều"],
+    ["喝","hē","uống"],
+    ["点儿","diǎnr","một chút"],
+    ["热水","rèshuǐ","nước nóng"],
+    ["，"],
+    ["睡","shuì","ngủ"],
+    ["一","yí","một"],
+    ["觉","jiào","giấc"],
+    ["就","jiù","là"],
+    ["好","hǎo","khỏi"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那可不行，发烧可不是小事。我去帮你跟老师请个假。",
+   "py": "Nà kě bùxíng, fāshāo kě bú shì xiǎoshì. Wǒ qù bāng nǐ gēn lǎoshī qǐng ge jià.",
+   "vi": "Thế thì không được, sốt đâu phải chuyện nhỏ. Mình đi xin phép thầy cô cho cậu nghỉ.",
+   "tokens": [
+    ["那","nà","thế thì"],
+    ["可","kě","thật"],
+    ["不行","bùxíng","không được"],
+    ["，"],
+    ["发烧","fāshāo","sốt"],
+    ["可","kě","đâu"],
+    ["不是","bú shì","không phải"],
+    ["小事","xiǎoshì","chuyện nhỏ"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["去","qù","đi"],
+    ["帮","bāng","giúp"],
+    ["你","nǐ","cậu"],
+    ["跟","gēn","với"],
+    ["老师","lǎoshī","thầy cô"],
+    ["请","qǐng","xin"],
+    ["个","ge","(lượng từ)"],
+    ["假","jià","nghỉ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好吧，听你的。谢谢你，李娜。",
+   "py": "Hǎo ba, tīng nǐ de. Xièxie nǐ, Lǐ Nà.",
+   "vi": "Thôi được, nghe cậu. Cảm ơn cậu, Lý Na.",
+   "tokens": [
+    ["好吧","hǎo ba","thôi được"],
+    ["，"],
+    ["听","tīng","nghe"],
+    ["你的","nǐ de","theo cậu"],
+    ["。"],
+    ["谢谢","xièxie","cảm ơn"],
+    ["你","nǐ","cậu"],
+    ["，"],
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh bị làm sao?",
+   "choices": [
+    "Đau bụng",
+    "Đau đầu, đau họng, hình như sốt",
+    "Đau chân",
+    "Mất ngủ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh sốt bao nhiêu độ?",
+   "choices": [
+    "37,5 độ",
+    "38,2 độ",
+    "39 độ",
+    "38 độ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh bị cảm?",
+   "choices": [
+    "Ăn đồ lạnh",
+    "Tối qua dầm mưa",
+    "Thức khuya",
+    "Bị lây từ bạn"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na sẽ làm gì?",
+   "choices": [
+    "Đi mua thuốc",
+    "Đưa Minh đi viện và xin phép nghỉ học cho Minh",
+    "Gọi bác sĩ đến nhà",
+    "Nấu cháo"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你脸色不太好，怎么了？",
+   "vi": "Sắc mặt bạn không tốt lắm, sao vậy?",
+   "line": 0
+  },
+  {
+   "zh": "好像……了",
+   "vi": "Hình như … rồi",
+   "line": 1
+  },
+  {
+   "zh": "我送你去医院看看吧",
+   "vi": "Để mình đưa bạn đi viện khám nhé",
+   "line": 4
+  },
+  {
+   "zh": "……可不是小事",
+   "vi": "… đâu phải chuyện nhỏ",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明头疼，嗓子也疼，量了体温，{三十八度二}。他昨天晚上淋了{雨}，可能{感冒}了。他觉得多喝点儿{热水}就好了，可是李娜说发烧不是小事，要送他去{医院}。",
+  "vi": "Minh đau đầu, đau họng, đo nhiệt độ thì ba mươi tám độ hai. Tối qua Minh dầm mưa, có lẽ bị cảm. Minh nghĩ uống nhiều nước nóng là khỏi, nhưng Lý Na nói sốt không phải chuyện nhỏ và muốn đưa Minh đi viện."
+ }
+}

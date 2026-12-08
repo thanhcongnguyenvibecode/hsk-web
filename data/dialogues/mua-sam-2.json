@@ -1,0 +1,301 @@
+{
+ "id": "mua-sam-2",
+ "scene": "Cửa hàng quần áo trong trung tâm thương mại đang giảm giá. Minh chọn một chiếc áo len.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "售货员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "欢迎光临！我们店今天全场打七折，您随便看看。",
+   "py": "Huānyíng guānglín! Wǒmen diàn jīntiān quánchǎng dǎ qī zhé, nín suíbiàn kànkan.",
+   "vi": "Xin chào quý khách! Hôm nay cả cửa hàng giảm 30%, anh cứ xem thoải mái.",
+   "tokens": [
+    ["欢迎光临","huānyíng guānglín","xin chào quý khách"],
+    ["！"],
+    ["我们","wǒmen","chúng tôi"],
+    ["店","diàn","cửa hàng"],
+    ["今天","jīntiān","hôm nay"],
+    ["全场","quánchǎng","toàn bộ cửa hàng"],
+    ["打七折","dǎ qī zhé","giảm 30%"],
+    ["，"],
+    ["您","nín","anh"],
+    ["随便","suíbiàn","tuỳ ý"],
+    ["看看","kànkan","xem thử"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这件毛衣挺好看的，有大一点儿的吗？我平时穿L号。",
+   "py": "Zhè jiàn máoyī tǐng hǎokàn de, yǒu dà yìdiǎnr de ma? Wǒ píngshí chuān L hào.",
+   "vi": "Chiếc áo len này khá đẹp, có cỡ to hơn chút không? Tôi thường mặc cỡ L.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["毛衣","máoyī","áo len"],
+    ["挺","tǐng","khá"],
+    ["好看","hǎokàn","đẹp"],
+    ["的","de","(trợ từ)"],
+    ["，"],
+    ["有","yǒu","có"],
+    ["大","dà","to"],
+    ["一点儿","yìdiǎnr","một chút"],
+    ["的","de","(cái…)"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["我","wǒ","tôi"],
+    ["平时","píngshí","thường ngày"],
+    ["穿","chuān","mặc"],
+    ["L号","L hào","cỡ L"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有，L号还有灰色和蓝色的。试衣间在那边，您可以试一下。",
+   "py": "Yǒu, L hào hái yǒu huīsè hé lánsè de. Shìyījiān zài nàbiān, nín kěyǐ shì yíxià.",
+   "vi": "Có, cỡ L còn màu xám và màu xanh. Phòng thử đồ ở bên kia, anh thử xem.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["，"],
+    ["L号","L hào","cỡ L"],
+    ["还有","hái yǒu","vẫn còn"],
+    ["灰色","huīsè","màu xám"],
+    ["和","hé","và"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","(cái…)"],
+    ["。"],
+    ["试衣间","shìyījiān","phòng thử đồ"],
+    ["在","zài","ở"],
+    ["那边","nàbiān","bên kia"],
+    ["，"],
+    ["您","nín","anh"],
+    ["可以","kěyǐ","có thể"],
+    ["试","shì","thử"],
+    ["一下","yíxià","một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "大小正合适，就是灰色的穿起来有点儿显老。",
+   "py": "Dàxiǎo zhèng héshì, jiùshì huīsè de chuān qǐlai yǒudiǎnr xiǎn lǎo.",
+   "vi": "Cỡ vừa khít, chỉ là màu xám mặc vào trông hơi già.",
+   "tokens": [
+    ["大小","dàxiǎo","kích cỡ"],
+    ["正","zhèng","vừa đúng"],
+    ["合适","héshì","phù hợp"],
+    ["，"],
+    ["就是","jiùshì","chỉ là"],
+    ["灰色","huīsè","màu xám"],
+    ["的","de","(cái…)"],
+    ["穿","chuān","mặc"],
+    ["起来","qǐlai","vào thì"],
+    ["有点儿","yǒudiǎnr","hơi"],
+    ["显","xiǎn","trông"],
+    ["老","lǎo","già"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那您试试蓝色的吧，蓝色的比灰色的更适合年轻人。",
+   "py": "Nà nín shìshi lánsè de ba, lánsè de bǐ huīsè de gèng shìhé niánqīngrén.",
+   "vi": "Vậy anh thử màu xanh đi, màu xanh hợp với người trẻ hơn màu xám.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["您","nín","anh"],
+    ["试试","shìshi","thử xem"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","(cái…)"],
+    ["吧","ba","đi"],
+    ["，"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","(cái…)"],
+    ["比","bǐ","so với"],
+    ["灰色","huīsè","màu xám"],
+    ["的","de","(cái…)"],
+    ["更","gèng","hơn"],
+    ["适合","shìhé","hợp với"],
+    ["年轻人","niánqīngrén","người trẻ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "嗯，这件不错。打完折多少钱？",
+   "py": "Ǹg, zhè jiàn búcuò. Dǎ wán zhé duōshao qián?",
+   "vi": "Ừm, chiếc này được. Giảm giá xong là bao nhiêu?",
+   "tokens": [
+    ["嗯","ǹg","ừm"],
+    ["，"],
+    ["这","zhè","này"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["不错","búcuò","không tệ"],
+    ["。"],
+    ["打完折","dǎ wán zhé","sau khi giảm giá"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "原价三百九，打完折是二百七十三。会员还能再打九五折。",
+   "py": "Yuánjià sānbǎi jiǔ, dǎ wán zhé shì èrbǎi qīshísān. Huìyuán hái néng zài dǎ jiǔ wǔ zhé.",
+   "vi": "Giá gốc ba trăm chín mươi, giảm xong là hai trăm bảy mươi ba. Hội viên còn được giảm thêm 5%.",
+   "tokens": [
+    ["原价","yuánjià","giá gốc"],
+    ["三百九","sānbǎi jiǔ","ba trăm chín mươi"],
+    ["，"],
+    ["打完折","dǎ wán zhé","sau khi giảm giá"],
+    ["是","shì","là"],
+    ["二百七十三","èrbǎi qīshísān","hai trăm bảy mươi ba"],
+    ["。"],
+    ["会员","huìyuán","hội viên"],
+    ["还","hái","còn"],
+    ["能","néng","có thể"],
+    ["再","zài","thêm"],
+    ["打九五折","dǎ jiǔ wǔ zhé","giảm 5%"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我不是会员。如果不合适，可以退吗？",
+   "py": "Wǒ bú shì huìyuán. Rúguǒ bù héshì, kěyǐ tuì ma?",
+   "vi": "Tôi không phải hội viên. Nếu không hợp thì trả lại được không?",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["不是","bú shì","không phải"],
+    ["会员","huìyuán","hội viên"],
+    ["。"],
+    ["如果","rúguǒ","nếu"],
+    ["不","bù","không"],
+    ["合适","héshì","hợp"],
+    ["，"],
+    ["可以","kěyǐ","có thể"],
+    ["退","tuì","trả lại"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "七天以内可以退换，不过标签不能剪，小票也要留好。",
+   "py": "Qī tiān yǐnèi kěyǐ tuìhuàn, búguò biāoqiān bù néng jiǎn, xiǎopiào yě yào liú hǎo.",
+   "vi": "Trong vòng bảy ngày được đổi trả, nhưng không được cắt nhãn mác, hoá đơn cũng phải giữ kỹ.",
+   "tokens": [
+    ["七天","qī tiān","bảy ngày"],
+    ["以内","yǐnèi","trong vòng"],
+    ["可以","kěyǐ","có thể"],
+    ["退换","tuìhuàn","đổi trả"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["标签","biāoqiān","nhãn mác"],
+    ["不能","bù néng","không được"],
+    ["剪","jiǎn","cắt"],
+    ["，"],
+    ["小票","xiǎopiào","hoá đơn"],
+    ["也","yě","cũng"],
+    ["要","yào","phải"],
+    ["留好","liú hǎo","giữ kỹ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，那就买这件蓝色的。",
+   "py": "Hǎo, nà jiù mǎi zhè jiàn lánsè de.",
+   "vi": "Được, vậy tôi mua chiếc màu xanh này.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["那","nà","vậy thì"],
+    ["就","jiù","cứ"],
+    ["买","mǎi","mua"],
+    ["这","zhè","này"],
+    ["件","jiàn","(lượng từ áo)"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","(cái…)"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hôm nay cửa hàng giảm giá thế nào?",
+   "choices": [
+    "Giảm 10%",
+    "Giảm 30% toàn bộ",
+    "Mua một tặng một",
+    "Giảm 50%"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh không lấy áo màu xám?",
+   "choices": [
+    "Không vừa cỡ",
+    "Mặc vào trông hơi già",
+    "Đắt hơn",
+    "Hết hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Áo sau khi giảm giá bao nhiêu?",
+   "choices": [
+    "390 tệ",
+    "273 tệ",
+    "259 tệ",
+    "300 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Muốn đổi trả thì cần gì?",
+   "choices": [
+    "Trong 7 ngày, còn nhãn mác và hoá đơn",
+    "Trong 30 ngày",
+    "Phải là hội viên",
+    "Không được đổi trả"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……挺……的",
+   "vi": "… khá …",
+   "line": 1
+  },
+  {
+   "zh": "……穿起来……",
+   "vi": "… mặc vào thì …",
+   "line": 3
+  },
+  {
+   "zh": "A比B更……",
+   "vi": "A … hơn B",
+   "line": 4
+  },
+  {
+   "zh": "如果……，可以……吗？",
+   "vi": "Nếu …, có thể … không?",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "商店今天全场打{七折}。阮明看上了一件毛衣，L号大小正{合适}。灰色的穿起来有点儿显老，所以他买了{蓝色}的，打完折二百七十三。七天以内可以{退换}，不过{小票}要留好。",
+  "vi": "Hôm nay cửa hàng giảm 30% toàn bộ. Minh ưng một chiếc áo len, cỡ L vừa khít. Màu xám mặc vào trông hơi già nên Minh mua màu xanh, giảm giá xong hai trăm bảy mươi ba tệ. Trong bảy ngày được đổi trả, nhưng phải giữ kỹ hoá đơn."
+ }
+}

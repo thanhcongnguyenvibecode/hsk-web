@@ -3,12 +3,12 @@ import { updateAccountMenu } from './account-menu.js';
 import { LEVELS, levelOf } from './data.js';
 import { today } from './srs.js';
 import {
-  S, G, X, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
-  mergeCards, mergeWordBook, mergeMeta, newerCard, newerWord, hasNewerMeta
+  S, G, X, D, cfg, meta, dirty, saveLocal, useAccount, onLocalChange,
+  mergeCards, mergeWordBook, mergeDialogue, mergeMeta, newerCard, newerWord, hasNewerMeta
 } from './store.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
-const KEYS = ['meta', ...LEVELS.map(level => 'L' + level), 'G', 'X'];
+const KEYS = ['meta', ...LEVELS.map(level => 'L' + level), 'G', 'X', 'D'];
 const LOCAL = 'Chỉ lưu trên máy này';
 let connection;
 let timer;
@@ -58,6 +58,16 @@ function firestoreAdapter(sdk, app, uid) {
         set: value => sdk.setDoc(doc, value)
       };
     },
+    saveDialogue(dialogue) {
+      const doc = sdk.doc(firestore, `users/${uid}/srs/D`);
+      return sdk.runTransaction(firestore, async transaction => {
+        const snapshot = await transaction.get(doc);
+        const merged = { lessons: { ...dialogue.lessons }, cards: { ...dialogue.cards } };
+        mergeDialogue(snapshot.data(), merged);
+        transaction.set(doc, merged);
+        return merged;
+      });
+    },
     saveWordBook(book) {
       const doc = sdk.doc(firestore, `users/${uid}/srs/X`);
       // Merge again in the transaction in case another device wrote after our pull.
@@ -89,11 +99,12 @@ async function pull(active) {
     const snaps = await Promise.race([Promise.all(KEYS.map(key => db.doc('srs/' + key).get())), expired]);
     if (active !== connection) return;
     const remote = Object.fromEntries(KEYS.map((key, i) => [key, snaps[i].exists ? snaps[i].data() : undefined]));
-    const { meta: remoteMeta, G: grammar, X: remoteBook } = remote;
+    const { meta: remoteMeta, G: grammar, X: remoteBook, D: remoteDialogue } = remote;
     const cfgChanged = mergeMeta(remoteMeta);
     const remoteGrammar = grammar?.cards;
     const grammarChanged = mergeCards(remoteGrammar, G);
     const wordBookChanged = mergeWordBook(remoteBook);
+    const dialogueChanged = mergeDialogue(remoteDialogue);
     let cardsChanged = false;
     for (const level of LEVELS) {
       if (mergeCards(remote['L' + level]?.cards)) cardsChanged = true;
@@ -107,8 +118,12 @@ async function pull(active) {
     if (Object.entries(X.words).some(([id, word]) => newerWord(word, remoteBook?.words?.[id]))
         || Object.entries(X.cards).some(([id, card]) => newerCard(card, remoteBook?.cards?.[id]))) dirty.add('X');
     if (hasNewerMeta(remoteMeta)) dirty.add('meta');
+    if (mergeDialogue(D, {
+      lessons: Object.assign(Object.create(null), remoteDialogue?.lessons),
+      cards: Object.assign(Object.create(null), remoteDialogue?.cards)
+    })) dirty.add('D');
     saveLocal();
-    active.onUpdate({ cfgChanged, cardsChanged: cardsChanged || wordBookChanged, grammarChanged });
+    active.onUpdate({ cfgChanged, cardsChanged: cardsChanged || wordBookChanged, grammarChanged, dialogueChanged });
   } finally {
     clearTimeout(timeout);
   }
@@ -126,6 +141,12 @@ async function flush(active) {
         if (active === connection) saveLocal();
       } else if (key === 'G') {
         await active.db.doc('srs/G').set({ cards: { ...G } });
+      } else if (key === 'D') {
+        const merged = await active.db.saveDialogue({ lessons: { ...D.lessons }, cards: { ...D.cards } });
+        if (active === connection && mergeDialogue(merged)) {
+          saveLocal();
+          active.onUpdate({ dialogueChanged: true });
+        }
       } else if (key === 'X') {
         const merged = await active.db.saveWordBook({ words: { ...X.words }, cards: { ...X.cards } });
         if (active === connection && mergeWordBook(merged)) {

@@ -15,6 +15,7 @@ const defaults = () => ({
 export let S = Object.create(null);
 export let G = Object.create(null);
 export let X = { words: Object.create(null), cards: Object.create(null) };
+export let D = { lessons: Object.create(null), cards: Object.create(null) };
 export let wordTaps = 0;
 export let grammarDay = { day: 0, n: 0 };
 let grammarNewPerDay;
@@ -56,12 +57,27 @@ function readLocal() {
     words: Object.assign(Object.create(null), saved?.X?.words),
     cards: Object.assign(Object.create(null), saved?.X?.cards)
   };
+  D = { lessons: Object.create(null), cards: Object.create(null) };
+  mergeDialogue(saved?.D);
   wordTaps = saved?.wordTaps ?? 0;
   grammarDay = saved?.grammarDay ?? { day: 0, n: 0 };
   grammarNewPerDay = validGrammarLimit(saved?.grammarNewPerDay) ? saved.grammarNewPerDay : undefined;
   cfg = Object.assign(defaults(), saved?.cfg);
   if (!validTheme(cfg.theme)) cfg.theme = readTheme();
   meta = { days: {}, ...saved?.meta };
+  migrateDialogue();
+}
+
+function migrateDialogue() {
+  try {
+    const legacy = localStorage.getItem('hsk-dialogue');
+    if (legacy === null) return;
+    let lessons;
+    try { lessons = JSON.parse(legacy); } catch {}
+    mergeDialogue({ lessons });
+    markDirty('D');
+    if (saveLocal()) localStorage.removeItem('hsk-dialogue');
+  } catch {}
 }
 
 export function loadLocal() {
@@ -73,7 +89,7 @@ export function loadLocal() {
 
 export function saveLocal() {
   try {
-    localStorage.setItem(storageKey(), JSON.stringify({ S, G, X, cfg, meta, grammarDay, grammarNewPerDay, wordTaps }));
+    localStorage.setItem(storageKey(), JSON.stringify({ S, G, X, D, cfg, meta, grammarDay, grammarNewPerDay, wordTaps }));
     return true;
   } catch {
     return false;
@@ -82,7 +98,7 @@ export function saveLocal() {
 
 export function useAccount(nextUid) {
   if (uid === nextUid) return false;
-  const guest = uid ? null : { S, G, X, cfg, meta, grammarDay, grammarNewPerDay, wordTaps };
+  const guest = uid ? null : { S, G, X, D, cfg, meta, grammarDay, grammarNewPerDay, wordTaps };
   uid = nextUid;
   dirty.clear();
   readLocal();
@@ -91,6 +107,7 @@ export function useAccount(nextUid) {
     mergeCards(guest.S);
     mergeCards(guest.G, G);
     mergeWordBook(guest.X);
+    if (mergeDialogue(guest.D)) dirty.add('D');
     wordTaps = Math.max(wordTaps, guest.wordTaps);
     mergeGrammarDay(guest.grammarDay);
     grammarNewPerDay ??= guest.grammarNewPerDay;
@@ -127,6 +144,20 @@ export function mergeCards(remote, cards = S) {
   for (const [id, card] of Object.entries(remote || {})) {
     if (Array.isArray(card) && newerCard(card, cards[id])) {
       cards[id] = card;
+      changed = true;
+    }
+  }
+  return changed;
+}
+
+export function mergeDialogue(remote, target = D) {
+  let changed = mergeCards(remote?.cards, target.cards);
+  for (const [id, entry] of Object.entries(remote?.lessons || {})) {
+    if (!/^[a-z0-9-]+$/.test(id) || !Number.isInteger(entry?.step) || entry.step < 0 || entry.step > 4
+        || !Number.isFinite(entry.ts) || entry.ts < 0) continue;
+    const other = target.lessons[id];
+    if (!other || entry.ts > other.ts || (entry.ts === other.ts && entry.step > other.step)) {
+      target.lessons[id] = { step: entry.step, ts: entry.ts };
       changed = true;
     }
   }
