@@ -1,0 +1,865 @@
+{
+ "id": "q3-11",
+ "scene": "Minh và Trương Hạo chuẩn bị phòng cho cuộc họp, đổi địa điểm rồi kiểm tra máy tính.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "后天的会议在上午还是下午？经理让我问清楚。",
+   "py": "Hòutiān de huìyì zài shàngwǔ háishi xiàwǔ? Jīnglǐ ràng wǒ wèn qīngchu.",
+   "vi": "Cuộc họp ngày kia vào buổi sáng hay buổi chiều? Quản lý bảo mình hỏi cho rõ.",
+   "tokens": [
+    [
+     "后天",
+     "hòutiān",
+     "ngày kia"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "会议",
+     "huìyì",
+     "cuộc họp"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "buổi sáng"
+    ],
+    [
+     "还是",
+     "háishi",
+     "hay (câu hỏi lựa chọn)"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "？"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "quản lý"
+    ],
+    [
+     "让",
+     "ràng",
+     "để; cho"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下午两点。我们在大会议室开会，或者去三楼的小会议室。",
+   "py": "Xiàwǔ liǎng diǎn. Wǒmen zài dà huìyìshì kāihuì, huòzhě qù sān lóu de xiǎo huìyìshì.",
+   "vi": "Hai giờ chiều. Chúng mình họp ở phòng lớn hoặc sang phòng họp nhỏ trên tầng ba.",
+   "tokens": [
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ; chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "会议室",
+     "huìyìshì",
+     "phòng họp"
+    ],
+    [
+     "开会",
+     "kāihuì",
+     "họp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "或者",
+     "huòzhě",
+     "hoặc"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "楼",
+     "lóu",
+     "tầng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "会议室",
+     "huìyìshì",
+     "phòng họp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那天大会议室有人用。把地点改成三楼的小会议室吧。",
+   "py": "Nà tiān dà huìyìshì yǒu rén yòng. Bǎ dìdiǎn gǎi chéng sān lóu de xiǎo huìyìshì ba.",
+   "vi": "Hôm đó có người dùng phòng họp lớn rồi. Đổi sang phòng họp nhỏ trên tầng ba nhé.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "天",
+     "tiān",
+     "ngày"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "会议室",
+     "huìyìshì",
+     "phòng họp"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng; cần"
+    ],
+    [
+     "。"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "地点",
+     "dìdiǎn",
+     "địa điểm"
+    ],
+    [
+     "改",
+     "gǎi",
+     "đổi"
+    ],
+    [
+     "成",
+     "chéng",
+     "thành"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "楼",
+     "lóu",
+     "tầng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "会议室",
+     "huìyìshì",
+     "phòng họp"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我把新地点发到同事的邮箱里。你去试试那里的笔记本电脑。",
+   "py": "Hǎo, wǒ bǎ xīn dìdiǎn fā dào tóngshì de yóuxiāng lǐ. Nǐ qù shìshi nàlǐ de bǐjìběn diànnǎo.",
+   "vi": "Được, mình gửi địa điểm mới vào hộp thư của các đồng nghiệp. Bạn thử chiếc máy tính xách tay ở đó nhé.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "地点",
+     "dìdiǎn",
+     "địa điểm"
+    ],
+    [
+     "发",
+     "fā",
+     "gửi"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "同事",
+     "tóngshì",
+     "đồng nghiệp"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "邮箱",
+     "yóuxiāng",
+     "hộp thư điện tử"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "试试",
+     "shìshi",
+     "thử xem"
+    ],
+    [
+     "那里",
+     "nàlǐ",
+     "ở đó"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "笔记本电脑",
+     "bǐjìběn diànnǎo",
+     "máy tính xách tay"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "电脑能打开，可是视频没有声音。",
+   "py": "Diànnǎo néng dǎkāi, kěshì shìpín méiyǒu shēngyīn.",
+   "vi": "Máy tính mở được, nhưng video không có tiếng.",
+   "tokens": [
+    [
+     "电脑",
+     "diànnǎo",
+     "máy tính"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "打开",
+     "dǎkāi",
+     "mở"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "视频",
+     "shìpín",
+     "video"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có; chưa"
+    ],
+    [
+     "声音",
+     "shēngyīn",
+     "âm thanh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你先把这条线接好，再试一次。",
+   "py": "Nǐ xiān bǎ zhè tiáo xiàn jiē hǎo, zài shì yí cì.",
+   "vi": "Bạn cắm chắc dây này trước rồi thử lại một lần nhé.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "条",
+     "tiáo",
+     "con; chiếc (lượng từ)"
+    ],
+    [
+     "线",
+     "xiàn",
+     "dây"
+    ],
+    [
+     "接",
+     "jiē",
+     "nối; cắm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "试",
+     "shì",
+     "thử"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有声音了！看来不用请别人来解决了。",
+   "py": "Yǒu shēngyīn le! Kànlái bú yòng qǐng biérén lái jiějué le.",
+   "vi": "Có tiếng rồi! Xem ra không cần nhờ người khác đến xử lý nữa.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "声音",
+     "shēngyīn",
+     "âm thanh"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "看来",
+     "kànlái",
+     "xem ra"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng; cần"
+    ],
+    [
+     "请",
+     "qǐng",
+     "mời; nhờ"
+    ],
+    [
+     "别人",
+     "biérén",
+     "người khác"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "解决",
+     "jiějué",
+     "giải quyết"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对我们来说，早点发现问题能省很多时间。",
+   "py": "Duì wǒmen láishuō, zǎodiǎn fāxiàn wèntí néng shěng hěn duō shíjiān.",
+   "vi": "Với chúng mình, phát hiện vấn đề sớm sẽ tiết kiệm được nhiều thời gian.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đối với"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "来说",
+     "láishuō",
+     "mà nói"
+    ],
+    [
+     "，"
+    ],
+    [
+     "早点",
+     "zǎodiǎn",
+     "sớm hơn một chút"
+    ],
+    [
+     "发现",
+     "fāxiàn",
+     "phát hiện"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề; câu hỏi"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "省",
+     "shěng",
+     "tiết kiệm"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我把笔记本电脑搬过来，放在这张桌子上。",
+   "py": "Nà wǒ bǎ bǐjìběn diànnǎo bān guòlai, fàng zài zhè zhāng zhuōzi shang.",
+   "vi": "Vậy mình chuyển máy tính xách tay sang đây, đặt lên chiếc bàn này.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "笔记本电脑",
+     "bǐjìběn diànnǎo",
+     "máy tính xách tay"
+    ],
+    [
+     "搬",
+     "bān",
+     "chuyển; bê"
+    ],
+    [
+     "过来",
+     "guòlai",
+     "sang đây"
+    ],
+    [
+     "，"
+    ],
+    [
+     "放",
+     "fàng",
+     "đặt"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "张",
+     "zhāng",
+     "tờ; chiếc"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，我再把时间和地点发给经理。",
+   "py": "Hǎo, wǒ zài bǎ shíjiān hé dìdiǎn fā gěi jīnglǐ.",
+   "vi": "Được, mình gửi lại giờ và địa điểm cho quản lý.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "和",
+     "hé",
+     "và; với"
+    ],
+    [
+     "地点",
+     "dìdiǎn",
+     "địa điểm"
+    ],
+    [
+     "发",
+     "fā",
+     "gửi"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "quản lý"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Cuộc họp sẽ diễn ra khi nào?",
+   "choices": [
+    "Hai giờ chiều ngày kia",
+    "Sáng mai",
+    "Chiều nay",
+    "Tối ngày kia"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hai người chọn phòng họp nào?",
+   "choices": [
+    "Phòng lớn tầng một",
+    "Phòng nhỏ tầng hai",
+    "Phòng nhỏ tầng ba",
+    "Phòng lớn tầng ba"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vì sao Minh chưa nghe được video?",
+   "choices": [
+    "Máy tính hết pin",
+    "Dây chưa được cắm chắc",
+    "Video không mở được",
+    "Không có máy tính"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo sẽ gửi lại thông tin cho ai ở cuối cuộc trò chuyện?",
+   "choices": [
+    "Khách hàng",
+    "Người bán máy tính",
+    "Bác sĩ",
+    "Quản lý"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……还是……？",
+   "vi": "还是 dùng trong câu hỏi yêu cầu chọn một trong hai khả năng.",
+   "line": 0
+  },
+  {
+   "zh": "……，或者……",
+   "vi": "或者 nối các khả năng trong câu trần thuật.",
+   "line": 1
+  },
+  {
+   "zh": "看来……",
+   "vi": "Nêu nhận xét hoặc suy đoán từ tình hình vừa quan sát.",
+   "line": 6
+  },
+  {
+   "zh": "把……改成……",
+   "vi": "Câu 把 (3): đưa đối tượng lên trước, 成 nêu kết quả thay đổi.",
+   "line": 2
+  },
+  {
+   "zh": "把……接好",
+   "vi": "Câu 把 (3): bổ ngữ 好 cho biết đã xử lý đối tượng xong, đạt yêu cầu.",
+   "line": 5
+  },
+  {
+   "zh": "把……搬过来",
+   "vi": "Câu 把 (3): bổ ngữ xu hướng nêu đối tượng được chuyển về phía người nói.",
+   "line": 8
+  },
+  {
+   "zh": "对……来说，……",
+   "vi": "Nêu đối tượng hoặc góc nhìn mà nhận xét áp dụng.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "后天的{会议}在下午两点。大会议室有人用，阮明和张浩把{地点}改成三楼的小会议室。阮明发现视频没有{声音}，接好线以后就能听见了。他们不用请{别人}来{解决}问题。",
+  "vi": "Cuộc họp ngày kia diễn ra lúc hai giờ chiều. Phòng lớn đã có người dùng nên Minh và Trương Hạo đổi địa điểm sang phòng nhỏ trên tầng ba. Minh thấy video không có tiếng; cắm chắc dây xong thì nghe được. Họ không cần nhờ người khác xử lý nữa."
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "id": "q3-1",
+ "scene": "Minh vừa đến sân bay Bắc Kinh, gọi cho Lý Na đang ra đón vì chưa thấy chiếc vali nhỏ của mình.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "我到机场了，可是我的一个蓝色的小箱子不见了。",
+   "py": "Wǒ dào jīchǎng le, kěshì wǒ de yí ge lánsè de xiǎo xiāngzi bújiàn le.",
+   "vi": "Mình đến sân bay rồi, nhưng một chiếc vali nhỏ màu xanh của mình không thấy đâu.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["到","dào","đến"],
+    ["机场","jīchǎng","sân bay"],
+    ["了","le","rồi"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","mình"],
+    ["的","de","của"],
+    ["一","yí","một"],
+    ["个","ge","chiếc"],
+    ["蓝色","lánsè","màu xanh lam"],
+    ["的","de","(trợ từ)"],
+    ["小","xiǎo","nhỏ"],
+    ["箱子","xiāngzi","vali"],
+    ["不见","bújiàn","không thấy đâu"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别着急。护照还在吗？你先去服务台问问。",
+   "py": "Bié zháojí. Hùzhào hái zài ma? Nǐ xiān qù fúwùtái wènwen.",
+   "vi": "Đừng lo. Hộ chiếu còn không? Cậu đến quầy dịch vụ hỏi trước đi.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["着急","zháojí","lo lắng"],
+    ["。"],
+    ["护照","hùzhào","hộ chiếu"],
+    ["还","hái","vẫn"],
+    ["在","zài","còn"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["你","nǐ","cậu"],
+    ["先","xiān","trước"],
+    ["去","qù","đến"],
+    ["服务台","fúwùtái","quầy dịch vụ"],
+    ["问问","wènwen","hỏi thử"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "护照在这儿。我以为箱子在车上，可是没找到。",
+   "py": "Hùzhào zài zhèr. Wǒ yǐwéi xiāngzi zài chē shang, kěshì méi zhǎo dào.",
+   "vi": "Hộ chiếu ở đây. Mình tưởng vali ở trên xe, nhưng không tìm thấy.",
+   "tokens": [
+    ["护照","hùzhào","hộ chiếu"],
+    ["在","zài","ở"],
+    ["这儿","zhèr","đây"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["以为","yǐwéi","tưởng rằng"],
+    ["箱子","xiāngzi","vali"],
+    ["在","zài","ở"],
+    ["车","chē","xe"],
+    ["上","shang","trên"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["没","méi","không"],
+    ["找","zhǎo","tìm"],
+    ["到","dào","thấy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那边那个短头发的年轻人看起来像工作人员。你请他帮助你吧。",
+   "py": "Nàbiān nà ge duǎn tóufa de niánqīngrén kàn qǐlai xiàng gōngzuò rényuán. Nǐ qǐng tā bāngzhù nǐ ba.",
+   "vi": "Bạn trẻ tóc ngắn bên kia trông giống nhân viên. Cậu nhờ bạn ấy giúp đi.",
+   "tokens": [
+    ["那边","nàbiān","bên kia"],
+    ["那","nà","đó"],
+    ["个","ge","người"],
+    ["短","duǎn","ngắn"],
+    ["头发","tóufa","tóc"],
+    ["的","de","(trợ từ)"],
+    ["年轻人","niánqīngrén","người trẻ"],
+    ["看","kàn","nhìn"],
+    ["起来","qǐlai","có vẻ"],
+    ["像","xiàng","giống"],
+    ["工作人员","gōngzuò rényuán","nhân viên"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["请","qǐng","nhờ"],
+    ["他","tā","bạn ấy"],
+    ["帮助","bāngzhù","giúp đỡ"],
+    ["你","nǐ","cậu"],
+    ["吧","ba","đi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你也到了？等等，我发现椅子下面有个箱子！",
+   "py": "Nǐ yě dào le? Děngdeng, wǒ fāxiàn yǐzi xiàmian yǒu ge xiāngzi!",
+   "vi": "Cậu cũng đến rồi à? Khoan đã, mình thấy có một chiếc vali dưới ghế!",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["也","yě","cũng"],
+    ["到","dào","đến"],
+    ["了","le","rồi"],
+    ["？"],
+    ["等等","děngdeng","khoan đã"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["发现","fāxiàn","phát hiện"],
+    ["椅子","yǐzi","ghế"],
+    ["下面","xiàmian","bên dưới"],
+    ["有","yǒu","có"],
+    ["个","ge","chiếc"],
+    ["箱子","xiāngzi","vali"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "先看看号码，别拿错了。谁都可能拿错行李。",
+   "py": "Xiān kànkan hàomǎ, bié ná cuò le. Shéi dōu kěnéng ná cuò xíngli.",
+   "vi": "Xem số trước nhé, đừng lấy nhầm. Ai cũng có thể lấy nhầm hành lý mà.",
+   "tokens": [
+    ["先","xiān","trước"],
+    ["看看","kànkan","xem thử"],
+    ["号码","hàomǎ","số"],
+    ["，"],
+    ["别","bié","đừng"],
+    ["拿","ná","lấy"],
+    ["错","cuò","nhầm"],
+    ["了","le","(nhắc nhở)"],
+    ["。"],
+    ["谁","shéi","ai"],
+    ["都","dōu","cũng"],
+    ["可能","kěnéng","có thể"],
+    ["拿","ná","lấy"],
+    ["错","cuò","nhầm"],
+    ["行李","xíngli","hành lý"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是我的！箱子没丢。我还以为丢了什么重要的东西呢。",
+   "py": "Shì wǒ de! Xiāngzi méi diū. Wǒ hái yǐwéi diū le shénme zhòngyào de dōngxi ne.",
+   "vi": "Đúng của mình rồi! Vali không mất. Mình cứ tưởng mất thứ gì quan trọng.",
+   "tokens": [
+    ["是","shì","là"],
+    ["我","wǒ","mình"],
+    ["的","de","của"],
+    ["！"],
+    ["箱子","xiāngzi","vali"],
+    ["没","méi","không"],
+    ["丢","diū","mất"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["还","hái","còn"],
+    ["以为","yǐwéi","tưởng rằng"],
+    ["丢","diū","mất"],
+    ["了","le","(đã)"],
+    ["什么","shénme","thứ gì đó"],
+    ["重要","zhòngyào","quan trọng"],
+    ["的","de","(trợ từ)"],
+    ["东西","dōngxi","đồ vật"],
+    ["呢","ne","cơ đấy"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "找到就好。我看见你了，就在你后面。",
+   "py": "Zhǎo dào jiù hǎo. Wǒ kànjiàn nǐ le, jiù zài nǐ hòumian.",
+   "vi": "Tìm thấy là tốt rồi. Mình thấy cậu rồi, mình ở ngay sau cậu đây.",
+   "tokens": [
+    ["找","zhǎo","tìm"],
+    ["到","dào","thấy"],
+    ["就","jiù","thì"],
+    ["好","hǎo","tốt"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["看见","kànjiàn","nhìn thấy"],
+    ["你","nǐ","cậu"],
+    ["了","le","rồi"],
+    ["，"],
+    ["就","jiù","ngay"],
+    ["在","zài","ở"],
+    ["你","nǐ","cậu"],
+    ["后面","hòumian","phía sau"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh không tìm thấy đồ gì lúc đầu?",
+   "choices": [
+    "Điện thoại",
+    "Chiếc vali nhỏ màu xanh",
+    "Hộ chiếu",
+    "Áo khoác"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na khuyên Minh đến đâu hỏi?",
+   "choices": [
+    "Nhà hàng",
+    "Cửa lên máy bay",
+    "Bãi đỗ xe",
+    "Quầy dịch vụ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh tìm thấy vali ở đâu?",
+   "choices": [
+    "Dưới ghế",
+    "Trong xe",
+    "Cạnh cửa ra",
+    "Trên bàn"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cuối cuộc gọi, Lý Na ở đâu so với Minh?",
+   "choices": [
+    "Bên trái",
+    "Phía trước",
+    "Ngay phía sau",
+    "Bên phải"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "看上去／看起来＋……",
+   "vi": "Nhìn có vẻ…; nêu nhận xét qua vẻ bề ngoài.",
+   "line": 3
+  },
+  {
+   "zh": "谁＋都＋……",
+   "vi": "Ai cũng…; đại từ nghi vấn mang nghĩa bao quát, không dùng để hỏi.",
+   "line": 5
+  },
+  {
+   "zh": "所属＋数量＋性质＋名词",
+   "vi": "Nhiều định ngữ: người sở hữu → số lượng → đặc điểm → danh từ, như 我的一个蓝色的小箱子.",
+   "line": 0
+  },
+  {
+   "zh": "什么＋（形容词＋的）＋名词",
+   "vi": "Thứ gì đó…; 什么 chỉ sự vật chưa xác định, không dùng để hỏi.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明到了机场，发现自己的小{箱子}不见了。他的{护照}还在。李娜让他去{服务台}问问。后来，他在椅子下面发现了箱子，看了{号码}，知道是自己的。箱子没有{丢}，李娜也找到他了。",
+  "vi": "Đến sân bay, Minh không thấy chiếc vali nhỏ của mình, nhưng hộ chiếu vẫn còn. Lý Na bảo Minh đến quầy dịch vụ hỏi. Sau đó Minh thấy vali dưới ghế, kiểm tra số và biết là của mình. Vali không mất, và Lý Na cũng đã tìm thấy Minh."
+ }
+}

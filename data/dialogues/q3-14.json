@@ -1,0 +1,740 @@
+{
+ "id": "q3-14",
+ "scene": "Minh cần sách cho tiết kể chuyện buổi chiều. Trương Hạo giúp tìm sách điện tử và đề nghị quay video tập kể.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "今天下午有一节讲故事的课，我想借的那本书被同学拿走了。",
+   "py": "Jīntiān xiàwǔ yǒu yì jié jiǎng gùshi de kè, wǒ xiǎng jiè de nà běn shū bèi tóngxué názǒu le.",
+   "vi": "Chiều nay có một tiết kể chuyện, mà cuốn sách mình muốn mượn đã bị bạn học lấy đi rồi.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "节",
+     "jié",
+     "tiết (học)"
+    ],
+    [
+     "讲",
+     "jiǎng",
+     "kể; nói"
+    ],
+    [
+     "故事",
+     "gùshi",
+     "câu chuyện"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "课",
+     "kè",
+     "bài học; giờ học"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "借",
+     "jiè",
+     "mượn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "被",
+     "bèi",
+     "bị; được (bị động)"
+    ],
+    [
+     "同学",
+     "tóngxué",
+     "bạn học"
+    ],
+    [
+     "拿走",
+     "názǒu",
+     "lấy đi"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "急什么啊？图书馆的网站上有电子书。",
+   "py": "Jí shénme a? Túshūguǎn de wǎngzhàn shang yǒu diànzǐshū.",
+   "vi": "Vội gì chứ? Trên trang web thư viện có sách điện tử mà.",
+   "tokens": [
+    [
+     "急",
+     "jí",
+     "sốt ruột"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "啊",
+     "a",
+     "mà; nhé"
+    ],
+    [
+     "？"
+    ],
+    [
+     "图书馆",
+     "túshūguǎn",
+     "thư viện"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "网站",
+     "wǎngzhàn",
+     "trang web"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "电子书",
+     "diànzǐshū",
+     "sách điện tử"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可是我忘记书名了，只记得是一本关于名人的书。",
+   "py": "Kěshì wǒ wàngjì shūmíng le, zhǐ jìde shì yì běn guānyú míngrén de shū.",
+   "vi": "Nhưng mình quên tên sách rồi, chỉ nhớ đó là một cuốn sách về danh nhân.",
+   "tokens": [
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "忘记",
+     "wàngjì",
+     "quên"
+    ],
+    [
+     "书名",
+     "shūmíng",
+     "tên sách"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "记得",
+     "jìde",
+     "nhớ"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "关于",
+     "guānyú",
+     "về"
+    ],
+    [
+     "名人",
+     "míngrén",
+     "danh nhân"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "先在网站上找，再看每本书的照片，然后选你要的。",
+   "py": "Xiān zài wǎngzhàn shang zhǎo, zài kàn měi běn shū de zhàopiàn, ránhòu xuǎn nǐ yào de.",
+   "vi": "Tìm trên trang web trước, rồi xem ảnh từng cuốn sách, sau đó chọn cuốn bạn cần.",
+   "tokens": [
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "网站",
+     "wǎngzhàn",
+     "trang web"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "找",
+     "zhǎo",
+     "tìm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "照片",
+     "zhàopiàn",
+     "ảnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "然后",
+     "ránhòu",
+     "sau đó"
+    ],
+    [
+     "选",
+     "xuǎn",
+     "chọn"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "找到了！就是这本。我还想借一本词典。",
+   "py": "Zhǎodào le! Jiù shì zhè běn. Wǒ hái xiǎng jiè yì běn cídiǎn.",
+   "vi": "Tìm được rồi! Chính là cuốn này. Mình còn muốn mượn một cuốn từ điển nữa.",
+   "tokens": [
+    [
+     "找到",
+     "zhǎodào",
+     "tìm thấy"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "就",
+     "jiù",
+     "chính"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "借",
+     "jiè",
+     "mượn"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "词典",
+     "cídiǎn",
+     "từ điển"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那你最好早点去图书馆，下午要上课。",
+   "py": "Nà nǐ zuìhǎo zǎodiǎn qù túshūguǎn, xiàwǔ yào shàngkè.",
+   "vi": "Vậy bạn nên đến thư viện sớm một chút, buổi chiều còn phải vào học.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất nên"
+    ],
+    [
+     "早点",
+     "zǎodiǎn",
+     "sớm hơn một chút"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "图书馆",
+     "túshūguǎn",
+     "thư viện"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "vào học"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我怕在大家面前讲不好。",
+   "py": "Wǒ pà zài dàjiā miànqián jiǎng bù hǎo.",
+   "vi": "Mình sợ kể không tốt trước mọi người.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "怕",
+     "pà",
+     "sợ"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "面前",
+     "miànqián",
+     "trước mặt"
+    ],
+    [
+     "讲",
+     "jiǎng",
+     "kể; nói"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "怕什么啊？你先练习，我帮你录视频。最后再一起看看哪里要改。",
+   "py": "Pà shénme a? Nǐ xiān liànxí, wǒ bāng nǐ lù shìpín. Zuìhòu zài yìqǐ kànkan nǎlǐ yào gǎi.",
+   "vi": "Sợ gì chứ? Bạn cứ tập trước, mình quay video giúp. Cuối cùng chúng mình cùng xem cần sửa chỗ nào.",
+   "tokens": [
+    [
+     "怕",
+     "pà",
+     "sợ"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "啊",
+     "a",
+     "mà; nhé"
+    ],
+    [
+     "？"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "练习",
+     "liànxí",
+     "luyện tập"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "录",
+     "lù",
+     "ghi; quay"
+    ],
+    [
+     "视频",
+     "shìpín",
+     "video"
+    ],
+    [
+     "。"
+    ],
+    [
+     "最后",
+     "zuìhòu",
+     "cuối cùng"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "哪里",
+     "nǎlǐ",
+     "chỗ nào"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "改",
+     "gǎi",
+     "sửa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Ai đã lấy cuốn sách Minh muốn mượn?",
+   "choices": [
+    "Trương Hạo",
+    "Một bạn học",
+    "Giáo viên",
+    "Người bán sách"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh có thể tìm sách điện tử ở đâu?",
+   "choices": [
+    "Trên điện thoại của cô giáo",
+    "Trong hộp thư",
+    "Ở hiệu sách",
+    "Trên trang web thư viện"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Ngoài sách kể chuyện, Minh còn muốn mượn gì?",
+   "choices": [
+    "Máy quay",
+    "Báo",
+    "Từ điển",
+    "Bản đồ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trương Hạo sẽ giúp Minh tập kể bằng cách nào?",
+   "choices": [
+    "Quay video rồi cùng xem lại",
+    "Kể thay Minh trước lớp",
+    "Xin nghỉ tiết học",
+    "Viết hộ toàn bộ câu chuyện"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……被……拿走了",
+   "vi": "Câu bị động: đối tượng chịu tác động đứng trước 被, người thực hiện đứng sau 被.",
+   "line": 0
+  },
+  {
+   "zh": "先……，再……，然后……",
+   "vi": "Sắp xếp ba hành động theo thứ tự trước, tiếp đến, sau đó.",
+   "line": 3
+  },
+  {
+   "zh": "……什么啊？",
+   "vi": "Động từ hoặc tính từ + 什么啊 tạo câu phản vấn, ở đây dùng để trấn an.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明下午要讲{故事}，但是想借的书被同学拿走了。张浩告诉他，图书馆的{网站}上有{电子书}。阮明找到了书，还想借{词典}。张浩准备帮他录{视频}，一起看看哪里要改。",
+  "vi": "Chiều nay Minh phải kể chuyện, nhưng sách định mượn đã bị bạn học lấy đi. Trương Hạo cho biết trang web thư viện có sách điện tử. Minh tìm được sách và còn muốn mượn từ điển. Trương Hạo định quay video giúp để cùng xem cần sửa chỗ nào."
+ }
+}

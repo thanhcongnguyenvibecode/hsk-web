@@ -1,0 +1,254 @@
+{
+ "id": "q3-3",
+ "scene": "Minh đến thăm nhà mới của Lý Na và giúp bạn dọn nốt sau ngày chuyển nhà.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，你的新家在几层？这个小区的环境挺安静的。",
+   "py": "Lǐ Nà, nǐ de xīn jiā zài jǐ céng? Zhè ge xiǎoqū de huánjìng tǐng ānjìng de.",
+   "vi": "Lý Na, nhà mới của cậu ở tầng mấy? Khu này khá yên tĩnh nhỉ.",
+   "tokens": [
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["的","de","của"],
+    ["新","xīn","mới"],
+    ["家","jiā","nhà"],
+    ["在","zài","ở"],
+    ["几","jǐ","mấy"],
+    ["层","céng","tầng"],
+    ["？"],
+    ["这","zhè","này"],
+    ["个","ge","khu"],
+    ["小区","xiǎoqū","khu chung cư"],
+    ["的","de","của"],
+    ["环境","huánjìng","môi trường"],
+    ["挺","tǐng","khá"],
+    ["安静","ānjìng","yên tĩnh"],
+    ["的","de","(trợ từ)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "在三层。楼下有个小花园，咱们进去看看吧。",
+   "py": "Zài sān céng. Lóuxià yǒu ge xiǎo huāyuán, zánmen jìnqu kànkan ba.",
+   "vi": "Ở tầng ba. Dưới nhà có một vườn hoa nhỏ, mình vào xem nhé.",
+   "tokens": [
+    ["在","zài","ở"],
+    ["三","sān","ba"],
+    ["层","céng","tầng"],
+    ["。"],
+    ["楼下","lóuxià","dưới nhà"],
+    ["有","yǒu","có"],
+    ["个","ge","khu"],
+    ["小","xiǎo","nhỏ"],
+    ["花园","huāyuán","vườn hoa"],
+    ["，"],
+    ["咱们","zánmen","chúng mình"],
+    ["进去","jìnqu","vào"],
+    ["看看","kànkan","xem thử"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你昨天搬家，累坏了吧？",
+   "py": "Nǐ zuótiān bānjiā, lèi huài le ba?",
+   "vi": "Hôm qua cậu chuyển nhà, chắc mệt lắm nhỉ?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["昨天","zuótiān","hôm qua"],
+    ["搬家","bānjiā","chuyển nhà"],
+    ["，"],
+    ["累","lèi","mệt"],
+    ["坏","huài","quá mức"],
+    ["了","le","rồi"],
+    ["吧","ba","nhỉ"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是啊。我八点就开始搬，晚上九点才搬完。",
+   "py": "Shì a. Wǒ bā diǎn jiù kāishǐ bān, wǎnshang jiǔ diǎn cái bān wán.",
+   "vi": "Ừ. Mình bắt đầu chuyển từ tám giờ mà mãi chín giờ tối mới xong.",
+   "tokens": [
+    ["是","shì","đúng"],
+    ["啊","a","vậy"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["八","bā","tám"],
+    ["点","diǎn","giờ"],
+    ["就","jiù","đã"],
+    ["开始","kāishǐ","bắt đầu"],
+    ["搬","bān","chuyển đồ"],
+    ["，"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["才","cái","mới"],
+    ["搬","bān","chuyển đồ"],
+    ["完","wán","xong"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "冰箱和洗衣机都能用吗？",
+   "py": "Bīngxiāng hé xǐyījī dōu néng yòng ma?",
+   "vi": "Tủ lạnh và máy giặt đều dùng được chứ?",
+   "tokens": [
+    ["冰箱","bīngxiāng","tủ lạnh"],
+    ["和","hé","và"],
+    ["洗衣机","xǐyījī","máy giặt"],
+    ["都","dōu","đều"],
+    ["能","néng","có thể"],
+    ["用","yòng","dùng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "都能用，可是空调还没装。今天下午有人来装。",
+   "py": "Dōu néng yòng, kěshì kōngtiáo hái méi zhuāng. Jīntiān xiàwǔ yǒu rén lái zhuāng.",
+   "vi": "Đều dùng được, nhưng điều hòa chưa lắp. Chiều nay có người đến lắp.",
+   "tokens": [
+    ["都","dōu","đều"],
+    ["能","néng","có thể"],
+    ["用","yòng","dùng"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["空调","kōngtiáo","điều hòa"],
+    ["还","hái","vẫn"],
+    ["没","méi","chưa"],
+    ["装","zhuāng","lắp"],
+    ["。"],
+    ["今天","jīntiān","hôm nay"],
+    ["下午","xiàwǔ","buổi chiều"],
+    ["有","yǒu","có"],
+    ["人","rén","người"],
+    ["来","lái","đến"],
+    ["装","zhuāng","lắp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那我帮你打扫卫生间，再看看灯。",
+   "py": "Nà wǒ bāng nǐ dǎsǎo wèishēngjiān, zài kànkan dēng.",
+   "vi": "Vậy mình giúp cậu dọn nhà vệ sinh, rồi xem đèn nữa nhé.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["我","wǒ","mình"],
+    ["帮","bāng","giúp"],
+    ["你","nǐ","cậu"],
+    ["打扫","dǎsǎo","dọn dẹp"],
+    ["卫生间","wèishēngjiān","nhà vệ sinh"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["看看","kànkan","xem thử"],
+    ["灯","dēng","đèn"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "谢谢。灯都没问题，你帮我打扫卫生间就好。",
+   "py": "Xièxie. Dēng dōu méi wèntí, nǐ bāng wǒ dǎsǎo wèishēngjiān jiù hǎo.",
+   "vi": "Cảm ơn cậu. Đèn đều không có vấn đề gì, cậu giúp mình dọn nhà vệ sinh là được.",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["。"],
+    ["灯","dēng","đèn"],
+    ["都","dōu","đều"],
+    ["没","méi","không có"],
+    ["问题","wèntí","vấn đề"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["帮","bāng","giúp"],
+    ["我","wǒ","mình"],
+    ["打扫","dǎsǎo","dọn dẹp"],
+    ["卫生间","wèishēngjiān","nhà vệ sinh"],
+    ["就","jiù","thì"],
+    ["好","hǎo","được"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Nhà mới của Lý Na ở tầng mấy?",
+   "choices": [
+    "Tầng một",
+    "Tầng hai",
+    "Tầng năm",
+    "Tầng ba"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Hôm qua Lý Na bắt đầu chuyển đồ lúc mấy giờ?",
+   "choices": [
+    "Sáu giờ",
+    "Tám giờ",
+    "Chín giờ",
+    "Mười giờ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lý Na chuyển đồ xong lúc nào?",
+   "choices": [
+    "Trưa hôm qua",
+    "Ba giờ chiều",
+    "Chín giờ tối",
+    "Sáng hôm nay"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Đồ nào chưa được lắp?",
+   "choices": [
+    "Điều hòa",
+    "Tủ lạnh",
+    "Máy giặt",
+    "Đèn"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "挺＋形容词＋的",
+   "vi": "Khá…; nêu nhận xét tích cực về mức độ.",
+   "line": 0
+  },
+  {
+   "zh": "形容词＋坏了",
+   "vi": "… quá, … lắm; 坏了 nhấn mạnh mức độ cao, như 累坏了.",
+   "line": 2
+  },
+  {
+   "zh": "时间＋就……；时间＋才……",
+   "vi": "就 nhấn mạnh sớm; 才 nhấn mạnh muộn hơn mong đợi.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "李娜的新家在三层，{小区}挺安静的。她昨天{搬家}，八点就开始，晚上九点才搬完，累坏了。{冰箱}和洗衣机都能用，{空调}还没装。阮明来帮她打扫{卫生间}。",
+  "vi": "Nhà mới của Lý Na ở tầng ba, khu chung cư khá yên tĩnh. Hôm qua Lý Na chuyển nhà, bắt đầu từ tám giờ mà mãi chín giờ tối mới xong nên rất mệt. Tủ lạnh và máy giặt đều dùng được, điều hòa chưa lắp. Minh đến giúp bạn dọn nhà vệ sinh."
+ }
+}

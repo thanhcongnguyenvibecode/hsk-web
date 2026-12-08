@@ -1,0 +1,275 @@
+{
+ "id": "q3-4",
+ "scene": "Minh và Trương Hạo xem hai khách sạn bên biển cho kỳ nghỉ hai ngày, cân nhắc tiền phòng và xe ra sân bay khi về.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "假期去海边吧，你看这两家宾馆怎么样？",
+   "py": "Jiàqī qù hǎi biān ba, nǐ kàn zhè liǎng jiā bīnguǎn zěnmeyàng?",
+   "vi": "Kỳ nghỉ mình đi biển nhé. Cậu thấy hai khách sạn này thế nào?",
+   "tokens": [
+    ["假期","jiàqī","kỳ nghỉ"],
+    ["去","qù","đi"],
+    ["海","hǎi","biển"],
+    ["边","biān","bên"],
+    ["吧","ba","nhé"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["看","kàn","thấy"],
+    ["这","zhè","này"],
+    ["两","liǎng","hai"],
+    ["家","jiā","khách sạn"],
+    ["宾馆","bīnguǎn","khách sạn"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这家跟我们上次住的不一样，房间特别大。",
+   "py": "Zhè jiā gēn wǒmen shàngcì zhù de bù yíyàng, fángjiān tèbié dà.",
+   "vi": "Khách sạn này khác nơi mình ở lần trước, phòng rất rộng.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["家","jiā","khách sạn"],
+    ["跟","gēn","với"],
+    ["我们","wǒmen","chúng mình"],
+    ["上次","shàngcì","lần trước"],
+    ["住","zhù","ở"],
+    ["的","de","nơi"],
+    ["不","bù","không"],
+    ["一样","yíyàng","giống nhau"],
+    ["，"],
+    ["房间","fángjiān","phòng"],
+    ["特别","tèbié","rất"],
+    ["大","dà","rộng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可是它比旁边那家贵一百块，我们只住两天。",
+   "py": "Kěshì tā bǐ pángbiān nà jiā guì yìbǎi kuài, wǒmen zhǐ zhù liǎng tiān.",
+   "vi": "Nhưng nó đắt hơn khách sạn bên cạnh một trăm tệ, mình chỉ ở hai ngày thôi.",
+   "tokens": [
+    ["可是","kěshì","nhưng"],
+    ["它","tā","nó"],
+    ["比","bǐ","so với"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["那","nà","kia"],
+    ["家","jiā","khách sạn"],
+    ["贵","guì","đắt"],
+    ["一百","yìbǎi","một trăm"],
+    ["块","kuài","tệ"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["只","zhǐ","chỉ"],
+    ["住","zhù","ở"],
+    ["两","liǎng","hai"],
+    ["天","tiān","ngày"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "旁边那家没有这家那么安静，不过也很干净。",
+   "py": "Pángbiān nà jiā méiyǒu zhè jiā nàme ānjìng, búguò yě hěn gānjìng.",
+   "vi": "Khách sạn bên cạnh không yên tĩnh bằng khách sạn này, nhưng cũng rất sạch.",
+   "tokens": [
+    ["旁边","pángbiān","bên cạnh"],
+    ["那","nà","kia"],
+    ["家","jiā","khách sạn"],
+    ["没有","méiyǒu","không bằng"],
+    ["这","zhè","này"],
+    ["家","jiā","khách sạn"],
+    ["那么","nàme","đến mức ấy"],
+    ["安静","ānjìng","yên tĩnh"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["也","yě","cũng"],
+    ["很","hěn","rất"],
+    ["干净","gānjìng","sạch sẽ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "除了房间以外，我还想看看便宜的那家早饭有什么。",
+   "py": "Chúle fángjiān yǐwài, wǒ hái xiǎng kànkan piányi de nà jiā zǎofàn yǒu shénme.",
+   "vi": "Ngoài phòng ra, mình còn muốn xem bữa sáng ở khách sạn rẻ hơn có những gì.",
+   "tokens": [
+    ["除了","chúle","ngoài"],
+    ["房间","fángjiān","phòng"],
+    ["以外","yǐwài","ra"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["还","hái","còn"],
+    ["想","xiǎng","muốn"],
+    ["看看","kànkan","xem thử"],
+    ["便宜","piányi","rẻ"],
+    ["的","de","(trợ từ)"],
+    ["那","nà","kia"],
+    ["家","jiā","khách sạn"],
+    ["早饭","zǎofàn","bữa sáng"],
+    ["有","yǒu","có"],
+    ["什么","shénme","gì"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有鸡蛋、牛奶和面包。我们先问问有没有去机场的车吧。",
+   "py": "Yǒu jīdàn, niúnǎi hé miànbāo. Wǒmen xiān wènwen yǒu méiyǒu qù jīchǎng de chē ba.",
+   "vi": "Có trứng, sữa và bánh mì. Mình hỏi trước xem có xe ra sân bay không nhé.",
+   "tokens": [
+    ["有","yǒu","có"],
+    ["鸡蛋","jīdàn","trứng gà"],
+    ["、"],
+    ["牛奶","niúnǎi","sữa bò"],
+    ["和","hé","và"],
+    ["面包","miànbāo","bánh mì"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["先","xiān","trước"],
+    ["问问","wènwen","hỏi thử"],
+    ["有","yǒu","có"],
+    ["没有","méiyǒu","không có"],
+    ["去","qù","đi"],
+    ["机场","jīchǎng","sân bay"],
+    ["的","de","(trợ từ)"],
+    ["车","chē","xe"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "问过了，司机早上六点来接我们，飞机九点起飞。",
+   "py": "Wèn guo le, sījī zǎoshang liù diǎn lái jiē wǒmen, fēijī jiǔ diǎn qǐfēi.",
+   "vi": "Mình hỏi rồi, tài xế sẽ đón mình lúc sáu giờ sáng, máy bay cất cánh lúc chín giờ.",
+   "tokens": [
+    ["问","wèn","hỏi"],
+    ["过","guo","(đã từng)"],
+    ["了","le","rồi"],
+    ["，"],
+    ["司机","sījī","tài xế"],
+    ["早上","zǎoshang","buổi sáng"],
+    ["六","liù","sáu"],
+    ["点","diǎn","giờ"],
+    ["来","lái","đến"],
+    ["接","jiē","đón"],
+    ["我们","wǒmen","chúng mình"],
+    ["，"],
+    ["飞机","fēijī","máy bay"],
+    ["九","jiǔ","chín"],
+    ["点","diǎn","giờ"],
+    ["起飞","qǐfēi","cất cánh"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那就选旁边便宜的那家吧。我很满意，记得带相机！",
+   "py": "Nà jiù xuǎn pángbiān piányi de nà jiā ba. Wǒ hěn mǎnyì, jìde dài xiàngjī!",
+   "vi": "Vậy chọn khách sạn rẻ hơn bên cạnh nhé. Mình rất hài lòng, nhớ mang máy ảnh đấy!",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["就","jiù","cứ"],
+    ["选","xuǎn","chọn"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["便宜","piányi","rẻ"],
+    ["的","de","(trợ từ)"],
+    ["那","nà","kia"],
+    ["家","jiā","khách sạn"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["很","hěn","rất"],
+    ["满意","mǎnyì","hài lòng"],
+    ["，"],
+    ["记得","jìde","nhớ"],
+    ["带","dài","mang"],
+    ["相机","xiàngjī","máy ảnh"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người cuối cùng chọn khách sạn nào?",
+   "choices": [
+    "Khách sạn rẻ hơn bên cạnh",
+    "Khách sạn từng ở lần trước",
+    "Khách sạn đắt hơn",
+    "Khách sạn tại sân bay"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hai khách sạn chênh nhau bao nhiêu tiền phòng?",
+   "choices": [
+    "Năm mươi tệ",
+    "Hai trăm tệ",
+    "Một trăm tệ",
+    "Ba trăm tệ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tài xế sẽ đón hai người lúc mấy giờ?",
+   "choices": [
+    "Năm giờ sáng",
+    "Sáu giờ sáng",
+    "Tám giờ sáng",
+    "Chín giờ sáng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ngoài phòng, Minh muốn xem thêm điều gì?",
+   "choices": [
+    "Có bể bơi không",
+    "Có chỗ thuê máy ảnh không",
+    "Có phòng tập không",
+    "Bữa sáng có những món gì"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "A跟B一样／不一样",
+   "vi": "A giống／khác B; so sánh sự giống nhau.",
+   "line": 1
+  },
+  {
+   "zh": "A比B＋形容词＋数量",
+   "vi": "A… hơn B một mức cụ thể, như 贵一百块.",
+   "line": 2
+  },
+  {
+   "zh": "A没有B那么＋形容词",
+   "vi": "A không… bằng B; so sánh mức độ theo hướng kém hơn.",
+   "line": 3
+  },
+  {
+   "zh": "除了……以外，还……",
+   "vi": "Ngoài… ra, còn…; bổ sung một nội dung nữa.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明和张浩打算{假期}去海边。他们看了两家{宾馆}，最后选了便宜的那家。那家没有另一家那么安静，但很{干净}，早饭有鸡蛋、牛奶和面包。{司机}早上六点来接他们去机场，飞机九点{起飞}。",
+  "vi": "Minh và Trương Hạo định đi biển trong kỳ nghỉ. Hai người xem hai khách sạn rồi chọn nơi rẻ hơn. Nơi đó không yên tĩnh bằng khách sạn còn lại nhưng rất sạch, bữa sáng có trứng, sữa và bánh mì. Tài xế sẽ đón họ lúc sáu giờ sáng để ra sân bay, máy bay cất cánh lúc chín giờ."
+ }
+}

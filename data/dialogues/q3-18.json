@@ -1,0 +1,961 @@
+{
+ "id": "q3-18",
+ "scene": "Sắp Tết, Minh học gói sủi cảo với Trương Hạo để mang tặng cô chú hàng xóm ở tầng dưới.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "春节快到了，我想做点饺子，送给楼下的叔叔阿姨。",
+   "py": "Chūnjié kuài dào le, wǒ xiǎng zuò diǎn jiǎozi, sòng gěi lóuxià de shūshu āyí.",
+   "vi": "Sắp Tết rồi, mình muốn làm ít sủi cảo tặng cô chú ở tầng dưới.",
+   "tokens": [
+    [
+     "春节",
+     "Chūnjié",
+     "Tết Nguyên đán"
+    ],
+    [
+     "快",
+     "kuài",
+     "sắp"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "点",
+     "diǎn",
+     "một ít"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng; mang tặng"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "楼下",
+     "lóuxià",
+     "tầng dưới"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "叔叔",
+     "shūshu",
+     "chú"
+    ],
+    [
+     "阿姨",
+     "āyí",
+     "cô"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊。刚才阿姨还问我，你什么时候去她家过节。",
+   "py": "Hǎo a. Gāngcái āyí hái wèn wǒ, nǐ shénme shíhou qù tā jiā guòjié.",
+   "vi": "Hay đấy. Vừa nãy cô còn hỏi mình khi nào bạn đến nhà cô ăn Tết.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "啊",
+     "a",
+     "mà; nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "刚才",
+     "gāngcái",
+     "vừa nãy"
+    ],
+    [
+     "阿姨",
+     "āyí",
+     "cô"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "家",
+     "jiā",
+     "nhà"
+    ],
+    [
+     "过节",
+     "guòjié",
+     "đón lễ; ăn Tết"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我刚刚给她打了电话，说好明天去。你能教我怎样包饺子吗？",
+   "py": "Wǒ gānggāng gěi tā dǎ le diànhuà, shuōhǎo míngtiān qù. Nǐ néng jiāo wǒ zěnyàng bāo jiǎozi ma?",
+   "vi": "Mình vừa gọi cho cô, hẹn ngày mai đến. Bạn dạy mình cách gói sủi cảo được không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "刚刚",
+     "gānggāng",
+     "vừa mới"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "打",
+     "dǎ",
+     "gọi (điện thoại)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "điện thoại"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说好",
+     "shuōhǎo",
+     "hẹn; thống nhất"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "教",
+     "jiāo",
+     "dạy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "怎样",
+     "zěnyàng",
+     "thế nào"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。你先看我包一个，再自己试试。",
+   "py": "Kěyǐ. Nǐ xiān kàn wǒ bāo yí ge, zài zìjǐ shìshi.",
+   "vi": "Được. Bạn xem mình gói một cái trước, rồi tự thử nhé.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "试试",
+     "shìshi",
+     "thử xem"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这一个包好了！我们大概需要包多少个？",
+   "py": "Zhè yí ge bāo hǎo le! Wǒmen dàgài xūyào bāo duōshao ge?",
+   "vi": "Gói xong cái này rồi! Chúng mình cần gói khoảng bao nhiêu cái?",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "大概",
+     "dàgài",
+     "khoảng; chừng"
+    ],
+    [
+     "需要",
+     "xūyào",
+     "cần"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "三十多个吧。只要你慢慢包，就不容易破。",
+   "py": "Sānshí duō ge ba. Zhǐyào nǐ mànmàn bāo, jiù bú róngyì pò.",
+   "vi": "Hơn ba mươi cái nhé. Chỉ cần bạn gói từ từ thì sẽ không dễ bị rách.",
+   "tokens": [
+    [
+     "三十",
+     "sānshí",
+     "ba mươi"
+    ],
+    [
+     "多",
+     "duō",
+     "hơn (số lượng)"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "只要",
+     "zhǐyào",
+     "chỉ cần"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "慢慢",
+     "mànmàn",
+     "chậm rãi"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "容易",
+     "róngyì",
+     "dễ"
+    ],
+    [
+     "破",
+     "pò",
+     "rách; vỡ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我的目标是学会做饭。从明天起，我要每天学做一道菜。",
+   "py": "Hǎo, wǒ de mùbiāo shì xuéhuì zuòfàn. Cóng míngtiān qǐ, wǒ yào měitiān xué zuò yí dào cài.",
+   "vi": "Được, mục tiêu của mình là biết nấu ăn. Từ ngày mai, mỗi ngày mình sẽ học làm một món.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "目标",
+     "mùbiāo",
+     "mục tiêu"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "学会",
+     "xuéhuì",
+     "học được; biết làm"
+    ],
+    [
+     "做饭",
+     "zuòfàn",
+     "nấu ăn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "起",
+     "qǐ",
+     "bắt đầu từ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "每天",
+     "měitiān",
+     "mỗi ngày"
+    ],
+    [
+     "学",
+     "xué",
+     "học"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "道",
+     "dào",
+     "món (lượng từ)"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "坚持练就会越来越好。我们大概还要二十分钟才能完成。",
+   "py": "Jiānchí liàn jiù huì yuè lái yuè hǎo. Wǒmen dàgài hái yào èrshí fēnzhōng cái néng wánchéng.",
+   "vi": "Kiên trì luyện thì sẽ ngày càng giỏi hơn. Chúng mình cần khoảng hai mươi phút nữa mới làm xong.",
+   "tokens": [
+    [
+     "坚持",
+     "jiānchí",
+     "kiên trì"
+    ],
+    [
+     "练",
+     "liàn",
+     "luyện"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "会",
+     "huì",
+     "biết; sẽ"
+    ],
+    [
+     "越来越",
+     "yuè lái yuè",
+     "ngày càng"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "大概",
+     "dàgài",
+     "khoảng; chừng"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "二十",
+     "èrshí",
+     "hai mươi"
+    ],
+    [
+     "分钟",
+     "fēnzhōng",
+     "phút"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "完成",
+     "wánchéng",
+     "hoàn thành"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那明天下午两点出发吧。见面时，我要谢谢他们一直照顾我。",
+   "py": "Nà míngtiān xiàwǔ liǎng diǎn chūfā ba. Jiànmiàn shí, wǒ yào xièxie tāmen yìzhí zhàogù wǒ.",
+   "vi": "Vậy mai hai giờ chiều xuất phát nhé. Lúc gặp, mình muốn cảm ơn cô chú đã luôn quan tâm đến mình.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ; chút"
+    ],
+    [
+     "出发",
+     "chūfā",
+     "xuất phát"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "见面",
+     "jiànmiàn",
+     "gặp mặt"
+    ],
+    [
+     "时",
+     "shí",
+     "khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "suốt; luôn"
+    ],
+    [
+     "照顾",
+     "zhàogù",
+     "chăm sóc"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "行。他们收到你做的饺子，一定很高兴。",
+   "py": "Xíng. Tāmen shōudào nǐ zuò de jiǎozi, yídìng hěn gāoxìng.",
+   "vi": "Được. Nhận được sủi cảo bạn làm, chắc chắn cô chú sẽ rất vui.",
+   "tokens": [
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "收到",
+     "shōudào",
+     "nhận được"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "sủi cảo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一定",
+     "yídìng",
+     "nhất định"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "高兴",
+     "gāoxìng",
+     "vui"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh làm sủi cảo để tặng ai?",
+   "choices": [
+    "Thầy giáo",
+    "Cô chú hàng xóm tầng dưới",
+    "Đồng nghiệp mới",
+    "Người bán hàng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai người định gói khoảng bao nhiêu cái?",
+   "choices": [
+    "Mười cái",
+    "Hai mươi cái",
+    "Một trăm cái",
+    "Hơn ba mươi cái"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Từ ngày mai, Minh định làm gì mỗi ngày?",
+   "choices": [
+    "Học nấu một món",
+    "Đi mua sủi cảo",
+    "Mời tất cả hàng xóm",
+    "Đến nhà Trương Hạo ăn"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hai người định xuất phát lúc nào?",
+   "choices": [
+    "Hai giờ chiều nay",
+    "Bảy giờ sáng mai",
+    "Hai giờ chiều mai",
+    "Tám giờ tối mai"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "大概……／数量＋多＋量词",
+   "vi": "Nêu số lượng hoặc thời gian ước chừng; 三十多个 là hơn ba mươi cái.",
+   "line": 5
+  },
+  {
+   "zh": "刚才……",
+   "vi": "刚才 là từ chỉ thời gian vừa nãy, có thể đứng đầu câu trước chủ ngữ.",
+   "line": 1
+  },
+  {
+   "zh": "……刚刚＋动词……",
+   "vi": "刚刚 là phó từ chỉ hành động vừa mới xảy ra, đứng trước cụm động từ.",
+   "line": 2
+  },
+  {
+   "zh": "从……起，……",
+   "vi": "Nêu mốc thời gian bắt đầu áp dụng hoặc thực hiện một việc.",
+   "line": 6
+  },
+  {
+   "zh": "只要……，就……",
+   "vi": "Nêu điều kiện đủ: chỉ cần điều kiện này được đáp ứng thì có kết quả.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "{春节}快到了，阮明想给楼下的叔叔阿姨送饺子。他{刚刚}给阿姨打了电话，说好明天去。张浩教他包三十多个饺子，大概还要二十分钟才能{完成}。阮明的{目标}是学会做饭，他们准备明天下午两点{出发}。",
+  "vi": "Sắp Tết, Minh muốn tặng sủi cảo cho cô chú hàng xóm tầng dưới. Minh vừa gọi cho cô, hẹn ngày mai đến. Trương Hạo dạy Minh gói hơn ba mươi cái; họ ước chừng cần hai mươi phút nữa mới xong. Mục tiêu của Minh là biết nấu ăn, và hai người định xuất phát lúc hai giờ chiều mai."
+ }
+}

@@ -1,0 +1,797 @@
+{
+ "id": "q3-17",
+ "scene": "Minh nản vì trả lời sai một câu hỏi. Lý Na cùng Minh tìm cách đọc hiểu cả câu và mạnh dạn hỏi thầy.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "这道题我又回答错了，我真不聪明。",
+   "py": "Zhè dào tí wǒ yòu huídá cuò le, wǒ zhēn bù cōngming.",
+   "vi": "Câu này mình lại trả lời sai rồi, mình chẳng thông minh chút nào.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "道",
+     "dào",
+     "câu (lượng từ bài tập)"
+    ],
+    [
+     "题",
+     "tí",
+     "câu hỏi; bài tập"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "又",
+     "yòu",
+     "lại"
+    ],
+    [
+     "回答",
+     "huídá",
+     "trả lời"
+    ],
+    [
+     "错",
+     "cuò",
+     "sai"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "聪明",
+     "cōngming",
+     "thông minh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别这样说。你不是已经查过词典了吗？错在哪里？",
+   "py": "Bié zhèyàng shuō. Nǐ bú shì yǐjīng chá guo cídiǎn le ma? Cuò zài nǎlǐ?",
+   "vi": "Đừng nói thế. Chẳng phải bạn đã tra từ điển rồi sao? Sai ở chỗ nào?",
+   "tokens": [
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "查",
+     "chá",
+     "tra"
+    ],
+    [
+     "过",
+     "guo",
+     "đã từng (trợ từ)"
+    ],
+    [
+     "词典",
+     "cídiǎn",
+     "từ điển"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "错",
+     "cuò",
+     "sai"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "哪里",
+     "nǎlǐ",
+     "chỗ nào"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "每个词我都认识，可是句子的意思没看清楚。",
+   "py": "Měi ge cí wǒ dōu rènshi, kěshì jùzi de yìsi méi kàn qīngchu.",
+   "vi": "Từ nào mình cũng biết, nhưng mình chưa đọc kỹ nghĩa của câu.",
+   "tokens": [
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "biết; nhận ra"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "句子",
+     "jùzi",
+     "câu"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "意思",
+     "yìsi",
+     "nghĩa"
+    ],
+    [
+     "没",
+     "méi",
+     "không; chưa"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这种问题很常见。你不但要查词，而且要把整句读完。",
+   "py": "Zhè zhǒng wèntí hěn chángjiàn. Nǐ búdàn yào chá cí, érqiě yào bǎ zhěng jù dú wán.",
+   "vi": "Lỗi kiểu này rất hay gặp. Bạn không những phải tra từ mà còn phải đọc hết cả câu.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "种",
+     "zhǒng",
+     "loại"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề; câu hỏi"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "常见",
+     "chángjiàn",
+     "thường gặp"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "不但",
+     "búdàn",
+     "không những"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "查",
+     "chá",
+     "tra"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "而且",
+     "érqiě",
+     "mà còn"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "整",
+     "zhěng",
+     "cả; toàn bộ"
+    ],
+    [
+     "句",
+     "jù",
+     "câu"
+    ],
+    [
+     "读",
+     "dú",
+     "đọc"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我同意。只查词还不够，我得向你学习。",
+   "py": "Wǒ tóngyì. Zhǐ chá cí hái bú gòu, wǒ děi xiàng nǐ xuéxí.",
+   "vi": "Mình đồng ý. Chỉ tra từ vẫn chưa đủ, mình phải học hỏi bạn.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "同意",
+     "tóngyì",
+     "đồng ý"
+    ],
+    [
+     "。"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "查",
+     "chá",
+     "tra"
+    ],
+    [
+     "词",
+     "cí",
+     "từ"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "够",
+     "gòu",
+     "đủ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "向",
+     "xiàng",
+     "với; hướng về"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "学习",
+     "xuéxí",
+     "học tập"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我们一起练吧。只有真正明白句子的意思，才能回答好问题。",
+   "py": "Wǒmen yìqǐ liàn ba. Zhǐyǒu zhēnzhèng míngbai jùzi de yìsi, cái néng huídá hǎo wèntí.",
+   "vi": "Chúng mình cùng luyện nhé. Chỉ khi thực sự hiểu nghĩa của câu thì mới trả lời tốt câu hỏi được.",
+   "tokens": [
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "练",
+     "liàn",
+     "luyện"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "只有",
+     "zhǐyǒu",
+     "chỉ khi"
+    ],
+    [
+     "真正",
+     "zhēnzhèng",
+     "thực sự"
+    ],
+    [
+     "明白",
+     "míngbai",
+     "hiểu"
+    ],
+    [
+     "句子",
+     "jùzi",
+     "câu"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "意思",
+     "yìsi",
+     "nghĩa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "回答",
+     "huídá",
+     "trả lời"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề; câu hỏi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我不害怕了。老师会不会因为我问得多生气？",
+   "py": "Hǎo, wǒ bú hàipà le. Lǎoshī huì bu huì yīnwèi wǒ wèn de duō shēngqì?",
+   "vi": "Được, mình không sợ nữa. Liệu thầy có giận vì mình hỏi nhiều không?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "害怕",
+     "hàipà",
+     "sợ"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "thầy cô"
+    ],
+    [
+     "会不会",
+     "huì bu huì",
+     "liệu có…không"
+    ],
+    [
+     "因为",
+     "yīnwèi",
+     "vì"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "生气",
+     "shēngqì",
+     "giận"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不会。老师希望我们继续问，比如今天这道题，你就可以去问他。",
+   "py": "Bú huì. Lǎoshī xīwàng wǒmen jìxù wèn, bǐrú jīntiān zhè dào tí, nǐ jiù kěyǐ qù wèn tā.",
+   "vi": "Không đâu. Thầy muốn chúng mình tiếp tục đặt câu hỏi; chẳng hạn câu hôm nay, bạn có thể đến hỏi thầy.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "会",
+     "huì",
+     "biết; sẽ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "thầy cô"
+    ],
+    [
+     "希望",
+     "xīwàng",
+     "mong"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "继续",
+     "jìxù",
+     "tiếp tục"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "比如",
+     "bǐrú",
+     "chẳng hạn"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "道",
+     "dào",
+     "câu (lượng từ bài tập)"
+    ],
+    [
+     "题",
+     "tí",
+     "câu hỏi; bài tập"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "他",
+     "tā",
+     "anh ấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh nản ở đầu cuộc trò chuyện?",
+   "choices": [
+    "Làm mất sách",
+    "Không được đến lớp",
+    "Quên mang từ điển",
+    "Lại trả lời sai một câu"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Khó khăn của Minh nằm ở đâu?",
+   "choices": [
+    "Chưa hiểu rõ nghĩa cả câu",
+    "Không nhận ra chữ nào",
+    "Không nghe thấy thầy",
+    "Không tìm thấy bài tập"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na nói cần làm gì ngoài việc tra từ?",
+   "choices": [
+    "Chép từ điển",
+    "Đọc hết cả câu",
+    "Học một môn khác",
+    "Ngừng làm bài tập"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Theo Lý Na, thầy mong học viên làm gì?",
+   "choices": [
+    "Không hỏi nữa",
+    "Chỉ hỏi bạn bè",
+    "Tiếp tục đặt câu hỏi",
+    "Chờ đến kỳ thi"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "向……学习",
+   "vi": "向 chỉ người mà chủ thể học hỏi hoặc hướng hành động tới.",
+   "line": 4
+  },
+  {
+   "zh": "不是……吗？",
+   "vi": "Câu phản vấn nhắc lại một điều người nói cho là đã biết hoặc đúng.",
+   "line": 1
+  },
+  {
+   "zh": "不但……，而且……",
+   "vi": "Câu phức tăng tiến: bổ sung một yêu cầu hoặc ý quan trọng hơn vào ý trước.",
+   "line": 3
+  },
+  {
+   "zh": "只有……，才……",
+   "vi": "Nêu điều kiện cần: chỉ khi điều kiện được đáp ứng thì kết quả mới có thể xảy ra.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "阮明又{回答}错了一道题，觉得自己不{聪明}。李娜说这种问题很{常见}，要查词，也要读完整句。阮明{同意}她的办法，准备{继续}练习，有不明白的地方就去问老师。",
+  "vi": "Minh lại trả lời sai một câu và cho rằng mình không thông minh. Lý Na nói lỗi này thường gặp; cần tra từ và đọc hết cả câu. Minh đồng ý với cách của cô, định tiếp tục luyện tập và hỏi thầy những chỗ chưa hiểu."
+ }
+}

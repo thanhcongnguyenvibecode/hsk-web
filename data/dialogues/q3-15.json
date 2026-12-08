@@ -1,0 +1,754 @@
+{
+ "id": "q3-15",
+ "scene": "Bố mẹ Minh sắp đến Bắc Kinh. Minh hỏi Lý Na về chỗ đi dạo gần nhà phù hợp với người cao tuổi.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "周末我想带爸爸妈妈看看北京。附近有适合老人的地方吗？",
+   "py": "Zhōumò wǒ xiǎng dài bàba māma kànkan Běijīng. Fùjìn yǒu shìhé lǎorén de dìfang ma?",
+   "vi": "Cuối tuần mình muốn đưa bố mẹ đi ngắm Bắc Kinh. Gần đây có nơi nào hợp với người lớn tuổi không?",
+   "tokens": [
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "带",
+     "dài",
+     "mang theo"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "bố"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mẹ"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "。"
+    ],
+    [
+     "附近",
+     "fùjìn",
+     "gần đây"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "适合",
+     "shìhé",
+     "phù hợp"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "người cao tuổi"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "nơi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "根据这张地图，往西走就有一条河，旁边是草地。",
+   "py": "Gēnjù zhè zhāng dìtú, wǎng xī zǒu jiù yǒu yì tiáo hé, pángbiān shì cǎodì.",
+   "vi": "Theo bản đồ này, đi về phía tây là có một con sông, bên cạnh là bãi cỏ.",
+   "tokens": [
+    [
+     "根据",
+     "gēnjù",
+     "dựa theo"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "张",
+     "zhāng",
+     "tờ; chiếc"
+    ],
+    [
+     "地图",
+     "dìtú",
+     "bản đồ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "往",
+     "wǎng",
+     "về phía"
+    ],
+    [
+     "西",
+     "xī",
+     "tây"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi bộ"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "条",
+     "tiáo",
+     "con; chiếc (lượng từ)"
+    ],
+    [
+     "河",
+     "hé",
+     "sông"
+    ],
+    [
+     "，"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "草地",
+     "cǎodì",
+     "bãi cỏ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那里是有名的景点吗？会不会有很多游客？",
+   "py": "Nàlǐ shì yǒumíng de jǐngdiǎn ma? Huì bu huì yǒu hěn duō yóukè?",
+   "vi": "Đó có phải điểm tham quan nổi tiếng không? Liệu có nhiều du khách không?",
+   "tokens": [
+    [
+     "那里",
+     "nàlǐ",
+     "ở đó"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "有名",
+     "yǒumíng",
+     "nổi tiếng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "景点",
+     "jǐngdiǎn",
+     "điểm tham quan"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "会不会",
+     "huì bu huì",
+     "liệu có…không"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "游客",
+     "yóukè",
+     "du khách"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不是景点，平时游客不多。在我看来，这里很适合老人散步。",
+   "py": "Bú shì jǐngdiǎn, píngshí yóukè bù duō. Zài wǒ kànlái, zhèlǐ hěn shìhé lǎorén sànbù.",
+   "vi": "Không phải điểm tham quan đâu, thường ngày ít du khách lắm. Theo mình, chỗ này rất hợp cho người cao tuổi đi dạo.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "景点",
+     "jǐngdiǎn",
+     "điểm tham quan"
+    ],
+    [
+     "，"
+    ],
+    [
+     "平时",
+     "píngshí",
+     "thường ngày"
+    ],
+    [
+     "游客",
+     "yóukè",
+     "du khách"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "。"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "看来",
+     "kànlái",
+     "xem; nhìn nhận"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这里",
+     "zhèlǐ",
+     "ở đây"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "适合",
+     "shìhé",
+     "phù hợp"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "người cao tuổi"
+    ],
+    [
+     "散步",
+     "sànbù",
+     "đi dạo"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我们可以一段一段地走，累了就坐一会儿。",
+   "py": "Hǎo, wǒmen kěyǐ yí duàn yí duàn de zǒu, lèi le jiù zuò yíhuìr.",
+   "vi": "Được, chúng mình có thể đi từng đoạn một, mệt thì ngồi nghỉ một lát.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "段",
+     "duàn",
+     "đoạn"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "段",
+     "duàn",
+     "đoạn"
+    ],
+    [
+     "地",
+     "de",
+     "trợ từ trạng ngữ"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi bộ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "累",
+     "lèi",
+     "mệt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "một lát"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，从你家出发，不一会儿就能到河边。",
+   "py": "Duì, cóng nǐ jiā chūfā, bù yíhuìr jiù néng dào hébiān.",
+   "vi": "Đúng rồi, từ nhà bạn đi chẳng mấy chốc là đến bờ sông.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "家",
+     "jiā",
+     "nhà"
+    ],
+    [
+     "出发",
+     "chūfā",
+     "xuất phát"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不一会儿",
+     "bù yíhuìr",
+     "chẳng mấy chốc"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "河边",
+     "hébiān",
+     "bờ sông"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "要过马路吗？我爸爸走得比较慢。",
+   "py": "Yào guò mǎlù ma? Wǒ bàba zǒu de bǐjiào màn.",
+   "vi": "Có phải băng qua đường không? Bố mình đi khá chậm.",
+   "tokens": [
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "过",
+     "guò",
+     "qua"
+    ],
+    [
+     "马路",
+     "mǎlù",
+     "đường phố"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "bố"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi bộ"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "比较",
+     "bǐjiào",
+     "khá; tương đối"
+    ],
+    [
+     "慢",
+     "màn",
+     "chậm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "要过一次。你陪着他们慢慢走，过了马路就是那条河。",
+   "py": "Yào guò yí cì. Nǐ péi zhe tāmen mànmàn zǒu, guò le mǎlù jiù shì nà tiáo hé.",
+   "vi": "Cần qua đường một lần. Bạn đi cùng bố mẹ từ từ nhé, qua đường là đến con sông đó.",
+   "tokens": [
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "过",
+     "guò",
+     "qua"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "次",
+     "cì",
+     "lần"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "陪",
+     "péi",
+     "đi cùng"
+    ],
+    [
+     "着",
+     "zhe",
+     "trợ từ chỉ trạng thái"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "慢慢",
+     "mànmàn",
+     "chậm rãi"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi bộ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "过",
+     "guò",
+     "qua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "马路",
+     "mǎlù",
+     "đường phố"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "条",
+     "tiáo",
+     "con; chiếc (lượng từ)"
+    ],
+    [
+     "河",
+     "hé",
+     "sông"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Đi về hướng nào sẽ đến con sông?",
+   "choices": [
+    "Phía đông",
+    "Phía nam",
+    "Phía tây",
+    "Phía bắc"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Lý Na nói nơi này thường có nhiều du khách không?",
+   "choices": [
+    "Luôn rất đông",
+    "Thường ít du khách",
+    "Chỉ đông vào buổi sáng",
+    "Cô ấy không biết"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh định đi dạo cùng bố mẹ thế nào?",
+   "choices": [
+    "Đi từng đoạn, mệt thì nghỉ",
+    "Chạy hết quãng đường",
+    "Đạp xe thật nhanh",
+    "Đi thuyền trên sông"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Từ nhà Minh đến sông cần qua đường mấy lần?",
+   "choices": [
+    "Ba lần",
+    "Không cần qua",
+    "Hai lần",
+    "Một lần"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "根据……，……",
+   "vi": "Dẫn thông tin hoặc căn cứ dùng để đưa ra nhận xét hay quyết định.",
+   "line": 1
+  },
+  {
+   "zh": "一段一段地……",
+   "vi": "Lặp cụm số lượng để diễn tả hành động được thực hiện lần lượt từng đơn vị.",
+   "line": 4
+  },
+  {
+   "zh": "在……看来，……",
+   "vi": "Nêu ý kiến từ góc nhìn của một người.",
+   "line": 3
+  },
+  {
+   "zh": "不一会儿就……",
+   "vi": "Diễn tả sự việc xảy ra sau một khoảng thời gian ngắn.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "阮明想带爸爸妈妈出去走走。李娜说{附近}有一条{河}，旁边有{草地}，平时游客不多。在她看来，那里适合{老人}散步。阮明准备陪父母慢慢走，过一次{马路}就能到。",
+  "vi": "Minh muốn đưa bố mẹ ra ngoài đi dạo. Lý Na nói gần nhà có một con sông, cạnh đó có bãi cỏ và thường ít du khách. Theo cô, nơi ấy phù hợp cho người cao tuổi đi dạo. Minh định đi chậm cùng bố mẹ, qua đường một lần là đến."
+ }
+}

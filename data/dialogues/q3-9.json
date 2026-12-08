@@ -1,0 +1,268 @@
+{
+ "id": "q3-9",
+ "scene": "Minh gặp Trương Hạo ở sân tennis trong trường. Minh muốn cùng tập nhưng còn hồi hộp vì chưa đỡ được bóng.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "张浩，你怎么这么早就到球场了？",
+   "py": "Zhāng Hào, nǐ zěnme zhème zǎo jiù dào qiúchǎng le?",
+   "vi": "Trương Hạo, sao cậu đến sân bóng sớm thế?",
+   "tokens": [
+    ["张浩","Zhāng Hào","Trương Hạo"],
+    ["，"],
+    ["你","nǐ","cậu"],
+    ["怎么","zěnme","sao lại"],
+    ["这么","zhème","thế này"],
+    ["早","zǎo","sớm"],
+    ["就","jiù","đã"],
+    ["到","dào","đến"],
+    ["球场","qiúchǎng","sân bóng"],
+    ["了","le","rồi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "为了参加下个月的网球比赛，我每天都来练习。",
+   "py": "Wèile cānjiā xià ge yuè de wǎngqiú bǐsài, wǒ měitiān dōu lái liànxí.",
+   "vi": "Để tham gia cuộc thi tennis tháng sau, ngày nào mình cũng đến tập.",
+   "tokens": [
+    ["为了","wèile","để"],
+    ["参加","cānjiā","tham gia"],
+    ["下","xià","sau"],
+    ["个","ge","(lượng từ)"],
+    ["月","yuè","tháng"],
+    ["的","de","(trợ từ)"],
+    ["网球","wǎngqiú","tennis"],
+    ["比赛","bǐsài","cuộc thi"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["每天","měitiān","mỗi ngày"],
+    ["都","dōu","đều"],
+    ["来","lái","đến"],
+    ["练习","liànxí","luyện tập"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我也想参加，可是我连这个球都接不住，太紧张了。",
+   "py": "Wǒ yě xiǎng cānjiā, kěshì wǒ lián zhè ge qiú dōu jiē bu zhù, tài jǐnzhāng le.",
+   "vi": "Mình cũng muốn tham gia, nhưng ngay cả quả bóng này mình còn đỡ không được, hồi hộp quá.",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["也","yě","cũng"],
+    ["想","xiǎng","muốn"],
+    ["参加","cānjiā","tham gia"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["我","wǒ","mình"],
+    ["连","lián","ngay cả"],
+    ["这","zhè","này"],
+    ["个","ge","quả"],
+    ["球","qiú","bóng"],
+    ["都","dōu","cũng"],
+    ["接","jiē","đỡ"],
+    ["不","bu","không thể"],
+    ["住","zhù","được"],
+    ["，"],
+    ["太","tài","quá"],
+    ["紧张","jǐnzhāng","hồi hộp"],
+    ["了","le","(cảm thán)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别急。你越紧张，越打不好。先慢慢练。",
+   "py": "Bié jí. Nǐ yuè jǐnzhāng, yuè dǎ bu hǎo. Xiān mànmàn liàn.",
+   "vi": "Đừng vội. Cậu càng hồi hộp thì càng khó đánh tốt. Cứ tập chậm trước đã.",
+   "tokens": [
+    ["别","bié","đừng"],
+    ["急","jí","vội"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["越","yuè","càng"],
+    ["紧张","jǐnzhāng","hồi hộp"],
+    ["，"],
+    ["越","yuè","càng"],
+    ["打","dǎ","đánh"],
+    ["不","bu","không thể"],
+    ["好","hǎo","tốt"],
+    ["。"],
+    ["先","xiān","trước"],
+    ["慢慢","mànmàn","chậm rãi"],
+    ["练","liàn","tập"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "校园里有好多男生来练，他们几乎每天都来吗？",
+   "py": "Xiàoyuán lǐ yǒu hǎoduō nánshēng lái liàn, tāmen jīhū měitiān dōu lái ma?",
+   "vi": "Trong trường có nhiều bạn nam đến tập nhỉ, họ gần như ngày nào cũng đến à?",
+   "tokens": [
+    ["校园","xiàoyuán","khuôn viên trường"],
+    ["里","lǐ","trong"],
+    ["有","yǒu","có"],
+    ["好多","hǎoduō","rất nhiều"],
+    ["男生","nánshēng","bạn nam"],
+    ["来","lái","đến"],
+    ["练","liàn","tập"],
+    ["，"],
+    ["他们","tāmen","họ"],
+    ["几乎","jīhū","gần như"],
+    ["每天","měitiān","mỗi ngày"],
+    ["都","dōu","đều"],
+    ["来","lái","đến"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，不过我们主要是锻炼身体，得到好成绩不是最重要的。",
+   "py": "Duì, búguò wǒmen zhǔyào shì duànliàn shēntǐ, dédào hǎo chéngjì bú shì zuì zhòngyào de.",
+   "vi": "Đúng, nhưng mục đích chính của mình là rèn luyện sức khỏe, đạt thành tích tốt không phải điều quan trọng nhất.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["，"],
+    ["不过","búguò","nhưng"],
+    ["我们","wǒmen","chúng mình"],
+    ["主要","zhǔyào","chủ yếu"],
+    ["是","shì","là"],
+    ["锻炼","duànliàn","rèn luyện"],
+    ["身体","shēntǐ","sức khỏe"],
+    ["，"],
+    ["得到","dédào","đạt được"],
+    ["好","hǎo","tốt"],
+    ["成绩","chéngjì","thành tích"],
+    ["不","bú","không"],
+    ["是","shì","là"],
+    ["最","zuì","nhất"],
+    ["重要","zhòngyào","quan trọng"],
+    ["的","de","điều"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那你再发一个球。这次我接得住！",
+   "py": "Nà nǐ zài fā yí ge qiú. Zhècì wǒ jiē de zhù!",
+   "vi": "Vậy cậu phát thêm một quả đi. Lần này mình đỡ được!",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["你","nǐ","cậu"],
+    ["再","zài","thêm"],
+    ["发","fā","phát"],
+    ["一","yí","một"],
+    ["个","ge","quả"],
+    ["球","qiú","bóng"],
+    ["。"],
+    ["这次","zhècì","lần này"],
+    ["我","wǒ","mình"],
+    ["接","jiē","đỡ"],
+    ["得","de","có thể"],
+    ["住","zhù","được"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "接住了！你看，多练习就会越打越好。",
+   "py": "Jiē zhù le! Nǐ kàn, duō liànxí jiù huì yuè dǎ yuè hǎo.",
+   "vi": "Đỡ được rồi! Thấy chưa, tập nhiều thì sẽ càng đánh càng tốt.",
+   "tokens": [
+    ["接","jiē","đỡ"],
+    ["住","zhù","được"],
+    ["了","le","rồi"],
+    ["！"],
+    ["你","nǐ","cậu"],
+    ["看","kàn","xem"],
+    ["，"],
+    ["多","duō","nhiều"],
+    ["练习","liànxí","luyện tập"],
+    ["就","jiù","thì"],
+    ["会","huì","sẽ"],
+    ["越","yuè","càng"],
+    ["打","dǎ","đánh"],
+    ["越","yuè","càng"],
+    ["好","hǎo","tốt"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Trương Hạo đến sân tập mỗi ngày?",
+   "choices": [
+    "Để dạy trẻ em",
+    "Để gặp giáo viên",
+    "Để chuẩn bị thi tennis tháng sau",
+    "Để trả thẻ sinh viên"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Điều gì khiến Minh hồi hộp lúc đầu?",
+   "choices": [
+    "Không tìm thấy sân",
+    "Quên mang giày",
+    "Đến muộn",
+    "Chưa đỡ được bóng"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Theo Trương Hạo, mục đích chính của việc tập là gì?",
+   "choices": [
+    "Rèn luyện sức khỏe",
+    "Đạt điểm cao nhất",
+    "Trở thành vận động viên chuyên nghiệp",
+    "Thi đấu quốc tế"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Cuối cuộc hội thoại, Minh làm được gì?",
+   "choices": [
+    "Thắng cuộc thi",
+    "Đỡ được bóng",
+    "Ghi nhiều điểm nhất",
+    "Đăng ký cuộc thi"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "为了＋目的，……",
+   "vi": "Để…; nêu mục đích của một hành động.",
+   "line": 1
+  },
+  {
+   "zh": "动词＋得／不＋结果补语",
+   "vi": "Bổ ngữ khả năng: làm được／không làm được, như 接得住 và 接不住.",
+   "line": 6
+  },
+  {
+   "zh": "越……，越……",
+   "vi": "Càng… càng…; một mức độ thay đổi kéo theo mức độ khác.",
+   "line": 3
+  }
+ ],
+ "retell": {
+  "zh": "张浩每天到{球场}练习，为了参加下个月的网球{比赛}。阮明也想参加，可是接不住球，心里很{紧张}。张浩让他慢慢练，说锻炼身体比{成绩}重要。阮明又试了一次，终于接住了球。他相信多{练习}就会越打越好。",
+  "vi": "Trương Hạo đến sân tập mỗi ngày để tham gia cuộc thi tennis tháng sau. Minh cũng muốn tham gia nhưng chưa đỡ được bóng nên rất hồi hộp. Trương Hạo bảo Minh tập từ từ và nói sức khỏe quan trọng hơn thành tích. Minh thử thêm một lần, cuối cùng đã đỡ được bóng. Minh tin rằng tập nhiều thì sẽ càng đánh càng tốt."
+ }
+}

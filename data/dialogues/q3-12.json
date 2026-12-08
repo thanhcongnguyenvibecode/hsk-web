@@ -1,0 +1,768 @@
+{
+ "id": "q3-12",
+ "scene": "Minh và Lý Na định đến công viên chụp lá mùa thu, nhưng trời đổi mưa khi họ đang chuẩn bị.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "今天是工作日，公园里人少。我们去拍叶子吧。",
+   "py": "Jīntiān shì gōngzuòrì, gōngyuán lǐ rén shǎo. Wǒmen qù pāi yèzi ba.",
+   "vi": "Hôm nay là ngày làm việc, công viên ít người. Chúng mình đi chụp lá cây nhé.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "工作日",
+     "gōngzuòrì",
+     "ngày làm việc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "公园",
+     "gōngyuán",
+     "công viên"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "少",
+     "shǎo",
+     "ít"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "叶子",
+     "yèzi",
+     "lá cây"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊。这个季节的叶子有红的，也有黄的。",
+   "py": "Hǎo a. Zhè ge jìjié de yèzi yǒu hóng de, yě yǒu huáng de.",
+   "vi": "Được đấy. Lá cây mùa này có lá đỏ, cũng có lá vàng.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "啊",
+     "a",
+     "mà; nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "季节",
+     "jìjié",
+     "mùa"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "叶子",
+     "yèzi",
+     "lá cây"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "红",
+     "hóng",
+     "đỏ"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "黄",
+     "huáng",
+     "vàng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "出门前，我们或者带伞，或者带雨衣。你觉得呢？",
+   "py": "Chūmén qián, wǒmen huòzhě dài sǎn, huòzhě dài yǔyī. Nǐ juéde ne?",
+   "vi": "Trước khi ra ngoài, chúng mình mang ô hoặc áo mưa nhé. Bạn thấy sao?",
+   "tokens": [
+    [
+     "出门",
+     "chūmén",
+     "ra khỏi nhà"
+    ],
+    [
+     "前",
+     "qián",
+     "trước"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "或者",
+     "huòzhě",
+     "hoặc"
+    ],
+    [
+     "带",
+     "dài",
+     "mang theo"
+    ],
+    [
+     "伞",
+     "sǎn",
+     "ô"
+    ],
+    [
+     "，"
+    ],
+    [
+     "或者",
+     "huòzhě",
+     "hoặc"
+    ],
+    [
+     "带",
+     "dài",
+     "mang theo"
+    ],
+    [
+     "雨衣",
+     "yǔyī",
+     "áo mưa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "thấy; cảm thấy"
+    ],
+    [
+     "呢",
+     "ne",
+     "thế; nhỉ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "带雨衣吧。拍照的时候，拿着伞不方便。",
+   "py": "Dài yǔyī ba. Pāizhào de shíhou, ná zhe sǎn bú fāngbiàn.",
+   "vi": "Mang áo mưa đi. Lúc chụp ảnh mà cầm ô thì không tiện.",
+   "tokens": [
+    [
+     "带",
+     "dài",
+     "mang theo"
+    ],
+    [
+     "雨衣",
+     "yǔyī",
+     "áo mưa"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "拍照",
+     "pāizhào",
+     "chụp ảnh"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "拿",
+     "ná",
+     "lấy"
+    ],
+    [
+     "着",
+     "zhe",
+     "trợ từ chỉ trạng thái đang duy trì"
+    ],
+    [
+     "伞",
+     "sǎn",
+     "ô"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "方便",
+     "fāngbiàn",
+     "tiện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我找到了两件雨衣，可是就这一件是大的。",
+   "py": "Wǒ zhǎodào le liǎng jiàn yǔyī, kěshì jiù zhè yí jiàn shì dà de.",
+   "vi": "Mình tìm thấy hai chiếc áo mưa, nhưng chỉ có chiếc này là cỡ lớn.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "找到",
+     "zhǎodào",
+     "tìm thấy"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "件",
+     "jiàn",
+     "chiếc; việc"
+    ],
+    [
+     "雨衣",
+     "yǔyī",
+     "áo mưa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "就",
+     "jiù",
+     "chỉ"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "件",
+     "jiàn",
+     "chiếc; việc"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那大的给你，小的我穿。你看，外面下起雨来了。",
+   "py": "Nà dà de gěi nǐ, xiǎo de wǒ chuān. Nǐ kàn, wàimian xià qǐ yǔ lái le.",
+   "vi": "Vậy chiếc lớn cho bạn, chiếc nhỏ mình mặc. Bạn nhìn kìa, bên ngoài bắt đầu mưa rồi.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "穿",
+     "chuān",
+     "mặc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "外面",
+     "wàimian",
+     "bên ngoài"
+    ],
+    [
+     "下",
+     "xià",
+     "rơi (mưa)"
+    ],
+    [
+     "起",
+     "qǐ",
+     "bắt đầu"
+    ],
+    [
+     "雨",
+     "yǔ",
+     "mưa"
+    ],
+    [
+     "来",
+     "lái",
+     "phần sau của bổ ngữ 起来"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "天气变化真快！刚才还有太阳，现在又刮风了。",
+   "py": "Tiānqì biànhuà zhēn kuài! Gāngcái hái yǒu tàiyáng, xiànzài yòu guā fēng le.",
+   "vi": "Thời tiết đổi nhanh thật! Vừa nãy còn có nắng, bây giờ lại nổi gió rồi.",
+   "tokens": [
+    [
+     "天气",
+     "tiānqì",
+     "thời tiết"
+    ],
+    [
+     "变化",
+     "biànhuà",
+     "thay đổi"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "！"
+    ],
+    [
+     "刚才",
+     "gāngcái",
+     "vừa nãy"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "太阳",
+     "tàiyáng",
+     "mặt trời; nắng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "又",
+     "yòu",
+     "lại"
+    ],
+    [
+     "刮",
+     "guā",
+     "thổi"
+    ],
+    [
+     "风",
+     "fēng",
+     "gió"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我们先在家喝茶，等雨停了再去。秋天的公园很漂亮。",
+   "py": "Wǒmen xiān zài jiā hē chá, děng yǔ tíng le zài qù. Qiūtiān de gōngyuán hěn piàoliang.",
+   "vi": "Chúng mình uống trà ở nhà trước, đợi mưa tạnh rồi đi. Công viên vào thu đẹp lắm.",
+   "tokens": [
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "家",
+     "jiā",
+     "nhà"
+    ],
+    [
+     "喝",
+     "hē",
+     "uống"
+    ],
+    [
+     "茶",
+     "chá",
+     "trà"
+    ],
+    [
+     "，"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "雨",
+     "yǔ",
+     "mưa"
+    ],
+    [
+     "停",
+     "tíng",
+     "ngừng"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "秋天",
+     "qiūtiān",
+     "mùa thu"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "公园",
+     "gōngyuán",
+     "công viên"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "đẹp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người định đến công viên làm gì?",
+   "choices": [
+    "Chèo thuyền",
+    "Chạy bộ",
+    "Mua hoa",
+    "Chụp lá cây"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Lý Na chọn áo mưa?",
+   "choices": [
+    "Cầm ô không tiện chụp ảnh",
+    "Áo mưa rẻ hơn",
+    "Cô ấy làm mất ô",
+    "Công viên không cho dùng ô"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Trong hai chiếc áo mưa, có bao nhiêu chiếc cỡ lớn?",
+   "choices": [
+    "Không có chiếc nào",
+    "Cả hai chiếc",
+    "Một chiếc",
+    "Chưa biết"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Hai người sẽ làm gì khi trời bắt đầu mưa?",
+   "choices": [
+    "Đi ngay đến công viên",
+    "Uống trà ở nhà rồi đợi mưa tạnh",
+    "Đi mua ô mới",
+    "Chuyển sang đi xem phim"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "或者……，或者……",
+   "vi": "Nêu hai phương án có thể lựa chọn.",
+   "line": 2
+  },
+  {
+   "zh": "就……",
+   "vi": "就 giới hạn phạm vi, mang nghĩa chỉ có.",
+   "line": 4
+  },
+  {
+   "zh": "下起雨来了",
+   "vi": "起来 biểu thị một hiện tượng bắt đầu; tân ngữ 雨 đứng giữa 起 và 来.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "今天是{工作日}，阮明和李娜想去{公园}拍{叶子}。李娜觉得拿伞拍照不方便，所以他们准备带{雨衣}。出门前下起雨来了，天气{变化}很快。他们决定先在家喝茶，等雨停了再去。",
+  "vi": "Hôm nay là ngày làm việc, Minh và Lý Na muốn đến công viên chụp lá cây. Lý Na thấy cầm ô không tiện chụp ảnh nên họ chuẩn bị áo mưa. Trước lúc ra ngoài, trời bắt đầu mưa; thời tiết thay đổi rất nhanh. Họ quyết định uống trà ở nhà trước rồi đợi mưa tạnh mới đi."
+ }
+}

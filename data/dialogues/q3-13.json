@@ -1,0 +1,953 @@
+{
+ "id": "q3-13",
+ "scene": "Minh nhờ Lý Na chuẩn bị bữa tối với món Việt để mời hàng xóm mới đến chơi.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "新邻居今晚来做客，我想请他们吃越南菜。",
+   "py": "Xīn línjū jīnwǎn lái zuòkè, wǒ xiǎng qǐng tāmen chī Yuènán cài.",
+   "vi": "Hàng xóm mới tối nay đến chơi, mình muốn mời họ ăn món Việt.",
+   "tokens": [
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "hàng xóm"
+    ],
+    [
+     "今晚",
+     "jīnwǎn",
+     "tối nay"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "做客",
+     "zuòkè",
+     "đến chơi làm khách"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "请",
+     "qǐng",
+     "mời; nhờ"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！客人几点到？我能帮你做什么？",
+   "py": "Hǎo a! Kèrén jǐ diǎn dào? Wǒ néng bāng nǐ zuò shénme?",
+   "vi": "Hay đấy! Mấy giờ khách đến? Mình giúp bạn làm gì được?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "啊",
+     "a",
+     "mà; nhé"
+    ],
+    [
+     "！"
+    ],
+    [
+     "客人",
+     "kèrén",
+     "khách"
+    ],
+    [
+     "几",
+     "jǐ",
+     "mấy"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ; chút"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "七点。你先把盘子拿出来，再把水果放在桌子上吧。",
+   "py": "Qī diǎn. Nǐ xiān bǎ pánzi ná chūlai, zài bǎ shuǐguǒ fàng zài zhuōzi shang ba.",
+   "vi": "Bảy giờ. Bạn lấy đĩa ra trước rồi đặt trái cây lên bàn nhé.",
+   "tokens": [
+    [
+     "七",
+     "qī",
+     "bảy"
+    ],
+    [
+     "点",
+     "diǎn",
+     "giờ; chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "盘子",
+     "pánzi",
+     "đĩa"
+    ],
+    [
+     "拿",
+     "ná",
+     "lấy"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "水果",
+     "shuǐguǒ",
+     "trái cây"
+    ],
+    [
+     "放",
+     "fàng",
+     "đặt"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。这道菜的做法跟饭店的不同，要加辣椒吗？",
+   "py": "Hǎo. Zhè dào cài de zuòfǎ gēn fàndiàn de bùtóng, yào jiā làjiāo ma?",
+   "vi": "Được. Cách làm món này khác ở nhà hàng, có cần thêm ớt không?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "道",
+     "dào",
+     "món (lượng từ)"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "做法",
+     "zuòfǎ",
+     "cách làm"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "饭店",
+     "fàndiàn",
+     "nhà hàng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "不同",
+     "bùtóng",
+     "khác nhau"
+    ],
+    [
+     "，"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "加",
+     "jiā",
+     "thêm"
+    ],
+    [
+     "辣椒",
+     "làjiāo",
+     "ớt"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这是我妈妈教我的做法。喜欢辣的话，就自己加一点儿。",
+   "py": "Zhè shì wǒ māma jiāo wǒ de zuòfǎ. Xǐhuan là de huà, jiù zìjǐ jiā yìdiǎnr.",
+   "vi": "Đây là cách mẹ mình dạy. Nếu thích cay thì tự thêm một chút.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "妈妈",
+     "māma",
+     "mẹ"
+    ],
+    [
+     "教",
+     "jiāo",
+     "dạy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "做法",
+     "zuòfǎ",
+     "cách làm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "喜欢",
+     "xǐhuan",
+     "thích"
+    ],
+    [
+     "辣",
+     "là",
+     "cay"
+    ],
+    [
+     "的话",
+     "de huà",
+     "nếu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "加",
+     "jiā",
+     "thêm"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个办法好，大家都能吃。水果要怎么切？",
+   "py": "Zhè ge bànfǎ hǎo, dàjiā dōu néng chī. Shuǐguǒ yào zěnme qiē?",
+   "vi": "Cách này hay đấy, ai cũng ăn được. Trái cây cần cắt thế nào?",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "办法",
+     "bànfǎ",
+     "cách"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "水果",
+     "shuǐguǒ",
+     "trái cây"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn; cần"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "thế nào"
+    ],
+    [
+     "切",
+     "qiē",
+     "cắt"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "把苹果切成小块就行。我把菜做好，你帮我端出去吧。",
+   "py": "Bǎ píngguǒ qiē chéng xiǎo kuài jiù xíng. Wǒ bǎ cài zuò hǎo, nǐ bāng wǒ duān chūqu ba.",
+   "vi": "Cắt táo thành miếng nhỏ là được. Mình làm xong món ăn thì bạn bưng ra giúp mình nhé.",
+   "tokens": [
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "苹果",
+     "píngguǒ",
+     "táo"
+    ],
+    [
+     "切",
+     "qiē",
+     "cắt"
+    ],
+    [
+     "成",
+     "chéng",
+     "thành"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "块",
+     "kuài",
+     "miếng"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "菜",
+     "cài",
+     "món ăn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "端",
+     "duān",
+     "bưng"
+    ],
+    [
+     "出去",
+     "chūqu",
+     "ra ngoài"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "放心。等客人来了，我们可以一边吃饭一边聊天儿。",
+   "py": "Fàngxīn. Děng kèrén lái le, wǒmen kěyǐ yìbiān chīfàn yìbiān liáotiānr.",
+   "vi": "Yên tâm. Khi khách đến, chúng mình vừa ăn vừa trò chuyện được rồi.",
+   "tokens": [
+    [
+     "放心",
+     "fàngxīn",
+     "yên tâm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "客人",
+     "kèrén",
+     "khách"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "一边",
+     "yìbiān",
+     "vừa; một bên"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "ăn cơm"
+    ],
+    [
+     "一边",
+     "yìbiān",
+     "vừa; một bên"
+    ],
+    [
+     "聊天儿",
+     "liáotiānr",
+     "trò chuyện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对了，我得把你的名字告诉他们。他们还不认识你。",
+   "py": "Duì le, wǒ děi bǎ nǐ de míngzi gàosu tāmen. Tāmen hái bú rènshi nǐ.",
+   "vi": "À, mình phải nói tên bạn cho họ biết. Họ chưa quen bạn.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng; à"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "tên"
+    ],
+    [
+     "告诉",
+     "gàosu",
+     "nói cho biết"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "quen; biết"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那我见面时自己说吧。我也想认识新邻居。",
+   "py": "Nà wǒ jiànmiàn shí zìjǐ shuō ba. Wǒ yě xiǎng rènshi xīn línjū.",
+   "vi": "Vậy lúc gặp mình tự giới thiệu nhé. Mình cũng muốn làm quen với hàng xóm mới.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "见面",
+     "jiànmiàn",
+     "gặp mặt"
+    ],
+    [
+     "时",
+     "shí",
+     "khi"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "quen; biết"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "邻居",
+     "línjū",
+     "hàng xóm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh mời ai ăn tối?",
+   "choices": [
+    "Thầy giáo",
+    "Khách hàng",
+    "Hàng xóm mới",
+    "Bác sĩ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Khách sẽ đến lúc mấy giờ?",
+   "choices": [
+    "Bảy giờ",
+    "Sáu giờ",
+    "Tám giờ",
+    "Chín giờ"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Nếu muốn ăn cay hơn thì khách làm gì?",
+   "choices": [
+    "Đổi sang món khác",
+    "Nhờ gọi đồ ăn",
+    "Mang món về nhà",
+    "Tự thêm một chút ớt"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh nhờ Lý Na cắt táo thế nào?",
+   "choices": [
+    "Để nguyên quả",
+    "Cắt thành miếng nhỏ",
+    "Cắt làm đôi",
+    "Cắt thành lát thật mỏng"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……的话，就……",
+   "vi": "Nêu điều kiện bằng 的话 và kết quả hoặc cách xử lý bằng 就.",
+   "line": 4
+  },
+  {
+   "zh": "把……拿出来",
+   "vi": "Câu 把 (4): dùng bổ ngữ xu hướng phức để nói đưa đồ vật ra.",
+   "line": 2
+  },
+  {
+   "zh": "把……放在……",
+   "vi": "Câu 把 (4): nêu nơi đồ vật được đặt sau hành động.",
+   "line": 2
+  },
+  {
+   "zh": "把……切成……",
+   "vi": "Câu 把 (4): 成 nêu trạng thái mới của đối tượng sau hành động.",
+   "line": 6
+  },
+  {
+   "zh": "把……告诉……",
+   "vi": "Câu 把 (4): đưa nội dung lên trước 告诉, người nhận thông tin đứng sau.",
+   "line": 8
+  },
+  {
+   "zh": "一边……一边……",
+   "vi": "Hai hành động diễn ra cùng lúc, thường do cùng một chủ thể thực hiện.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明请新{邻居}晚上七点来{做客}。李娜帮他拿{盘子}、放水果。菜的{做法}是阮明的妈妈教他的，喜欢辣的人可以自己加辣椒。他们准备一边吃饭一边{聊天儿}，认识新朋友。",
+  "vi": "Minh mời hàng xóm mới đến chơi lúc bảy giờ tối. Lý Na giúp lấy đĩa và đặt trái cây lên bàn. Minh nấu theo cách mẹ dạy; ai thích cay có thể tự thêm ớt. Họ định vừa ăn vừa trò chuyện để làm quen bạn mới."
+ }
+}

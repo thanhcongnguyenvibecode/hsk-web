@@ -1,0 +1,267 @@
+{
+ "id": "q3-7",
+ "scene": "Minh đến cửa hàng mua xe đạp tặng em gái, so sánh hai chiếc xe và hỏi có thể mang xe về ngay trong ngày không.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "售货员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "我想买一辆自行车送给妹妹。她的旧车太矮了。",
+   "py": "Wǒ xiǎng mǎi yí liàng zìxíngchē sòng gěi mèimei. Tā de jiù chē tài ǎi le.",
+   "vi": "Tôi muốn mua một chiếc xe đạp tặng em gái. Xe cũ của em thấp quá rồi.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["想","xiǎng","muốn"],
+    ["买","mǎi","mua"],
+    ["一","yí","một"],
+    ["辆","liàng","chiếc"],
+    ["自行车","zìxíngchē","xe đạp"],
+    ["送","sòng","tặng"],
+    ["给","gěi","cho"],
+    ["妹妹","mèimei","em gái"],
+    ["。"],
+    ["她","tā","em ấy"],
+    ["的","de","của"],
+    ["旧","jiù","cũ"],
+    ["车","chē","xe"],
+    ["太","tài","quá"],
+    ["矮","ǎi","thấp"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这辆黄色的怎么样？不但好看，而且骑着很舒服。",
+   "py": "Zhè liàng huángsè de zěnmeyàng? Búdàn hǎokàn, érqiě qí zhe hěn shūfu.",
+   "vi": "Chiếc màu vàng này thế nào? Không những đẹp mà đạp cũng rất thoải mái.",
+   "tokens": [
+    ["这","zhè","này"],
+    ["辆","liàng","chiếc"],
+    ["黄色","huángsè","màu vàng"],
+    ["的","de","(chiếc xe)"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"],
+    ["不但","búdàn","không những"],
+    ["好看","hǎokàn","đẹp"],
+    ["，"],
+    ["而且","érqiě","mà còn"],
+    ["骑","qí","đạp xe"],
+    ["着","zhe","khi"],
+    ["很","hěn","rất"],
+    ["舒服","shūfu","thoải mái"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "它比旁边那辆轻吗？妹妹每天要骑车上学。",
+   "py": "Tā bǐ pángbiān nà liàng qīng ma? Mèimei měitiān yào qí chē shàng xué.",
+   "vi": "Nó nhẹ hơn chiếc bên cạnh không? Em tôi ngày nào cũng phải đạp xe đi học.",
+   "tokens": [
+    ["它","tā","nó"],
+    ["比","bǐ","so với"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["那","nà","kia"],
+    ["辆","liàng","chiếc"],
+    ["轻","qīng","nhẹ"],
+    ["吗","ma","không (hỏi)"],
+    ["？"],
+    ["妹妹","mèimei","em gái"],
+    ["每天","měitiān","mỗi ngày"],
+    ["要","yào","phải"],
+    ["骑","qí","đạp xe"],
+    ["车","chē","xe"],
+    ["上学","shàng xué","đi học"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "轻多了，也比那辆更小。大小应该合适。",
+   "py": "Qīng duō le, yě bǐ nà liàng gèng xiǎo. Dàxiǎo yīnggāi héshì.",
+   "vi": "Nhẹ hơn nhiều, cũng nhỏ hơn chiếc kia nữa. Kích cỡ chắc là phù hợp.",
+   "tokens": [
+    ["轻","qīng","nhẹ"],
+    ["多","duō","nhiều"],
+    ["了","le","(nhấn mạnh)"],
+    ["，"],
+    ["也","yě","cũng"],
+    ["比","bǐ","so với"],
+    ["那","nà","kia"],
+    ["辆","liàng","chiếc"],
+    ["更","gèng","càng"],
+    ["小","xiǎo","nhỏ"],
+    ["。"],
+    ["大小","dàxiǎo","kích cỡ"],
+    ["应该","yīnggāi","chắc là"],
+    ["合适","héshì","phù hợp"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！这颜色漂亮极了。多少钱？",
+   "py": "Tài hǎo le! Zhè yánsè piàoliang jí le. Duōshao qián?",
+   "vi": "Tốt quá! Màu này đẹp cực kỳ. Bao nhiêu tiền vậy?",
+   "tokens": [
+    ["太","tài","quá"],
+    ["好","hǎo","tốt"],
+    ["了","le","(cảm thán)"],
+    ["！"],
+    ["这","zhè","này"],
+    ["颜色","yánsè","màu sắc"],
+    ["漂亮","piàoliang","đẹp"],
+    ["极","jí","cực kỳ"],
+    ["了","le","(nhấn mạnh)"],
+    ["。"],
+    ["多少","duōshao","bao nhiêu"],
+    ["钱","qián","tiền"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "五百二十块。那辆大的五百八十块。",
+   "py": "Wǔbǎi èrshí kuài. Nà liàng dà de wǔbǎi bāshí kuài.",
+   "vi": "Năm trăm hai mươi tệ. Chiếc lớn kia là năm trăm tám mươi tệ.",
+   "tokens": [
+    ["五百二十","wǔbǎi èrshí","năm trăm hai mươi"],
+    ["块","kuài","tệ"],
+    ["。"],
+    ["那","nà","kia"],
+    ["辆","liàng","chiếc"],
+    ["大","dà","lớn"],
+    ["的","de","(chiếc xe)"],
+    ["五百八十","wǔbǎi bāshí","năm trăm tám mươi"],
+    ["块","kuài","tệ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这辆便宜六十块。我决定买这辆，今天能骑走吗？",
+   "py": "Zhè liàng piányi liùshí kuài. Wǒ juédìng mǎi zhè liàng, jīntiān néng qí zǒu ma?",
+   "vi": "Chiếc này rẻ hơn sáu mươi tệ. Tôi quyết định mua chiếc này, hôm nay có đạp về được không?",
+   "tokens": [
+    ["这","zhè","này"],
+    ["辆","liàng","chiếc"],
+    ["便宜","piányi","rẻ hơn"],
+    ["六十","liùshí","sáu mươi"],
+    ["块","kuài","tệ"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["决定","juédìng","quyết định"],
+    ["买","mǎi","mua"],
+    ["这","zhè","này"],
+    ["辆","liàng","chiếc"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["能","néng","có thể"],
+    ["骑","qí","đạp xe"],
+    ["走","zǒu","đi"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "能，我检查一下。您先坐一会儿，马上就好。",
+   "py": "Néng, wǒ jiǎnchá yíxià. Nín xiān zuò yíhuìr, mǎshàng jiù hǎo.",
+   "vi": "Được, để tôi kiểm tra một chút. Anh ngồi đợi một lát, sẽ xong ngay.",
+   "tokens": [
+    ["能","néng","được"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["检查","jiǎnchá","kiểm tra"],
+    ["一下","yíxià","một chút"],
+    ["。"],
+    ["您","nín","anh"],
+    ["先","xiān","trước"],
+    ["坐","zuò","ngồi"],
+    ["一会儿","yíhuìr","một lát"],
+    ["，"],
+    ["马上","mǎshàng","ngay"],
+    ["就","jiù","sẽ"],
+    ["好","hǎo","xong"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh mua xe đạp cho ai?",
+   "choices": [
+    "Bố",
+    "Lý Na",
+    "Em gái",
+    "Trương Hạo"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Chiếc xe Minh chọn có màu gì?",
+   "choices": [
+    "Màu vàng",
+    "Màu đỏ",
+    "Màu xanh",
+    "Màu đen"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chiếc xe Minh chọn giá bao nhiêu?",
+   "choices": [
+    "580 tệ",
+    "560 tệ",
+    "600 tệ",
+    "520 tệ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Trước khi Minh mang xe về, người bán sẽ làm gì?",
+   "choices": [
+    "Thay màu xe",
+    "Kiểm tra xe",
+    "Gửi xe đến nhà",
+    "Đổi sang chiếc lớn"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "买＋物品＋送给＋人",
+   "vi": "Câu liên động: mua một món đồ để tặng ai; hành động sau nêu mục đích của hành động trước.",
+   "line": 0
+  },
+  {
+   "zh": "A比B更＋形容词",
+   "vi": "A còn… hơn B; 更 tăng sắc thái so sánh.",
+   "line": 3
+  },
+  {
+   "zh": "形容词＋极了",
+   "vi": "Cực kỳ…; nhấn mạnh mức độ rất cao.",
+   "line": 4
+  },
+  {
+   "zh": "不但……，而且……",
+   "vi": "Không những… mà còn…; bổ sung ưu điểm theo mức tăng tiến.",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "阮明想买一辆{自行车}送给妹妹，因为她的旧车太{矮}了。他选了一辆{黄色}的车，比旁边那辆轻，也更小，大小应该{合适}。这辆车五百二十块，比大的便宜六十块。他{决定}买这辆，售货员检查好以后，他就能骑走。",
+  "vi": "Minh muốn mua xe đạp tặng em gái vì xe cũ của em thấp quá. Minh chọn chiếc màu vàng, nhẹ và nhỏ hơn chiếc bên cạnh, kích cỡ có lẽ sẽ phù hợp. Chiếc này giá 520 tệ, rẻ hơn chiếc lớn 60 tệ. Minh quyết định mua và có thể đạp xe về sau khi người bán kiểm tra xong."
+ }
+}

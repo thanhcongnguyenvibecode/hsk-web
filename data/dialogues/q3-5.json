@@ -1,0 +1,283 @@
+{
+ "id": "q3-5",
+ "scene": "Minh và Lý Na chuẩn bị leo núi chụp ảnh. Trên đường đi, hai người gặp một chú chó chạy đến rồi dừng dưới gốc cây.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "今天终于出太阳了。我们去爬山，一起拍照吧。",
+   "py": "Jīntiān zhōngyú chū tàiyáng le. Wǒmen qù pá shān, yìqǐ pāizhào ba.",
+   "vi": "Hôm nay cuối cùng cũng có nắng. Mình đi leo núi, cùng chụp ảnh nhé.",
+   "tokens": [
+    ["今天","jīntiān","hôm nay"],
+    ["终于","zhōngyú","cuối cùng cũng"],
+    ["出","chū","ló ra"],
+    ["太阳","tàiyáng","mặt trời"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["去","qù","đi"],
+    ["爬","pá","leo"],
+    ["山","shān","núi"],
+    ["，"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["拍照","pāizhào","chụp ảnh"],
+    ["吧","ba","nhé"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！我对拍照很感兴趣，可是水平不高。",
+   "py": "Hǎo a! Wǒ duì pāizhào hěn gǎn xìngqù, kěshì shuǐpíng bù gāo.",
+   "vi": "Được đấy! Mình rất thích chụp ảnh, nhưng kỹ năng chưa tốt.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["啊","a","đấy"],
+    ["！"],
+    ["我","wǒ","mình"],
+    ["对","duì","đối với"],
+    ["拍照","pāizhào","chụp ảnh"],
+    ["很","hěn","rất"],
+    ["感兴趣","gǎn xìngqù","có hứng thú"],
+    ["，"],
+    ["可是","kěshì","nhưng"],
+    ["水平","shuǐpíng","trình độ"],
+    ["不","bù","không"],
+    ["高","gāo","cao"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你的照片好看得很，不用担心。先看看你的鞋，能爬山吗？",
+   "py": "Nǐ de zhàopiàn hǎokàn de hěn, búyòng dānxīn. Xiān kànkan nǐ de xié, néng pá shān ma?",
+   "vi": "Ảnh cậu chụp đẹp lắm, đừng lo. Xem giày cậu trước đã, đi leo núi được chứ?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["的","de","của"],
+    ["照片","zhàopiàn","ảnh"],
+    ["好看","hǎokàn","đẹp"],
+    ["得","de","(nối bổ ngữ)"],
+    ["很","hěn","rất"],
+    ["，"],
+    ["不用","búyòng","không cần"],
+    ["担心","dānxīn","lo lắng"],
+    ["。"],
+    ["先","xiān","trước"],
+    ["看看","kànkan","xem thử"],
+    ["你","nǐ","cậu"],
+    ["的","de","của"],
+    ["鞋","xié","giày"],
+    ["，"],
+    ["能","néng","có thể"],
+    ["爬","pá","leo"],
+    ["山","shān","núi"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "能。这双鞋很舒服，大衣就不带了吧。",
+   "py": "Néng. Zhè shuāng xié hěn shūfu, dàyī jiù bú dài le ba.",
+   "vi": "Được. Đôi giày này rất thoải mái, còn áo khoác dài thì khỏi mang nhỉ?",
+   "tokens": [
+    ["能","néng","được"],
+    ["。"],
+    ["这","zhè","này"],
+    ["双","shuāng","đôi"],
+    ["鞋","xié","giày"],
+    ["很","hěn","rất"],
+    ["舒服","shūfu","thoải mái"],
+    ["，"],
+    ["大衣","dàyī","áo khoác dài"],
+    ["就","jiù","thì"],
+    ["不","bú","không"],
+    ["带","dài","mang"],
+    ["了","le","nữa"],
+    ["吧","ba","nhỉ"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "山上冷，还是带着吧。看，前面跑来了一只小狗！",
+   "py": "Shān shang lěng, háishi dài zhe ba. Kàn, qiánmian pǎo lái le yì zhī xiǎo gǒu!",
+   "vi": "Trên núi lạnh, vẫn nên mang theo. Nhìn kìa, có một chú chó nhỏ chạy tới từ phía trước!",
+   "tokens": [
+    ["山","shān","núi"],
+    ["上","shang","trên"],
+    ["冷","lěng","lạnh"],
+    ["，"],
+    ["还是","háishi","vẫn nên"],
+    ["带","dài","mang"],
+    ["着","zhe","theo"],
+    ["吧","ba","đi"],
+    ["。"],
+    ["看","kàn","nhìn"],
+    ["，"],
+    ["前面","qiánmian","phía trước"],
+    ["跑","pǎo","chạy"],
+    ["来","lái","tới"],
+    ["了","le","(đã)"],
+    ["一","yì","một"],
+    ["只","zhī","con"],
+    ["小","xiǎo","nhỏ"],
+    ["狗","gǒu","chó"],
+    ["！"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "它在树下停了。快照一张，太阳正好照着它。",
+   "py": "Tā zài shù xià tíng le. Kuài zhào yì zhāng, tàiyáng zhènghǎo zhào zhe tā.",
+   "vi": "Nó dừng dưới gốc cây rồi. Chụp nhanh một tấm đi, nắng đang chiếu đúng chỗ nó.",
+   "tokens": [
+    ["它","tā","nó"],
+    ["在","zài","ở"],
+    ["树","shù","cây"],
+    ["下","xià","dưới"],
+    ["停","tíng","dừng"],
+    ["了","le","rồi"],
+    ["。"],
+    ["快","kuài","nhanh"],
+    ["照","zhào","chụp"],
+    ["一","yì","một"],
+    ["张","zhāng","tấm"],
+    ["，"],
+    ["太阳","tàiyáng","mặt trời"],
+    ["正好","zhènghǎo","vừa hay"],
+    ["照","zhào","chiếu"],
+    ["着","zhe","đang"],
+    ["它","tā","nó"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "照好了！你看，这三张照片张张都很可爱。",
+   "py": "Zhào hǎo le! Nǐ kàn, zhè sān zhāng zhàopiàn zhāngzhāng dōu hěn kě'ài.",
+   "vi": "Chụp xong rồi! Cậu xem, cả ba tấm này tấm nào cũng dễ thương.",
+   "tokens": [
+    ["照","zhào","chụp"],
+    ["好","hǎo","xong"],
+    ["了","le","rồi"],
+    ["！"],
+    ["你","nǐ","cậu"],
+    ["看","kàn","xem"],
+    ["，"],
+    ["这","zhè","này"],
+    ["三","sān","ba"],
+    ["张","zhāng","tấm"],
+    ["照片","zhàopiàn","ảnh"],
+    ["张张","zhāngzhāng","tấm nào cũng"],
+    ["都","dōu","đều"],
+    ["很","hěn","rất"],
+    ["可爱","kě'ài","dễ thương"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "哈哈，今天锻炼了身体，还照了三张照片。回家后发给我吧！",
+   "py": "Hāhā, jīntiān duànliàn le shēntǐ, hái zhào le sān zhāng zhàopiàn. Huí jiā hòu fā gěi wǒ ba!",
+   "vi": "Ha ha, hôm nay vừa vận động vừa chụp được ba tấm ảnh. Về nhà gửi cho mình nhé!",
+   "tokens": [
+    ["哈哈","hāhā","ha ha"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["锻炼","duànliàn","rèn luyện"],
+    ["了","le","(đã)"],
+    ["身体","shēntǐ","cơ thể"],
+    ["，"],
+    ["还","hái","còn"],
+    ["照","zhào","chụp"],
+    ["了","le","(đã)"],
+    ["三","sān","ba"],
+    ["张","zhāng","tấm"],
+    ["照片","zhàopiàn","ảnh"],
+    ["。"],
+    ["回家","huí jiā","về nhà"],
+    ["后","hòu","sau khi"],
+    ["发","fā","gửi"],
+    ["给","gěi","cho"],
+    ["我","wǒ","mình"],
+    ["吧","ba","nhé"],
+    ["！"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người định làm gì khi đi leo núi?",
+   "choices": [
+    "Học hát",
+    "Mua giày",
+    "Xem phim",
+    "Chụp ảnh"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh khuyên Lý Na mang gì vì trên núi lạnh?",
+   "choices": [
+    "Áo khoác dài",
+    "Ô",
+    "Mũ bơi",
+    "Chăn"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Con vật nào chạy đến?",
+   "choices": [
+    "Một con mèo",
+    "Một con chim",
+    "Một chú chó nhỏ",
+    "Một con ngựa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh cho Lý Na xem bao nhiêu tấm ảnh vừa chụp?",
+   "choices": [
+    "Hai tấm",
+    "Ba tấm",
+    "Bốn tấm",
+    "Năm tấm"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "形容词＋得很",
+   "vi": "… lắm, rất…; bổ ngữ nhấn mạnh mức độ cao.",
+   "line": 2
+  },
+  {
+   "zh": "量词重叠＋都……",
+   "vi": "Lặp lượng từ để chỉ tất cả từng đơn vị, như 张张都… = tấm nào cũng…",
+   "line": 6
+  },
+  {
+   "zh": "处所＋动词＋来／去＋了＋数量＋名词",
+   "vi": "Câu tồn hiện: nêu nơi chốn trước rồi nói người/vật xuất hiện ở đó, như 前面跑来了一只小狗.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "天气好了，阮明和李娜去爬{山}。李娜对拍照很{感兴趣}，但觉得自己的{水平}不高。路上一只小狗跑来，在{树}下停了。阮明给小狗照了三张照片，张张都很可爱。两个人{锻炼}了身体，还照了照片。",
+  "vi": "Trời đẹp lên, Minh và Lý Na đi leo núi. Lý Na rất thích chụp ảnh nhưng thấy kỹ năng của mình chưa tốt. Trên đường có một chú chó chạy đến và dừng dưới gốc cây. Minh chụp cho nó ba tấm ảnh, tấm nào cũng dễ thương. Hai người vừa vận động vừa chụp được ảnh."
+ }
+}

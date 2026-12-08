@@ -1,0 +1,761 @@
+{
+ "id": "q3-10",
+ "scene": "Sau giờ học, Minh mượn ghi chép của Lý Na để ôn lại hai câu chưa hiểu.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你的笔记能借我看看吗？我想复习今天的课。",
+   "py": "Nǐ de bǐjì néng jiè wǒ kànkan ma? Wǒ xiǎng fùxí jīntiān de kè.",
+   "vi": "Bạn cho mình mượn ghi chép xem một chút được không? Mình muốn ôn lại bài hôm nay.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "笔记",
+     "bǐjì",
+     "ghi chép"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "借",
+     "jiè",
+     "mượn"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "复习",
+     "fùxí",
+     "ôn tập"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "课",
+     "kè",
+     "bài học; giờ học"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然可以。老师的要求都在第一页，你先把这页看一遍。",
+   "py": "Dāngrán kěyǐ. Lǎoshī de yāoqiú dōu zài dì yī yè, nǐ xiān bǎ zhè yè kàn yí biàn.",
+   "vi": "Tất nhiên rồi. Yêu cầu của cô đều ở trang đầu, bạn đọc qua trang này một lượt trước nhé.",
+   "tokens": [
+    [
+     "当然",
+     "dāngrán",
+     "tất nhiên"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "。"
+    ],
+    [
+     "老师",
+     "lǎoshī",
+     "thầy cô"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "要求",
+     "yāoqiú",
+     "yêu cầu"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "第",
+     "dì",
+     "thứ (số thứ tự)"
+    ],
+    [
+     "一",
+     "yī",
+     "một"
+    ],
+    [
+     "页",
+     "yè",
+     "trang"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "页",
+     "yè",
+     "trang"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "遍",
+     "biàn",
+     "lượt; lần từ đầu đến cuối"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这两个句子我还不明白。你能再讲一遍吗？",
+   "py": "Zhè liǎng ge jùzi wǒ hái bù míngbai. Nǐ néng zài jiǎng yí biàn ma?",
+   "vi": "Hai câu này mình vẫn chưa hiểu. Bạn giải thích lại một lượt được không?",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "句子",
+     "jùzi",
+     "câu"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "明白",
+     "míngbai",
+     "hiểu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "讲",
+     "jiǎng",
+     "giảng; giải thích"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "遍",
+     "biàn",
+     "lượt; lần từ đầu đến cuối"
+    ],
+    [
+     "吗",
+     "ma",
+     "không (hỏi)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "行，我把句子写在黑板上，你看得更清楚。",
+   "py": "Xíng, wǒ bǎ jùzi xiě zài hēibǎn shang, nǐ kàn de gèng qīngchu.",
+   "vi": "Được, mình viết câu lên bảng cho bạn nhìn rõ hơn.",
+   "tokens": [
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "句子",
+     "jùzi",
+     "câu"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "黑板",
+     "hēibǎn",
+     "bảng đen"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "得",
+     "de",
+     "trợ từ bổ ngữ"
+    ],
+    [
+     "更",
+     "gèng",
+     "hơn"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "现在我明白了！刚才是我没认真听。",
+   "py": "Xiànzài wǒ míngbai le! Gāngcái shì wǒ méi rènzhēn tīng.",
+   "vi": "Giờ mình hiểu rồi! Vừa nãy là do mình chưa chăm chú nghe.",
+   "tokens": [
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "明白",
+     "míngbai",
+     "hiểu"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "刚才",
+     "gāngcái",
+     "vừa nãy"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "没",
+     "méi",
+     "không; chưa"
+    ],
+    [
+     "认真",
+     "rènzhēn",
+     "chăm chú"
+    ],
+    [
+     "听",
+     "tīng",
+     "nghe"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你先把这两句读一遍，再把作业写完。",
+   "py": "Nǐ xiān bǎ zhè liǎng jù dú yí biàn, zài bǎ zuòyè xiě wán.",
+   "vi": "Bạn đọc hai câu này một lượt trước, rồi làm xong bài tập nhé.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "句",
+     "jù",
+     "câu (lượng từ)"
+    ],
+    [
+     "读",
+     "dú",
+     "đọc"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "遍",
+     "biàn",
+     "lượt; lần từ đầu đến cuối"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "作业",
+     "zuòyè",
+     "bài tập"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。写完以后，我把笔记还给你。",
+   "py": "Hǎo. Xiě wán yǐhòu, wǒ bǎ bǐjì huán gěi nǐ.",
+   "vi": "Được. Viết xong mình trả lại ghi chép cho bạn.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt; được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đưa tân ngữ lên trước động từ"
+    ],
+    [
+     "笔记",
+     "bǐjì",
+     "ghi chép"
+    ],
+    [
+     "还",
+     "huán",
+     "trả lại"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不着急，明天给我就行。每天这样练习，能提高你的汉语水平。",
+   "py": "Bù zháojí, míngtiān gěi wǒ jiù xíng. Měitiān zhèyàng liànxí, néng tígāo nǐ de Hànyǔ shuǐpíng.",
+   "vi": "Không vội đâu, mai đưa mình cũng được. Luyện tập thế này mỗi ngày sẽ nâng cao trình độ tiếng Trung của bạn.",
+   "tokens": [
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "着急",
+     "zháojí",
+     "sốt ruột"
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì; ngay"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "每天",
+     "měitiān",
+     "mỗi ngày"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "练习",
+     "liànxí",
+     "luyện tập"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "提高",
+     "tígāo",
+     "nâng cao"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "汉语",
+     "Hànyǔ",
+     "tiếng Trung"
+    ],
+    [
+     "水平",
+     "shuǐpíng",
+     "trình độ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh mượn ghi chép để làm gì?",
+   "choices": [
+    "Chuẩn bị đi du lịch",
+    "Ôn lại bài hôm nay",
+    "Ghi số điện thoại",
+    "Đọc tin tức"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Yêu cầu của cô nằm ở đâu?",
+   "choices": [
+    "Trang cuối",
+    "Trên điện thoại",
+    "Trong thư điện tử",
+    "Trang đầu của ghi chép"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lý Na viết hai câu ở đâu?",
+   "choices": [
+    "Trên bảng đen",
+    "Trên bàn",
+    "Trong sách của cô",
+    "Trên cửa"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Lý Na nói Minh có thể trả ghi chép khi nào?",
+   "choices": [
+    "Ngay lập tức",
+    "Tối thứ bảy",
+    "Ngày mai",
+    "Tuần sau"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "把……看一遍",
+   "vi": "Câu 把 (1): nêu đối tượng rồi nói rõ hành động được thực hiện bao nhiêu lần.",
+   "line": 1
+  },
+  {
+   "zh": "把……写完",
+   "vi": "Câu 把 (1): bổ ngữ 完 cho biết đã làm xong việc với đối tượng.",
+   "line": 5
+  },
+  {
+   "zh": "把……写在……",
+   "vi": "Câu 把 (2): nói đối tượng được viết hoặc đặt ở đâu.",
+   "line": 3
+  },
+  {
+   "zh": "把……还给……",
+   "vi": "Câu 把 (2): nói đối tượng được chuyển hoặc trả cho ai.",
+   "line": 6
+  }
+ ],
+ "retell": {
+  "zh": "阮明借李娜的{笔记}来{复习}。老师的{要求}在第一页。阮明有两个句子不明白，李娜把句子写在{黑板}上。他看清楚以后，准备读句子、写{作业}，明天再还笔记。",
+  "vi": "Minh mượn ghi chép của Lý Na để ôn tập. Yêu cầu của cô ở trang đầu. Có hai câu Minh chưa hiểu nên Lý Na viết lên bảng. Sau khi nhìn rõ, Minh định đọc câu, làm bài tập và hôm sau trả ghi chép."
+ }
+}

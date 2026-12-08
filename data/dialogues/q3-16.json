@@ -1,0 +1,950 @@
+{
+ "id": "q3-16",
+ "scene": "Minh xem video Trương Hạo quay ở vườn thú. Hai người nói về thói quen và kích thước của hai chú gấu trúc.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你在看关于什么动物的视频？这只黑白的真可爱。",
+   "py": "Nǐ zài kàn guānyú shénme dòngwù de shìpín? Zhè zhī hēibái de zhēn kě'ài.",
+   "vi": "Bạn đang xem video về con vật gì thế? Con có màu đen trắng này đáng yêu thật.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "在",
+     "zài",
+     "ở; đang"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "关于",
+     "guānyú",
+     "về"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "动物",
+     "dòngwù",
+     "động vật"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "视频",
+     "shìpín",
+     "video"
+    ],
+    [
+     "？"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "只",
+     "zhī",
+     "con (lượng từ)"
+    ],
+    [
+     "黑白",
+     "hēibái",
+     "đen trắng"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "可爱",
+     "kě'ài",
+     "đáng yêu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是大熊猫。我周末拍的，你看，它一会儿吃竹子，一会儿玩球。",
+   "py": "Shì dàxióngmāo. Wǒ zhōumò pāi de, nǐ kàn, tā yíhuìr chī zhúzi, yíhuìr wán qiú.",
+   "vi": "Là gấu trúc lớn. Mình quay hồi cuối tuần đấy; bạn xem, nó lúc thì ăn trúc, lúc thì chơi bóng.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "大熊猫",
+     "dàxióngmāo",
+     "gấu trúc lớn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần"
+    ],
+    [
+     "拍",
+     "pāi",
+     "quay; chụp"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "bạn"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "lúc; một lát"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "竹子",
+     "zhúzi",
+     "tre; trúc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "lúc; một lát"
+    ],
+    [
+     "玩",
+     "wán",
+     "chơi"
+    ],
+    [
+     "球",
+     "qiú",
+     "bóng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "旁边那只没有它那么大，脚也小多了。",
+   "py": "Pángbiān nà zhī méiyǒu tā nàme dà, jiǎo yě xiǎo duō le.",
+   "vi": "Con bên cạnh không to bằng nó, bàn chân cũng nhỏ hơn nhiều.",
+   "tokens": [
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "只",
+     "zhī",
+     "con (lượng từ)"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có; chưa"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "那么",
+     "nàme",
+     "như thế"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "脚",
+     "jiǎo",
+     "bàn chân"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那只还很小，身边的工作人员正在照顾它。",
+   "py": "Nà zhī hái hěn xiǎo, shēnbiān de gōngzuò rényuán zhèngzài zhàogù tā.",
+   "vi": "Con đó còn nhỏ lắm, nhân viên bên cạnh đang chăm sóc nó.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "đó; vậy"
+    ],
+    [
+     "只",
+     "zhī",
+     "con (lượng từ)"
+    ],
+    [
+     "还",
+     "hái",
+     "còn; vẫn"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "身边",
+     "shēnbiān",
+     "bên cạnh"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "工作人员",
+     "gōngzuò rényuán",
+     "nhân viên"
+    ],
+    [
+     "正在",
+     "zhèngzài",
+     "đang"
+    ],
+    [
+     "照顾",
+     "zhàogù",
+     "chăm sóc"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我认得这个地方，上次去的时候只看见一只。",
+   "py": "Wǒ rènde zhè ge dìfang, shàngcì qù de shíhou zhǐ kànjiàn yì zhī.",
+   "vi": "Mình nhận ra chỗ này, lần trước đến mình chỉ thấy một con.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "认得",
+     "rènde",
+     "nhận ra"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "nơi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "上次",
+     "shàngcì",
+     "lần trước"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "看见",
+     "kànjiàn",
+     "nhìn thấy"
+    ],
+    [
+     "一",
+     "yì",
+     "một"
+    ],
+    [
+     "只",
+     "zhī",
+     "con (lượng từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "一般来说，早点去人比较少，能多看一会儿。",
+   "py": "Yìbān láishuō, zǎodiǎn qù rén bǐjiào shǎo, néng duō kàn yíhuìr.",
+   "vi": "Nói chung, đi sớm sẽ ít người hơn, có thể ngắm lâu hơn một chút.",
+   "tokens": [
+    [
+     "一般来说",
+     "yìbān láishuō",
+     "nói chung"
+    ],
+    [
+     "，"
+    ],
+    [
+     "早点",
+     "zǎodiǎn",
+     "sớm hơn một chút"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "比较",
+     "bǐjiào",
+     "khá; tương đối"
+    ],
+    [
+     "少",
+     "shǎo",
+     "ít"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "lúc; một lát"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这两只和照片里的一样可爱。大的比小的重多少？",
+   "py": "Zhè liǎng zhī hé zhàopiàn lǐ de yíyàng kě'ài. Dà de bǐ xiǎo de zhòng duōshao?",
+   "vi": "Hai con này đáng yêu như trong ảnh. Con lớn nặng hơn con nhỏ bao nhiêu?",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "只",
+     "zhī",
+     "con (lượng từ)"
+    ],
+    [
+     "和",
+     "hé",
+     "và; với"
+    ],
+    [
+     "照片",
+     "zhàopiàn",
+     "ảnh"
+    ],
+    [
+     "里",
+     "lǐ",
+     "trong"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "giống nhau"
+    ],
+    [
+     "可爱",
+     "kě'ài",
+     "đáng yêu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "重",
+     "zhòng",
+     "nặng"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "旁边的介绍上写着，大的六十公斤，小的三十公斤。大的比小的重一倍。",
+   "py": "Pángbiān de jièshào shang xiězhe, dà de liùshí gōngjīn, xiǎo de sānshí gōngjīn. Dà de bǐ xiǎo de zhòng yí bèi.",
+   "vi": "Phần giới thiệu bên cạnh ghi con lớn nặng sáu mươi cân, con nhỏ ba mươi cân. Con lớn nặng gấp đôi con nhỏ.",
+   "tokens": [
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "介绍",
+     "jièshào",
+     "phần giới thiệu"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "写着",
+     "xiězhe",
+     "có viết"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "六十",
+     "liùshí",
+     "sáu mươi"
+    ],
+    [
+     "公斤",
+     "gōngjīn",
+     "kilôgam"
+    ],
+    [
+     "，"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "三十",
+     "sānshí",
+     "ba mươi"
+    ],
+    [
+     "公斤",
+     "gōngjīn",
+     "kilôgam"
+    ],
+    [
+     "。"
+    ],
+    [
+     "大",
+     "dà",
+     "to; lớn"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "重",
+     "zhòng",
+     "nặng"
+    ],
+    [
+     "一",
+     "yí",
+     "một"
+    ],
+    [
+     "倍",
+     "bèi",
+     "lần (gấp)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "真有意思！我以前不太了解这种动物，现在越来越喜爱它们了。",
+   "py": "Zhēn yǒu yìsi! Wǒ yǐqián bú tài liǎojiě zhè zhǒng dòngwù, xiànzài yuè lái yuè xǐ'ài tāmen le.",
+   "vi": "Thú vị thật! Trước đây mình chưa hiểu lắm về loài vật này, giờ ngày càng thích chúng.",
+   "tokens": [
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "有意思",
+     "yǒu yìsi",
+     "thú vị"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "trước đây"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "了解",
+     "liǎojiě",
+     "hiểu biết"
+    ],
+    [
+     "这",
+     "zhè",
+     "này; đây"
+    ],
+    [
+     "种",
+     "zhǒng",
+     "loại"
+    ],
+    [
+     "动物",
+     "dòngwù",
+     "động vật"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "越来越",
+     "yuè lái yuè",
+     "ngày càng"
+    ],
+    [
+     "喜爱",
+     "xǐ'ài",
+     "yêu thích"
+    ],
+    [
+     "它们",
+     "tāmen",
+     "chúng"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下个周末我们再去吧，也看看别的动物。",
+   "py": "Xià ge zhōumò wǒmen zài qù ba, yě kànkan bié de dòngwù.",
+   "vi": "Cuối tuần sau chúng mình lại đi nhé, xem cả các con vật khác nữa.",
+   "tokens": [
+    [
+     "下",
+     "xià",
+     "xuống; tiếp theo"
+    ],
+    [
+     "个",
+     "ge",
+     "cái; người (lượng từ)"
+    ],
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng mình"
+    ],
+    [
+     "再",
+     "zài",
+     "lại; rồi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "别",
+     "bié",
+     "khác"
+    ],
+    [
+     "的",
+     "de",
+     "của; trợ từ bổ nghĩa"
+    ],
+    [
+     "动物",
+     "dòngwù",
+     "động vật"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Trương Hạo quay video về con vật nào?",
+   "choices": [
+    "Mèo",
+    "Chó",
+    "Hổ",
+    "Gấu trúc lớn"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Con gấu trúc trong video luân phiên làm gì?",
+   "choices": [
+    "Ngủ và chạy",
+    "Uống nước và ngủ",
+    "Ăn trúc và chơi bóng",
+    "Leo cây và bơi"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Con nhỏ nặng bao nhiêu theo phần giới thiệu?",
+   "choices": [
+    "Sáu mươi cân",
+    "Ba mươi cân",
+    "Hai mươi cân",
+    "Chín mươi cân"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo rủ Minh đi vườn thú khi nào?",
+   "choices": [
+    "Cuối tuần sau",
+    "Sáng mai",
+    "Chiều nay",
+    "Tháng sau"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "一会儿……一会儿……",
+   "vi": "Các hành động hoặc trạng thái thay đổi luân phiên trong thời gian ngắn.",
+   "line": 1
+  },
+  {
+   "zh": "关于……的……",
+   "vi": "关于 giới thiệu chủ đề mà video hoặc nội dung đề cập đến.",
+   "line": 0
+  },
+  {
+   "zh": "一般来说，……",
+   "vi": "Đưa ra nhận xét có tính khái quát, thường đúng trong nhiều trường hợp.",
+   "line": 5
+  },
+  {
+   "zh": "A没有B那么……",
+   "vi": "Câu so sánh (11): A không đạt mức độ của B.",
+   "line": 2
+  },
+  {
+   "zh": "A和B一样……",
+   "vi": "Câu so sánh (11): hai đối tượng có mức độ ngang nhau.",
+   "line": 6
+  },
+  {
+   "zh": "A比B＋形容词＋数量补语",
+   "vi": "Câu so sánh (11): nêu mức chênh lệch; 重一倍 ở đây là nặng gấp đôi.",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明看张浩拍的{动物}视频。大熊猫一会儿吃{竹子}，一会儿玩球，小的{身边}有人{照顾}它。大的六十公斤，小的三十公斤。阮明越来越喜欢它们，张浩请他下个{周末}一起去看。",
+  "vi": "Minh xem video động vật Trương Hạo quay. Gấu trúc lúc ăn trúc, lúc chơi bóng; con nhỏ có người ở bên chăm sóc. Con lớn nặng sáu mươi cân, con nhỏ ba mươi cân. Minh ngày càng thích chúng, Trương Hạo rủ Minh cuối tuần sau cùng đi xem."
+ }
+}

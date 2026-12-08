@@ -1,0 +1,268 @@
+{
+ "id": "q3-2",
+ "scene": "Đi bộ đã lâu, Minh ghé quán mì ăn trước trong lúc chờ bạn đến. Minh nhờ phục vụ chuẩn bị thêm dụng cụ ăn cho bạn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "服务员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "今天走了很多路，现在又饿又渴。能看看菜单吗？",
+   "py": "Jīntiān zǒu le hěn duō lù, xiànzài yòu è yòu kě. Néng kànkan càidān ma?",
+   "vi": "Hôm nay tôi đi bộ nhiều, giờ vừa đói vừa khát. Cho tôi xem thực đơn được không?",
+   "tokens": [
+    ["今天","jīntiān","hôm nay"],
+    ["走","zǒu","đi bộ"],
+    ["了","le","(đã)"],
+    ["很多","hěn duō","rất nhiều"],
+    ["路","lù","đường"],
+    ["，"],
+    ["现在","xiànzài","bây giờ"],
+    ["又","yòu","vừa"],
+    ["饿","è","đói"],
+    ["又","yòu","vừa"],
+    ["渴","kě","khát"],
+    ["。"],
+    ["能","néng","có thể"],
+    ["看看","kànkan","xem thử"],
+    ["菜单","càidān","thực đơn"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "请坐。您想吃什么就点什么，面和饺子都有。",
+   "py": "Qǐng zuò. Nín xiǎng chī shénme jiù diǎn shénme, miàn hé jiǎozi dōu yǒu.",
+   "vi": "Mời anh ngồi. Anh muốn ăn gì cứ gọi món đó, có cả mì và sủi cảo.",
+   "tokens": [
+    ["请","qǐng","mời"],
+    ["坐","zuò","ngồi"],
+    ["。"],
+    ["您","nín","anh"],
+    ["想","xiǎng","muốn"],
+    ["吃","chī","ăn"],
+    ["什么","shénme","gì"],
+    ["就","jiù","thì"],
+    ["点","diǎn","gọi món"],
+    ["什么","shénme","món đó"],
+    ["，"],
+    ["面","miàn","mì"],
+    ["和","hé","và"],
+    ["饺子","jiǎozi","sủi cảo"],
+    ["都","dōu","đều"],
+    ["有","yǒu","có"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我要一碗鸡肉面，再来一杯热水。",
+   "py": "Wǒ yào yì wǎn jīròu miàn, zài lái yì bēi rèshuǐ.",
+   "vi": "Cho tôi một bát mì gà và một cốc nước nóng.",
+   "tokens": [
+    ["我","wǒ","tôi"],
+    ["要","yào","muốn lấy"],
+    ["一","yì","một"],
+    ["碗","wǎn","bát"],
+    ["鸡肉","jīròu","thịt gà"],
+    ["面","miàn","mì"],
+    ["，"],
+    ["再","zài","thêm"],
+    ["来","lái","cho"],
+    ["一","yì","một"],
+    ["杯","bēi","cốc"],
+    ["热水","rèshuǐ","nước nóng"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的。筷子在桌上，您还需要勺子吗？",
+   "py": "Hǎo de. Kuàizi zài zhuō shang, nín hái xūyào sháozi ma?",
+   "vi": "Vâng. Đũa ở trên bàn, anh có cần thìa nữa không?",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["的","de","ạ"],
+    ["。"],
+    ["筷子","kuàizi","đũa"],
+    ["在","zài","ở"],
+    ["桌","zhuō","bàn"],
+    ["上","shang","trên"],
+    ["，"],
+    ["您","nín","anh"],
+    ["还","hái","còn"],
+    ["需要","xūyào","cần"],
+    ["勺子","sháozi","thìa"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "要一个勺子。我的朋友还没到，请再拿一双筷子。",
+   "py": "Yào yí ge sháozi. Wǒ de péngyou hái méi dào, qǐng zài ná yì shuāng kuàizi.",
+   "vi": "Cho tôi một cái thìa. Bạn tôi chưa đến, lấy thêm giúp tôi một đôi đũa nhé.",
+   "tokens": [
+    ["要","yào","cần"],
+    ["一","yí","một"],
+    ["个","ge","cái"],
+    ["勺子","sháozi","thìa"],
+    ["。"],
+    ["我","wǒ","tôi"],
+    ["的","de","của"],
+    ["朋友","péngyou","bạn"],
+    ["还","hái","vẫn"],
+    ["没","méi","chưa"],
+    ["到","dào","đến"],
+    ["，"],
+    ["请","qǐng","xin"],
+    ["再","zài","thêm"],
+    ["拿","ná","lấy"],
+    ["一","yì","một"],
+    ["双","shuāng","đôi"],
+    ["筷子","kuàizi","đũa"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题，我马上拿。要先给您上面吗？",
+   "py": "Méi wèntí, wǒ mǎshàng ná. Yào xiān gěi nín shàng miàn ma?",
+   "vi": "Được ạ, tôi lấy ngay. Có mang mì lên cho anh trước không?",
+   "tokens": [
+    ["没","méi","không"],
+    ["问题","wèntí","vấn đề"],
+    ["，"],
+    ["我","wǒ","tôi"],
+    ["马上","mǎshàng","ngay"],
+    ["拿","ná","lấy"],
+    ["。"],
+    ["要","yào","muốn"],
+    ["先","xiān","trước"],
+    ["给","gěi","cho"],
+    ["您","nín","anh"],
+    ["上","shàng","mang lên"],
+    ["面","miàn","mì"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，先上我的吧。朋友来了再选，他不喝饮料。",
+   "py": "Hǎo, xiān shàng wǒ de ba. Péngyou lái le zài xuǎn, tā bù hē yǐnliào.",
+   "vi": "Được, mang phần của tôi lên trước nhé. Bạn tôi đến rồi mới chọn món, bạn ấy không uống đồ uống.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["，"],
+    ["先","xiān","trước"],
+    ["上","shàng","mang lên"],
+    ["我","wǒ","tôi"],
+    ["的","de","phần của"],
+    ["吧","ba","nhé"],
+    ["。"],
+    ["朋友","péngyou","bạn"],
+    ["来","lái","đến"],
+    ["了","le","(sau khi)"],
+    ["再","zài","rồi mới"],
+    ["选","xuǎn","chọn"],
+    ["，"],
+    ["他","tā","bạn ấy"],
+    ["不","bù","không"],
+    ["喝","hē","uống"],
+    ["饮料","yǐnliào","đồ uống"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "行。热水不用钱，他来了我再给他拿菜单。",
+   "py": "Xíng. Rèshuǐ búyòng qián, tā lái le wǒ zài gěi tā ná càidān.",
+   "vi": "Vâng. Nước nóng không mất tiền, khi bạn anh đến tôi sẽ mang thực đơn cho.",
+   "tokens": [
+    ["行","xíng","được"],
+    ["。"],
+    ["热水","rèshuǐ","nước nóng"],
+    ["不用","búyòng","không cần"],
+    ["钱","qián","tiền"],
+    ["，"],
+    ["他","tā","bạn ấy"],
+    ["来","lái","đến"],
+    ["了","le","(sau khi)"],
+    ["我","wǒ","tôi"],
+    ["再","zài","sẽ"],
+    ["给","gěi","cho"],
+    ["他","tā","bạn ấy"],
+    ["拿","ná","mang"],
+    ["菜单","càidān","thực đơn"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh vừa đói vừa khát?",
+   "choices": [
+    "Vừa đi bơi",
+    "Vừa ngủ dậy",
+    "Đã đi bộ nhiều",
+    "Vừa ăn món cay"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh gọi món gì?",
+   "choices": [
+    "Một bát mì gà",
+    "Một đĩa sủi cảo",
+    "Một bát cơm",
+    "Hai bát mì bò"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Minh xin thêm gì để chuẩn bị cho bạn?",
+   "choices": [
+    "Một cốc nước lạnh",
+    "Một bát cơm",
+    "Một chiếc ghế",
+    "Một đôi đũa"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Phục vụ nói gì về nước nóng?",
+   "choices": [
+    "Phải đợi bạn đến mới có",
+    "Không mất tiền",
+    "Mỗi cốc hai tệ",
+    "Quán đã hết"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "又＋形容词＋又＋形容词",
+   "vi": "Vừa… vừa…; nêu hai đặc điểm cùng tồn tại.",
+   "line": 0
+  },
+  {
+   "zh": "想……什么，就……什么",
+   "vi": "Muốn… gì thì… thứ đó; hai 什么 cùng chỉ một đối tượng, không dùng để hỏi.",
+   "line": 1
+  }
+ ],
+ "retell": {
+  "zh": "阮明走了很多路，又饿又渴。他看了{菜单}，点了一{碗}鸡肉面和一杯热水。他要了一个{勺子}，还请服务员为朋友再拿一双{筷子}。他的朋友来了再选菜，不喝{饮料}。热水不用钱。",
+  "vi": "Đi bộ nhiều nên Minh vừa đói vừa khát. Xem thực đơn xong, Minh gọi một bát mì gà và một cốc nước nóng. Minh xin một cái thìa và nhờ phục vụ lấy thêm một đôi đũa cho bạn. Bạn đến rồi mới chọn món và không uống đồ uống. Nước nóng không mất tiền."
+ }
+}

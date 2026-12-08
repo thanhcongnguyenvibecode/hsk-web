@@ -1,0 +1,277 @@
+{
+ "id": "q3-8",
+ "scene": "Lý Na vừa xuất viện sau một đợt sốt. Minh đến nhà thăm, hỏi tình hình và giúp bạn chuẩn bị bữa ăn.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "李娜，听说你出院了。我来看看你，现在感觉怎么样？",
+   "py": "Lǐ Nà, tīngshuō nǐ chūyuàn le. Wǒ lái kànkan nǐ, xiànzài gǎnjué zěnmeyàng?",
+   "vi": "Lý Na, nghe nói cậu xuất viện rồi. Mình đến thăm cậu, giờ cậu thấy thế nào?",
+   "tokens": [
+    ["李娜","Lǐ Nà","Lý Na"],
+    ["，"],
+    ["听说","tīngshuō","nghe nói"],
+    ["你","nǐ","cậu"],
+    ["出院","chūyuàn","xuất viện"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["来","lái","đến"],
+    ["看看","kànkan","thăm"],
+    ["你","nǐ","cậu"],
+    ["，"],
+    ["现在","xiànzài","bây giờ"],
+    ["感觉","gǎnjué","cảm thấy"],
+    ["怎么样","zěnmeyàng","thế nào"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好多了。我这次住了三天院，今天才回家。",
+   "py": "Hǎo duō le. Wǒ zhècì zhù le sān tiān yuàn, jīntiān cái huí jiā.",
+   "vi": "Đỡ nhiều rồi. Lần này mình nằm viện ba ngày, hôm nay mới về nhà.",
+   "tokens": [
+    ["好","hǎo","khỏe"],
+    ["多","duō","hơn nhiều"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["这次","zhècì","lần này"],
+    ["住","zhù","nằm"],
+    ["了","le","(đã)"],
+    ["三","sān","ba"],
+    ["天","tiān","ngày"],
+    ["院","yuàn","viện"],
+    ["，"],
+    ["今天","jīntiān","hôm nay"],
+    ["才","cái","mới"],
+    ["回家","huí jiā","về nhà"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你最近不是常去体育馆吗？怎么突然住院了？",
+   "py": "Nǐ zuìjìn bú shì cháng qù tǐyùguǎn ma? Zěnme tūrán zhùyuàn le?",
+   "vi": "Gần đây cậu vẫn hay đến nhà thi đấu mà? Sao lại đột nhiên phải nằm viện?",
+   "tokens": [
+    ["你","nǐ","cậu"],
+    ["最近","zuìjìn","gần đây"],
+    ["不","bú","chẳng"],
+    ["是","shì","phải là"],
+    ["常","cháng","thường"],
+    ["去","qù","đi"],
+    ["体育馆","tǐyùguǎn","nhà thi đấu"],
+    ["吗","ma","sao (hỏi)"],
+    ["？"],
+    ["怎么","zěnme","sao lại"],
+    ["突然","tūrán","đột nhiên"],
+    ["住院","zhùyuàn","nằm viện"],
+    ["了","le","rồi"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那天打完羽毛球，晚上就发起烧来了。后来烧得很高，家人送我去了医院。",
+   "py": "Nà tiān dǎ wán yǔmáoqiú, wǎnshang jiù fā qǐ shāo lái le. Hòulái shāo de hěn gāo, jiārén sòng wǒ qù le yīyuàn.",
+   "vi": "Hôm đó chơi cầu lông xong, đến tối mình bắt đầu sốt. Sau đó sốt cao nên người nhà đưa mình đến bệnh viện.",
+   "tokens": [
+    ["那","nà","đó"],
+    ["天","tiān","ngày"],
+    ["打","dǎ","chơi"],
+    ["完","wán","xong"],
+    ["羽毛球","yǔmáoqiú","cầu lông"],
+    ["，"],
+    ["晚上","wǎnshang","buổi tối"],
+    ["就","jiù","liền"],
+    ["发","fā","phát"],
+    ["起","qǐ","bắt đầu"],
+    ["烧","shāo","sốt"],
+    ["来","lái","(bắt đầu trạng thái)"],
+    ["了","le","rồi"],
+    ["。"],
+    ["后来","hòulái","sau đó"],
+    ["烧","shāo","sốt"],
+    ["得","de","đến mức"],
+    ["很","hěn","rất"],
+    ["高","gāo","cao"],
+    ["，"],
+    ["家人","jiārén","người nhà"],
+    ["送","sòng","đưa"],
+    ["我","wǒ","mình"],
+    ["去","qù","đi"],
+    ["了","le","(đã)"],
+    ["医院","yīyuàn","bệnh viện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "真让人担心。现在还发烧吗？",
+   "py": "Zhēn ràng rén dānxīn. Xiànzài hái fāshāo ma?",
+   "vi": "Lo thật đấy. Bây giờ cậu còn sốt không?",
+   "tokens": [
+    ["真","zhēn","thật"],
+    ["让","ràng","khiến"],
+    ["人","rén","người ta"],
+    ["担心","dānxīn","lo lắng"],
+    ["。"],
+    ["现在","xiànzài","bây giờ"],
+    ["还","hái","còn"],
+    ["发烧","fāshāo","sốt"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不烧了。医生说先在家休息。我已经休息了两个小时了。",
+   "py": "Bù shāo le. Yīshēng shuō xiān zài jiā xiūxi. Wǒ yǐjīng xiūxi le liǎng ge xiǎoshí le.",
+   "vi": "Hết sốt rồi. Bác sĩ bảo mình nghỉ ở nhà trước. Mình đã nghỉ được hai tiếng rồi.",
+   "tokens": [
+    ["不","bù","không"],
+    ["烧","shāo","sốt"],
+    ["了","le","nữa"],
+    ["。"],
+    ["医生","yīshēng","bác sĩ"],
+    ["说","shuō","nói"],
+    ["先","xiān","trước"],
+    ["在","zài","ở"],
+    ["家","jiā","nhà"],
+    ["休息","xiūxi","nghỉ ngơi"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["已经","yǐjīng","đã"],
+    ["休息","xiūxi","nghỉ ngơi"],
+    ["了","le","(đã)"],
+    ["两","liǎng","hai"],
+    ["个","ge","(lượng từ)"],
+    ["小时","xiǎoshí","tiếng"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那你别起来，我帮你做点儿饭。以后要注意身体。",
+   "py": "Nà nǐ bié qǐlai, wǒ bāng nǐ zuò diǎnr fàn. Yǐhòu yào zhùyì shēntǐ.",
+   "vi": "Vậy cậu đừng dậy, mình nấu chút gì cho cậu ăn. Sau này chú ý sức khỏe nhé.",
+   "tokens": [
+    ["那","nà","vậy thì"],
+    ["你","nǐ","cậu"],
+    ["别","bié","đừng"],
+    ["起来","qǐlai","dậy"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["帮","bāng","giúp"],
+    ["你","nǐ","cậu"],
+    ["做","zuò","nấu"],
+    ["点儿","diǎnr","một chút"],
+    ["饭","fàn","cơm"],
+    ["。"],
+    ["以后","yǐhòu","sau này"],
+    ["要","yào","cần"],
+    ["注意","zhùyì","chú ý"],
+    ["身体","shēntǐ","sức khỏe"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "谢谢你关心我。你来了，我开心起来了。",
+   "py": "Xièxie nǐ guānxīn wǒ. Nǐ lái le, wǒ kāixīn qǐlai le.",
+   "vi": "Cảm ơn cậu quan tâm đến mình. Có cậu đến, mình vui lên rồi.",
+   "tokens": [
+    ["谢谢","xièxie","cảm ơn"],
+    ["你","nǐ","cậu"],
+    ["关心","guānxīn","quan tâm"],
+    ["我","wǒ","mình"],
+    ["。"],
+    ["你","nǐ","cậu"],
+    ["来","lái","đến"],
+    ["了","le","rồi"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["开心","kāixīn","vui vẻ"],
+    ["起来","qǐlai","lên"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lý Na đã nằm viện bao lâu?",
+   "choices": [
+    "Ba ngày",
+    "Một ngày",
+    "Một tuần",
+    "Hai tuần"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hôm bắt đầu sốt, trước đó Lý Na chơi môn gì?",
+   "choices": [
+    "Bơi",
+    "Tennis",
+    "Cầu lông",
+    "Bóng đá"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Về nhà rồi, Lý Na đã nghỉ được bao lâu?",
+   "choices": [
+    "Nửa tiếng",
+    "Hai tiếng",
+    "Bốn tiếng",
+    "Cả ngày"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh định giúp Lý Na việc gì?",
+   "choices": [
+    "Mua quần áo",
+    "Đăng ký lớp thể thao",
+    "Dọn nhà mới",
+    "Nấu chút đồ ăn"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "动词／形容词＋起来",
+   "vi": "起来 dùng nghĩa mở rộng: bắt đầu hành động hoặc chuyển sang trạng thái mới, như 开心起来.",
+   "line": 7
+  },
+  {
+   "zh": "离合词：动词＋了＋时量＋宾语",
+   "vi": "Từ ly hợp có thể tách để chen thời lượng: 住院 → 住了三天院.",
+   "line": 1
+  },
+  {
+   "zh": "动词＋了＋时量＋了",
+   "vi": "Đã làm… được bao lâu tính đến hiện tại, như 休息了两个小时了.",
+   "line": 5
+  }
+ ],
+ "retell": {
+  "zh": "李娜今天{出院}了。那天她打完{羽毛球}，晚上开始发烧，后来家人送她去了医院。她住了三天院，现在已经不发烧了。阮明很{担心}她，来家里看她，还要帮她做饭。李娜谢谢他的{关心}，也{开心}起来了。",
+  "vi": "Hôm nay Lý Na xuất viện. Hôm trước, sau khi chơi cầu lông, tối đến Lý Na bắt đầu sốt, sau đó người nhà đưa bạn đến bệnh viện. Bạn nằm viện ba ngày, giờ đã hết sốt. Minh lo cho bạn nên đến nhà thăm và giúp nấu cơm. Lý Na cảm ơn sự quan tâm của Minh và vui lên."
+ }
+}

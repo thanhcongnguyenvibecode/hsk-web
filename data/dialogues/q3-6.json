@@ -1,0 +1,263 @@
+{
+ "id": "q3-6",
+ "scene": "Minh và Trương Hạo chuẩn bị đi tàu cao tốc. Hai người kiểm tra đồ mang theo, rồi hẹn nhau cạnh thang máy trong ga để cùng qua cửa soát vé.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "该出发了。我们的高铁十点开，别迟到了。",
+   "py": "Gāi chūfā le. Wǒmen de gāotiě shí diǎn kāi, bié chídào le.",
+   "vi": "Đến lúc xuất phát rồi. Tàu cao tốc của mình chạy lúc mười giờ, đừng đến muộn nhé.",
+   "tokens": [
+    ["该","gāi","đến lúc nên"],
+    ["出发","chūfā","xuất phát"],
+    ["了","le","rồi"],
+    ["。"],
+    ["我们","wǒmen","chúng mình"],
+    ["的","de","của"],
+    ["高铁","gāotiě","tàu cao tốc"],
+    ["十","shí","mười"],
+    ["点","diǎn","giờ"],
+    ["开","kāi","chạy"],
+    ["，"],
+    ["别","bié","đừng"],
+    ["迟到","chídào","đến muộn"],
+    ["了","le","(nhắc nhở)"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不急，我已经叫了车。护照、耳机和充电宝都带了。",
+   "py": "Bù jí, wǒ yǐjīng jiào le chē. Hùzhào, ěrjī hé chōngdiànbǎo dōu dài le.",
+   "vi": "Đừng vội, mình gọi xe rồi. Hộ chiếu, tai nghe và sạc dự phòng đều mang đủ.",
+   "tokens": [
+    ["不","bù","đừng"],
+    ["急","jí","vội"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["已经","yǐjīng","đã"],
+    ["叫","jiào","gọi"],
+    ["了","le","(đã)"],
+    ["车","chē","xe"],
+    ["。"],
+    ["护照","hùzhào","hộ chiếu"],
+    ["、"],
+    ["耳机","ěrjī","tai nghe"],
+    ["和","hé","và"],
+    ["充电宝","chōngdiànbǎo","sạc dự phòng"],
+    ["都","dōu","đều"],
+    ["带","dài","mang"],
+    ["了","le","rồi"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "到车站后，先检查行李，再检票，对吗？",
+   "py": "Dào chēzhàn hòu, xiān jiǎnchá xíngli, zài jiǎnpiào, duì ma?",
+   "vi": "Đến ga thì kiểm tra hành lý trước, rồi mới soát vé, đúng không?",
+   "tokens": [
+    ["到","dào","đến"],
+    ["车站","chēzhàn","nhà ga"],
+    ["后","hòu","sau khi"],
+    ["，"],
+    ["先","xiān","trước"],
+    ["检查","jiǎnchá","kiểm tra"],
+    ["行李","xíngli","hành lý"],
+    ["，"],
+    ["再","zài","rồi"],
+    ["检票","jiǎnpiào","soát vé"],
+    ["，"],
+    ["对","duì","đúng"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。耳机和充电宝分开放，拿的时候方便一点儿。",
+   "py": "Duì. Ěrjī hé chōngdiànbǎo fēnkāi fàng, ná de shíhou fāngbiàn yìdiǎnr.",
+   "vi": "Đúng. Để tai nghe và sạc dự phòng riêng ra, lúc lấy sẽ tiện hơn một chút.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["耳机","ěrjī","tai nghe"],
+    ["和","hé","và"],
+    ["充电宝","chōngdiànbǎo","sạc dự phòng"],
+    ["分开","fēnkāi","riêng ra"],
+    ["放","fàng","để"],
+    ["，"],
+    ["拿","ná","lấy"],
+    ["的","de","(trợ từ)"],
+    ["时候","shíhou","lúc"],
+    ["方便","fāngbiàn","tiện"],
+    ["一点儿","yìdiǎnr","hơn một chút"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "到车站了。这里人真多！如果找不到检票口，我就给你打电话。",
+   "py": "Dào chēzhàn le. Zhèlǐ rén zhēn duō! Rúguǒ zhǎo bu dào jiǎnpiàokǒu, wǒ jiù gěi nǐ dǎ diànhuà.",
+   "vi": "Đến ga rồi. Ở đây đông thật! Nếu không tìm được cửa soát vé, mình sẽ gọi cho cậu.",
+   "tokens": [
+    ["到","dào","đến"],
+    ["车站","chēzhàn","nhà ga"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这里","zhèlǐ","ở đây"],
+    ["人","rén","người"],
+    ["真","zhēn","thật"],
+    ["多","duō","đông"],
+    ["！"],
+    ["如果","rúguǒ","nếu"],
+    ["找","zhǎo","tìm"],
+    ["不","bu","không thể"],
+    ["到","dào","thấy"],
+    ["检票口","jiǎnpiàokǒu","cửa soát vé"],
+    ["，"],
+    ["我","wǒ","mình"],
+    ["就","jiù","thì sẽ"],
+    ["给","gěi","cho"],
+    ["你","nǐ","cậu"],
+    ["打电话","dǎ diànhuà","gọi điện"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。我在电梯旁边等你，我们一起进去。",
+   "py": "Hǎo. Wǒ zài diàntī pángbiān děng nǐ, wǒmen yìqǐ jìnqu.",
+   "vi": "Được. Mình đợi cậu cạnh thang máy, mình cùng vào nhé.",
+   "tokens": [
+    ["好","hǎo","được"],
+    ["。"],
+    ["我","wǒ","mình"],
+    ["在","zài","ở"],
+    ["电梯","diàntī","thang máy"],
+    ["旁边","pángbiān","bên cạnh"],
+    ["等","děng","đợi"],
+    ["你","nǐ","cậu"],
+    ["，"],
+    ["我们","wǒmen","chúng mình"],
+    ["一起","yìqǐ","cùng nhau"],
+    ["进去","jìnqu","vào"],
+    ["。"]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我看见检票口了，该检票了。这里刷护照吗？",
+   "py": "Wǒ kànjiàn jiǎnpiàokǒu le, gāi jiǎnpiào le. Zhèlǐ shuā hùzhào ma?",
+   "vi": "Mình thấy cửa soát vé rồi, đến lúc soát vé rồi. Ở đây quét hộ chiếu à?",
+   "tokens": [
+    ["我","wǒ","mình"],
+    ["看见","kànjiàn","nhìn thấy"],
+    ["检票口","jiǎnpiàokǒu","cửa soát vé"],
+    ["了","le","rồi"],
+    ["，"],
+    ["该","gāi","đến lúc nên"],
+    ["检票","jiǎnpiào","soát vé"],
+    ["了","le","rồi"],
+    ["。"],
+    ["这里","zhèlǐ","ở đây"],
+    ["刷","shuā","quét"],
+    ["护照","hùzhào","hộ chiếu"],
+    ["吗","ma","không (hỏi)"],
+    ["？"]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对。小心，看清楚车厢号码。上车后我们再听音乐。",
+   "py": "Duì. Xiǎoxīn, kàn qīngchu chēxiāng hàomǎ. Shàng chē hòu wǒmen zài tīng yīnyuè.",
+   "vi": "Đúng. Cẩn thận, xem kỹ số toa nhé. Lên tàu rồi mình nghe nhạc sau.",
+   "tokens": [
+    ["对","duì","đúng"],
+    ["。"],
+    ["小心","xiǎoxīn","cẩn thận"],
+    ["，"],
+    ["看","kàn","xem"],
+    ["清楚","qīngchu","rõ"],
+    ["车厢","chēxiāng","toa tàu"],
+    ["号码","hàomǎ","số"],
+    ["。"],
+    ["上车","shàng chē","lên tàu"],
+    ["后","hòu","sau khi"],
+    ["我们","wǒmen","chúng mình"],
+    ["再","zài","rồi mới"],
+    ["听","tīng","nghe"],
+    ["音乐","yīnyuè","âm nhạc"],
+    ["。"]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Tàu cao tốc của hai người chạy lúc mấy giờ?",
+   "choices": [
+    "Chín giờ",
+    "Mười giờ",
+    "Mười một giờ",
+    "Mười hai giờ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo khuyên để riêng hai món đồ nào?",
+   "choices": [
+    "Vé và hộ chiếu",
+    "Điện thoại và ví",
+    "Giày và quần áo",
+    "Tai nghe và sạc dự phòng"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Trương Hạo hẹn đợi Minh ở đâu trong ga?",
+   "choices": [
+    "Cạnh thang máy",
+    "Trước nhà hàng",
+    "Bên ngoài nhà ga",
+    "Trong toa tàu"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hai người dùng gì để qua cửa soát vé trong cuộc hội thoại?",
+   "choices": [
+    "Thẻ ngân hàng",
+    "Thẻ sinh viên",
+    "Hộ chiếu",
+    "Điện thoại"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "该＋动词（短语）＋了",
+   "vi": "Đến lúc nên làm… rồi; nhắc việc đã tới giờ thực hiện.",
+   "line": 0
+  },
+  {
+   "zh": "如果……，就……",
+   "vi": "Nếu… thì…; nêu điều kiện và cách xử lý tương ứng.",
+   "line": 4
+  }
+ ],
+ "retell": {
+  "zh": "阮明和张浩的{高铁}十点开。张浩带了护照、{耳机}和{充电宝}，还说东西分开放更方便。到了车站，张浩在{电梯}旁边等阮明。阮明找到检票口，两个人刷护照{检票}，上车后再听音乐。",
+  "vi": "Tàu cao tốc của Minh và Trương Hạo chạy lúc mười giờ. Trương Hạo mang hộ chiếu, tai nghe và sạc dự phòng, còn nói để đồ riêng ra sẽ tiện hơn. Đến ga, Trương Hạo đợi Minh cạnh thang máy. Minh tìm thấy cửa soát vé, hai người quét hộ chiếu qua cửa rồi lên tàu mới nghe nhạc."
+ }
+}
