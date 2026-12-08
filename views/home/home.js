@@ -186,6 +186,7 @@ export function renderHome() {
   $('#home-dialogue-nums').innerHTML = nums([dialogue.due, 'mẫu câu cần ôn', true],
     `<b>${dialogue.completed}</b>${dialogue.total == null ? '' : ` / ${dialogue.total}`} bài đã xong`);
   setButton($('#home-dialogue-go'), dialogue.due, 'Ôn mẫu câu', 'Mở hội thoại');
+  $('#home-dialogue-go').dataset.go = dialogue.due ? 'dialogue-review' : 'dialogue';
 
   $('#home-activity').innerHTML = `<header class="home-card-head"><span class="home-icon hz" aria-hidden="true">日</span><h2 id="home-activity-title">30 ngày gần nhất</h2></header>${heatmap()}`;
 

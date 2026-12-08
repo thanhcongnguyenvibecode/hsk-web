@@ -7,7 +7,7 @@ import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
 import { resetPractice, resumePractice } from '../views/practice/practice.js';
-import { refreshDialogue, resumeDialogue, stopDialogue } from '../views/dialogue/dialogue.js';
+import { refreshDialogue, resumeDialogue, startDialogueReview, stopDialogue } from '../views/dialogue/dialogue.js';
 import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/grammar.js';
 import { closeWord } from './word-popover.js';
 import { initHome, renderHome } from '../views/home/home.js';
@@ -71,7 +71,10 @@ document.addEventListener('click', event => {
 });
 
 initHome(target => {
-  if (target === 'grammar-review') {
+  if (target === 'dialogue-review') {
+    showTab('dialogue');
+    startDialogueReview();
+  } else if (target === 'grammar-review') {
     showTab('grammar');
     $('#grammar-start').click();
   } else if (target === 'wordbook') {

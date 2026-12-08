@@ -101,12 +101,15 @@ color-scheme:light;--bg:#dff4f1;--paper:#f5fffc;--ink:#163832;--mut:#46615c;--li
 }
 :root{
  --jade:#11795a;--jadesoft:#e1f3ec;--danger:#b52b1b;--dangersoft:#fbe6e2;--amber:#925000;--ambersoft:#fff0d5;
+ /* Dialogue difficulty chips (Dễ / Vừa / Khó); dark theme overrides below. */
+ --level-easy:var(--jade);--level-easy-soft:var(--jadesoft);--level-mid:var(--amber);--level-mid-soft:var(--ambersoft);--level-hard:var(--danger);--level-hard-soft:var(--dangersoft);
  /* Stat boxes follow the theme: .hot (something due) is a solid accent tile, the calm box a soft accent tint. */
  --stat-red:linear-gradient(135deg,#9f221c,#bf4233);--stat-red-ink:#fff;
  --stat-gold:linear-gradient(135deg,#fbe6e2,#f5d3ca);--stat-ink:#7a1d12;
  --theme-son:#b52b1b;--theme-toi:#16161a;--theme-hong:#c8346a;--theme-bac-ha:#4fd1c5;--theme-tu-dong:var(--accent);
  --motion-theme:160ms;
 }
+:root[data-theme="toi"]{--level-easy:#7fd9b5;--level-easy-soft:#173a2f;--level-mid:#f3b965;--level-mid-soft:#3b2b12;--level-hard:#ff9d8c;--level-hard-soft:#391e22}
 :root[data-theme="toi"]{--stat-red:linear-gradient(135deg,#9d291d,#c2412f);--stat-gold:linear-gradient(135deg,#391e22,#4a2429);--stat-ink:#ffd2c9}
 /* Inside the My Island panel: match the island's near-black surface (ui/render.rs BLACK, SURFACE, WHITE, MUTED, TRACK). */
 :root[data-host="island"]{--bg:#000000;--paper:#000000;--ink:#f7f7f8;--heading:#f7f7f8;--mut:#a5a5ad;--line:#303036;--glass-tint:23 23 27;--glass-card-frost:.9}

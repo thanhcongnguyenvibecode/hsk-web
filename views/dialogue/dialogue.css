@@ -6,7 +6,6 @@
 :where(#v-dialogue) .dialogue-lesson{display:flex;align-items:center;gap:var(--space-3);width:100%;text-align:left;white-space:normal}
 :where(#v-dialogue) .dialogue-lesson>span:last-child{flex:1}
 :where(#v-dialogue) .dialogue-lesson small{color:var(--mut);margin-top:var(--space-1)}
-:where(#v-dialogue) .dialogue-level{flex:none;font-size:var(--text-xs)}
 :where(#v-dialogue) .dialogue-heading{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap;margin-bottom:var(--space-4)}
 :where(#v-dialogue) .dialogue-heading h2{flex:1;margin:0}
 :where(#v-dialogue) .dialogue-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-1);margin-bottom:var(--space-4)}
@@ -25,7 +24,11 @@
 :where(#v-dialogue) .dialogue-bubble.dialogue-other{justify-self:end;background:var(--accent-soft)}
 :where(#v-dialogue) .dialogue-speaker{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);color:var(--mut);font-size:var(--text-caption);margin-bottom:var(--space-2)}
 :where(#v-dialogue) .dialogue-word{white-space:nowrap}
-:where(#v-dialogue) .dialogue-level{min-width:3.2em;justify-content:center;text-align:center}
+/* Level chips: same width so titles line up; colour by difficulty (Dễ jade, Vừa amber, Khó red). */
+:where(#v-dialogue) .dialogue-level{flex:none;display:inline-flex;align-items:center;justify-content:center;width:3.4em;padding-inline:0;font-size:var(--text-xs)}
+:where(#v-dialogue) [data-level=de]{background:var(--level-easy-soft);color:var(--level-easy)}
+:where(#v-dialogue) [data-level=vua]{background:var(--level-mid-soft);color:var(--level-mid)}
+:where(#v-dialogue) [data-level=kho]{background:var(--level-hard-soft);color:var(--level-hard)}
 :where(#v-dialogue) .dialogue-speaking{outline:2px solid var(--accent);outline-offset:2px}
 :where(#v-dialogue) .dialogue-shadow-line{font-size:var(--text-display);margin-block:var(--space-3);overflow-wrap:anywhere}
 :where(#v-dialogue) .dialogue-retell{font-size:var(--text-title-lg);line-height:2.3;overflow-wrap:anywhere}
@@ -55,5 +58,5 @@
   :where(#v-dialogue) .dialogue-bubble{max-width:94%;padding:var(--space-3)}
   :where(#v-dialogue) .dialogue-heading{align-items:flex-start}
   :where(#v-dialogue) .dialogue-heading h2{flex-basis:100%;font-size:var(--text-section)}
-  :where(#v-dialogue) .dialogue-lesson{padding:var(--space-3);align-items:flex-start}
+  :where(#v-dialogue) .dialogue-lesson{padding:var(--space-3)}
 }

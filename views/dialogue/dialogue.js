@@ -104,17 +104,12 @@ export function dialogueCounts() {
 }
 
 function renderList() {
-  const { due } = dialogueCounts();
   const patternCounts = Object.create(null);
   for (const key of Object.keys(D.cards)) {
     const id = key.split('#')[0];
     patternCounts[id] = (patternCounts[id] || 0) + 1;
   }
-  content.innerHTML = `<div class="dialogue-topics"><article class="card">
-    <h2>Ôn mẫu câu</h2><p class="count"><b>${due}</b> mẫu câu đến hạn</p>
-    ${due ? `<button type="button" class="btn pri" data-action="review">Ôn ${due} mẫu câu</button>`
-      : '<p class="note">Hôm nay không có mẫu câu đến hạn</p>'}</article>
-    ${hskLevels().map(hsk => {
+  content.innerHTML = `<div class="dialogue-topics">${hskLevels().map(hsk => {
       const all = topics.flatMap(topic => topic.lessons).filter(item => item.hsk === hsk);
       const finished = all.filter(item => D.lessons[item.id]?.step === 4).length;
       return `<details class="dialogue-group" data-hsk="${hsk}"${levelOpen(hsk) ? ' open' : ''}>
@@ -124,7 +119,7 @@ function renderList() {
       <h3>${esc(topic.title)}</h3><div class="dialogue-lessons">${topic.lessons.filter(item => item.hsk === hsk).map(item => {
         const done = D.lessons[item.id]?.step || 0;
         return `<button type="button" class="btn dialogue-lesson" data-lesson="${esc(item.id)}">
-          <span class="tag dialogue-level">${levels[item.level]}</span><span>${esc(item.title)}
+          <span class="tag dialogue-level" data-level="${esc(item.level)}">${levels[item.level]}</span><span>${esc(item.title)}
           <small>${done ? `Đã xong ${done}/4 bước: ${steps.slice(0, done).join(' · ')}` : 'Chưa bắt đầu'}${patternCounts[item.id] ? ` · ${patternCounts[item.id]} mẫu câu` : ''}</small></span></button>`;
       }).join('')}</div></article>`).join('')}</details>`;
     }).join('')}</div>`;
@@ -151,6 +146,17 @@ function levelOpen(hsk) {
   return hsk === current;
 }
 
+// Pattern review starts from the Home card; the index must be loaded first to resolve lessons.
+let reviewRequested = false;
+export function startDialogueReview() {
+  reviewRequested = true;
+  if (topics) {
+    reviewRequested = false;
+    return startReview();
+  }
+  return resumeDialogue();
+}
+
 export async function resumeDialogue() {
   if (review) return review.current || review.pos >= review.queue.length ? renderReview() : nextReview();
   if (lesson) return renderLesson();
@@ -172,8 +178,12 @@ export async function resumeDialogue() {
     if (active.signal.aborted) return;
     topics = rows;
     notice.textContent = '';
-    renderList();
     backfillPatternCards();
+    if (reviewRequested) {
+      reviewRequested = false;
+      return startReview();
+    }
+    renderList();
   } catch {
     if (!active.signal.aborted) {
       notice.textContent = 'Không tải được danh sách hội thoại. Kiểm tra kết nối rồi thử lại.';
@@ -399,7 +409,7 @@ function canContinue() {
 
 function renderLesson() {
   content.innerHTML = `<div class="dialogue-heading"><button type="button" class="btn" data-action="back">← Danh sách</button>
-    <h2 tabindex="-1">${esc(lessonInfo.title)}</h2><span class="tag">HSK ${lessonInfo.hsk} · ${levels[lessonInfo.level]}</span></div>
+    <h2 tabindex="-1">${esc(lessonInfo.title)}</h2><span class="tag dialogue-level-tag" data-level="${esc(lessonInfo.level)}">HSK ${lessonInfo.hsk} · ${levels[lessonInfo.level]}</span></div>
     <nav class="dialogue-steps" aria-label="Các bước học">${steps.map((label, i) => `<button type="button" class="btn${completed() > i ? ' dialogue-complete' : ''}" data-step="${i}"
       ${i === step ? 'aria-current="step"' : ''} ${i > completed() ? 'disabled' : ''}>${i + 1}. ${label}${completed() > i ? ' ✓' : ''}</button>`).join('')}</nav>
     <article class="card dialogue-panel"><h3>${steps[step]}</h3>${step === 0
