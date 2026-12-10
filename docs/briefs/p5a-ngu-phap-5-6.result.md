@@ -14,5 +14,7 @@ Claude tự làm, không giao Codex (2026-12-10).
 - `node tools/build-grammar.mjs` (cần `tools/.cache/grammar_points.json` và `sentences-v1.2.2.json` của no7z v1.2.2).
 - Pinyin tự ghi được so với CVDICT bằng một script tạm (không đưa vào repo); 305 câu, không còn lỗi thật.
 
-## Nên xem lại khi dùng
+## Cần rà soát lại (chưa làm)
+Nội dung cấp 5–6 do Claude soạn một lượt, chưa ai đọc lại.
 - Các điểm khẩu ngữ khó giải thích ngắn: 5-32 (tân ngữ là người làm hành động), 5-70/5-71 và 6-54 (cấp độ đoạn văn, câu ghép hai tầng), 6-38 (tân ngữ chỉ nơi chốn).
+- Sau đó đọc lướt phần còn lại, nhất là các mẫu khẩu ngữ (5-58..5-69, 6-56..6-67), và chạy thử bài điền từ của 29 điểm có `marker` để xem đáp án nhiễu.
