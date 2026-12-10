@@ -28,6 +28,7 @@ export function renderSettings() {
     `<label><input type="checkbox" value="${key}" ${cfg.modes[key] ? 'checked' : ''}>${label}</label>`).join('');
   $('#cNew').value = String(cfg.newPerDay);
   $('#cGrammarNew').value = String(grammarLimit());
+  $('#cDialogueNew').value = String(cfg.dialogueNewPerDay);
   $('#cRate').value = String(cfg.rate);
   $('#cAutoplay').checked = autoplayExamples();
 }
@@ -64,6 +65,10 @@ export function initSettings(onChange) {
   });
   $('#cNew').onchange = event => {
     cfg.newPerDay = +event.target.value;
+    cfgChanged();
+  };
+  $('#cDialogueNew').onchange = event => {
+    cfg.dialogueNewPerDay = +event.target.value;
     cfgChanged();
   };
   $('#cGrammarNew').onchange = event => {

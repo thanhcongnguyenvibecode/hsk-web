@@ -8,6 +8,7 @@ const defaults = () => ({
   theme: readTheme(),
   levels: [1, 2, 3, 4],
   newPerDay: 15,
+  dialogueNewPerDay: 1,
   modes: { see: true, write: true, listen: true, mean: true },
   rate: 0.9
 });

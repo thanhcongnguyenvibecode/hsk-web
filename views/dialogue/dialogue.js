@@ -1,7 +1,7 @@
 import { $, esc, shuffle } from '../../js/ui.js';
 import { CACHE_NAME } from '../../js/cache.js';
 import { stopAudio } from '../../js/audio.js';
-import { D, markDirty } from '../../js/store.js';
+import { D, cfg, markDirty } from '../../js/store.js';
 import { today, gradedCard } from '../../js/srs.js';
 
 const view = $('#v-dialogue');
@@ -52,8 +52,10 @@ async function backfillPatternCards() {
   if (!view.hidden && topics && !lesson && !review) renderList();
 }
 
+// A finished lesson keeps the ts of the moment it was finished, so the daily goal can count lessons finished today.
 function saveStep(value) {
-  if (value === 4 && completed() < 4) addPatternCards(lesson);
+  if (completed() === 4) return;
+  if (value === 4) addPatternCards(lesson);
   D.lessons[lesson.id] = { step: Math.max(completed(), value), ts: Math.max(Date.now(), (D.lessons[lesson.id]?.ts || 0) + 1) };
   markDirty('D');
 }
@@ -92,19 +94,41 @@ async function loadLesson(id, signal) {
   return data;
 }
 
+const dayOf = ts => Math.floor((ts - new Date(ts).getTimezoneOffset() * 60000) / 86400000);
+
 export function dialogueCounts() {
   const lessons = topics?.flatMap(topic => topic.lessons);
   const day = today();
+  const completed = lessons ? lessons.filter(item => D.lessons[item.id]?.step === 4).length
+    : Object.values(D.lessons).filter(entry => entry.step === 4).length;
+  const goal = Number.isInteger(cfg.dialogueNewPerDay) ? cfg.dialogueNewPerDay : 1;
+  const newToday = Object.values(D.lessons).filter(entry => entry.step === 4 && dayOf(entry.ts) === day).length;
+  const remaining = lessons ? lessons.length - completed : Infinity;
   return {
     due: Object.values(D.cards).filter(card => card[0] <= day).length,
-    completed: lessons ? lessons.filter(item => D.lessons[item.id]?.step === 4).length
-      : Object.values(D.lessons).filter(entry => entry.step === 4).length,
-    total: lessons?.length
+    completed,
+    total: lessons?.length,
+    goal,
+    newToday,
+    newLeft: Math.min(Math.max(0, goal - newToday), remaining)
   };
 }
 
+// The next lesson for the daily goal: one already started, else the first unfinished one at the level being studied.
+function nextLessonId() {
+  const lessons = hskLevels().flatMap(hsk => topics.flatMap(topic => topic.lessons.filter(item => item.hsk === hsk)));
+  return (lessons.find(item => (D.lessons[item.id]?.step || 0) > 0 && D.lessons[item.id].step < 4)
+    || lessons.find(item => D.lessons[item.id]?.step !== 4))?.id;
+}
+
+function goalNote() {
+  const { goal, newToday } = dialogueCounts();
+  if (!goal) return '';
+  return `<p class="dialogue-goal note">Hôm nay: ${Math.min(newToday, goal)} / ${goal} bài mới${newToday >= goal ? ' · Đạt mục tiêu ✓' : ''}</p>`;
+}
+
 function renderList() {
-  content.innerHTML = `<div class="dialogue-topics">${hskLevels().map(hsk => {
+  content.innerHTML = `${goalNote()}<div class="dialogue-topics">${hskLevels().map(hsk => {
       const all = topics.flatMap(topic => topic.lessons).filter(item => item.hsk === hsk);
       const finished = all.filter(item => D.lessons[item.id]?.step === 4).length;
       return `<details class="card dialogue-group" data-hsk="${hsk}"${levelOpen(hsk) ? ' open' : ''}>
@@ -148,15 +172,29 @@ function levelOpen(hsk) {
   return hsk === current;
 }
 
-// Pattern review starts from the Home card; the index must be loaded first to resolve lessons.
-let reviewRequested = false;
+// Pattern review and the next new lesson start from the Home card; the index must be loaded first to resolve lessons.
+let requested = null;
 export function startDialogueReview() {
-  reviewRequested = true;
-  if (topics) {
-    reviewRequested = false;
-    return startReview();
-  }
+  requested = 'review';
+  if (topics) return runRequested();
   return resumeDialogue();
+}
+
+export function startNextDialogue() {
+  requested = 'next';
+  if (topics) return runRequested();
+  return resumeDialogue();
+}
+
+function runRequested() {
+  const what = requested;
+  requested = null;
+  if (what === 'review') return startReview();
+  review = null;
+  const id = nextLessonId();
+  if (id) return openLesson(id);
+  lesson = null;
+  renderList();
 }
 
 export async function resumeDialogue() {
@@ -181,10 +219,7 @@ export async function resumeDialogue() {
     topics = rows;
     notice.textContent = '';
     backfillPatternCards();
-    if (reviewRequested) {
-      reviewRequested = false;
-      return startReview();
-    }
+    if (requested) return runRequested();
     renderList();
   } catch {
     if (!active.signal.aborted) {

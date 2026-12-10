@@ -169,7 +169,7 @@ export function renderHome() {
 
   const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
-  const todayWork = wordWork + bookDue + grammarWork + dialogue.due;
+  const todayWork = wordWork + bookDue + grammarWork + dialogue.due + dialogue.newLeft;
   const allDone = todayWork === 0 && grammar.fresh !== null;
   const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
@@ -181,7 +181,8 @@ export function renderHome() {
     [grammar.due, 'grammar-review', `Ôn ${grammar.due} điểm ngữ pháp`],
     [dialogue.due, 'dialogue-review', `Ôn ${dialogue.due} mẫu câu`],
     [words.newLeft, 'learn', `Học ${words.newLeft} từ mới`],
-    [grammar.fresh, 'grammar-review', `Học ${grammar.fresh} điểm ngữ pháp`]
+    [grammar.fresh, 'grammar-review', `Học ${grammar.fresh} điểm ngữ pháp`],
+    [dialogue.newLeft, 'dialogue-new', `Học ${dialogue.newLeft} bài hội thoại`]
   ].find(([work]) => work > 0) || [0, 'practice', 'Luyện 10 câu'];
   $('#home-today-go').dataset.go = go;
   $('#home-today-go').textContent = label;
@@ -199,9 +200,12 @@ export function renderHome() {
       secondary: grammar.due > 0 ? [`${grammar.fresh ?? '…'} điểm mới`] : []
     },
     {
-      icon: '话', name: 'Hội thoại', go: dialogue.due > 0 ? 'dialogue-review' : 'dialogue', hot: dialogue.due > 0,
-      main: dialogue.due > 0 ? `${dialogue.due} mẫu câu cần ôn` : dialogueProgress,
-      secondary: dialogue.due > 0 ? [dialogueProgress] : []
+      icon: '话', name: 'Hội thoại', go: dialogue.due > 0 ? 'dialogue-review' : dialogue.newLeft > 0 ? 'dialogue-new' : 'dialogue',
+      hot: dialogue.due > 0 || dialogue.newLeft > 0,
+      main: dialogue.due > 0 ? `${dialogue.due} mẫu câu cần ôn` : dialogue.newLeft > 0 ? `${dialogue.newLeft} bài mới`
+        : dialogue.goal > 0 ? 'Xong hôm nay' : dialogueProgress,
+      secondary: [...(dialogue.due > 0 && dialogue.newLeft > 0 ? [`${dialogue.newLeft} bài mới`] : []),
+        ...(dialogue.due > 0 || dialogue.goal > 0 ? [dialogueProgress] : [])]
     },
     {
       icon: '听', name: 'Luyện câu', go: 'practice', main: `${meta.days[d]?.p || 0} câu hôm nay`
