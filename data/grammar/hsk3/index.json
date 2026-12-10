@@ -1386,5 +1386,694 @@
       "title": "Dù sao cũng phải làm với 说什么/怎么也得X",
       "cat": "Cách nhấn mạnh"
     }
+  ],
+  "5": [
+    {
+      "id": "5-01",
+      "title": "Đại từ chỉ thị: 彼此 (lẫn nhau), 如此 (như vậy)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-02",
+      "title": "Lượng từ cho danh từ: 册, 朵, 幅, 届, 颗, 匹, 扇",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-03",
+      "title": "Phó từ chỉ mức độ: 过于, 可, 稍, 稍微, 尤其",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-04",
+      "title": "Phần lớn đều: 大都",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-05",
+      "title": "Phó từ chỉ thời gian: 不时, 将(要), 仍旧, 依旧, 时常, 时刻, 一向",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-06",
+      "title": "Tần suất và lặp lại: 偶尔, 再次",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-07",
+      "title": "Lén lút: 偷偷",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-08",
+      "title": "Phó từ ngữ khí: 毕竟, 不免, 差点儿, 倒是, 干脆, 居然, 明明, 总算…",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-09",
+      "title": "Cùng với, theo: 随着",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-10",
+      "title": "Giới từ 将 (giống 把, văn viết)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-11",
+      "title": "Giới từ 由: do (ai làm), gồm",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-12",
+      "title": "Dựa vào: 凭",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-13",
+      "title": "Căn cứ vào: 依据",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-14",
+      "title": "Theo đúng: 依照",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-15",
+      "title": "Liên từ nối vế: 从而, 加上, 完了, 一旦",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-16",
+      "title": "Trợ từ 也好: cũng được",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "5-17",
+      "title": "Làm đi làm lại: A来A去",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-18",
+      "title": "Đang … thì: A着A着",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-19",
+      "title": "Chẳng … chẳng …: 没A没B",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-20",
+      "title": "Nói là làm ngay: 说A就A",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-21",
+      "title": "Có … có …: 有A有B",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-22",
+      "title": "Ghê gớm, cực kỳ: 不得了",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-23",
+      "title": "Khiêm tốn khi được khen: 不敢当",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-24",
+      "title": "Thôi thì, thôi đi: 得了 (déle)",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-25",
+      "title": "Không cần: 用不着",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "5-26",
+      "title": "Xét từ …: 从……来看",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-27",
+      "title": "Cho đến …: 到……为止",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-28",
+      "title": "Thật là …: 够……的",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-29",
+      "title": "Lấy … mà nói: 拿……来说",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-30",
+      "title": "Cái thì …, cái thì …: A的A，B的B",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-31",
+      "title": "Theo … thấy: 在……看来",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "5-32",
+      "title": "Tân ngữ là người làm hành động (câu tồn hiện)",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-33",
+      "title": "Nhiều trạng ngữ trong một câu",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-34",
+      "title": "Bổ ngữ xu hướng chỉ sự bắt đầu: 起来, 上",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-35",
+      "title": "Bổ ngữ khả năng: động từ + 得 / 不得",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-36",
+      "title": "Bổ ngữ mức độ: 得不得了, 得要命, 得慌",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-37",
+      "title": "Bổ ngữ trạng thái: … đến mức …",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "5-38",
+      "title": "Câu chữ 有: 有着 (có, trang trọng)",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-39",
+      "title": "Câu chữ 把: xử lý vật theo hướng, theo cách",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-40",
+      "title": "Câu bị động không dùng 被",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-41",
+      "title": "Câu liên động: hai động từ có quan hệ nhân quả, trái ý",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-42",
+      "title": "Câu kiêm ngữ với 叫, 令",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-43",
+      "title": "So sánh: 跟/与……相比",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-44",
+      "title": "Hoặc là … hoặc là …: 或是……，或是……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-45",
+      "title": "Mặc dù … nhưng …: 尽管……，但是/可是……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-46",
+      "title": "Một khi … thì …: 一旦……，就……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-47",
+      "title": "Nếu … thì …, nếu không …: 要是……，否则……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-48",
+      "title": "Chỉ khi … mới …: 除非……，才……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-49",
+      "title": "Trừ khi …, nếu không …: 除非……，否则/不然……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-50",
+      "title": "Vì thế: ……，因而……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-51",
+      "title": "Cho dù … cũng …: 即使……，也……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-52",
+      "title": "Là để …: ……，为的是……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-53",
+      "title": "Để tiện …: ……，以便……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-54",
+      "title": "Không có … thì không có …: 没有……就没有……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-55",
+      "title": "Dù … đến đâu cũng …: 再……也……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-56",
+      "title": "Câu ghép hai tầng: câu đơn + câu ghép",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "5-57",
+      "title": "Không bao giờ … nữa: 再也不 / 再也没",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-58",
+      "title": "Nhấn mạnh bằng 可",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-59",
+      "title": "Thế nào cũng không: 怎么也/都 + 不/没",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-60",
+      "title": "Làm gì cũng dở: X也不是，Y也不是",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-61",
+      "title": "Không được thế này, cũng không được thế kia: X也X不得，Y也Y不得",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-62",
+      "title": "Tốt cũng là nó, xấu cũng là nó: X是它，Y也是它",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-63",
+      "title": "Để không cũng phí: X着也是X着",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-64",
+      "title": "… thì …, nhưng …: X归X，Y归Y",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-65",
+      "title": "Dù sao đi nữa: 不管怎样说",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-66",
+      "title": "Xem bạn kìa: 看你X的 / 瞧他X的",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-67",
+      "title": "Giỏi thật đấy: 真有你的",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-68",
+      "title": "… gì mà …: X什么X",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-69",
+      "title": "Gì mà … với không …: 什么X不X的",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "5-70",
+      "title": "Dùng đại từ để nhắc lại trong đoạn văn",
+      "cat": "Nhóm câu"
+    },
+    {
+      "id": "5-71",
+      "title": "Lược bỏ thành phần đã rõ trong đoạn văn",
+      "cat": "Nhóm câu"
+    }
+  ],
+  "6": [
+    {
+      "id": "6-01",
+      "title": "Tiền tố: 超-, 多-, 反-, 无-, 亚-, 准-",
+      "cat": "Thành phần của từ"
+    },
+    {
+      "id": "6-02",
+      "title": "Hậu tố: -化, -式, -型, -性",
+      "cat": "Thành phần của từ"
+    },
+    {
+      "id": "6-03",
+      "title": "Đại từ chỉ thị: 本 (này, của mình), 此 (này, đây)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-04",
+      "title": "Lượng từ cho danh từ: 餐, 串, 滴, 副, 股, 集, 枝",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-05",
+      "title": "Lượng từ cho động tác: 番, 声, 趟",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-06",
+      "title": "Phó từ chỉ mức độ: 特, 异常",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-07",
+      "title": "Phó từ phạm vi, cùng nhau: 尽, 净, 一齐, 一同",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-08",
+      "title": "Phó từ chỉ thời gian: 时时, 一时, 早晚",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-09",
+      "title": "Phó từ 便: thì, liền (như 就)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-10",
+      "title": "Phó từ cách thức: 不禁, 赶忙, 亲眼, 特地, 特意",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-11",
+      "title": "Dường như, như thể: 仿佛",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-12",
+      "title": "Phó từ ngữ khí: 才, 刚好, 恰好, 偏",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-13",
+      "title": "Giới từ 于: ở, vào, đối với (văn viết)",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-14",
+      "title": "Dọc theo: 沿 / 沿着",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-15",
+      "title": "Giới từ 同, 与: với, cùng",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-16",
+      "title": "Còn về: 至于",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-17",
+      "title": "Giới từ 因: vì, do",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-18",
+      "title": "Giới từ 除: trừ … ra",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-19",
+      "title": "Theo, căn cứ vào: 据",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-20",
+      "title": "Liên từ nối từ: 而, 同, 与",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-21",
+      "title": "Liên từ nối vế: 不料, 可, 若",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-22",
+      "title": "Trợ từ kết cấu 所",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-23",
+      "title": "Trợ từ ngữ khí: 罢了, 啦, 嘛",
+      "cat": "Từ loại"
+    },
+    {
+      "id": "6-24",
+      "title": "Số từ + tính từ + lượng từ: 一大碗, 一小块",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-25",
+      "title": "Hoặc … hoặc …: 或A或B",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-26",
+      "title": "Không … không …: 无A无B",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-27",
+      "title": "… cái này … cái kia: A这A那",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-28",
+      "title": "Hết … lại …: 左A右B",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-29",
+      "title": "Không … lắm: 不怎么",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-30",
+      "title": "Chẳng ra sao: 不怎么样",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-31",
+      "title": "Vất vả lắm mới: 好容易 / 好不容易",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-32",
+      "title": "Cũng phải: 那倒(也)是",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-33",
+      "title": "Tức là: 就是说 / 这就是说",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-34",
+      "title": "Thôi bỏ đi: 算了",
+      "cat": "Cụm từ"
+    },
+    {
+      "id": "6-35",
+      "title": "Chỗ này một …, chỗ kia một …: A一 + lượng từ，B一 + lượng từ",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "6-36",
+      "title": "Chỗ này một ít, chỗ kia một ít: 东一A，西一A",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "6-37",
+      "title": "Vì … mà …: 为了……而……",
+      "cat": "Mẫu cố định"
+    },
+    {
+      "id": "6-38",
+      "title": "Tân ngữ chỉ nơi chốn",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "6-39",
+      "title": "Bổ ngữ xu hướng 下来, 下去 (nghĩa mở rộng)",
+      "cat": "Thành phần câu"
+    },
+    {
+      "id": "6-40",
+      "title": "Câu chữ 把: khiến ai, cái gì bị làm sao",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-41",
+      "title": "Câu bị động: 被/叫/让 + … + 给 + động từ",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-42",
+      "title": "Lúc thì … lúc thì …: 时而……，时而……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-43",
+      "title": "Lúc … lúc …: 一时……一时……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-44",
+      "title": "Vừa … liền …: ……便……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-45",
+      "title": "Đã không … lại còn …: 不但不……，反而……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-46",
+      "title": "Không phải … là xong, còn …: 不是……，还(是)……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-48",
+      "title": "Hoặc là … hoặc là …: 要么……，要么……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-49",
+      "title": "Tuy … nhưng …: 虽……，但/可/却/也……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-50",
+      "title": "Nếu không thì: ……，要不然/不然……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-51",
+      "title": "Hễ là … đều …: 凡是……，都……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-52",
+      "title": "Cho dù … cũng …: 就算/就是……也……",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-53",
+      "title": "Không … thì không …: 不A不B",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-54",
+      "title": "Câu ghép hai tầng: câu ghép + câu ghép",
+      "cat": "Loại câu"
+    },
+    {
+      "id": "6-55",
+      "title": "Nhất định phải: 非……不可",
+      "cat": "Cách nhấn mạnh"
+    },
+    {
+      "id": "6-56",
+      "title": "… đến tận đầu ai: X到Y头上来了",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-57",
+      "title": "… thì đành …: X就X吧",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-58",
+      "title": "… thì có …, nhưng …: X是X",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-59",
+      "title": "Không … thì không biết, … rồi mới …: 不X不……，一X……",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-60",
+      "title": "Được lắm, cái đồ …: 好你个X",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-61",
+      "title": "… gì thì là nấy: động từ + 什么(就)是什么",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-62",
+      "title": "Sớm không …, muộn không …: 早(也)不X，晚(也)不X",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-63",
+      "title": "Xem … kìa: 看/瞧把 + người + X得",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-64",
+      "title": "Có … mà không …: 放着X不Y",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-65",
+      "title": "… tới … lui, rốt cuộc vẫn …: X来X去，都是/就是……",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-66",
+      "title": "… thì đã … rồi, có gì đâu: X了就X了",
+      "cat": "Mẫu khẩu ngữ"
+    },
+    {
+      "id": "6-67",
+      "title": "Cái này cũng không, cái kia cũng không: 这也不X，那也不Y",
+      "cat": "Mẫu khẩu ngữ"
+    }
   ]
 }

@@ -6,7 +6,7 @@ Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc đ�
 
 Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 2.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn có trong bản sao lưu và được đồng bộ khi đăng nhập Google.
 
-Mục **Ngữ pháp** có các điểm HSK 3.0 cấp 1–4 với giải thích tiếng Việt, câu ví dụ và ba dạng bài ôn. Mỗi cấp được tải khi cần. Có thể đánh dấu nhanh những điểm còn nhớ và đặt số điểm mới mỗi ngày trong **Cài đặt**. Hạn mức và số điểm mới đã ôn trong ngày lưu theo tài khoản trên thiết bị, còn lịch ôn ngữ pháp được đồng bộ qua tài khoản Google.
+Mục **Ngữ pháp** có các điểm HSK 3.0 cấp 1–6 với giải thích tiếng Việt, câu ví dụ và ba dạng bài ôn. Mỗi cấp được tải khi cần. Có thể đánh dấu nhanh những điểm còn nhớ và đặt số điểm mới mỗi ngày trong **Cài đặt**. Hạn mức và số điểm mới đã ôn trong ngày lưu theo tài khoản trên thiết bị, còn lịch ôn ngữ pháp được đồng bộ qua tài khoản Google.
 
 ## Chạy trên máy
 

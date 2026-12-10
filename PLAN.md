@@ -41,7 +41,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
 2. **Câu ví dụ và nghe**
    - Gắn mỗi từ với 1–2 câu ví dụ có âm thanh, lấy từ `no7z/hsk-sentences-audio`.
    - Thêm các dạng bài: nghe câu rồi chọn nghĩa, sắp xếp câu, điền từ vào chỗ trống.
-3. **Ngữ pháp:** danh sách điểm ngữ pháp HSK 1–4, mỗi điểm có giải thích tiếng Việt ngắn và câu mẫu, cùng bài tập ôn lặp lại.
+3. **Ngữ pháp:** danh sách điểm ngữ pháp HSK 3.0 cấp 1–6 (413 điểm), mỗi điểm có giải thích tiếng Việt ngắn và câu mẫu, cùng bài tập ôn lặp lại.
 4. **Hội thoại đời sống theo chủ đề**
    - Các tình huống: ga tàu, sân bay, khách sạn, mua sắm, nhà hàng, đi khám bệnh, trả hàng hay khiếu nại, xã giao.
    - Có chế độ nghe hiểu, nghe rồi nhắc lại (shadowing), và học thuộc các mẫu câu.

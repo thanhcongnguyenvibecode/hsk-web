@@ -68,9 +68,9 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v43`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v44`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
-  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'4'`).
+  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'5'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
   - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X, D}` (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
@@ -117,6 +117,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 ## Trạng thái hiện tại (cập nhật 2026-12-10)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
+  - **Ngữ pháp HSK 5–6 (2026-12-10, chưa deploy, v44):** đủ 413 điểm của GF0025-2021 (cấp 5: 71, cấp 6: 66; cấp 6 không có id `6-47` trong nguồn). Claude tự soạn, không qua Codex. Nguồn cấp 5–6 không có `grammar_tags`/`pattern`, nên câu có âm thanh (`sid`) được chọn tay; `tools/build-grammar.mjs` bỏ kiểm tra tag cho cấp ≥ 5. Đáp án nhiễu của bài điền từ: thêm nhóm trong `markerGroups` (`js/grammar.js`). Ghi chép: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
   - Tab Tổng quan (làm lại 2026-12-08, brief UI-15..18): thẻ đầu có ngày, chuỗi học, 7 ngày trong tuần, lời nhắc giữ chuỗi và kỷ lục; thẻ "Hôm nay" có nút bắt đầu theo mức ưu tiên và 5 hàng bấm được (thay cho 5 thẻ cũ); tiến độ mỗi cấp là thanh chia đoạn có trục 0→tổng và vạch hiện tại, ẩn cấp đã tắt, làm mờ cấp chưa tới. Đã bỏ thẻ 30 ngày và số đếm cạnh tên cấp.
   - Menu tài khoản (avatar và tên).
@@ -142,5 +143,5 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **Việc tiếp theo có thể làm:** thêm bài HSK 5 (hiện mới 4 bài), đưa câu kể lại thành bài nghe chép.
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
 - **Tạm gác:**
-  - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) và ngữ pháp cấp 5–6 (đã có trong `grammar_points.json` của no7z: cấp 5 có 71 điểm, cấp 6 có 66 điểm); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
+  - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) (ngữ pháp cấp 5–6 đã xong); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
   - Nút "Cập nhật hồ sơ" trong menu tài khoản, hiện đang gắn nhãn "Sắp có".

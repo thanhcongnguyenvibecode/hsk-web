@@ -12,7 +12,7 @@ const [sources, dataset, index, review] = await Promise.all([
   read(root + 'review.json')
 ]);
 
-const levels = [1, 2, 3, 4];
+const levels = [1, 2, 3, 4, 5, 6];
 const sentences = new Map(dataset.map(sentence => [sentence.id, sentence]));
 const expected = new Map(sources.filter(point => levels.includes(point.level)).map(point => [point.id, point]));
 const points = [];
@@ -49,7 +49,8 @@ for (const level of levels) {
       }
       const sentence = sentences.get(sid);
       assert.equal(sentence?.chinese, zh, id + ' ' + sid);
-      assert(sentence.grammar_tags?.includes(id) || (source.pattern && new RegExp(source.pattern, 'u').test(zh)
+      // Levels 5-6 have no tags or patterns in the source; their dataset examples were picked by hand.
+      assert(level >= 5 || sentence.grammar_tags?.includes(id) || (source.pattern && new RegExp(source.pattern, 'u').test(zh)
         && !(source.exclude && new RegExp(source.exclude, 'u').test(zh))), id + ' ' + sid);
       assert.equal(sentence.pinyin, py, id + ' ' + sid);
       for (const [speed, suffix] of [['normal', ''], ['slow', '_slow']]) {
@@ -77,7 +78,7 @@ console.log(points.length + ' điểm · ' + recorded + ' ví dụ có âm thanh
 if (process.argv.includes('--sample')) {
   const selected = [];
   const categories = new Set();
-  for (const level of [1, 2, 3, 4, 1, 2]) {
+  for (const level of [1, 2, 3, 4, 5, 6]) {
     const candidates = points.filter(point => point.level === level && !categories.has(point.cat));
     if (!candidates.length) break;
     const point = candidates[randomInt(candidates.length)];
