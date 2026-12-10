@@ -10,7 +10,18 @@
 /* One setting per row: label on the left, control on the right. */
 :where(#v-set) .set-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
 :where(#v-set) .set-row label{font-weight:600}
-:where(#v-set) .set-row .field{flex:none;width:132px}
+:where(#v-set) .set-pick{position:relative;flex:none}
+:where(#v-set) .set-pick-btn{width:132px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--ink);text-align:left;cursor:pointer}
+:where(#v-set) .set-pick-btn::after{content:"";width:7px;height:7px;flex:none;margin:0 4px 4px 0;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
+:where(#v-set) .set-pick-btn[aria-expanded="true"]{border-color:var(--accent)}
+:where(#v-set) .set-pick-menu{position:absolute;z-index:var(--z-menu);right:0;top:calc(100% + 6px);min-width:100%;max-height:min(320px,60vh);overflow:auto;display:grid;gap:2px;padding:6px;border:1px solid var(--line);border-radius:var(--radius-panel);box-shadow:var(--shadow-menu)}
+:where(#v-set) .set-pick-menu[hidden]{display:none}
+:where(#v-set) .set-pick-menu button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px;padding:8px 12px;border:0;border-radius:var(--radius-md);background:none;color:var(--ink);font-size:var(--text-base);text-align:left;white-space:nowrap;cursor:pointer}
+:where(#v-set) .set-pick-menu button:hover,:where(#v-set) .set-pick-menu button:focus-visible{background:var(--redsoft);outline:none}
+:where(#v-set) .set-pick-menu [aria-selected="true"]{color:var(--accent);font-weight:700}
+:where(#v-set) .set-pick-menu [aria-selected="true"]::after{content:"✓"}
+/* Each glass card is its own stacking context; lift the one with an open menu above the next card. */
+:where(#v-set) .set-group:has(.set-pick-menu:not([hidden])){position:relative;z-index:2}
 :where(#v-set) .set-check{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
 
 :where(#v-set) .set-licenses summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer;list-style:none}
