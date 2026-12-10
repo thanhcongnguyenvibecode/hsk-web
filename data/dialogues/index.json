@@ -162,6 +162,128 @@
   ]
  },
  {
+  "id": "san-bay",
+  "title": "Sân bay và đi xa",
+  "lessons": [
+   {
+    "id": "san-bay-1",
+    "hsk": 3,
+    "level": "de",
+    "title": "Làm thủ tục và gửi hành lý",
+    "basedOn": "Q3-4, Q3-6"
+   },
+   {
+    "id": "san-bay-2",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Vali không về cùng chuyến bay",
+    "basedOn": "Q4A-3, Q4B-20"
+   },
+   {
+    "id": "san-bay-3",
+    "hsk": 5,
+    "level": "kho",
+    "title": "Chuyến bay bị huỷ vì bão",
+    "basedOn": "Q4B-20"
+   }
+  ]
+ },
+ {
+  "id": "ngan-hang",
+  "title": "Ngân hàng và giấy tờ",
+  "lessons": [
+   {
+    "id": "ngan-hang-1",
+    "hsk": 3,
+    "level": "vua",
+    "title": "Làm thẻ ngân hàng",
+    "basedOn": "Q3-11"
+   },
+   {
+    "id": "ngan-hang-2",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Thẻ bị khoá, hỏi chuyển tiền về nhà",
+    "basedOn": "Q4A-4"
+   },
+   {
+    "id": "ngan-hang-3",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Gia hạn giấy phép cư trú",
+    "basedOn": "Q4A-6, Q4B-16"
+   }
+  ]
+ },
+ {
+  "id": "cong-so",
+  "title": "Công sở",
+  "lessons": [
+   {
+    "id": "cong-so-1",
+    "hsk": 3,
+    "level": "de",
+    "title": "Ngày đầu đi làm",
+    "basedOn": "Q3-11"
+   },
+   {
+    "id": "cong-so-2",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Xin nghỉ phép về dự đám cưới",
+    "basedOn": "Q4A-1, Q4B-16"
+   },
+   {
+    "id": "cong-so-3",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Khách đòi nộp sớm, họp chia lại việc",
+    "basedOn": "Q4B-16, Q4B-17"
+   },
+   {
+    "id": "cong-so-4",
+    "hsk": 5,
+    "level": "kho",
+    "title": "Phỏng vấn xin việc",
+    "basedOn": "Q4B-15"
+   }
+  ]
+ },
+ {
+  "id": "dich-vu",
+  "title": "Dịch vụ và khiếu nại",
+  "lessons": [
+   {
+    "id": "dich-vu-1",
+    "hsk": 3,
+    "level": "de",
+    "title": "Gửi chuyển phát nhanh",
+    "basedOn": "Q3-14"
+   },
+   {
+    "id": "dich-vu-2",
+    "hsk": 3,
+    "level": "vua",
+    "title": "Đổi gói cước điện thoại",
+    "basedOn": "Q3-16"
+   },
+   {
+    "id": "dich-vu-3",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Gọi thợ sửa điều hoà",
+    "basedOn": "Q4A-2, Q4A-10"
+   },
+   {
+    "id": "dich-vu-4",
+    "hsk": 5,
+    "level": "kho",
+    "title": "Khiếu nại xin hoàn tiền phòng gym",
+    "basedOn": "Q4B-14, Q4B-18"
+   }
+  ]
+ },
+ {
   "id": "q1",
   "title": "Giáo trình 1",
   "lessons": [

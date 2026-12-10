@@ -1,0 +1,1232 @@
+{
+ "id": "san-bay-3",
+ "scene": "Minh và Trương Hạo định bay đi Tam Á nghỉ mấy ngày. Đợi ở sân bay bốn tiếng thì nghe thông báo chuyến bay bị huỷ.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "C": {
+   "name": "地勤",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "C",
+   "zh": "各位旅客请注意，由于台风影响，飞往三亚的航班已经取消。",
+   "py": "Gèwèi lǚkè qǐng zhùyì, yóuyú táifēng yǐngxiǎng, fēiwǎng Sānyà de hángbān yǐjīng qǔxiāo.",
+   "vi": "Các hành khách chú ý, do ảnh hưởng của bão, chuyến bay đến Tam Á đã bị huỷ.",
+   "tokens": [
+    [
+     "各位",
+     "gèwèi",
+     "các vị"
+    ],
+    [
+     "旅客",
+     "lǚkè",
+     "hành khách"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "注意",
+     "zhùyì",
+     "chú ý"
+    ],
+    [
+     "，"
+    ],
+    [
+     "由于",
+     "yóuyú",
+     "do"
+    ],
+    [
+     "台风",
+     "táifēng",
+     "bão"
+    ],
+    [
+     "影响",
+     "yǐngxiǎng",
+     "ảnh hưởng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "飞往",
+     "fēiwǎng",
+     "bay đến"
+    ],
+    [
+     "三亚",
+     "Sānyà",
+     "Tam Á"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "取消",
+     "qǔxiāo",
+     "huỷ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不会吧！我们在这儿等了整整四个小时，结果还是走不了。",
+   "py": "Bú huì ba! Wǒmen zài zhèr děng le zhěngzhěng sì ge xiǎoshí, jiéguǒ háishi zǒu bu liǎo.",
+   "vi": "Không thể nào! Bọn mình đợi ở đây tròn bốn tiếng, rốt cuộc vẫn không đi được.",
+   "tokens": [
+    [
+     "不会吧",
+     "bú huì ba",
+     "không thể nào"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "整整",
+     "zhěngzhěng",
+     "tròn"
+    ],
+    [
+     "四个小时",
+     "sì ge xiǎoshí",
+     "bốn tiếng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "结果",
+     "jiéguǒ",
+     "kết quả"
+    ],
+    [
+     "还是",
+     "háishi",
+     "vẫn"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "不了",
+     "bu liǎo",
+     "không được"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "别抱怨了，天气的事谁也没办法。我去问问怎么安排。",
+   "py": "Bié bàoyuàn le, tiānqì de shì shéi yě méi bànfǎ. Wǒ qù wènwen zěnme ānpái.",
+   "vi": "Đừng than nữa, chuyện thời tiết thì ai cũng chịu. Mình đi hỏi xem sắp xếp thế nào.",
+   "tokens": [
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "抱怨",
+     "bàoyuàn",
+     "than phiền"
+    ],
+    [
+     "了",
+     "le",
+     "nữa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "天气",
+     "tiānqì",
+     "thời tiết"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "事",
+     "shì",
+     "chuyện"
+    ],
+    [
+     "谁",
+     "shéi",
+     "ai"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "没办法",
+     "méi bànfǎ",
+     "không có cách"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "问问",
+     "wènwen",
+     "hỏi thử"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "thế nào"
+    ],
+    [
+     "安排",
+     "ānpái",
+     "sắp xếp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "您好，航班取消了，我们是改签还是退票比较好？",
+   "py": "Nín hǎo, hángbān qǔxiāo le, wǒmen shì gǎiqiān háishi tuìpiào bǐjiào hǎo?",
+   "vi": "Chào chị, chuyến bay bị huỷ rồi, chúng tôi nên đổi vé hay trả vé thì hơn?",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "取消",
+     "qǔxiāo",
+     "huỷ"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "改签",
+     "gǎiqiān",
+     "đổi vé"
+    ],
+    [
+     "还是",
+     "háishi",
+     "hay là"
+    ],
+    [
+     "退票",
+     "tuìpiào",
+     "trả vé"
+    ],
+    [
+     "比较",
+     "bǐjiào",
+     "tương đối"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "两种都不收手续费。明天早上有一班，前提是台风过去了。要是改签，今晚的酒店由航空公司安排。",
+   "py": "Liǎng zhǒng dōu bù shōu shǒuxùfèi. Míngtiān zǎoshang yǒu yì bān, qiántí shì táifēng guòqu le. Yàoshi gǎiqiān, jīnwǎn de jiǔdiàn yóu hángkōng gōngsī ānpái.",
+   "vi": "Cả hai đều không mất phí. Sáng mai có một chuyến, với điều kiện là bão đã qua. Nếu đổi vé thì khách sạn tối nay do hãng sắp xếp.",
+   "tokens": [
+    [
+     "两种",
+     "liǎng zhǒng",
+     "hai cách"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "收",
+     "shōu",
+     "thu"
+    ],
+    [
+     "手续费",
+     "shǒuxùfèi",
+     "phí thủ tục"
+    ],
+    [
+     "。"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "早上",
+     "zǎoshang",
+     "sáng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一班",
+     "yì bān",
+     "một chuyến"
+    ],
+    [
+     "，"
+    ],
+    [
+     "前提是",
+     "qiántí shì",
+     "với điều kiện là"
+    ],
+    [
+     "台风",
+     "táifēng",
+     "bão"
+    ],
+    [
+     "过去",
+     "guòqu",
+     "qua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "改签",
+     "gǎiqiān",
+     "đổi vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今晚",
+     "jīnwǎn",
+     "tối nay"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "由",
+     "yóu",
+     "do"
+    ],
+    [
+     "航空公司",
+     "hángkōng gōngsī",
+     "hãng hàng không"
+    ],
+    [
+     "安排",
+     "ānpái",
+     "sắp xếp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那明天要是又取消呢？我们总不能一直在机场待着吧？",
+   "py": "Nà míngtiān yàoshi yòu qǔxiāo ne? Wǒmen zǒng bù néng yìzhí zài jīchǎng dāizhe ba?",
+   "vi": "Thế mai lại huỷ thì sao? Chúng tôi đâu thể ở mãi trong sân bay được chứ?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "又",
+     "yòu",
+     "lại"
+    ],
+    [
+     "取消",
+     "qǔxiāo",
+     "huỷ"
+    ],
+    [
+     "呢",
+     "ne",
+     "thì sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "总",
+     "zǒng",
+     "dù sao"
+    ],
+    [
+     "不能",
+     "bù néng",
+     "không thể"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "mãi"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "sân bay"
+    ],
+    [
+     "待着",
+     "dāizhe",
+     "ở lại"
+    ],
+    [
+     "吧",
+     "ba",
+     "chứ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "您的担心我完全理解。如果明天还是不能起飞，您可以随时免费退票，钱会原路退回。",
+   "py": "Nín de dānxīn wǒ wánquán lǐjiě. Rúguǒ míngtiān háishi bù néng qǐfēi, nín kěyǐ suíshí miǎnfèi tuìpiào, qián huì yuánlù tuìhuí.",
+   "vi": "Tôi hoàn toàn hiểu nỗi lo của anh. Nếu mai vẫn không cất cánh được, anh có thể trả vé miễn phí bất cứ lúc nào, tiền sẽ hoàn về tài khoản đã trả.",
+   "tokens": [
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "担心",
+     "dānxīn",
+     "lo lắng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "完全",
+     "wánquán",
+     "hoàn toàn"
+    ],
+    [
+     "理解",
+     "lǐjiě",
+     "hiểu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "如果",
+     "rúguǒ",
+     "nếu"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "还是",
+     "háishi",
+     "vẫn"
+    ],
+    [
+     "不能",
+     "bù néng",
+     "không thể"
+    ],
+    [
+     "起飞",
+     "qǐfēi",
+     "cất cánh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "随时",
+     "suíshí",
+     "bất cứ lúc nào"
+    ],
+    [
+     "免费",
+     "miǎnfèi",
+     "miễn phí"
+    ],
+    [
+     "退票",
+     "tuìpiào",
+     "trả vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "原路",
+     "yuánlù",
+     "theo đường cũ"
+    ],
+    [
+     "退回",
+     "tuìhuí",
+     "trả lại"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "张浩，你觉得呢？我倾向于改签，反正酒店不用自己花钱。",
+   "py": "Zhāng Hào, nǐ juéde ne? Wǒ qīngxiàng yú gǎiqiān, fǎnzhèng jiǔdiàn búyòng zìjǐ huā qián.",
+   "vi": "Hạo, cậu thấy sao? Mình nghiêng về đổi vé, dù sao khách sạn cũng không phải tự trả tiền.",
+   "tokens": [
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "thấy"
+    ],
+    [
+     "呢",
+     "ne",
+     "thế nào"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "倾向于",
+     "qīngxiàng yú",
+     "nghiêng về"
+    ],
+    [
+     "改签",
+     "gǎiqiān",
+     "đổi vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "反正",
+     "fǎnzhèng",
+     "dù sao"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "不用",
+     "búyòng",
+     "không cần"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "花钱",
+     "huā qián",
+     "tiêu tiền"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "行，就这么定了。不过我得先跟酒店说一声，把三亚那边的房间往后推一天。",
+   "py": "Xíng, jiù zhème dìng le. Búguò wǒ děi xiān gēn jiǔdiàn shuō yì shēng, bǎ Sānyà nàbian de fángjiān wǎng hòu tuī yì tiān.",
+   "vi": "Được, cứ quyết vậy. Nhưng mình phải báo khách sạn trước, lùi phòng bên Tam Á lại một ngày.",
+   "tokens": [
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "cứ"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như vậy"
+    ],
+    [
+     "定",
+     "dìng",
+     "quyết"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "一声",
+     "yì shēng",
+     "một tiếng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "三亚",
+     "Sānyà",
+     "Tam Á"
+    ],
+    [
+     "那边",
+     "nàbian",
+     "bên đó"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "phòng"
+    ],
+    [
+     "往后",
+     "wǎng hòu",
+     "về sau"
+    ],
+    [
+     "推",
+     "tuī",
+     "lùi"
+    ],
+    [
+     "一天",
+     "yì tiān",
+     "một ngày"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "好的，我给二位改到明早七点五十的航班。去酒店的大巴在三号门外面，每半小时一趟。",
+   "py": "Hǎo de, wǒ gěi èr wèi gǎi dào míng zǎo qī diǎn wǔshí de hángbān. Qù jiǔdiàn de dàbā zài sān hào mén wàimian, měi bàn xiǎoshí yí tàng.",
+   "vi": "Vâng, tôi đổi cho hai anh sang chuyến bảy giờ năm mươi sáng mai. Xe buýt đi khách sạn đỗ ngoài cửa số 3, nửa tiếng một chuyến.",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "二位",
+     "èr wèi",
+     "hai vị"
+    ],
+    [
+     "改",
+     "gǎi",
+     "đổi"
+    ],
+    [
+     "到",
+     "dào",
+     "sang"
+    ],
+    [
+     "明早",
+     "míng zǎo",
+     "sáng mai"
+    ],
+    [
+     "七点",
+     "qī diǎn",
+     "bảy giờ"
+    ],
+    [
+     "五十",
+     "wǔshí",
+     "năm mươi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "。"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "大巴",
+     "dàbā",
+     "xe buýt lớn"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "三号门",
+     "sān hào mén",
+     "cửa số ba"
+    ],
+    [
+     "外面",
+     "wàimian",
+     "bên ngoài"
+    ],
+    [
+     "，"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "半小时",
+     "bàn xiǎoshí",
+     "nửa tiếng"
+    ],
+    [
+     "一趟",
+     "yí tàng",
+     "một chuyến"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "麻烦您了。明天万一有变化，会通知我们吗？",
+   "py": "Máfan nín le. Míngtiān wànyī yǒu biànhuà, huì tōngzhī wǒmen ma?",
+   "vi": "Làm phiền chị. Lỡ mai có thay đổi, có thông báo cho chúng tôi không?",
+   "tokens": [
+    [
+     "麻烦",
+     "máfan",
+     "làm phiền"
+    ],
+    [
+     "您",
+     "nín",
+     "chị"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "万一",
+     "wànyī",
+     "lỡ như"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "变化",
+     "biànhuà",
+     "thay đổi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "通知",
+     "tōngzhī",
+     "thông báo"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "会的。航班一旦有变化，系统会第一时间发短信到您的手机上。",
+   "py": "Huì de. Hángbān yídàn yǒu biànhuà, xìtǒng huì dì-yī shíjiān fā duǎnxìn dào nín de shǒujī shang.",
+   "vi": "Có. Chuyến bay hễ có thay đổi, hệ thống sẽ gửi tin nhắn đến điện thoại của anh ngay.",
+   "tokens": [
+    [
+     "会",
+     "huì",
+     "có"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "一旦",
+     "yídàn",
+     "một khi"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "变化",
+     "biànhuà",
+     "thay đổi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "系统",
+     "xìtǒng",
+     "hệ thống"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "第一时间",
+     "dì-yī shíjiān",
+     "ngay lập tức"
+    ],
+    [
+     "发",
+     "fā",
+     "gửi"
+    ],
+    [
+     "短信",
+     "duǎnxìn",
+     "tin nhắn"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao chuyến bay bị huỷ?",
+   "choices": [
+    "Máy bay bị hỏng",
+    "Bị ảnh hưởng của bão",
+    "Thiếu phi công",
+    "Sân bay Tam Á đóng cửa sửa chữa"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nếu đổi vé, tối nay hai người ở đâu?",
+   "choices": [
+    "Ở lại sân bay",
+    "Về nhà Trương Hạo",
+    "Khách sạn do hãng bay sắp xếp",
+    "Khách sạn ở Tam Á"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trương Hạo phải làm gì trước?",
+   "choices": [
+    "Trả vé",
+    "Mua vé tàu",
+    "Gọi cho công ty",
+    "Báo khách sạn ở Tam Á lùi phòng một ngày"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Chuyến bay mới cất cánh lúc mấy giờ?",
+   "choices": [
+    "Bảy giờ năm mươi sáng mai",
+    "Bảy giờ tối nay",
+    "Năm giờ sáng mai",
+    "Ba giờ chiều mai"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "由于……，……已经取消",
+   "vi": "Do …, … đã bị huỷ",
+   "line": 0
+  },
+  {
+   "zh": "是……还是……比较好？",
+   "vi": "Nên … hay … thì hơn?",
+   "line": 3
+  },
+  {
+   "zh": "……，前提是……",
+   "vi": "…, với điều kiện là …",
+   "line": 4
+  },
+  {
+   "zh": "总不能……吧？",
+   "vi": "Đâu thể … được chứ?",
+   "line": 5
+  },
+  {
+   "zh": "一旦……，就／会……",
+   "vi": "Một khi …, thì …",
+   "line": 11
+  }
+ ],
+ "retell": {
+  "zh": "由于{台风}，飞往三亚的航班{取消}了。阮明和张浩已经等了四个小时。工作人员说{改签}和{退票}都不收{手续费}。他们决定改签到明天早上，今晚住航空公司安排的{酒店}。",
+  "vi": "Vì bão, chuyến bay đi Tam Á bị huỷ. Minh và Trương Hạo đã đợi bốn tiếng. Nhân viên nói đổi vé hay trả vé đều không mất phí. Hai người quyết định đổi sang sáng mai và tối nay ở khách sạn do hãng bay sắp xếp."
+ }
+}

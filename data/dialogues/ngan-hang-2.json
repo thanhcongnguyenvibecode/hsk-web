@@ -1,0 +1,1033 @@
+{
+ "id": "ngan-hang-2",
+ "scene": "Minh rút tiền thì nhập sai mật khẩu, thẻ bị khoá. Minh gọi tổng đài ngân hàng, tiện hỏi luôn cách chuyển tiền về Việt Nam.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "客服",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，很高兴为您服务。请问有什么可以帮您？",
+   "py": "Nín hǎo, hěn gāoxìng wèi nín fúwù. Qǐngwèn yǒu shénme kěyǐ bāng nín?",
+   "vi": "Xin chào, rất vui được phục vụ. Tôi có thể giúp gì cho anh?",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "xin chào"
+    ],
+    [
+     "，"
+    ],
+    [
+     "很高兴",
+     "hěn gāoxìng",
+     "rất vui"
+    ],
+    [
+     "为您服务",
+     "wèi nín fúwù",
+     "được phục vụ anh"
+    ],
+    [
+     "。"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "xin hỏi"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你好。我刚才在取款机上连续输错了三次密码，现在卡被锁了。",
+   "py": "Nǐ hǎo. Wǒ gāngcái zài qǔkuǎnjī shang liánxù shū cuò le sān cì mìmǎ, xiànzài kǎ bèi suǒ le.",
+   "vi": "Chào chị. Vừa nãy tôi nhập sai mật khẩu ba lần liền ở máy rút tiền, giờ thẻ bị khoá rồi.",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "chào chị"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "刚才",
+     "gāngcái",
+     "vừa nãy"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "取款机",
+     "qǔkuǎnjī",
+     "máy rút tiền"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "连续",
+     "liánxù",
+     "liên tiếp"
+    ],
+    [
+     "输错",
+     "shū cuò",
+     "nhập sai"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "三次",
+     "sān cì",
+     "ba lần"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "卡",
+     "kǎ",
+     "thẻ"
+    ],
+    [
+     "被",
+     "bèi",
+     "bị"
+    ],
+    [
+     "锁",
+     "suǒ",
+     "khoá"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "请不要着急。密码被锁以后，第二天会自动解锁。如果您忘了密码，就得带护照去网点重置。",
+   "py": "Qǐng búyào zháojí. Mìmǎ bèi suǒ yǐhòu, dì-èr tiān huì zìdòng jiěsuǒ. Rúguǒ nín wàng le mìmǎ, jiù děi dài hùzhào qù wǎngdiǎn chóngzhì.",
+   "vi": "Anh đừng sốt ruột. Mật khẩu bị khoá thì hôm sau sẽ tự mở. Nếu anh quên mật khẩu thì phải mang hộ chiếu ra chi nhánh đặt lại.",
+   "tokens": [
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "不要",
+     "búyào",
+     "đừng"
+    ],
+    [
+     "着急",
+     "zháojí",
+     "sốt ruột"
+    ],
+    [
+     "。"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "被",
+     "bèi",
+     "bị"
+    ],
+    [
+     "锁",
+     "suǒ",
+     "khoá"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "第二天",
+     "dì-èr tiān",
+     "ngày hôm sau"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "自动",
+     "zìdòng",
+     "tự động"
+    ],
+    [
+     "解锁",
+     "jiěsuǒ",
+     "mở khoá"
+    ],
+    [
+     "。"
+    ],
+    [
+     "如果",
+     "rúguǒ",
+     "nếu"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "忘",
+     "wàng",
+     "quên"
+    ],
+    [
+     "了",
+     "le",
+     "mất"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "去",
+     "qù",
+     "đến"
+    ],
+    [
+     "网点",
+     "wǎngdiǎn",
+     "chi nhánh"
+    ],
+    [
+     "重置",
+     "chóngzhì",
+     "đặt lại"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我没忘，是把新密码和旧密码弄混了。那我明天再试吧。",
+   "py": "Wǒ méi wàng, shì bǎ xīn mìmǎ hé jiù mìmǎ nòng hùn le. Nà wǒ míngtiān zài shì ba.",
+   "vi": "Tôi không quên, là tôi lẫn mật khẩu mới với mật khẩu cũ. Vậy mai tôi thử lại.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "忘",
+     "wàng",
+     "quên"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "旧",
+     "jiù",
+     "cũ"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "弄混",
+     "nòng hùn",
+     "lẫn lộn"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "试",
+     "shì",
+     "thử"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的。请问还有别的问题吗？",
+   "py": "Hǎo de. Qǐngwèn hái yǒu bié de wèntí ma?",
+   "vi": "Vâng. Anh còn vấn đề gì khác không ạ?",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "xin hỏi"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn có"
+    ],
+    [
+     "别的",
+     "bié de",
+     "khác"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有。从这张卡往越南汇款，一般要多长时间？手续费贵不贵？",
+   "py": "Yǒu. Cóng zhè zhāng kǎ wǎng Yuènán huìkuǎn, yìbān yào duō cháng shíjiān? Shǒuxùfèi guì bu guì?",
+   "vi": "Có. Chuyển tiền từ thẻ này về Việt Nam thường mất bao lâu? Phí có đắt không?",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "。"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "这张",
+     "zhè zhāng",
+     "tấm này"
+    ],
+    [
+     "卡",
+     "kǎ",
+     "thẻ"
+    ],
+    [
+     "往",
+     "wǎng",
+     "về"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "汇款",
+     "huìkuǎn",
+     "chuyển tiền"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "多长时间",
+     "duō cháng shíjiān",
+     "bao lâu"
+    ],
+    [
+     "？"
+    ],
+    [
+     "手续费",
+     "shǒuxùfèi",
+     "phí thủ tục"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "不",
+     "bu",
+     "không"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "境外汇款一般需要三到五个工作日。手续费按金额算，另外还有一笔电报费。",
+   "py": "Jìngwài huìkuǎn yìbān xūyào sān dào wǔ ge gōngzuòrì. Shǒuxùfèi àn jīn'é suàn, lìngwài hái yǒu yì bǐ diànbàofèi.",
+   "vi": "Chuyển tiền ra nước ngoài thường mất ba đến năm ngày làm việc. Phí tính theo số tiền, ngoài ra còn một khoản phí điện chuyển.",
+   "tokens": [
+    [
+     "境外",
+     "jìngwài",
+     "ra nước ngoài"
+    ],
+    [
+     "汇款",
+     "huìkuǎn",
+     "chuyển tiền"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "需要",
+     "xūyào",
+     "cần"
+    ],
+    [
+     "三到五个",
+     "sān dào wǔ ge",
+     "ba đến năm"
+    ],
+    [
+     "工作日",
+     "gōngzuòrì",
+     "ngày làm việc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "手续费",
+     "shǒuxùfèi",
+     "phí thủ tục"
+    ],
+    [
+     "按",
+     "àn",
+     "theo"
+    ],
+    [
+     "金额",
+     "jīn'é",
+     "số tiền"
+    ],
+    [
+     "算",
+     "suàn",
+     "tính"
+    ],
+    [
+     "，"
+    ],
+    [
+     "另外",
+     "lìngwài",
+     "ngoài ra"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn có"
+    ],
+    [
+     "一笔",
+     "yì bǐ",
+     "một khoản"
+    ],
+    [
+     "电报费",
+     "diànbàofèi",
+     "phí điện chuyển"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "能在手机上办吗？我上课的时间跟银行上班的时间差不多。",
+   "py": "Néng zài shǒujī shang bàn ma? Wǒ shàngkè de shíjiān gēn yínháng shàngbān de shíjiān chàbuduō.",
+   "vi": "Làm trên điện thoại được không? Giờ tôi đi học gần trùng giờ ngân hàng làm việc.",
+   "tokens": [
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "上课",
+     "shàngkè",
+     "đi học"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "银行",
+     "yínháng",
+     "ngân hàng"
+    ],
+    [
+     "上班",
+     "shàngbān",
+     "làm việc"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "gần như nhau"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "恐怕不行。第一次境外汇款必须本人去网点办理，以后就可以在网上操作了。",
+   "py": "Kǒngpà bù xíng. Dì-yī cì jìngwài huìkuǎn bìxū běnrén qù wǎngdiǎn bànlǐ, yǐhòu jiù kěyǐ zài wǎngshang cāozuò le.",
+   "vi": "E là không được. Lần đầu chuyển tiền ra nước ngoài bắt buộc chính chủ đến chi nhánh làm, sau này thì thao tác trên mạng được.",
+   "tokens": [
+    [
+     "恐怕",
+     "kǒngpà",
+     "e rằng"
+    ],
+    [
+     "不行",
+     "bù xíng",
+     "không được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "第一次",
+     "dì-yī cì",
+     "lần đầu"
+    ],
+    [
+     "境外",
+     "jìngwài",
+     "ra nước ngoài"
+    ],
+    [
+     "汇款",
+     "huìkuǎn",
+     "chuyển tiền"
+    ],
+    [
+     "必须",
+     "bìxū",
+     "bắt buộc"
+    ],
+    [
+     "本人",
+     "běnrén",
+     "chính chủ"
+    ],
+    [
+     "去",
+     "qù",
+     "đến"
+    ],
+    [
+     "网点",
+     "wǎngdiǎn",
+     "chi nhánh"
+    ],
+    [
+     "办理",
+     "bànlǐ",
+     "làm thủ tục"
+    ],
+    [
+     "，"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau này"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "网上",
+     "wǎngshang",
+     "trên mạng"
+    ],
+    [
+     "操作",
+     "cāozuò",
+     "thao tác"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "周末网点开门吗？",
+   "py": "Zhōumò wǎngdiǎn kāimén ma?",
+   "vi": "Cuối tuần chi nhánh có mở cửa không?",
+   "tokens": [
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần"
+    ],
+    [
+     "网点",
+     "wǎngdiǎn",
+     "chi nhánh"
+    ],
+    [
+     "开门",
+     "kāimén",
+     "mở cửa"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "学校附近那个网点周六上午营业。您最好提前在手机上预约，免得排队。",
+   "py": "Xuéxiào fùjìn nàge wǎngdiǎn zhōuliù shàngwǔ yíngyè. Nín zuìhǎo tíqián zài shǒujī shang yùyuē, miǎnde páiduì.",
+   "vi": "Chi nhánh gần trường mở sáng thứ bảy. Anh nên đặt lịch trước trên điện thoại cho khỏi xếp hàng.",
+   "tokens": [
+    [
+     "学校",
+     "xuéxiào",
+     "trường"
+    ],
+    [
+     "附近",
+     "fùjìn",
+     "gần"
+    ],
+    [
+     "那个",
+     "nàge",
+     "cái đó"
+    ],
+    [
+     "网点",
+     "wǎngdiǎn",
+     "chi nhánh"
+    ],
+    [
+     "周六",
+     "zhōuliù",
+     "thứ bảy"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "buổi sáng"
+    ],
+    [
+     "营业",
+     "yíngyè",
+     "mở cửa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "提前",
+     "tíqián",
+     "trước"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "预约",
+     "yùyuē",
+     "đặt lịch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "免得",
+     "miǎnde",
+     "để khỏi"
+    ],
+    [
+     "排队",
+     "páiduì",
+     "xếp hàng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao thẻ của Minh bị khoá?",
+   "choices": [
+    "Minh quên mật khẩu",
+    "Minh nhập sai mật khẩu ba lần",
+    "Thẻ hết hạn",
+    "Máy rút tiền bị hỏng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Thẻ bị khoá rồi sẽ thế nào?",
+   "choices": [
+    "Hôm sau tự mở khoá",
+    "Phải làm thẻ mới",
+    "Phải gọi tổng đài mở",
+    "Bị khoá một tuần"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Chuyển tiền về Việt Nam mất bao lâu?",
+   "choices": [
+    "Một ngày",
+    "Ngay lập tức",
+    "Một tuần",
+    "Ba đến năm ngày làm việc"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Lần đầu chuyển tiền ra nước ngoài phải làm thế nào?",
+   "choices": [
+    "Làm trên điện thoại",
+    "Gọi tổng đài",
+    "Chính chủ đến chi nhánh",
+    "Nhờ bạn làm hộ"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "现在卡被锁了",
+   "vi": "Giờ thẻ bị khoá rồi (câu bị động với 被)",
+   "line": 1
+  },
+  {
+   "zh": "把……和……弄混了",
+   "vi": "Lẫn … với …",
+   "line": 3
+  },
+  {
+   "zh": "恐怕不行",
+   "vi": "E là không được",
+   "line": 8
+  },
+  {
+   "zh": "最好……，免得……",
+   "vi": "Tốt nhất là …, để khỏi …",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "阮明在取款机上输错了三次{密码}，卡被{锁}了。客服说第二天会自动{解锁}。他还想往越南{汇款}，客服说第一次必须本人去{网点}办理，最好提前{预约}。",
+  "vi": "Minh nhập sai mật khẩu ba lần ở máy rút tiền nên thẻ bị khoá. Tổng đài nói hôm sau thẻ sẽ tự mở. Minh còn muốn chuyển tiền về Việt Nam; tổng đài nói lần đầu phải tự đến chi nhánh làm và nên đặt lịch trước."
+ }
+}

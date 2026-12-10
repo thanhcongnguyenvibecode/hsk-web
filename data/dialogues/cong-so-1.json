@@ -1,0 +1,742 @@
+{
+ "id": "cong-so-1",
+ "scene": "Ngày đầu Minh đi làm ở một công ty tại Bắc Kinh. Đồng nghiệp Trương Hạo được giao dẫn Minh đi một vòng.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "你就是新来的阮明吧？欢迎！我叫张浩，经理让我带你熟悉一下。",
+   "py": "Nǐ jiù shì xīn lái de Ruǎn Míng ba? Huānyíng! Wǒ jiào Zhāng Hào, jīnglǐ ràng wǒ dài nǐ shúxī yíxià.",
+   "vi": "Cậu là Nguyễn Minh mới đến phải không? Chào mừng! Tôi là Trương Hạo, giám đốc bảo tôi dẫn cậu đi làm quen.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "就是",
+     "jiù shì",
+     "chính là"
+    ],
+    [
+     "新来的",
+     "xīn lái de",
+     "người mới đến"
+    ],
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Nguyễn Minh"
+    ],
+    [
+     "吧",
+     "ba",
+     "phải không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "欢迎",
+     "huānyíng",
+     "chào mừng"
+    ],
+    [
+     "！"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "叫",
+     "jiào",
+     "tên là"
+    ],
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "giám đốc"
+    ],
+    [
+     "让",
+     "ràng",
+     "bảo"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "带",
+     "dài",
+     "dẫn"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "熟悉",
+     "shúxī",
+     "làm quen"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "张哥好！以后请多帮助。我的座位在哪儿？",
+   "py": "Zhāng gē hǎo! Yǐhòu qǐng duō bāngzhù. Wǒ de zuòwèi zài nǎr?",
+   "vi": "Chào anh Trương! Sau này mong anh giúp đỡ nhiều. Chỗ ngồi của em ở đâu ạ?",
+   "tokens": [
+    [
+     "张哥",
+     "Zhāng gē",
+     "anh Trương"
+    ],
+    [
+     "好",
+     "hǎo",
+     "chào"
+    ],
+    [
+     "！"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau này"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "帮助",
+     "bāngzhù",
+     "giúp đỡ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我的",
+     "wǒ de",
+     "của em"
+    ],
+    [
+     "座位",
+     "zuòwèi",
+     "chỗ ngồi"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "就在我旁边，靠窗户的那个。电脑已经准备好了，密码写在桌子上的纸上。",
+   "py": "Jiù zài wǒ pángbiān, kào chuānghu de nàge. Diànnǎo yǐjīng zhǔnbèi hǎo le, mìmǎ xiě zài zhuōzi shang de zhǐ shang.",
+   "vi": "Ngay cạnh tôi, chỗ sát cửa sổ kia. Máy tính chuẩn bị xong rồi, mật khẩu viết trên tờ giấy để trên bàn.",
+   "tokens": [
+    [
+     "就",
+     "jiù",
+     "ngay"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "旁边",
+     "pángbiān",
+     "bên cạnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "靠",
+     "kào",
+     "sát"
+    ],
+    [
+     "窗户",
+     "chuānghu",
+     "cửa sổ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "那个",
+     "nàge",
+     "cái kia"
+    ],
+    [
+     "。"
+    ],
+    [
+     "电脑",
+     "diànnǎo",
+     "máy tính"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "准备",
+     "zhǔnbèi",
+     "chuẩn bị"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "桌子",
+     "zhuōzi",
+     "bàn"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "纸",
+     "zhǐ",
+     "tờ giấy"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢。我们几点上班，几点下班？",
+   "py": "Xièxie. Wǒmen jǐ diǎn shàngbān, jǐ diǎn xiàbān?",
+   "vi": "Cảm ơn anh. Mình mấy giờ vào làm, mấy giờ tan làm ạ?",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "几点",
+     "jǐ diǎn",
+     "mấy giờ"
+    ],
+    [
+     "上班",
+     "shàngbān",
+     "vào làm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "几点",
+     "jǐ diǎn",
+     "mấy giờ"
+    ],
+    [
+     "下班",
+     "xiàbān",
+     "tan làm"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "九点上班，六点下班，中午休息一个小时。进公司要刷卡，别忘了。",
+   "py": "Jiǔ diǎn shàngbān, liù diǎn xiàbān, zhōngwǔ xiūxi yí ge xiǎoshí. Jìn gōngsī yào shuā kǎ, bié wàng le.",
+   "vi": "Chín giờ vào làm, sáu giờ tan, trưa nghỉ một tiếng. Vào công ty phải quẹt thẻ, đừng quên nhé.",
+   "tokens": [
+    [
+     "九点",
+     "jiǔ diǎn",
+     "chín giờ"
+    ],
+    [
+     "上班",
+     "shàngbān",
+     "vào làm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "六点",
+     "liù diǎn",
+     "sáu giờ"
+    ],
+    [
+     "下班",
+     "xiàbān",
+     "tan làm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "中午",
+     "zhōngwǔ",
+     "buổi trưa"
+    ],
+    [
+     "休息",
+     "xiūxi",
+     "nghỉ"
+    ],
+    [
+     "一个小时",
+     "yí ge xiǎoshí",
+     "một tiếng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "进",
+     "jìn",
+     "vào"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "công ty"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "刷",
+     "shuā",
+     "quẹt"
+    ],
+    [
+     "卡",
+     "kǎ",
+     "thẻ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "忘",
+     "wàng",
+     "quên"
+    ],
+    [
+     "了",
+     "le",
+     "mất"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "中午大家一般在哪儿吃饭？",
+   "py": "Zhōngwǔ dàjiā yìbān zài nǎr chīfàn?",
+   "vi": "Trưa mọi người thường ăn cơm ở đâu ạ?",
+   "tokens": [
+    [
+     "中午",
+     "zhōngwǔ",
+     "buổi trưa"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "吃饭",
+     "chīfàn",
+     "ăn cơm"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "楼下有食堂，又便宜又好吃。走，今天我请客，顺便给你介绍几个同事。",
+   "py": "Lóuxià yǒu shítáng, yòu piányi yòu hǎochī. Zǒu, jīntiān wǒ qǐngkè, shùnbiàn gěi nǐ jièshào jǐ ge tóngshì.",
+   "vi": "Tầng dưới có nhà ăn, vừa rẻ vừa ngon. Đi thôi, hôm nay tôi mời, tiện giới thiệu cho cậu vài đồng nghiệp.",
+   "tokens": [
+    [
+     "楼下",
+     "lóuxià",
+     "tầng dưới"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "食堂",
+     "shítáng",
+     "nhà ăn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "又",
+     "yòu",
+     "vừa"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "又",
+     "yòu",
+     "vừa"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "ngon"
+    ],
+    [
+     "。"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "请客",
+     "qǐngkè",
+     "mời"
+    ],
+    [
+     "，"
+    ],
+    [
+     "顺便",
+     "shùnbiàn",
+     "tiện thể"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "介绍",
+     "jièshào",
+     "giới thiệu"
+    ],
+    [
+     "几个",
+     "jǐ ge",
+     "vài"
+    ],
+    [
+     "同事",
+     "tóngshì",
+     "đồng nghiệp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！第一天上班我有点儿紧张，现在好多了。",
+   "py": "Tài hǎo le! Dì-yī tiān shàngbān wǒ yǒudiǎnr jǐnzhāng, xiànzài hǎo duō le.",
+   "vi": "Tốt quá! Ngày đầu đi làm em hơi hồi hộp, giờ đỡ nhiều rồi.",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "第一天",
+     "dì-yī tiān",
+     "ngày đầu"
+    ],
+    [
+     "上班",
+     "shàngbān",
+     "đi làm"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "有点儿",
+     "yǒudiǎnr",
+     "hơi"
+    ],
+    [
+     "紧张",
+     "jǐnzhāng",
+     "hồi hộp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "好多",
+     "hǎo duō",
+     "đỡ nhiều"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Ai bảo Trương Hạo dẫn Minh làm quen?",
+   "choices": [
+    "Một đồng nghiệp",
+    "Giám đốc",
+    "Bảo vệ",
+    "Lễ tân"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Chỗ ngồi của Minh ở đâu?",
+   "choices": [
+    "Cạnh Trương Hạo, sát cửa sổ",
+    "Gần cửa ra vào",
+    "Ở tầng dưới",
+    "Trong phòng giám đốc"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Công ty làm việc từ mấy giờ đến mấy giờ?",
+   "choices": [
+    "Tám giờ đến năm giờ",
+    "Chín giờ đến năm giờ",
+    "Chín giờ đến sáu giờ",
+    "Tám rưỡi đến sáu giờ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trưa nay ai mời ăn?",
+   "choices": [
+    "Minh",
+    "Giám đốc",
+    "Mỗi người tự trả",
+    "Trương Hạo"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你就是……吧？",
+   "vi": "Cậu chính là … phải không?",
+   "line": 0
+  },
+  {
+   "zh": "以后请多帮助",
+   "vi": "Sau này mong được giúp đỡ nhiều",
+   "line": 1
+  },
+  {
+   "zh": "又……又……",
+   "vi": "Vừa … vừa …",
+   "line": 6
+  },
+  {
+   "zh": "有点儿……，现在好多了",
+   "vi": "Hơi …, giờ đỡ nhiều rồi",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "今天是阮明第一天{上班}。{同事}张浩带他熟悉公司。阮明的座位在张浩{旁边}。公司九点上班，六点{下班}。中午张浩{请客}，带他去楼下的{食堂}吃饭。",
+  "vi": "Hôm nay là ngày đầu Minh đi làm. Đồng nghiệp Trương Hạo dẫn Minh làm quen công ty. Chỗ ngồi của Minh ngay cạnh Trương Hạo. Công ty vào làm lúc chín giờ, tan lúc sáu giờ. Trưa Trương Hạo mời Minh xuống nhà ăn tầng dưới."
+ }
+}

@@ -11,10 +11,14 @@ const read = file => JSON.parse(readFileSync(file, 'utf8'));
 const errors = [];
 const fail = (where, message) => errors.push(`${where}: ${message}`);
 
-const known = new Set(read(join(root, 'docs', 'hsk30-course', 'vocab-hsk30-course.json')).map(entry => entry.hanzi));
+const knownUpTo4 = new Set(read(join(root, 'docs', 'hsk30-course', 'vocab-hsk30-course.json')).map(entry => entry.hanzi));
 for (let level = 1; level <= 4; level++) {
-  for (const row of read(join(root, 'data', 'hsk2', level + '.json'))) known.add(row[0]);
+  for (const row of read(join(root, 'data', 'hsk2', level + '.json'))) knownUpTo4.add(row[0]);
 }
+// HSK 5 lessons (beyond the course books) may also use the HSK 2.0 level-5 list.
+const knownUpTo5 = new Set(knownUpTo4);
+for (const row of read(join(root, 'data', 'hsk2', '5.json'))) knownUpTo5.add(row[0]);
+let known = knownUpTo4;
 // Numbers, seat codes and names (capitalised pinyin) are not vocabulary to learn.
 const skip = /^[\d一二三四五六七八九十百零两半多A-Z]+$|[A-Z]$/;
 // A compound of known words (您好 = 您 + 好, 我的 = 我 + 的) counts as known.
@@ -34,6 +38,7 @@ for (const topic of index) {
   if (!topic.id || !topic.title || !Array.isArray(topic.lessons)) fail('index.json', `chủ đề thiếu trường: ${topic.id}`);
   for (const meta of topic.lessons) {
     const where = meta.id;
+    known = meta.hsk >= 5 ? knownUpTo5 : knownUpTo4;
     if (!LEVELS.includes(meta.level)) fail(where, `level lạ: ${meta.level}`);
     if (!Number.isInteger(meta.hsk) || meta.hsk < 1 || meta.hsk > 9) fail(where, `thiếu cấp HSK 3.0 (hsk): ${meta.hsk}`);
     const file = join(dir, meta.id + '.json');

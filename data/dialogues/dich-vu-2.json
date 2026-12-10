@@ -1,0 +1,769 @@
+{
+ "id": "dich-vu-2",
+ "scene": "Minh đến cửa hàng nhà mạng gần trường vì tháng nào cũng hết data trước cuối tháng.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "营业员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，欢迎光临。您要办什么？",
+   "py": "Nín hǎo, huānyíng guānglín. Nín yào bàn shénme?",
+   "vi": "Chào anh, hoan nghênh quý khách. Anh cần làm gì ạ?",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "欢迎光临",
+     "huānyíng guānglín",
+     "hoan nghênh quý khách"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我的流量每个月都不够用，想换一个套餐。",
+   "py": "Wǒ de liúliàng měi ge yuè dōu bú gòu yòng, xiǎng huàn yí ge tàocān.",
+   "vi": "Data của tôi tháng nào cũng không đủ dùng, tôi muốn đổi gói cước.",
+   "tokens": [
+    [
+     "我的",
+     "wǒ de",
+     "của tôi"
+    ],
+    [
+     "流量",
+     "liúliàng",
+     "data"
+    ],
+    [
+     "每个月",
+     "měi ge yuè",
+     "mỗi tháng"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "不够",
+     "bú gòu",
+     "không đủ"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "换",
+     "huàn",
+     "đổi"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "套餐",
+     "tàocān",
+     "gói cước"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "您现在的套餐是每月三十块，十个G流量。您平时用得多吗？",
+   "py": "Nín xiànzài de tàocān shì měi yuè sānshí kuài, shí ge G liúliàng. Nín píngshí yòng de duō ma?",
+   "vi": "Gói hiện tại của anh là ba mươi tệ một tháng, mười GB data. Bình thường anh dùng nhiều không?",
+   "tokens": [
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "套餐",
+     "tàocān",
+     "gói cước"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "每月",
+     "měi yuè",
+     "mỗi tháng"
+    ],
+    [
+     "三十块",
+     "sānshí kuài",
+     "ba mươi tệ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "十个G",
+     "shí ge G",
+     "mười GB"
+    ],
+    [
+     "流量",
+     "liúliàng",
+     "data"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "平时",
+     "píngshí",
+     "thường ngày"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "挺多的。我经常在地铁上看视频，还跟家里人视频聊天。",
+   "py": "Tǐng duō de. Wǒ jīngcháng zài dìtiě shang kàn shìpín, hái gēn jiālirén shìpín liáotiān.",
+   "vi": "Khá nhiều. Tôi hay xem video trên tàu điện ngầm, còn gọi video nói chuyện với người nhà.",
+   "tokens": [
+    [
+     "挺",
+     "tǐng",
+     "khá"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "经常",
+     "jīngcháng",
+     "thường xuyên"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "地铁",
+     "dìtiě",
+     "tàu điện ngầm"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "视频",
+     "shìpín",
+     "video"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "家里人",
+     "jiālirén",
+     "người nhà"
+    ],
+    [
+     "视频",
+     "shìpín",
+     "gọi video"
+    ],
+    [
+     "聊天",
+     "liáotiān",
+     "trò chuyện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那我建议您换这个：每月五十九块，四十个G，是现在的四倍。",
+   "py": "Nà wǒ jiànyì nín huàn zhège: měi yuè wǔshíjiǔ kuài, sìshí ge G, shì xiànzài de sì bèi.",
+   "vi": "Vậy tôi đề nghị anh đổi gói này: năm mươi chín tệ một tháng, bốn mươi GB, gấp bốn lần bây giờ.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "建议",
+     "jiànyì",
+     "đề nghị"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "换",
+     "huàn",
+     "đổi"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "："
+    ],
+    [
+     "每月",
+     "měi yuè",
+     "mỗi tháng"
+    ],
+    [
+     "五十九块",
+     "wǔshíjiǔ kuài",
+     "năm mươi chín tệ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "四十个G",
+     "sìshí ge G",
+     "bốn mươi GB"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "四倍",
+     "sì bèi",
+     "bốn lần"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "五十九有点儿贵。有没有便宜一点儿的？",
+   "py": "Wǔshíjiǔ yǒudiǎnr guì. Yǒu méiyǒu piányi yìdiǎnr de?",
+   "vi": "Năm mươi chín hơi đắt. Có gói nào rẻ hơn không?",
+   "tokens": [
+    [
+     "五十九",
+     "wǔshíjiǔ",
+     "năm mươi chín"
+    ],
+    [
+     "有点儿",
+     "yǒudiǎnr",
+     "hơi"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有一个学生套餐，三十九块三十个G，不过要带学生证来办。",
+   "py": "Yǒu yí ge xuésheng tàocān, sānshíjiǔ kuài sānshí ge G, búguò yào dài xuéshēngzhèng lái bàn.",
+   "vi": "Có một gói sinh viên, ba mươi chín tệ ba mươi GB, nhưng phải mang thẻ sinh viên đến làm.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "学生",
+     "xuésheng",
+     "sinh viên"
+    ],
+    [
+     "套餐",
+     "tàocān",
+     "gói cước"
+    ],
+    [
+     "，"
+    ],
+    [
+     "三十九块",
+     "sānshíjiǔ kuài",
+     "ba mươi chín tệ"
+    ],
+    [
+     "三十个G",
+     "sānshí ge G",
+     "ba mươi GB"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "学生证",
+     "xuéshēngzhèng",
+     "thẻ sinh viên"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了，我正好带着呢。换了以后什么时候开始用？",
+   "py": "Tài hǎo le, wǒ zhènghǎo dài zhe ne. Huàn le yǐhòu shénme shíhou kāishǐ yòng?",
+   "vi": "Tốt quá, vừa hay tôi mang theo đây. Đổi rồi thì khi nào bắt đầu dùng?",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "正好",
+     "zhènghǎo",
+     "vừa hay"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "着",
+     "zhe",
+     "(trợ từ)"
+    ],
+    [
+     "呢",
+     "ne",
+     "đây"
+    ],
+    [
+     "。"
+    ],
+    [
+     "换",
+     "huàn",
+     "đổi"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "什么时候",
+     "shénme shíhou",
+     "khi nào"
+    ],
+    [
+     "开始",
+     "kāishǐ",
+     "bắt đầu"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下个月一号开始。这个月要是流量不够，可以先买一个五块钱的流量包。",
+   "py": "Xià ge yuè yī hào kāishǐ. Zhège yuè yàoshi liúliàng bú gòu, kěyǐ xiān mǎi yí ge wǔ kuài qián de liúliàngbāo.",
+   "vi": "Bắt đầu từ mùng một tháng sau. Tháng này nếu data không đủ, anh có thể mua trước một gói data năm tệ.",
+   "tokens": [
+    [
+     "下个月",
+     "xià ge yuè",
+     "tháng sau"
+    ],
+    [
+     "一号",
+     "yī hào",
+     "ngày mùng một"
+    ],
+    [
+     "开始",
+     "kāishǐ",
+     "bắt đầu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个月",
+     "zhège yuè",
+     "tháng này"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "流量",
+     "liúliàng",
+     "data"
+    ],
+    [
+     "不够",
+     "bú gòu",
+     "không đủ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "五块钱",
+     "wǔ kuài qián",
+     "năm tệ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "流量包",
+     "liúliàngbāo",
+     "gói data"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh muốn đổi gói cước?",
+   "choices": [
+    "Gói cũ quá đắt",
+    "Data không đủ dùng",
+    "Muốn gọi về Việt Nam rẻ hơn",
+    "Mới mua điện thoại"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh hay dùng data để làm gì?",
+   "choices": [
+    "Chơi trò chơi",
+    "Học trực tuyến",
+    "Xem video và gọi video cho người nhà",
+    "Nghe nhạc"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Cuối cùng Minh chọn gói nào?",
+   "choices": [
+    "Ba mươi tệ, mười GB",
+    "Năm mươi chín tệ, bốn mươi GB",
+    "Gói data năm tệ",
+    "Gói sinh viên ba mươi chín tệ, ba mươi GB"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Gói mới bắt đầu dùng khi nào?",
+   "choices": [
+    "Mùng một tháng sau",
+    "Ngay hôm nay",
+    "Ngày mai",
+    "Tuần sau"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……不够用",
+   "vi": "… không đủ dùng",
+   "line": 1
+  },
+  {
+   "zh": "是……的四倍",
+   "vi": "Gấp bốn lần …",
+   "line": 4
+  },
+  {
+   "zh": "有没有……一点儿的？",
+   "vi": "Có loại … hơn không?",
+   "line": 5
+  },
+  {
+   "zh": "要是……，可以先……",
+   "vi": "Nếu …, có thể … trước",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "阮明的{流量}每个月都不够用，所以去换{套餐}。他平时在地铁上看{视频}。营业员先推荐了五十九块的，他觉得有点儿{贵}。最后他用{学生证}办了三十九块的学生套餐。",
+  "vi": "Data của Minh tháng nào cũng không đủ dùng nên Minh đi đổi gói cước. Minh hay xem video trên tàu điện ngầm. Nhân viên giới thiệu gói năm mươi chín tệ trước, Minh thấy hơi đắt. Cuối cùng Minh dùng thẻ sinh viên làm gói sinh viên ba mươi chín tệ."
+ }
+}

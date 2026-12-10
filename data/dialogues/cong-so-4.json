@@ -1,0 +1,1325 @@
+{
+ "id": "cong-so-4",
+ "scene": "Minh sắp tốt nghiệp thạc sĩ và đi phỏng vấn vị trí chuyên viên thị trường ở một công ty có nhiều khách hàng Việt Nam.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "面试官",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "请坐。先简单介绍一下你自己吧。",
+   "py": "Qǐng zuò. Xiān jiǎndān jièshào yíxià nǐ zìjǐ ba.",
+   "vi": "Mời ngồi. Anh giới thiệu ngắn gọn về bản thân trước nhé.",
+   "tokens": [
+    [
+     "请",
+     "qǐng",
+     "mời"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "简单",
+     "jiǎndān",
+     "đơn giản"
+    ],
+    [
+     "介绍",
+     "jièshào",
+     "giới thiệu"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "bản thân"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "您好，我叫阮明，来自越南，今年夏天硕士毕业，专业是国际贸易。我在中国生活了四年，中文和越南语都能熟练使用。",
+   "py": "Nín hǎo, wǒ jiào Ruǎn Míng, láizì Yuènán, jīnnián xiàtiān shuòshì bìyè, zhuānyè shì guójì màoyì. Wǒ zài Zhōngguó shēnghuó le sì nián, Zhōngwén hé Yuènányǔ dōu néng shúliàn shǐyòng.",
+   "vi": "Chào chị, tôi là Nguyễn Minh, đến từ Việt Nam, hè năm nay tốt nghiệp thạc sĩ chuyên ngành thương mại quốc tế. Tôi sống ở Trung Quốc bốn năm, dùng thành thạo cả tiếng Trung và tiếng Việt.",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "叫",
+     "jiào",
+     "tên là"
+    ],
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Nguyễn Minh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "来自",
+     "láizì",
+     "đến từ"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "năm nay"
+    ],
+    [
+     "夏天",
+     "xiàtiān",
+     "mùa hè"
+    ],
+    [
+     "硕士",
+     "shuòshì",
+     "thạc sĩ"
+    ],
+    [
+     "毕业",
+     "bìyè",
+     "tốt nghiệp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "专业",
+     "zhuānyè",
+     "chuyên ngành"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "国际",
+     "guójì",
+     "quốc tế"
+    ],
+    [
+     "贸易",
+     "màoyì",
+     "thương mại"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "生活",
+     "shēnghuó",
+     "sống"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "四年",
+     "sì nián",
+     "bốn năm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "中文",
+     "Zhōngwén",
+     "tiếng Trung"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "越南语",
+     "Yuènányǔ",
+     "tiếng Việt"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "熟练",
+     "shúliàn",
+     "thành thạo"
+    ],
+    [
+     "使用",
+     "shǐyòng",
+     "sử dụng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你为什么选择我们公司？",
+   "py": "Nǐ wèi shénme xuǎnzé wǒmen gōngsī?",
+   "vi": "Vì sao anh chọn công ty chúng tôi?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "为什么",
+     "wèi shénme",
+     "tại sao"
+    ],
+    [
+     "选择",
+     "xuǎnzé",
+     "chọn"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "công ty"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "一方面，贵公司这两年在东南亚的业务发展得很快；另一方面，我希望能把自己的语言优势用在实际工作中。",
+   "py": "Yì fāngmiàn, guì gōngsī zhè liǎng nián zài Dōngnányà de yèwù fāzhǎn de hěn kuài; lìng yì fāngmiàn, wǒ xīwàng néng bǎ zìjǐ de yǔyán yōushì yòng zài shíjì gōngzuò zhōng.",
+   "vi": "Một mặt, hai năm nay mảng kinh doanh của quý công ty ở Đông Nam Á phát triển rất nhanh; mặt khác, tôi mong đem lợi thế ngôn ngữ của mình vào công việc thực tế.",
+   "tokens": [
+    [
+     "一方面",
+     "yì fāngmiàn",
+     "một mặt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "贵公司",
+     "guì gōngsī",
+     "quý công ty"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "两年",
+     "liǎng nián",
+     "hai năm"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "东南亚",
+     "Dōngnányà",
+     "Đông Nam Á"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "业务",
+     "yèwù",
+     "kinh doanh"
+    ],
+    [
+     "发展",
+     "fāzhǎn",
+     "phát triển"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "；"
+    ],
+    [
+     "另一方面",
+     "lìng yì fāngmiàn",
+     "mặt khác"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "希望",
+     "xīwàng",
+     "hy vọng"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "bản thân"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "语言",
+     "yǔyán",
+     "ngôn ngữ"
+    ],
+    [
+     "优势",
+     "yōushì",
+     "lợi thế"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "在",
+     "zài",
+     "vào"
+    ],
+    [
+     "实际",
+     "shíjì",
+     "thực tế"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "công việc"
+    ],
+    [
+     "中",
+     "zhōng",
+     "trong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你简历上写着在一家公司实习过。能说说你在那儿遇到的最大的困难吗？",
+   "py": "Nǐ jiǎnlì shang xiě zhe zài yì jiā gōngsī shíxí guo. Néng shuōshuo nǐ zài nàr yùdào de zuì dà de kùnnan ma?",
+   "vi": "Lý lịch của anh ghi anh từng thực tập ở một công ty. Anh kể khó khăn lớn nhất anh gặp ở đó được không?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "简历",
+     "jiǎnlì",
+     "sơ yếu lý lịch"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "着",
+     "zhe",
+     "(trợ từ)"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "一家",
+     "yì jiā",
+     "một"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "công ty"
+    ],
+    [
+     "实习",
+     "shíxí",
+     "thực tập"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "。"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "说说",
+     "shuōshuo",
+     "kể thử"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "遇到",
+     "yùdào",
+     "gặp"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "最大",
+     "zuì dà",
+     "lớn nhất"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "困难",
+     "kùnnan",
+     "khó khăn"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有一次，越南客户把合同里的一个条款理解错了，双方差点儿闹矛盾。",
+   "py": "Yǒu yí cì, Yuènán kèhù bǎ hétong li de yí ge tiáokuǎn lǐjiě cuò le, shuāngfāng chàdiǎnr nào máodùn.",
+   "vi": "Có một lần, khách hàng Việt Nam hiểu sai một điều khoản trong hợp đồng, hai bên suýt nảy sinh mâu thuẫn.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一次",
+     "yí cì",
+     "một lần"
+    ],
+    [
+     "，"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "客户",
+     "kèhù",
+     "khách hàng"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "合同",
+     "hétong",
+     "hợp đồng"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "条款",
+     "tiáokuǎn",
+     "điều khoản"
+    ],
+    [
+     "理解",
+     "lǐjiě",
+     "hiểu"
+    ],
+    [
+     "错",
+     "cuò",
+     "sai"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "双方",
+     "shuāngfāng",
+     "hai bên"
+    ],
+    [
+     "差点儿",
+     "chàdiǎnr",
+     "suýt"
+    ],
+    [
+     "闹",
+     "nào",
+     "gây"
+    ],
+    [
+     "矛盾",
+     "máodùn",
+     "mâu thuẫn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那你是怎么处理的？",
+   "py": "Nà nǐ shì zěnme chǔlǐ de?",
+   "vi": "Vậy anh đã xử lý thế nào?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "thế nào"
+    ],
+    [
+     "处理",
+     "chǔlǐ",
+     "xử lý"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我没有只是翻译，而是先弄清楚双方真正担心的是什么，再提出一个折中的办法。最后合同顺利签了。",
+   "py": "Wǒ méiyǒu zhǐshì fānyì, érshì xiān nòng qīngchu shuāngfāng zhēnzhèng dānxīn de shì shénme, zài tíchū yí ge zhézhōng de bànfǎ. Zuìhòu hétong shùnlì qiān le.",
+   "vi": "Tôi không chỉ dịch, mà trước hết làm rõ điều hai bên thật sự lo là gì, rồi đưa ra một cách dung hoà. Cuối cùng hợp đồng được ký suôn sẻ.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không"
+    ],
+    [
+     "只是",
+     "zhǐshì",
+     "chỉ là"
+    ],
+    [
+     "翻译",
+     "fānyì",
+     "dịch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "而是",
+     "érshì",
+     "mà là"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "弄清楚",
+     "nòng qīngchu",
+     "làm rõ"
+    ],
+    [
+     "双方",
+     "shuāngfāng",
+     "hai bên"
+    ],
+    [
+     "真正",
+     "zhēnzhèng",
+     "thật sự"
+    ],
+    [
+     "担心",
+     "dānxīn",
+     "lo lắng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "提出",
+     "tíchū",
+     "đưa ra"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "折中",
+     "zhézhōng",
+     "dung hoà"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "办法",
+     "bànfǎ",
+     "cách"
+    ],
+    [
+     "。"
+    ],
+    [
+     "最后",
+     "zuìhòu",
+     "cuối cùng"
+    ],
+    [
+     "合同",
+     "hétong",
+     "hợp đồng"
+    ],
+    [
+     "顺利",
+     "shùnlì",
+     "suôn sẻ"
+    ],
+    [
+     "签",
+     "qiān",
+     "ký"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不错。这个职位经常要出差，有时候一个月有一半时间不在北京，你能接受吗？",
+   "py": "Búcuò. Zhège zhíwèi jīngcháng yào chūchāi, yǒu shíhou yí ge yuè yǒu yíbàn shíjiān bú zài Běijīng, nǐ néng jiēshòu ma?",
+   "vi": "Không tệ. Vị trí này thường xuyên phải đi công tác, có khi nửa tháng không ở Bắc Kinh, anh chấp nhận được không?",
+   "tokens": [
+    [
+     "不错",
+     "búcuò",
+     "không tệ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个",
+     "zhège",
+     "này"
+    ],
+    [
+     "职位",
+     "zhíwèi",
+     "vị trí"
+    ],
+    [
+     "经常",
+     "jīngcháng",
+     "thường xuyên"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "出差",
+     "chūchāi",
+     "đi công tác"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有时候",
+     "yǒu shíhou",
+     "có khi"
+    ],
+    [
+     "一个月",
+     "yí ge yuè",
+     "một tháng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一半",
+     "yíbàn",
+     "một nửa"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "接受",
+     "jiēshòu",
+     "chấp nhận"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "完全可以。我还没成家，时间比较自由，而且去不同的地方正好能积累经验。",
+   "py": "Wánquán kěyǐ. Wǒ hái méi chéngjiā, shíjiān bǐjiào zìyóu, érqiě qù bùtóng de dìfang zhènghǎo néng jīlěi jīngyàn.",
+   "vi": "Hoàn toàn được. Tôi chưa lập gia đình, thời gian khá tự do, hơn nữa đi nhiều nơi vừa hay tích luỹ được kinh nghiệm.",
+   "tokens": [
+    [
+     "完全",
+     "wánquán",
+     "hoàn toàn"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "成家",
+     "chéngjiā",
+     "lập gia đình"
+    ],
+    [
+     "，"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "比较",
+     "bǐjiào",
+     "khá"
+    ],
+    [
+     "自由",
+     "zìyóu",
+     "tự do"
+    ],
+    [
+     "，"
+    ],
+    [
+     "而且",
+     "érqiě",
+     "hơn nữa"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "不同",
+     "bùtóng",
+     "khác nhau"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "nơi"
+    ],
+    [
+     "正好",
+     "zhènghǎo",
+     "vừa hay"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "积累",
+     "jīlěi",
+     "tích luỹ"
+    ],
+    [
+     "经验",
+     "jīngyàn",
+     "kinh nghiệm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你对工资有什么要求？",
+   "py": "Nǐ duì gōngzī yǒu shénme yāoqiú?",
+   "vi": "Anh có yêu cầu gì về lương?",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "对",
+     "duì",
+     "về"
+    ],
+    [
+     "工资",
+     "gōngzī",
+     "lương"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "要求",
+     "yāoqiú",
+     "yêu cầu"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我更看重发展的机会。至于工资，按公司的标准就可以。",
+   "py": "Wǒ gèng kànzhòng fāzhǎn de jīhuì. Zhìyú gōngzī, àn gōngsī de biāozhǔn jiù kěyǐ.",
+   "vi": "Tôi coi trọng cơ hội phát triển hơn. Còn lương thì theo tiêu chuẩn của công ty là được.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "更",
+     "gèng",
+     "càng"
+    ],
+    [
+     "看重",
+     "kànzhòng",
+     "coi trọng"
+    ],
+    [
+     "发展",
+     "fāzhǎn",
+     "phát triển"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "机会",
+     "jīhuì",
+     "cơ hội"
+    ],
+    [
+     "。"
+    ],
+    [
+     "至于",
+     "zhìyú",
+     "còn về"
+    ],
+    [
+     "工资",
+     "gōngzī",
+     "lương"
+    ],
+    [
+     "，"
+    ],
+    [
+     "按",
+     "àn",
+     "theo"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "công ty"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "标准",
+     "biāozhǔn",
+     "tiêu chuẩn"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，今天就到这儿。一周之内我们会通知你结果。",
+   "py": "Hǎo, jīntiān jiù dào zhèr. Yì zhōu zhīnèi wǒmen huì tōngzhī nǐ jiéguǒ.",
+   "vi": "Được, hôm nay đến đây thôi. Trong vòng một tuần chúng tôi sẽ báo kết quả cho anh.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一周",
+     "yì zhōu",
+     "một tuần"
+    ],
+    [
+     "之内",
+     "zhīnèi",
+     "trong vòng"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "通知",
+     "tōngzhī",
+     "thông báo"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "结果",
+     "jiéguǒ",
+     "kết quả"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh học chuyên ngành gì?",
+   "choices": [
+    "Thương mại quốc tế",
+    "Ngôn ngữ Trung Quốc",
+    "Du lịch",
+    "Kế toán"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Khi thực tập, Minh gặp khó khăn lớn nhất là gì?",
+   "choices": [
+    "Minh dịch sai hợp đồng",
+    "Khách hàng huỷ đơn hàng",
+    "Khách hàng hiểu sai một điều khoản hợp đồng",
+    "Công ty thiếu người"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vị trí này có đặc điểm gì?",
+   "choices": [
+    "Làm việc ở Việt Nam",
+    "Thường xuyên đi công tác",
+    "Làm buổi tối",
+    "Lương rất cao"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh trả lời thế nào về lương?",
+   "choices": [
+    "Muốn lương cao nhất",
+    "Muốn thương lượng sau",
+    "Không quan tâm đến lương",
+    "Theo tiêu chuẩn công ty, coi trọng cơ hội phát triển hơn"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "一方面……；另一方面……",
+   "vi": "Một mặt …; mặt khác …",
+   "line": 3
+  },
+  {
+   "zh": "差点儿闹矛盾",
+   "vi": "Suýt nảy sinh mâu thuẫn",
+   "line": 5
+  },
+  {
+   "zh": "没有只是……，而是……",
+   "vi": "Không chỉ …, mà là …",
+   "line": 7
+  },
+  {
+   "zh": "至于……，……",
+   "vi": "Còn về … thì …",
+   "line": 11
+  },
+  {
+   "zh": "……之内会通知你结果",
+   "vi": "Trong vòng … sẽ báo kết quả cho anh/chị",
+   "line": 12
+  }
+ ],
+ "retell": {
+  "zh": "阮明去一家公司面试。他是国际{贸易}专业的{硕士}，中文很{熟练}。他讲了实习时帮客户解决{合同}问题的经历。这个职位经常要{出差}，他说完全可以接受。对工资，他更{看重}发展的机会。",
+  "vi": "Minh đi phỏng vấn ở một công ty. Minh là thạc sĩ chuyên ngành thương mại quốc tế, tiếng Trung thành thạo. Minh kể lần thực tập đã giúp khách hàng gỡ rối chuyện hợp đồng. Vị trí này thường xuyên phải đi công tác, Minh nói hoàn toàn chấp nhận được. Về lương, Minh coi trọng cơ hội phát triển hơn."
+ }
+}

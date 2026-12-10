@@ -1,0 +1,1347 @@
+{
+ "id": "dich-vu-4",
+ "scene": "Minh sắp chuyển công tác sang Thâm Quyến, gọi cho phòng gym ở Bắc Kinh để xin hoàn tiền thẻ hội viên còn hơn một năm.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "客服",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，这里是健身房客服。",
+   "py": "Nín hǎo, zhèlǐ shì jiànshēnfáng kèfú.",
+   "vi": "Xin chào, đây là bộ phận chăm sóc khách hàng của phòng gym.",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "xin chào"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这里",
+     "zhèlǐ",
+     "đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "健身房",
+     "jiànshēnfáng",
+     "phòng gym"
+    ],
+    [
+     "客服",
+     "kèfú",
+     "chăm sóc khách hàng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "你好。我去年在你们那儿办了两年的会员卡。现在公司把我调到深圳了，想申请退剩下的钱。",
+   "py": "Nǐ hǎo. Wǒ qùnián zài nǐmen nàr bàn le liǎng nián de huìyuánkǎ. Xiànzài gōngsī bǎ wǒ diào dào Shēnzhèn le, xiǎng shēnqǐng tuì shèngxia de qián.",
+   "vi": "Chào chị. Năm ngoái tôi làm thẻ hội viên hai năm ở chỗ các chị. Giờ công ty điều tôi sang Thâm Quyến nên tôi muốn xin hoàn số tiền còn lại.",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "chào chị"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "去年",
+     "qùnián",
+     "năm ngoái"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các chị"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "chỗ đó"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "两年",
+     "liǎng nián",
+     "hai năm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "会员卡",
+     "huìyuánkǎ",
+     "thẻ hội viên"
+    ],
+    [
+     "。"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "公司",
+     "gōngsī",
+     "công ty"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "调",
+     "diào",
+     "điều chuyển"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "深圳",
+     "Shēnzhèn",
+     "Thâm Quyến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "申请",
+     "shēnqǐng",
+     "xin"
+    ],
+    [
+     "退",
+     "tuì",
+     "trả"
+    ],
+    [
+     "剩下",
+     "shèngxia",
+     "còn lại"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "很抱歉，按照合同，会员卡一旦开通，原则上是不退的。",
+   "py": "Hěn bàoqiàn, ànzhào hétong, huìyuánkǎ yídàn kāitōng, yuánzé shang shì bú tuì de.",
+   "vi": "Rất xin lỗi, theo hợp đồng, thẻ hội viên đã kích hoạt thì về nguyên tắc là không hoàn.",
+   "tokens": [
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "抱歉",
+     "bàoqiàn",
+     "xin lỗi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "按照",
+     "ànzhào",
+     "theo"
+    ],
+    [
+     "合同",
+     "hétong",
+     "hợp đồng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "会员卡",
+     "huìyuánkǎ",
+     "thẻ hội viên"
+    ],
+    [
+     "一旦",
+     "yídàn",
+     "một khi"
+    ],
+    [
+     "开通",
+     "kāitōng",
+     "kích hoạt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "原则上",
+     "yuánzé shang",
+     "về nguyên tắc"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "退",
+     "tuì",
+     "hoàn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可我办卡的时候，销售明明说过，工作调动的话可以退。当时我还特意问了。",
+   "py": "Kě wǒ bàn kǎ de shíhou, xiāoshòu míngmíng shuō guo, gōngzuò diàodòng dehuà kěyǐ tuì. Dāngshí wǒ hái tèyì wèn le.",
+   "vi": "Nhưng lúc làm thẻ, nhân viên bán hàng rõ ràng đã nói nếu chuyển công tác thì được hoàn. Lúc đó tôi còn cố ý hỏi.",
+   "tokens": [
+    [
+     "可",
+     "kě",
+     "nhưng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "办卡",
+     "bàn kǎ",
+     "làm thẻ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "销售",
+     "xiāoshòu",
+     "nhân viên bán hàng"
+    ],
+    [
+     "明明",
+     "míngmíng",
+     "rõ ràng"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "，"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "công việc"
+    ],
+    [
+     "调动",
+     "diàodòng",
+     "điều chuyển"
+    ],
+    [
+     "的话",
+     "dehuà",
+     "nếu"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "退",
+     "tuì",
+     "hoàn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "当时",
+     "dāngshí",
+     "lúc đó"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "特意",
+     "tèyì",
+     "cố ý"
+    ],
+    [
+     "问",
+     "wèn",
+     "hỏi"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "您还记得是哪位销售吗？有没有聊天记录之类的证据？",
+   "py": "Nín hái jìde shì nǎ wèi xiāoshòu ma? Yǒu méiyǒu liáotiān jìlù zhī lèi de zhèngjù?",
+   "vi": "Anh còn nhớ là nhân viên nào không? Có bằng chứng như lịch sử tin nhắn chẳng hạn không?",
+   "tokens": [
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "记得",
+     "jìde",
+     "nhớ"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "哪位",
+     "nǎ wèi",
+     "vị nào"
+    ],
+    [
+     "销售",
+     "xiāoshòu",
+     "nhân viên bán hàng"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "聊天",
+     "liáotiān",
+     "trò chuyện"
+    ],
+    [
+     "记录",
+     "jìlù",
+     "ghi chép"
+    ],
+    [
+     "之类",
+     "zhī lèi",
+     "loại như"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "证据",
+     "zhèngjù",
+     "bằng chứng"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有。她姓刘，我们在微信上聊过，截图我现在就可以发给您。",
+   "py": "Yǒu. Tā xìng Liú, wǒmen zài Wēixìn shang liáo guo, jiétú wǒ xiànzài jiù kěyǐ fāgěi nín.",
+   "vi": "Có. Cô ấy họ Lưu, chúng tôi từng nhắn tin trên WeChat, ảnh chụp màn hình tôi gửi chị ngay được.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "。"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "姓",
+     "xìng",
+     "họ"
+    ],
+    [
+     "刘",
+     "Liú",
+     "Lưu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "微信",
+     "Wēixìn",
+     "WeChat"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "聊",
+     "liáo",
+     "nói chuyện"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "，"
+    ],
+    [
+     "截图",
+     "jiétú",
+     "ảnh chụp màn hình"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "就",
+     "jiù",
+     "liền"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "发给",
+     "fāgěi",
+     "gửi cho"
+    ],
+    [
+     "您",
+     "nín",
+     "chị"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的，我收到了。……确实像您说的那样。不过退款需要扣除百分之二十的手续费。",
+   "py": "Hǎo de, wǒ shōudào le. … Quèshí xiàng nín shuō de nàyàng. Búguò tuìkuǎn xūyào kòuchú bǎi fēn zhī èrshí de shǒuxùfèi.",
+   "vi": "Vâng, tôi nhận được rồi. … Quả thật như anh nói. Nhưng hoàn tiền cần khấu trừ hai mươi phần trăm phí thủ tục.",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "收到",
+     "shōudào",
+     "nhận được"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "……"
+    ],
+    [
+     "确实",
+     "quèshí",
+     "quả thật"
+    ],
+    [
+     "像",
+     "xiàng",
+     "như"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "那样",
+     "nàyàng",
+     "như thế"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "退款",
+     "tuìkuǎn",
+     "hoàn tiền"
+    ],
+    [
+     "需要",
+     "xūyào",
+     "cần"
+    ],
+    [
+     "扣除",
+     "kòuchú",
+     "khấu trừ"
+    ],
+    [
+     "百分之二十",
+     "bǎi fēn zhī èrshí",
+     "hai mươi phần trăm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "手续费",
+     "shǒuxùfèi",
+     "phí thủ tục"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "百分之二十也太多了吧？销售当时可没提过要扣钱。如果一定要扣，我只好向消费者协会投诉了。",
+   "py": "Bǎi fēn zhī èrshí yě tài duō le ba? Xiāoshòu dāngshí kě méi tí guo yào kòu qián. Rúguǒ yídìng yào kòu, wǒ zhǐhǎo xiàng xiāofèizhě xiéhuì tóusù le.",
+   "vi": "Hai mươi phần trăm cũng nhiều quá chứ? Lúc đó nhân viên đâu có nhắc phải trừ tiền. Nếu nhất định phải trừ thì tôi đành khiếu nại lên Hội bảo vệ người tiêu dùng.",
+   "tokens": [
+    [
+     "百分之二十",
+     "bǎi fēn zhī èrshí",
+     "hai mươi phần trăm"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "吧",
+     "ba",
+     "chứ"
+    ],
+    [
+     "？"
+    ],
+    [
+     "销售",
+     "xiāoshòu",
+     "nhân viên bán hàng"
+    ],
+    [
+     "当时",
+     "dāngshí",
+     "lúc đó"
+    ],
+    [
+     "可",
+     "kě",
+     "đâu có"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "提",
+     "tí",
+     "nhắc"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "扣",
+     "kòu",
+     "trừ"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "。"
+    ],
+    [
+     "如果",
+     "rúguǒ",
+     "nếu"
+    ],
+    [
+     "一定",
+     "yídìng",
+     "nhất định"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "扣",
+     "kòu",
+     "trừ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "只好",
+     "zhǐhǎo",
+     "đành"
+    ],
+    [
+     "向",
+     "xiàng",
+     "với"
+    ],
+    [
+     "消费者协会",
+     "xiāofèizhě xiéhuì",
+     "Hội bảo vệ người tiêu dùng"
+    ],
+    [
+     "投诉",
+     "tóusù",
+     "khiếu nại"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "您先别生气。这件事我们也有责任，我得向店长请示一下，能不能给您特殊处理。",
+   "py": "Nín xiān bié shēngqì. Zhè jiàn shì wǒmen yě yǒu zérèn, wǒ děi xiàng diànzhǎng qǐngshì yíxià, néng bù néng gěi nín tèshū chǔlǐ.",
+   "vi": "Anh đừng giận vội. Chuyện này chúng tôi cũng có trách nhiệm, tôi phải xin ý kiến cửa hàng trưởng xem có thể xử lý đặc biệt cho anh không.",
+   "tokens": [
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "生气",
+     "shēngqì",
+     "tức giận"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这件事",
+     "zhè jiàn shì",
+     "chuyện này"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "责任",
+     "zérèn",
+     "trách nhiệm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "向",
+     "xiàng",
+     "với"
+    ],
+    [
+     "店长",
+     "diànzhǎng",
+     "cửa hàng trưởng"
+    ],
+    [
+     "请示",
+     "qǐngshì",
+     "xin ý kiến"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "不能",
+     "bù néng",
+     "không thể"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "特殊",
+     "tèshū",
+     "đặc biệt"
+    ],
+    [
+     "处理",
+     "chǔlǐ",
+     "xử lý"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。我不是故意为难你们，只是希望你们说话算数。",
+   "py": "Hǎo. Wǒ bú shì gùyì wéinán nǐmen, zhǐshì xīwàng nǐmen shuōhuà suànshù.",
+   "vi": "Được. Tôi không cố ý làm khó các chị, chỉ mong các chị nói được làm được.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "不是",
+     "bú shì",
+     "không phải"
+    ],
+    [
+     "故意",
+     "gùyì",
+     "cố ý"
+    ],
+    [
+     "为难",
+     "wéinán",
+     "làm khó"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "只是",
+     "zhǐshì",
+     "chỉ là"
+    ],
+    [
+     "希望",
+     "xīwàng",
+     "mong"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các chị"
+    ],
+    [
+     "说话",
+     "shuōhuà",
+     "nói"
+    ],
+    [
+     "算数",
+     "suànshù",
+     "giữ lời"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "店长同意了。考虑到是我们销售没说清楚，手续费全部免了。剩下的钱七个工作日内退到您的账户。",
+   "py": "Diànzhǎng tóngyì le. Kǎolǜ dào shì wǒmen xiāoshòu méi shuō qīngchu, shǒuxùfèi quánbù miǎn le. Shèngxia de qián qī ge gōngzuòrì nèi tuì dào nín de zhànghù.",
+   "vi": "Cửa hàng trưởng đồng ý rồi. Xét thấy nhân viên bán hàng của chúng tôi không nói rõ, phí thủ tục được miễn toàn bộ. Số tiền còn lại sẽ hoàn về tài khoản của anh trong bảy ngày làm việc.",
+   "tokens": [
+    [
+     "店长",
+     "diànzhǎng",
+     "cửa hàng trưởng"
+    ],
+    [
+     "同意",
+     "tóngyì",
+     "đồng ý"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "考虑到",
+     "kǎolǜ dào",
+     "xét đến"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "销售",
+     "xiāoshòu",
+     "nhân viên bán hàng"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ ràng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "手续费",
+     "shǒuxùfèi",
+     "phí thủ tục"
+    ],
+    [
+     "全部",
+     "quánbù",
+     "toàn bộ"
+    ],
+    [
+     "免",
+     "miǎn",
+     "miễn"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "剩下",
+     "shèngxia",
+     "còn lại"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "七个",
+     "qī ge",
+     "bảy"
+    ],
+    [
+     "工作日",
+     "gōngzuòrì",
+     "ngày làm việc"
+    ],
+    [
+     "内",
+     "nèi",
+     "trong"
+    ],
+    [
+     "退",
+     "tuì",
+     "hoàn"
+    ],
+    [
+     "到",
+     "dào",
+     "về"
+    ],
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "账户",
+     "zhànghù",
+     "tài khoản"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢，这样处理我很满意。以后要是回北京，我还来你们这儿。",
+   "py": "Xièxie, zhèyàng chǔlǐ wǒ hěn mǎnyì. Yǐhòu yàoshi huí Běijīng, wǒ hái lái nǐmen zhèr.",
+   "vi": "Cảm ơn, xử lý như vậy tôi rất hài lòng. Sau này nếu về Bắc Kinh, tôi vẫn đến chỗ các chị.",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "处理",
+     "chǔlǐ",
+     "xử lý"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "满意",
+     "mǎnyì",
+     "hài lòng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau này"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các chị"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "chỗ này"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh muốn hoàn tiền thẻ hội viên?",
+   "choices": [
+    "Phòng gym quá xa",
+    "Minh bị ốm",
+    "Công ty điều Minh sang Thâm Quyến",
+    "Phòng gym đóng cửa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh có bằng chứng gì?",
+   "choices": [
+    "Hợp đồng có chữ ký",
+    "Ảnh chụp tin nhắn WeChat với nhân viên bán hàng",
+    "Ghi âm cuộc gọi",
+    "Hoá đơn"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Lúc đầu phòng gym muốn trừ bao nhiêu?",
+   "choices": [
+    "Mười phần trăm",
+    "Năm mươi phần trăm",
+    "Không trừ gì",
+    "Hai mươi phần trăm"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Kết quả cuối cùng thế nào?",
+   "choices": [
+    "Miễn toàn bộ phí, hoàn tiền trong bảy ngày làm việc",
+    "Trừ mười phần trăm",
+    "Không được hoàn tiền",
+    "Đổi sang thẻ ở Thâm Quyến"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "原则上是不……的",
+   "vi": "Về nguyên tắc là không …",
+   "line": 2
+  },
+  {
+   "zh": "明明说过……",
+   "vi": "Rõ ràng đã nói …",
+   "line": 3
+  },
+  {
+   "zh": "……也太……了吧？",
+   "vi": "… cũng … quá rồi chứ?",
+   "line": 7
+  },
+  {
+   "zh": "我不是故意……，只是……",
+   "vi": "Tôi không cố ý …, chỉ là …",
+   "line": 9
+  },
+  {
+   "zh": "考虑到……，……",
+   "vi": "Xét đến …, …",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "阮明被公司调到深圳，想退健身房{会员卡}剩下的钱。客服说按照{合同}原则上不退，可是阮明有和销售的聊天{截图}。客服又说要扣百分之二十的{手续费}，阮明说要去{投诉}。最后店长同意全部免了，钱七个工作日内退到他的{账户}。",
+  "vi": "Minh bị công ty điều sang Thâm Quyến nên muốn hoàn số tiền còn lại của thẻ hội viên phòng gym. Chăm sóc khách hàng nói theo hợp đồng thì về nguyên tắc không hoàn, nhưng Minh có ảnh chụp tin nhắn với nhân viên bán hàng. Họ lại nói phải trừ hai mươi phần trăm phí, Minh nói sẽ đi khiếu nại. Cuối cùng cửa hàng trưởng đồng ý miễn toàn bộ, tiền sẽ hoàn về tài khoản của Minh trong bảy ngày làm việc."
+ }
+}

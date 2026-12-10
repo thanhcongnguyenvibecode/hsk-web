@@ -1,0 +1,971 @@
+{
+ "id": "dich-vu-3",
+ "scene": "Giữa mùa hè, điều hoà phòng ngủ trong căn hộ thuê của Minh hỏng. Minh gọi thợ đến sửa.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "维修师傅",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，我是来修空调的。哪儿有问题？",
+   "py": "Nín hǎo, wǒ shì lái xiū kōngtiáo de. Nǎr yǒu wèntí?",
+   "vi": "Chào anh, tôi đến sửa điều hoà. Chỗ nào có vấn đề?",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "修",
+     "xiū",
+     "sửa"
+    ],
+    [
+     "空调",
+     "kōngtiáo",
+     "điều hoà"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "chỗ nào"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "师傅，快请进。卧室的空调开了半天，一点儿也不凉，还一直滴水。",
+   "py": "Shīfu, kuài qǐng jìn. Wòshì de kōngtiáo kāi le bàntiān, yìdiǎnr yě bù liáng, hái yìzhí dī shuǐ.",
+   "vi": "Anh mời vào. Điều hoà phòng ngủ bật cả buổi mà chẳng mát chút nào, còn cứ nhỏ nước.",
+   "tokens": [
+    [
+     "师傅",
+     "shīfu",
+     "anh thợ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "快",
+     "kuài",
+     "mau"
+    ],
+    [
+     "请进",
+     "qǐng jìn",
+     "mời vào"
+    ],
+    [
+     "。"
+    ],
+    [
+     "卧室",
+     "wòshì",
+     "phòng ngủ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "空调",
+     "kōngtiáo",
+     "điều hoà"
+    ],
+    [
+     "开",
+     "kāi",
+     "bật"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "半天",
+     "bàntiān",
+     "cả buổi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "chút nào"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "凉",
+     "liáng",
+     "mát"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "cứ"
+    ],
+    [
+     "滴水",
+     "dī shuǐ",
+     "nhỏ nước"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我先看看。……问题不大。一个是过滤网太脏了，另一个是缺氟。",
+   "py": "Wǒ xiān kànkan. … Wèntí bú dà. Yí ge shì guòlǜwǎng tài zāng le, lìng yí ge shì quē fú.",
+   "vi": "Tôi xem thử đã. … Vấn đề không lớn. Một là lưới lọc bẩn quá, hai là thiếu ga.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem thử"
+    ],
+    [
+     "。"
+    ],
+    [
+     "……"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "大",
+     "dà",
+     "lớn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "过滤网",
+     "guòlǜwǎng",
+     "lưới lọc"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "脏",
+     "zāng",
+     "bẩn"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "另一个",
+     "lìng yí ge",
+     "cái kia"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "缺",
+     "quē",
+     "thiếu"
+    ],
+    [
+     "氟",
+     "fú",
+     "ga lạnh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这个空调是房东的，我搬进来以后从来没洗过。",
+   "py": "Zhège kōngtiáo shì fángdōng de, wǒ bān jìnlai yǐhòu cónglái méi xǐ guo.",
+   "vi": "Điều hoà này là của chủ nhà, từ khi tôi chuyển vào chưa từng được rửa.",
+   "tokens": [
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "空调",
+     "kōngtiáo",
+     "điều hoà"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "房东",
+     "fángdōng",
+     "chủ nhà"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "搬",
+     "bān",
+     "chuyển"
+    ],
+    [
+     "进来",
+     "jìnlai",
+     "vào"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "从来",
+     "cónglái",
+     "từ trước đến nay"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "洗",
+     "xǐ",
+     "rửa"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "难怪。过滤网最好每两三个月洗一次，不然不但不凉，而且费电。",
+   "py": "Nánguài. Guòlǜwǎng zuìhǎo měi liǎng sān ge yuè xǐ yí cì, bùrán búdàn bù liáng, érqiě fèi diàn.",
+   "vi": "Chẳng trách. Lưới lọc tốt nhất hai ba tháng rửa một lần, nếu không thì không những không mát mà còn tốn điện.",
+   "tokens": [
+    [
+     "难怪",
+     "nánguài",
+     "chẳng trách"
+    ],
+    [
+     "。"
+    ],
+    [
+     "过滤网",
+     "guòlǜwǎng",
+     "lưới lọc"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "两三个月",
+     "liǎng sān ge yuè",
+     "hai ba tháng"
+    ],
+    [
+     "洗",
+     "xǐ",
+     "rửa"
+    ],
+    [
+     "一次",
+     "yí cì",
+     "một lần"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不然",
+     "bùrán",
+     "nếu không"
+    ],
+    [
+     "不但",
+     "búdàn",
+     "không những"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "凉",
+     "liáng",
+     "mát"
+    ],
+    [
+     "，"
+    ],
+    [
+     "而且",
+     "érqiě",
+     "mà còn"
+    ],
+    [
+     "费",
+     "fèi",
+     "tốn"
+    ],
+    [
+     "电",
+     "diàn",
+     "điện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "加氟要多少钱？",
+   "py": "Jiā fú yào duōshao qián?",
+   "vi": "Nạp ga hết bao nhiêu tiền?",
+   "tokens": [
+    [
+     "加",
+     "jiā",
+     "nạp"
+    ],
+    [
+     "氟",
+     "fú",
+     "ga"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "加氟一百五，清洗八十，一共两百三。上门费就不收了。",
+   "py": "Jiā fú yìbǎi wǔ, qīngxǐ bāshí, yígòng liǎngbǎi sān. Shàngménfèi jiù bù shōu le.",
+   "vi": "Nạp ga một trăm năm mươi, vệ sinh tám mươi, tổng cộng hai trăm ba mươi. Phí đến tận nhà thì tôi không lấy.",
+   "tokens": [
+    [
+     "加",
+     "jiā",
+     "nạp"
+    ],
+    [
+     "氟",
+     "fú",
+     "ga"
+    ],
+    [
+     "一百五",
+     "yìbǎi wǔ",
+     "một trăm năm mươi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "清洗",
+     "qīngxǐ",
+     "vệ sinh"
+    ],
+    [
+     "八十",
+     "bāshí",
+     "tám mươi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一共",
+     "yígòng",
+     "tổng cộng"
+    ],
+    [
+     "两百三",
+     "liǎngbǎi sān",
+     "hai trăm ba mươi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "上门费",
+     "shàngménfèi",
+     "phí đến tận nhà"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "收",
+     "shōu",
+     "thu"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "能开张收据吗？房东说修家电的钱由他出，我得拍给他看。",
+   "py": "Néng kāi zhāng shōujù ma? Fángdōng shuō xiū jiādiàn de qián yóu tā chū, wǒ děi pāi gěi tā kàn.",
+   "vi": "Anh viết cho tôi một tờ biên lai được không? Chủ nhà nói tiền sửa đồ điện do ông ấy trả, tôi phải chụp cho ông ấy xem.",
+   "tokens": [
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "开",
+     "kāi",
+     "viết"
+    ],
+    [
+     "张",
+     "zhāng",
+     "tờ"
+    ],
+    [
+     "收据",
+     "shōujù",
+     "biên lai"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "房东",
+     "fángdōng",
+     "chủ nhà"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "修",
+     "xiū",
+     "sửa"
+    ],
+    [
+     "家电",
+     "jiādiàn",
+     "đồ điện gia dụng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "由",
+     "yóu",
+     "do"
+    ],
+    [
+     "他",
+     "tā",
+     "ông ấy"
+    ],
+    [
+     "出",
+     "chū",
+     "chi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "他",
+     "tā",
+     "ông ấy"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题。修完以后您先试一下。要是三个月之内又出同样的问题，我们免费再修。",
+   "py": "Méi wèntí. Xiū wán yǐhòu nín xiān shì yíxià. Yàoshi sān ge yuè zhīnèi yòu chū tóngyàng de wèntí, wǒmen miǎnfèi zài xiū.",
+   "vi": "Không vấn đề. Sửa xong anh thử trước. Nếu trong ba tháng lại bị như vậy, chúng tôi sửa lại miễn phí.",
+   "tokens": [
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "。"
+    ],
+    [
+     "修",
+     "xiū",
+     "sửa"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "试",
+     "shì",
+     "thử"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "三个月",
+     "sān ge yuè",
+     "ba tháng"
+    ],
+    [
+     "之内",
+     "zhīnèi",
+     "trong vòng"
+    ],
+    [
+     "又",
+     "yòu",
+     "lại"
+    ],
+    [
+     "出",
+     "chū",
+     "xảy ra"
+    ],
+    [
+     "同样",
+     "tóngyàng",
+     "giống vậy"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "问题",
+     "wèntí",
+     "vấn đề"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "免费",
+     "miǎnfèi",
+     "miễn phí"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "修",
+     "xiū",
+     "sửa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了。这么热的天，没有空调真是睡不着觉。",
+   "py": "Tài hǎo le. Zhème rè de tiān, méiyǒu kōngtiáo zhēn shì shuì bu zháo jiào.",
+   "vi": "Tốt quá. Trời nóng thế này mà không có điều hoà thì thật không ngủ nổi.",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như thế này"
+    ],
+    [
+     "热",
+     "rè",
+     "nóng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "天",
+     "tiān",
+     "trời"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "空调",
+     "kōngtiáo",
+     "điều hoà"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "睡",
+     "shuì",
+     "ngủ"
+    ],
+    [
+     "不",
+     "bu",
+     "không"
+    ],
+    [
+     "着",
+     "zháo",
+     "được"
+    ],
+    [
+     "觉",
+     "jiào",
+     "giấc"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Điều hoà bị làm sao?",
+   "choices": [
+    "Không bật được",
+    "Kêu rất to",
+    "Không mát và cứ nhỏ nước",
+    "Tốn quá nhiều điện"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Nguyên nhân là gì?",
+   "choices": [
+    "Điều hoà quá cũ",
+    "Lưới lọc bẩn và thiếu ga",
+    "Mất điện",
+    "Ống nước bị vỡ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Tổng cộng hết bao nhiêu tiền?",
+   "choices": [
+    "Một trăm năm mươi tệ",
+    "Tám mươi tệ",
+    "Ba trăm tệ",
+    "Hai trăm ba mươi tệ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Minh cần biên lai?",
+   "choices": [
+    "Để chủ nhà trả tiền",
+    "Để công ty hoàn tiền",
+    "Để được bảo hành một năm",
+    "Để khai thuế"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "一点儿也不……",
+   "vi": "Chẳng … chút nào",
+   "line": 1
+  },
+  {
+   "zh": "从来没……过",
+   "vi": "Chưa từng … bao giờ",
+   "line": 3
+  },
+  {
+   "zh": "不但不……，而且……",
+   "vi": "Không những không …, mà còn …",
+   "line": 4
+  },
+  {
+   "zh": "……睡不着觉",
+   "vi": "… không ngủ được",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "阮明卧室的{空调}一点儿也不凉，还一直{滴水}。师傅说{过滤网}太脏了，还缺氟。原来阮明搬进来以后从来没{洗}过。一共两百三，阮明请师傅开了{收据}，因为{房东}说修家电的钱由他出。",
+  "vi": "Điều hoà phòng ngủ của Minh chẳng mát chút nào, lại còn cứ nhỏ nước. Thợ nói lưới lọc bẩn quá và thiếu ga. Hoá ra từ khi Minh chuyển vào, điều hoà chưa từng được rửa. Tổng cộng hai trăm ba mươi tệ; Minh nhờ thợ viết biên lai vì chủ nhà nói tiền sửa đồ điện do ông ấy trả."
+ }
+}

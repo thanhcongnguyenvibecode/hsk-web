@@ -1,0 +1,706 @@
+{
+ "id": "san-bay-1",
+ "scene": "Minh ra sân bay Bắc Kinh để bay về Hà Nội nghỉ hè, đến quầy làm thủ tục.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "值机员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我要办登机牌，去河内。",
+   "py": "Nín hǎo, wǒ yào bàn dēngjīpái, qù Hénèi.",
+   "vi": "Chào chị, tôi muốn làm thẻ lên máy bay, đi Hà Nội.",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "登机牌",
+     "dēngjīpái",
+     "thẻ lên máy bay"
+    ],
+    [
+     "，"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "河内",
+     "Hénèi",
+     "Hà Nội"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好的，请给我您的护照。有要托运的行李吗？",
+   "py": "Hǎo de, qǐng gěi wǒ nín de hùzhào. Yǒu yào tuōyùn de xíngli ma?",
+   "vi": "Vâng, anh đưa tôi hộ chiếu. Có hành lý cần ký gửi không?",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin mời"
+    ],
+    [
+     "给",
+     "gěi",
+     "đưa"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "。"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "托运",
+     "tuōyùn",
+     "ký gửi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "行李",
+     "xíngli",
+     "hành lý"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有一个箱子。这个小包我带上飞机。",
+   "py": "Yǒu yí ge xiāngzi. Zhège xiǎo bāo wǒ dài shàng fēijī.",
+   "vi": "Có một vali. Cái túi nhỏ này tôi mang lên máy bay.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một cái"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "包",
+     "bāo",
+     "túi"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "上",
+     "shàng",
+     "lên"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "máy bay"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "请把箱子放在这儿。哎呀，您的箱子有二十五公斤，超重了。",
+   "py": "Qǐng bǎ xiāngzi fàng zài zhèr. Āiyā, nín de xiāngzi yǒu èrshíwǔ gōngjīn, chāozhòng le.",
+   "vi": "Anh đặt vali ở đây. Ôi, vali của anh nặng 25 cân, quá cân rồi.",
+   "tokens": [
+    [
+     "请",
+     "qǐng",
+     "xin mời"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "放",
+     "fàng",
+     "đặt"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "。"
+    ],
+    [
+     "哎呀",
+     "āiyā",
+     "ôi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "二十五",
+     "èrshíwǔ",
+     "hai mươi lăm"
+    ],
+    [
+     "公斤",
+     "gōngjīn",
+     "ki-lô-gam"
+    ],
+    [
+     "，"
+    ],
+    [
+     "超重",
+     "chāozhòng",
+     "quá cân"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "超了多少？我可以把几本书拿出来吗？",
+   "py": "Chāo le duōshao? Wǒ kěyǐ bǎ jǐ běn shū ná chūlai ma?",
+   "vi": "Quá bao nhiêu? Tôi lấy mấy quyển sách ra được không?",
+   "tokens": [
+    [
+     "超",
+     "chāo",
+     "vượt"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "几",
+     "jǐ",
+     "vài"
+    ],
+    [
+     "本",
+     "běn",
+     "quyển"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "拿",
+     "ná",
+     "lấy"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "超了两公斤。您拿出来放进小包里就行了。",
+   "py": "Chāo le liǎng gōngjīn. Nín ná chūlai fàngjìn xiǎo bāo li jiù xíng le.",
+   "vi": "Quá hai cân. Anh lấy ra cho vào túi nhỏ là được.",
+   "tokens": [
+    [
+     "超",
+     "chāo",
+     "vượt"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "两",
+     "liǎng",
+     "hai"
+    ],
+    [
+     "公斤",
+     "gōngjīn",
+     "ki-lô-gam"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "拿",
+     "ná",
+     "lấy"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "放进",
+     "fàngjìn",
+     "cho vào"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "包",
+     "bāo",
+     "túi"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好了，现在呢？对了，能给我一个靠窗的座位吗？",
+   "py": "Hǎo le, xiànzài ne? Duì le, néng gěi wǒ yí ge kào chuāng de zuòwèi ma?",
+   "vi": "Xong rồi, giờ thì sao? À, chị cho tôi một chỗ cạnh cửa sổ được không?",
+   "tokens": [
+    [
+     "好了",
+     "hǎo le",
+     "xong rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "呢",
+     "ne",
+     "thì sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "对了",
+     "duì le",
+     "à phải rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "靠",
+     "kào",
+     "sát"
+    ],
+    [
+     "窗",
+     "chuāng",
+     "cửa sổ"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "座位",
+     "zuòwèi",
+     "chỗ ngồi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没问题。二十三A，靠窗。十二点开始登机，在十五号登机口。祝您一路平安！",
+   "py": "Méi wèntí. Èrshísān A, kào chuāng. Shí'èr diǎn kāishǐ dēngjī, zài shíwǔ hào dēngjīkǒu. Zhù nín yílù píng'ān!",
+   "vi": "Không vấn đề. Ghế 23A, cạnh cửa sổ. Mười hai giờ bắt đầu lên máy bay, ở cửa số 15. Chúc anh thượng lộ bình an!",
+   "tokens": [
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "。"
+    ],
+    [
+     "二十三",
+     "èrshísān",
+     "hai mươi ba"
+    ],
+    [
+     "A",
+     "A",
+     "A"
+    ],
+    [
+     "，"
+    ],
+    [
+     "靠窗",
+     "kào chuāng",
+     "cạnh cửa sổ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "十二点",
+     "shí'èr diǎn",
+     "mười hai giờ"
+    ],
+    [
+     "开始",
+     "kāishǐ",
+     "bắt đầu"
+    ],
+    [
+     "登机",
+     "dēngjī",
+     "lên máy bay"
+    ],
+    [
+     "，"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "十五",
+     "shíwǔ",
+     "mười lăm"
+    ],
+    [
+     "号",
+     "hào",
+     "số"
+    ],
+    [
+     "登机口",
+     "dēngjīkǒu",
+     "cửa lên máy bay"
+    ],
+    [
+     "。"
+    ],
+    [
+     "祝",
+     "zhù",
+     "chúc"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "一路平安",
+     "yílù píng'ān",
+     "thượng lộ bình an"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh đi đâu?",
+   "choices": [
+    "Thượng Hải",
+    "Hà Nội",
+    "Quảng Châu",
+    "Thành Đô"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vali của Minh nặng bao nhiêu?",
+   "choices": [
+    "20 cân",
+    "23 cân",
+    "25 cân",
+    "15 cân"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh xử lý chuyện quá cân thế nào?",
+   "choices": [
+    "Trả thêm tiền",
+    "Gửi thêm một vali",
+    "Bỏ sách lại ở sân bay",
+    "Lấy mấy quyển sách cho vào túi nhỏ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Minh lên máy bay ở cửa số mấy?",
+   "choices": [
+    "15",
+    "12",
+    "23",
+    "25"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "有要托运的行李吗？",
+   "vi": "Có hành lý cần ký gửi không?",
+   "line": 1
+  },
+  {
+   "zh": "请把……放在……",
+   "vi": "Xin đặt … ở …",
+   "line": 3
+  },
+  {
+   "zh": "我可以把……拿出来吗？",
+   "vi": "Tôi lấy … ra được không?",
+   "line": 4
+  },
+  {
+   "zh": "祝您一路平安！",
+   "vi": "Chúc anh/chị thượng lộ bình an!",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明在机场办{登机牌}，要去河内。他的箱子有二十五公斤，{超重}了两公斤。他把几本书拿出来，放进小包里。他要了一个{靠窗}的座位，在十五号{登机口}登机。",
+  "vi": "Minh làm thẻ lên máy bay ở sân bay để đi Hà Nội. Vali của Minh nặng 25 cân, quá hai cân. Minh lấy mấy quyển sách ra cho vào túi nhỏ. Minh xin một chỗ cạnh cửa sổ và lên máy bay ở cửa số 15."
+ }
+}

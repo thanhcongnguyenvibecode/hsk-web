@@ -1,0 +1,694 @@
+{
+ "id": "dich-vu-1",
+ "scene": "Minh mang quà sinh nhật cho một người bạn ở Thượng Hải ra điểm chuyển phát nhanh dưới khu nhà.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "快递员",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "师傅，我要寄一个快递到上海。",
+   "py": "Shīfu, wǒ yào jì yí ge kuàidì dào Shànghǎi.",
+   "vi": "Anh ơi, tôi muốn gửi một bưu kiện đi Thượng Hải.",
+   "tokens": [
+    [
+     "师傅",
+     "shīfu",
+     "anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn"
+    ],
+    [
+     "寄",
+     "jì",
+     "gửi"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "快递",
+     "kuàidì",
+     "bưu kiện"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "上海",
+     "Shànghǎi",
+     "Thượng Hải"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "里面是什么东西？我得看一下。",
+   "py": "Lǐmiàn shì shénme dōngxi? Wǒ děi kàn yíxià.",
+   "vi": "Bên trong là đồ gì? Tôi phải xem một chút.",
+   "tokens": [
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "đồ"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是几本书和一盒茶叶，给朋友的生日礼物。",
+   "py": "Shì jǐ běn shū hé yì hé cháyè, gěi péngyou de shēngrì lǐwù.",
+   "vi": "Là mấy quyển sách và một hộp trà, quà sinh nhật cho bạn.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "几本",
+     "jǐ běn",
+     "mấy quyển"
+    ],
+    [
+     "书",
+     "shū",
+     "sách"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "一盒",
+     "yì hé",
+     "một hộp"
+    ],
+    [
+     "茶叶",
+     "cháyè",
+     "lá trà"
+    ],
+    [
+     "，"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "朋友",
+     "péngyou",
+     "bạn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "生日",
+     "shēngrì",
+     "sinh nhật"
+    ],
+    [
+     "礼物",
+     "lǐwù",
+     "quà"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好，放在秤上吧。三公斤，二十块。您要快一点儿的还是便宜一点儿的？",
+   "py": "Hǎo, fàng zài chèng shang ba. Sān gōngjīn, èrshí kuài. Nín yào kuài yìdiǎnr de háishi piányi yìdiǎnr de?",
+   "vi": "Được, đặt lên cân đi. Ba cân, hai mươi tệ. Anh muốn loại nhanh hơn hay loại rẻ hơn?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "放",
+     "fàng",
+     "đặt"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "秤",
+     "chèng",
+     "cân"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "三公斤",
+     "sān gōngjīn",
+     "ba cân"
+    ],
+    [
+     "，"
+    ],
+    [
+     "二十块",
+     "èrshí kuài",
+     "hai mươi tệ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "还是",
+     "háishi",
+     "hay là"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "她的生日是后天，明天能到吗？",
+   "py": "Tā de shēngrì shì hòutiān, míngtiān néng dào ma?",
+   "vi": "Sinh nhật cô ấy là ngày kia, mai đến được không?",
+   "tokens": [
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "生日",
+     "shēngrì",
+     "sinh nhật"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "后天",
+     "hòutiān",
+     "ngày kia"
+    ],
+    [
+     "，"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "快的明天下午就到，不过要三十五块。",
+   "py": "Kuài de míngtiān xiàwǔ jiù dào, búguò yào sānshíwǔ kuài.",
+   "vi": "Loại nhanh chiều mai là đến, nhưng phải ba mươi lăm tệ.",
+   "tokens": [
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "chiều"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "三十五块",
+     "sānshíwǔ kuài",
+     "ba mươi lăm tệ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就要快的吧。茶叶盒子容易坏，请帮我包好一点儿。",
+   "py": "Nà jiù yào kuài de ba. Cháyè hézi róngyì huài, qǐng bāng wǒ bāo hǎo yìdiǎnr.",
+   "vi": "Vậy lấy loại nhanh. Hộp trà dễ hỏng, anh gói kỹ giúp tôi một chút.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "要",
+     "yào",
+     "lấy"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "茶叶",
+     "cháyè",
+     "trà"
+    ],
+    [
+     "盒子",
+     "hézi",
+     "hộp"
+    ],
+    [
+     "容易",
+     "róngyì",
+     "dễ"
+    ],
+    [
+     "坏",
+     "huài",
+     "hỏng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "好",
+     "hǎo",
+     "cẩn thận"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "放心，我多包一层。您在手机上填一下地址，寄出去以后可以随时查。",
+   "py": "Fàngxīn, wǒ duō bāo yì céng. Nín zài shǒujī shang tián yíxià dìzhǐ, jì chūqu yǐhòu kěyǐ suíshí chá.",
+   "vi": "Yên tâm, tôi gói thêm một lớp. Anh điền địa chỉ trên điện thoại, gửi đi rồi có thể tra bất cứ lúc nào.",
+   "tokens": [
+    [
+     "放心",
+     "fàngxīn",
+     "yên tâm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "多",
+     "duō",
+     "thêm"
+    ],
+    [
+     "包",
+     "bāo",
+     "gói"
+    ],
+    [
+     "一层",
+     "yì céng",
+     "một lớp"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "寄",
+     "jì",
+     "gửi"
+    ],
+    [
+     "出去",
+     "chūqu",
+     "đi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "随时",
+     "suíshí",
+     "bất cứ lúc nào"
+    ],
+    [
+     "查",
+     "chá",
+     "tra"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh gửi bưu kiện đi đâu?",
+   "choices": [
+    "Hà Nội",
+    "Bắc Kinh",
+    "Thượng Hải",
+    "Quảng Châu"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Trong bưu kiện có gì?",
+   "choices": [
+    "Quần áo",
+    "Sách và một hộp trà",
+    "Bánh sinh nhật",
+    "Điện thoại"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Loại nhanh giá bao nhiêu?",
+   "choices": [
+    "Hai mươi tệ",
+    "Ba mươi tệ",
+    "Hai mươi lăm tệ",
+    "Ba mươi lăm tệ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Minh muốn gói kỹ?",
+   "choices": [
+    "Hộp trà dễ hỏng",
+    "Đồ rất đắt",
+    "Đường rất xa",
+    "Bạn Minh dặn"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "我要寄一个快递到……",
+   "vi": "Tôi muốn gửi một bưu kiện đến …",
+   "line": 0
+  },
+  {
+   "zh": "要……的还是……的？",
+   "vi": "Muốn loại … hay loại …?",
+   "line": 3
+  },
+  {
+   "zh": "请帮我……好一点儿",
+   "vi": "Làm ơn … kỹ hơn giúp tôi",
+   "line": 6
+  },
+  {
+   "zh": "……以后可以随时查",
+   "vi": "Sau khi … có thể tra bất cứ lúc nào",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明要给上海的朋友寄{生日}礼物，里面是几本书和一盒{茶叶}。朋友的生日是{后天}，所以他选了快的，明天下午就到。快递员帮他多{包}了一层，寄出去以后可以随时{查}。",
+  "vi": "Minh muốn gửi quà sinh nhật cho bạn ở Thượng Hải, bên trong là mấy quyển sách và một hộp trà. Sinh nhật bạn là ngày kia nên Minh chọn loại nhanh, chiều mai là đến. Anh chuyển phát gói thêm một lớp; gửi đi rồi có thể tra bất cứ lúc nào."
+ }
+}

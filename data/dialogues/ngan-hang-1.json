@@ -1,0 +1,799 @@
+{
+ "id": "ngan-hang-1",
+ "scene": "Minh đến ngân hàng gần trường để làm thẻ, vì tháng sau bắt đầu làm thêm và cần tài khoản nhận lương.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "柜员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "您好，请问办什么业务？",
+   "py": "Nín hǎo, qǐngwèn bàn shénme yèwù?",
+   "vi": "Chào anh, anh cần làm việc gì ạ?",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请问",
+     "qǐngwèn",
+     "xin hỏi"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "业务",
+     "yèwù",
+     "nghiệp vụ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我想办一张银行卡。我是留学生，下个月开始在学校打工。",
+   "py": "Wǒ xiǎng bàn yì zhāng yínhángkǎ. Wǒ shì liúxuéshēng, xià ge yuè kāishǐ zài xuéxiào dǎgōng.",
+   "vi": "Tôi muốn làm một thẻ ngân hàng. Tôi là du học sinh, tháng sau bắt đầu làm thêm ở trường.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một chiếc"
+    ],
+    [
+     "银行卡",
+     "yínhángkǎ",
+     "thẻ ngân hàng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "留学生",
+     "liúxuéshēng",
+     "du học sinh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下个月",
+     "xià ge yuè",
+     "tháng sau"
+    ],
+    [
+     "开始",
+     "kāishǐ",
+     "bắt đầu"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "trường"
+    ],
+    [
+     "打工",
+     "dǎgōng",
+     "làm thêm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "请出示一下护照和学生证。您有中国的手机号码吗？",
+   "py": "Qǐng chūshì yíxià hùzhào hé xuéshēngzhèng. Nín yǒu Zhōngguó de shǒujī hàomǎ ma?",
+   "vi": "Anh cho xem hộ chiếu và thẻ sinh viên. Anh có số điện thoại Trung Quốc không?",
+   "tokens": [
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "出示",
+     "chūshì",
+     "xuất trình"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "学生证",
+     "xuéshēngzhèng",
+     "thẻ sinh viên"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "号码",
+     "hàomǎ",
+     "số"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "有，不过是上个星期刚办的。这样可以吗？",
+   "py": "Yǒu, búguò shì shàng ge xīngqī gāng bàn de. Zhèyàng kěyǐ ma?",
+   "vi": "Có, nhưng mới làm tuần trước. Như vậy có được không?",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "上个星期",
+     "shàng ge xīngqī",
+     "tuần trước"
+    ],
+    [
+     "刚",
+     "gāng",
+     "vừa"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，只要是用您自己的护照办的就行。请先填一下这张表。",
+   "py": "Kěyǐ, zhǐyào shì yòng nín zìjǐ de hùzhào bàn de jiù xíng. Qǐng xiān tián yíxià zhè zhāng biǎo.",
+   "vi": "Được, chỉ cần làm bằng hộ chiếu của chính anh là được. Anh điền tờ này trước.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "只要",
+     "zhǐyào",
+     "chỉ cần"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "chính mình"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "这张",
+     "zhè zhāng",
+     "tờ này"
+    ],
+    [
+     "表",
+     "biǎo",
+     "bảng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这儿要写地址，写宿舍的地址可以吗？",
+   "py": "Zhèr yào xiě dìzhǐ, xiě sùshè de dìzhǐ kěyǐ ma?",
+   "vi": "Chỗ này cần viết địa chỉ, viết địa chỉ ký túc xá được không?",
+   "tokens": [
+    [
+     "这儿",
+     "zhèr",
+     "chỗ này"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "宿舍",
+     "sùshè",
+     "ký túc xá"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以。写好以后，请在这个机器上输两次密码，六位数字。",
+   "py": "Kěyǐ. Xiě hǎo yǐhòu, qǐng zài zhège jīqì shang shū liǎng cì mìmǎ, liù wèi shùzì.",
+   "vi": "Được. Viết xong, anh nhập mật khẩu hai lần trên máy này, gồm sáu chữ số.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "机器",
+     "jīqì",
+     "máy"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "输",
+     "shū",
+     "nhập"
+    ],
+    [
+     "两次",
+     "liǎng cì",
+     "hai lần"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "六位",
+     "liù wèi",
+     "sáu chữ số"
+    ],
+    [
+     "数字",
+     "shùzì",
+     "số"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好了。这张卡能绑定手机支付吗？我平时买东西都用手机。",
+   "py": "Hǎo le. Zhè zhāng kǎ néng bǎngdìng shǒujī zhīfù ma? Wǒ píngshí mǎi dōngxi dōu yòng shǒujī.",
+   "vi": "Xong rồi. Thẻ này liên kết thanh toán trên điện thoại được không? Bình thường tôi mua đồ đều dùng điện thoại.",
+   "tokens": [
+    [
+     "好了",
+     "hǎo le",
+     "xong rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这张",
+     "zhè zhāng",
+     "tấm này"
+    ],
+    [
+     "卡",
+     "kǎ",
+     "thẻ"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "绑定",
+     "bǎngdìng",
+     "liên kết"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "支付",
+     "zhīfù",
+     "thanh toán"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "平时",
+     "píngshí",
+     "thường ngày"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "东西",
+     "dōngxi",
+     "đồ"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然能。卡已经办好了，您拿好。密码千万别告诉别人。",
+   "py": "Dāngrán néng. Kǎ yǐjīng bàn hǎo le, nín ná hǎo. Mìmǎ qiānwàn bié gàosu biérén.",
+   "vi": "Đương nhiên được. Thẻ làm xong rồi, anh cầm cẩn thận. Mật khẩu tuyệt đối đừng nói cho người khác.",
+   "tokens": [
+    [
+     "当然",
+     "dāngrán",
+     "đương nhiên"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "。"
+    ],
+    [
+     "卡",
+     "kǎ",
+     "thẻ"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "拿",
+     "ná",
+     "cầm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "cẩn thận"
+    ],
+    [
+     "。"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "mật khẩu"
+    ],
+    [
+     "千万",
+     "qiānwàn",
+     "nhất định"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "告诉",
+     "gàosu",
+     "nói cho"
+    ],
+    [
+     "别人",
+     "biérén",
+     "người khác"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh làm thẻ ngân hàng?",
+   "choices": [
+    "Để đóng học phí",
+    "Tháng sau bắt đầu làm thêm",
+    "Để gửi tiền về nhà",
+    "Để thuê nhà"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Nhân viên cần xem giấy tờ gì?",
+   "choices": [
+    "Chỉ hộ chiếu",
+    "Hộ chiếu và hợp đồng thuê nhà",
+    "Hộ chiếu và thẻ sinh viên",
+    "Thẻ sinh viên và giấy khám sức khoẻ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh ghi địa chỉ nào?",
+   "choices": [
+    "Địa chỉ ký túc xá",
+    "Địa chỉ ở Việt Nam",
+    "Địa chỉ nơi làm thêm",
+    "Địa chỉ nhà bạn"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Mật khẩu thẻ có mấy chữ số?",
+   "choices": [
+    "Bốn",
+    "Tám",
+    "Năm",
+    "Sáu"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "请问办什么业务？",
+   "vi": "Anh/chị cần làm việc gì? (câu quen ở ngân hàng)",
+   "line": 0
+  },
+  {
+   "zh": "只要……就行",
+   "vi": "Chỉ cần … là được",
+   "line": 4
+  },
+  {
+   "zh": "……以后，请……",
+   "vi": "Sau khi …, xin …",
+   "line": 6
+  },
+  {
+   "zh": "千万别……",
+   "vi": "Tuyệt đối đừng …",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "阮明是{留学生}，下个月要在学校{打工}，所以去银行办{银行卡}。他填了表，写的是{宿舍}的地址，又输了两次{密码}。这张卡还能{绑定}手机支付。",
+  "vi": "Minh là du học sinh, tháng sau làm thêm ở trường nên đến ngân hàng làm thẻ. Minh điền đơn, ghi địa chỉ ký túc xá, rồi nhập mật khẩu hai lần. Thẻ này còn liên kết được với thanh toán trên điện thoại."
+ }
+}

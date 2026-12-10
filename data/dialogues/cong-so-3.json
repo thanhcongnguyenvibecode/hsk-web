@@ -1,0 +1,1253 @@
+{
+ "id": "cong-so-3",
+ "scene": "Nhóm của Minh đang làm phương án cho một khách hàng. Lý Na, trưởng nhóm, vừa nghe điện thoại xong thì gọi mọi người họp gấp.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "大家先停一下。刚才客户来电话，说方案要提前到下周三交。",
+   "py": "Dàjiā xiān tíng yíxià. Gāngcái kèhù lái diànhuà, shuō fāng'àn yào tíqián dào xià zhōusān jiāo.",
+   "vi": "Mọi người dừng tay một chút. Vừa nãy khách hàng gọi điện, nói phương án phải nộp sớm, vào thứ tư tuần sau.",
+   "tokens": [
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "停",
+     "tíng",
+     "dừng"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "刚才",
+     "gāngcái",
+     "vừa nãy"
+    ],
+    [
+     "客户",
+     "kèhù",
+     "khách hàng"
+    ],
+    [
+     "来",
+     "lái",
+     "gọi đến"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "điện thoại"
+    ],
+    [
+     "，"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "方案",
+     "fāng'àn",
+     "phương án"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "提前",
+     "tíqián",
+     "sớm hơn"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "下周三",
+     "xià zhōusān",
+     "thứ tư tuần sau"
+    ],
+    [
+     "交",
+     "jiāo",
+     "nộp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "什么？本来不是说好下周五吗？一下子少了两天，根本来不及。",
+   "py": "Shénme? Běnlái bú shì shuō hǎo xià zhōuwǔ ma? Yíxiàzi shǎo le liǎng tiān, gēnběn láibují.",
+   "vi": "Cái gì? Chẳng phải đã thoả thuận là thứ sáu tuần sau sao? Tự dưng bớt hai ngày, hoàn toàn không kịp.",
+   "tokens": [
+    [
+     "什么",
+     "shénme",
+     "cái gì"
+    ],
+    [
+     "？"
+    ],
+    [
+     "本来",
+     "běnlái",
+     "vốn dĩ"
+    ],
+    [
+     "不是",
+     "bú shì",
+     "không phải"
+    ],
+    [
+     "说好",
+     "shuō hǎo",
+     "đã thoả thuận"
+    ],
+    [
+     "下周五",
+     "xià zhōuwǔ",
+     "thứ sáu tuần sau"
+    ],
+    [
+     "吗",
+     "ma",
+     "sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "一下子",
+     "yíxiàzi",
+     "bỗng chốc"
+    ],
+    [
+     "少",
+     "shǎo",
+     "bớt"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "两天",
+     "liǎng tiān",
+     "hai ngày"
+    ],
+    [
+     "，"
+    ],
+    [
+     "根本",
+     "gēnběn",
+     "hoàn toàn"
+    ],
+    [
+     "来不及",
+     "láibují",
+     "không kịp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我也跟他们商量了，可他们老板周四就要出差，没办法。所以我们得重新分一下工。",
+   "py": "Wǒ yě gēn tāmen shāngliang le, kě tāmen lǎobǎn zhōusì jiù yào chūchāi, méi bànfǎ. Suǒyǐ wǒmen děi chóngxīn fēn yíxià gōng.",
+   "vi": "Tôi cũng thương lượng với họ rồi, nhưng thứ năm sếp họ phải đi công tác, không còn cách nào. Cho nên chúng ta phải chia lại việc.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "商量",
+     "shāngliang",
+     "thương lượng"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可",
+     "kě",
+     "nhưng"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "老板",
+     "lǎobǎn",
+     "sếp"
+    ],
+    [
+     "周四",
+     "zhōusì",
+     "thứ năm"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "出差",
+     "chūchāi",
+     "đi công tác"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "办法",
+     "bànfǎ",
+     "cách"
+    ],
+    [
+     "。"
+    ],
+    [
+     "所以",
+     "suǒyǐ",
+     "cho nên"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "重新",
+     "chóngxīn",
+     "lại"
+    ],
+    [
+     "分",
+     "fēn",
+     "chia"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "工",
+     "gōng",
+     "việc"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "市场调查那部分我已经做了一大半，周一以前肯定能完成。",
+   "py": "Shìchǎng diàochá nà bùfen wǒ yǐjīng zuò le yí dà bàn, zhōuyī yǐqián kěndìng néng wánchéng.",
+   "vi": "Phần khảo sát thị trường tôi đã làm được quá nửa, trước thứ hai chắc chắn xong.",
+   "tokens": [
+    [
+     "市场",
+     "shìchǎng",
+     "thị trường"
+    ],
+    [
+     "调查",
+     "diàochá",
+     "khảo sát"
+    ],
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "部分",
+     "bùfen",
+     "phần"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "一大半",
+     "yí dà bàn",
+     "quá nửa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "周一",
+     "zhōuyī",
+     "thứ hai"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "trước"
+    ],
+    [
+     "肯定",
+     "kěndìng",
+     "chắc chắn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "完成",
+     "wánchéng",
+     "hoàn thành"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好。张浩，设计呢？能不能先出一个简单的版本？",
+   "py": "Hǎo. Zhāng Hào, shèjì ne? Néng bù néng xiān chū yí ge jiǎndān de bǎnběn?",
+   "vi": "Tốt. Trương Hạo, phần thiết kế thì sao? Có thể làm trước một bản đơn giản không?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "设计",
+     "shèjì",
+     "thiết kế"
+    ],
+    [
+     "呢",
+     "ne",
+     "thì sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "不能",
+     "bù néng",
+     "không thể"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "出",
+     "chū",
+     "ra"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "简单",
+     "jiǎndān",
+     "đơn giản"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "版本",
+     "bǎnběn",
+     "phiên bản"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "简单的倒是可以，不过得等阮明的数据出来，图表才能做。与其等，不如我先把封面和文字部分做好。",
+   "py": "Jiǎndān de dàoshì kěyǐ, búguò děi děng Ruǎn Míng de shùjù chūlai, túbiǎo cái néng zuò. Yǔqí děng, bùrú wǒ xiān bǎ fēngmiàn hé wénzì bùfen zuò hǎo.",
+   "vi": "Bản đơn giản thì được, nhưng phải đợi số liệu của Minh ra mới làm được biểu đồ. Thay vì ngồi đợi, chi bằng tôi làm xong bìa và phần chữ trước.",
+   "tokens": [
+    [
+     "简单",
+     "jiǎndān",
+     "đơn giản"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "倒是",
+     "dàoshì",
+     "thì cũng"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Nguyễn Minh"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "数据",
+     "shùjù",
+     "số liệu"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "，"
+    ],
+    [
+     "图表",
+     "túbiǎo",
+     "biểu đồ"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "与其",
+     "yǔqí",
+     "thay vì"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不如",
+     "bùrú",
+     "chi bằng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "封面",
+     "fēngmiàn",
+     "bìa"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "文字",
+     "wénzì",
+     "chữ"
+    ],
+    [
+     "部分",
+     "bùfen",
+     "phần"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "这样吧，我每做完一部分就发给你，你不用等到最后。",
+   "py": "Zhèyàng ba, wǒ měi zuò wán yí bùfen jiù fāgěi nǐ, nǐ búyòng děng dào zuìhòu.",
+   "vi": "Thế này đi, cứ làm xong phần nào là mình gửi cậu phần đó, cậu không cần đợi đến cuối.",
+   "tokens": [
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "mình"
+    ],
+    [
+     "每",
+     "měi",
+     "mỗi"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "一部分",
+     "yí bùfen",
+     "một phần"
+    ],
+    [
+     "就",
+     "jiù",
+     "liền"
+    ],
+    [
+     "发给",
+     "fāgěi",
+     "gửi cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "不用",
+     "búyòng",
+     "không cần"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "最后",
+     "zuìhòu",
+     "cuối cùng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "那太好了。不过周末恐怕得加班了。",
+   "py": "Nà tài hǎo le. Búguò zhōumò kǒngpà děi jiābān le.",
+   "vi": "Vậy thì tốt quá. Nhưng cuối tuần e là phải tăng ca rồi.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "周末",
+     "zhōumò",
+     "cuối tuần"
+    ],
+    [
+     "恐怕",
+     "kǒngpà",
+     "e rằng"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "加班",
+     "jiābān",
+     "làm thêm giờ"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "加班的话，我去跟经理申请调休，项目结束以后大家轮流休息。",
+   "py": "Jiābān dehuà, wǒ qù gēn jīnglǐ shēnqǐng tiáoxiū, xiàngmù jiéshù yǐhòu dàjiā lúnliú xiūxi.",
+   "vi": "Nếu tăng ca thì tôi sẽ xin giám đốc cho nghỉ bù, dự án xong mọi người luân phiên nghỉ.",
+   "tokens": [
+    [
+     "加班",
+     "jiābān",
+     "làm thêm giờ"
+    ],
+    [
+     "的话",
+     "dehuà",
+     "nếu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "经理",
+     "jīnglǐ",
+     "giám đốc"
+    ],
+    [
+     "申请",
+     "shēnqǐng",
+     "xin"
+    ],
+    [
+     "调休",
+     "tiáoxiū",
+     "nghỉ bù"
+    ],
+    [
+     "，"
+    ],
+    [
+     "项目",
+     "xiàngmù",
+     "dự án"
+    ],
+    [
+     "结束",
+     "jiéshù",
+     "kết thúc"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "轮流",
+     "lúnliú",
+     "luân phiên"
+    ],
+    [
+     "休息",
+     "xiūxi",
+     "nghỉ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我觉得还得留出半天检查。上次就是因为太赶，数字写错了，差点儿丢了客户。",
+   "py": "Wǒ juéde hái děi liú chū bàntiān jiǎnchá. Shàngcì jiù shì yīnwèi tài gǎn, shùzì xiě cuò le, chàdiǎnr diū le kèhù.",
+   "vi": "Tôi thấy còn phải chừa nửa ngày để kiểm tra. Lần trước chính vì vội quá mà viết sai số, suýt mất khách hàng.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "thấy"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "留",
+     "liú",
+     "để"
+    ],
+    [
+     "出",
+     "chū",
+     "ra"
+    ],
+    [
+     "半天",
+     "bàntiān",
+     "nửa ngày"
+    ],
+    [
+     "检查",
+     "jiǎnchá",
+     "kiểm tra"
+    ],
+    [
+     "。"
+    ],
+    [
+     "上次",
+     "shàngcì",
+     "lần trước"
+    ],
+    [
+     "就",
+     "jiù",
+     "chính"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "因为",
+     "yīnwèi",
+     "vì"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "赶",
+     "gǎn",
+     "vội"
+    ],
+    [
+     "，"
+    ],
+    [
+     "数字",
+     "shùzì",
+     "con số"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "错",
+     "cuò",
+     "sai"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "差点儿",
+     "chàdiǎnr",
+     "suýt nữa"
+    ],
+    [
+     "丢",
+     "diū",
+     "mất"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "客户",
+     "kèhù",
+     "khách hàng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "说得对。那就定下来：周一数据，周二上午设计，周二下午一起检查，周三一早交。",
+   "py": "Shuō de duì. Nà jiù dìng xiàlai: zhōuyī shùjù, zhōu'èr shàngwǔ shèjì, zhōu'èr xiàwǔ yìqǐ jiǎnchá, zhōusān yìzǎo jiāo.",
+   "vi": "Nói đúng. Vậy chốt thế này: thứ hai xong số liệu, sáng thứ ba xong thiết kế, chiều thứ ba cùng kiểm tra, sáng sớm thứ tư nộp.",
+   "tokens": [
+    [
+     "说得对",
+     "shuō de duì",
+     "nói đúng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "定",
+     "dìng",
+     "định"
+    ],
+    [
+     "下来",
+     "xiàlai",
+     "lại"
+    ],
+    [
+     "："
+    ],
+    [
+     "周一",
+     "zhōuyī",
+     "thứ hai"
+    ],
+    [
+     "数据",
+     "shùjù",
+     "số liệu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "周二",
+     "zhōu'èr",
+     "thứ ba"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "buổi sáng"
+    ],
+    [
+     "设计",
+     "shèjì",
+     "thiết kế"
+    ],
+    [
+     "，"
+    ],
+    [
+     "周二",
+     "zhōu'èr",
+     "thứ ba"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "buổi chiều"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng nhau"
+    ],
+    [
+     "检查",
+     "jiǎnchá",
+     "kiểm tra"
+    ],
+    [
+     "，"
+    ],
+    [
+     "周三",
+     "zhōusān",
+     "thứ tư"
+    ],
+    [
+     "一早",
+     "yìzǎo",
+     "sáng sớm"
+    ],
+    [
+     "交",
+     "jiāo",
+     "nộp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "没问题。只要大家配合好，肯定来得及。",
+   "py": "Méi wèntí. Zhǐyào dàjiā pèihé hǎo, kěndìng láidejí.",
+   "vi": "Không vấn đề. Chỉ cần mọi người phối hợp tốt thì chắc chắn kịp.",
+   "tokens": [
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "。"
+    ],
+    [
+     "只要",
+     "zhǐyào",
+     "chỉ cần"
+    ],
+    [
+     "大家",
+     "dàjiā",
+     "mọi người"
+    ],
+    [
+     "配合",
+     "pèihé",
+     "phối hợp"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "肯定",
+     "kěndìng",
+     "chắc chắn"
+    ],
+    [
+     "来得及",
+     "láidejí",
+     "kịp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Khách hàng muốn nộp phương án khi nào?",
+   "choices": [
+    "Thứ sáu tuần sau",
+    "Thứ tư tuần sau",
+    "Thứ hai tuần sau",
+    "Thứ năm tuần này"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao khách hàng đổi lịch?",
+   "choices": [
+    "Thứ năm sếp của họ đi công tác",
+    "Khách hàng không hài lòng",
+    "Họ tìm được công ty khác",
+    "Họ muốn giảm giá"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Trương Hạo đề nghị làm gì trước?",
+   "choices": [
+    "Làm biểu đồ",
+    "Đợi số liệu của Minh",
+    "Gọi cho khách hàng",
+    "Làm bìa và phần chữ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Vì sao Minh muốn chừa nửa ngày kiểm tra?",
+   "choices": [
+    "Lý Na yêu cầu",
+    "Để nghỉ ngơi",
+    "Lần trước vì vội mà viết sai số",
+    "Khách hàng muốn xem trước"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "本来不是说好……吗？",
+   "vi": "Chẳng phải đã thoả thuận … sao?",
+   "line": 1
+  },
+  {
+   "zh": "与其……，不如……",
+   "vi": "Thay vì …, chi bằng …",
+   "line": 5
+  },
+  {
+   "zh": "每……就……",
+   "vi": "Cứ … là …",
+   "line": 6
+  },
+  {
+   "zh": "差点儿……",
+   "vi": "Suýt nữa …",
+   "line": 9
+  },
+  {
+   "zh": "只要……，肯定……",
+   "vi": "Chỉ cần …, chắc chắn …",
+   "line": 11
+  }
+ ],
+ "retell": {
+  "zh": "客户要求方案{提前}到下周三交，大家只好重新分工。阮明负责市场{调查}，张浩先做封面和文字，等数据出来再做{图表}。周末可能要{加班}，李娜会去申请{调休}。最后他们还留出半天一起{检查}。",
+  "vi": "Khách hàng yêu cầu nộp phương án sớm, vào thứ tư tuần sau, nên cả nhóm phải chia lại việc. Minh phụ trách khảo sát thị trường, Trương Hạo làm bìa và phần chữ trước, có số liệu rồi mới làm biểu đồ. Cuối tuần có thể phải tăng ca, Lý Na sẽ xin cho mọi người nghỉ bù. Cuối cùng họ còn chừa nửa ngày để cùng kiểm tra."
+ }
+}

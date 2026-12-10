@@ -1,0 +1,967 @@
+{
+ "id": "san-bay-2",
+ "scene": "Minh bay nối chuyến qua Quảng Châu để đến Thành Đô công tác, đợi mãi không thấy vali nên đến quầy hành lý thất lạc.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "工作人员",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你好，我在行李转盘那儿等了半个小时，我的箱子一直没出来。",
+   "py": "Nǐ hǎo, wǒ zài xíngli zhuànpán nàr děng le bàn ge xiǎoshí, wǒ de xiāngzi yìzhí méi chūlai.",
+   "vi": "Chào chị, tôi đợi ở băng chuyền hành lý nửa tiếng rồi mà vali của tôi mãi không ra.",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "chào chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "行李",
+     "xíngli",
+     "hành lý"
+    ],
+    [
+     "转盘",
+     "zhuànpán",
+     "băng chuyền"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "chỗ kia"
+    ],
+    [
+     "等",
+     "děng",
+     "đợi"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "半个小时",
+     "bàn ge xiǎoshí",
+     "nửa tiếng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我的",
+     "wǒ de",
+     "của tôi"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "mãi"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "别着急。您坐的是哪个航班？请把行李牌给我看看。",
+   "py": "Bié zháojí. Nín zuò de shì nǎge hángbān? Qǐng bǎ xínglipái gěi wǒ kànkan.",
+   "vi": "Anh đừng sốt ruột. Anh đi chuyến bay nào? Cho tôi xem thẻ hành lý.",
+   "tokens": [
+    [
+     "别着急",
+     "bié zháojí",
+     "đừng sốt ruột"
+    ],
+    [
+     "。"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "哪个",
+     "nǎge",
+     "nào"
+    ],
+    [
+     "航班",
+     "hángbān",
+     "chuyến bay"
+    ],
+    [
+     "？"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "行李牌",
+     "xínglipái",
+     "thẻ hành lý"
+    ],
+    [
+     "给",
+     "gěi",
+     "đưa"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我是从广州转机过来的，行李牌贴在护照后面。",
+   "py": "Wǒ shì cóng Guǎngzhōu zhuǎnjī guòlai de, xínglipái tiē zài hùzhào hòumian.",
+   "vi": "Tôi nối chuyến từ Quảng Châu sang, thẻ hành lý dán sau hộ chiếu.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "广州",
+     "Guǎngzhōu",
+     "Quảng Châu"
+    ],
+    [
+     "转机",
+     "zhuǎnjī",
+     "nối chuyến"
+    ],
+    [
+     "过来",
+     "guòlai",
+     "sang đây"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "行李牌",
+     "xínglipái",
+     "thẻ hành lý"
+    ],
+    [
+     "贴",
+     "tiē",
+     "dán"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "后面",
+     "hòumian",
+     "phía sau"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "我查一下。……您的箱子还在广州，可能是转机时间太短，没来得及装上飞机。",
+   "py": "Wǒ chá yíxià. … Nín de xiāngzi hái zài Guǎngzhōu, kěnéng shì zhuǎnjī shíjiān tài duǎn, méi láidejí zhuāngshang fēijī.",
+   "vi": "Tôi kiểm tra một chút. … Vali của anh vẫn ở Quảng Châu, có lẽ thời gian nối chuyến ngắn quá nên không kịp chất lên máy bay.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "查",
+     "chá",
+     "kiểm tra"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "……"
+    ],
+    [
+     "您的",
+     "nín de",
+     "của anh"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "广州",
+     "Guǎngzhōu",
+     "Quảng Châu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "có lẽ"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "转机",
+     "zhuǎnjī",
+     "nối chuyến"
+    ],
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "短",
+     "duǎn",
+     "ngắn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "来得及",
+     "láidejí",
+     "kịp"
+    ],
+    [
+     "装上",
+     "zhuāngshang",
+     "chất lên"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "máy bay"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那怎么办？我明天一早就要去开会，衣服都在箱子里。",
+   "py": "Nà zěnme bàn? Wǒ míngtiān yìzǎo jiù yào qù kāihuì, yīfu dōu zài xiāngzi li.",
+   "vi": "Vậy phải làm sao? Sáng sớm mai tôi phải đi họp, quần áo đều ở trong vali.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "怎么办",
+     "zěnme bàn",
+     "làm sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "明天",
+     "míngtiān",
+     "ngày mai"
+    ],
+    [
+     "一早",
+     "yìzǎo",
+     "sáng sớm"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "开会",
+     "kāihuì",
+     "họp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "下一班晚上九点到。箱子一到，我们就免费给您送到酒店。",
+   "py": "Xià yì bān wǎnshang jiǔ diǎn dào. Xiāngzi yí dào, wǒmen jiù miǎnfèi gěi nín sòngdào jiǔdiàn.",
+   "vi": "Chuyến sau chín giờ tối đến. Vali đến là chúng tôi đưa miễn phí đến khách sạn cho anh.",
+   "tokens": [
+    [
+     "下一班",
+     "xià yì bān",
+     "chuyến sau"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "tối"
+    ],
+    [
+     "九点",
+     "jiǔ diǎn",
+     "chín giờ"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "。"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "一",
+     "yí",
+     "hễ"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "就",
+     "jiù",
+     "liền"
+    ],
+    [
+     "免费",
+     "miǎnfèi",
+     "miễn phí"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "送到",
+     "sòngdào",
+     "đưa đến"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那太好了。需要我填什么吗？",
+   "py": "Nà tài hǎo le. Xūyào wǒ tián shénme ma?",
+   "vi": "Thế thì tốt quá. Tôi có cần điền gì không?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "需要",
+     "xūyào",
+     "cần"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "请填一下这张表，写清楚酒店地址和手机号码。箱子是什么颜色的？",
+   "py": "Qǐng tián yíxià zhè zhāng biǎo, xiě qīngchu jiǔdiàn dìzhǐ hé shǒujī hàomǎ. Xiāngzi shì shénme yánsè de?",
+   "vi": "Anh điền tờ này, viết rõ địa chỉ khách sạn và số điện thoại. Vali màu gì?",
+   "tokens": [
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "填",
+     "tián",
+     "điền"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "这张",
+     "zhè zhāng",
+     "tờ này"
+    ],
+    [
+     "表",
+     "biǎo",
+     "bảng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "清楚",
+     "qīngchu",
+     "rõ ràng"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "号码",
+     "hàomǎ",
+     "số"
+    ],
+    [
+     "。"
+    ],
+    [
+     "箱子",
+     "xiāngzi",
+     "vali"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "颜色",
+     "yánsè",
+     "màu"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "黑色的，上面有一条红带子。万一今天送不到，我买衣服的钱能报销吗？",
+   "py": "Hēisè de, shàngmian yǒu yì tiáo hóng dàizi. Wànyī jīntiān sòng bu dào, wǒ mǎi yīfu de qián néng bàoxiāo ma?",
+   "vi": "Màu đen, bên trên có một dây đai đỏ. Lỡ hôm nay không đưa đến được thì tiền tôi mua quần áo có được hoàn lại không?",
+   "tokens": [
+    [
+     "黑色",
+     "hēisè",
+     "màu đen"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "上面",
+     "shàngmian",
+     "bên trên"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一条",
+     "yì tiáo",
+     "một sợi"
+    ],
+    [
+     "红",
+     "hóng",
+     "đỏ"
+    ],
+    [
+     "带子",
+     "dàizi",
+     "dây đai"
+    ],
+    [
+     "。"
+    ],
+    [
+     "万一",
+     "wànyī",
+     "lỡ như"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "送",
+     "sòng",
+     "đưa"
+    ],
+    [
+     "不",
+     "bu",
+     "không"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "衣服",
+     "yīfu",
+     "quần áo"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "报销",
+     "bàoxiāo",
+     "thanh toán lại"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "可以，不过要保留好发票。一般每天不超过三百块。",
+   "py": "Kěyǐ, búguò yào bǎoliú hǎo fāpiào. Yìbān měi tiān bù chāoguò sānbǎi kuài.",
+   "vi": "Được, nhưng phải giữ kỹ hoá đơn. Thường mỗi ngày không quá ba trăm tệ.",
+   "tokens": [
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "保留",
+     "bǎoliú",
+     "giữ lại"
+    ],
+    [
+     "好",
+     "hǎo",
+     "cẩn thận"
+    ],
+    [
+     "发票",
+     "fāpiào",
+     "hoá đơn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "mỗi ngày"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "超过",
+     "chāoguò",
+     "vượt quá"
+    ],
+    [
+     "三百块",
+     "sānbǎi kuài",
+     "ba trăm tệ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vali của Minh đang ở đâu?",
+   "choices": [
+    "Ở Thành Đô",
+    "Ở Quảng Châu",
+    "Ở Bắc Kinh",
+    "Bị gửi nhầm sang Hà Nội"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Khi nào vali đến?",
+   "choices": [
+    "Sáng mai",
+    "Trưa nay",
+    "Chín giờ tối nay",
+    "Ngày kia"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vali của Minh trông thế nào?",
+   "choices": [
+    "Màu đỏ, có dây đai đen",
+    "Màu xanh, có nhãn đỏ",
+    "Màu trắng",
+    "Màu đen, có dây đai đỏ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nếu phải mua quần áo, Minh cần làm gì?",
+   "choices": [
+    "Giữ kỹ hoá đơn",
+    "Gọi điện cho khách sạn",
+    "Viết thư khiếu nại",
+    "Chỉ mua dưới một trăm tệ"
+   ],
+   "answer": 0
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "那怎么办？",
+   "vi": "Vậy phải làm sao?",
+   "line": 4
+  },
+  {
+   "zh": "一……就……",
+   "vi": "Hễ … là …",
+   "line": 5
+  },
+  {
+   "zh": "万一……，……",
+   "vi": "Lỡ như …, thì …",
+   "line": 8
+  },
+  {
+   "zh": "不过要保留好……",
+   "vi": "Nhưng phải giữ kỹ …",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "阮明从广州{转机}过来，在行李{转盘}旁边等了半个小时，箱子一直没出来。工作人员说箱子还在广州，晚上九点到，会{免费}送到酒店。阮明填了表，还问买衣服的钱能不能{报销}，工作人员让他保留好{发票}。",
+  "vi": "Minh nối chuyến từ Quảng Châu sang, đợi ở băng chuyền nửa tiếng mà vali vẫn không ra. Nhân viên nói vali còn ở Quảng Châu, chín giờ tối sẽ đến và được đưa miễn phí đến khách sạn. Minh điền tờ khai, còn hỏi tiền mua quần áo có được hoàn không; nhân viên dặn giữ kỹ hoá đơn."
+ }
+}

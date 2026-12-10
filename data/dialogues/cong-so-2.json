@@ -1,0 +1,949 @@
+{
+ "id": "cong-so-2",
+ "scene": "Em gái Minh sắp cưới ở Việt Nam. Minh gõ cửa phòng giám đốc Vương để xin nghỉ phép.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "王经理",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "王经理，您现在有空吗？我想跟您请几天假。",
+   "py": "Wáng jīnglǐ, nín xiànzài yǒu kòng ma? Wǒ xiǎng gēn nín qǐng jǐ tiān jià.",
+   "vi": "Chị Vương, giờ chị có rảnh không ạ? Em muốn xin chị nghỉ phép vài ngày.",
+   "tokens": [
+    [
+     "王经理",
+     "Wáng jīnglǐ",
+     "giám đốc Vương"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "chị"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "空",
+     "kòng",
+     "rảnh"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "您",
+     "nín",
+     "chị"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "几天",
+     "jǐ tiān",
+     "vài ngày"
+    ],
+    [
+     "假",
+     "jià",
+     "nghỉ phép"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "进来坐吧。怎么了？家里有什么事吗？",
+   "py": "Jìnlai zuò ba. Zěnme le? Jiāli yǒu shénme shì ma?",
+   "vi": "Vào ngồi đi. Sao thế? Nhà có chuyện gì à?",
+   "tokens": [
+    [
+     "进来",
+     "jìnlai",
+     "vào đây"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "了",
+     "le",
+     "thế"
+    ],
+    [
+     "？"
+    ],
+    [
+     "家里",
+     "jiāli",
+     "nhà"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "事",
+     "shì",
+     "chuyện"
+    ],
+    [
+     "吗",
+     "ma",
+     "à"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是好事。我妹妹下个月十五号结婚，我想回越南参加婚礼。",
+   "py": "Shì hǎoshì. Wǒ mèimei xià ge yuè shíwǔ hào jiéhūn, wǒ xiǎng huí Yuènán cānjiā hūnlǐ.",
+   "vi": "Là chuyện vui ạ. Em gái em cưới ngày mười lăm tháng sau, em muốn về Việt Nam dự đám cưới.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "vâng"
+    ],
+    [
+     "好事",
+     "hǎoshì",
+     "chuyện vui"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "妹妹",
+     "mèimei",
+     "em gái"
+    ],
+    [
+     "下个月",
+     "xià ge yuè",
+     "tháng sau"
+    ],
+    [
+     "十五号",
+     "shíwǔ hào",
+     "ngày mười lăm"
+    ],
+    [
+     "结婚",
+     "jiéhūn",
+     "kết hôn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "参加",
+     "cānjiā",
+     "dự"
+    ],
+    [
+     "婚礼",
+     "hūnlǐ",
+     "đám cưới"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "恭喜恭喜！你打算请几天？",
+   "py": "Gōngxǐ gōngxǐ! Nǐ dǎsuàn qǐng jǐ tiān?",
+   "vi": "Chúc mừng nhé! Em định xin mấy ngày?",
+   "tokens": [
+    [
+     "恭喜",
+     "gōngxǐ",
+     "chúc mừng"
+    ],
+    [
+     "恭喜",
+     "gōngxǐ",
+     "chúc mừng"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "打算",
+     "dǎsuàn",
+     "định"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "几天",
+     "jǐ tiān",
+     "mấy ngày"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "从十三号到十八号，一共四个工作日。我今年的年假还没用过。",
+   "py": "Cóng shísān hào dào shíbā hào, yígòng sì ge gōngzuòrì. Wǒ jīnnián de niánjià hái méi yòng guo.",
+   "vi": "Từ ngày mười ba đến mười tám, tổng cộng bốn ngày làm việc. Phép năm năm nay em vẫn chưa dùng.",
+   "tokens": [
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "十三号",
+     "shísān hào",
+     "ngày mười ba"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "十八号",
+     "shíbā hào",
+     "ngày mười tám"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一共",
+     "yígòng",
+     "tổng cộng"
+    ],
+    [
+     "四个",
+     "sì ge",
+     "bốn"
+    ],
+    [
+     "工作日",
+     "gōngzuòrì",
+     "ngày làm việc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "今年",
+     "jīnnián",
+     "năm nay"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "年假",
+     "niánjià",
+     "phép năm"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "时间倒是没问题，就是那几天正好要交季度报告。你负责的那部分怎么办？",
+   "py": "Shíjiān dàoshì méi wèntí, jiùshì nà jǐ tiān zhènghǎo yào jiāo jìdù bàogào. Nǐ fùzé de nà bùfen zěnme bàn?",
+   "vi": "Thời gian thì không vấn đề, chỉ là mấy ngày đó đúng lúc phải nộp báo cáo quý. Phần em phụ trách thì tính sao?",
+   "tokens": [
+    [
+     "时间",
+     "shíjiān",
+     "thời gian"
+    ],
+    [
+     "倒是",
+     "dàoshì",
+     "thì cũng"
+    ],
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就是",
+     "jiùshì",
+     "chỉ là"
+    ],
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "几天",
+     "jǐ tiān",
+     "mấy ngày"
+    ],
+    [
+     "正好",
+     "zhènghǎo",
+     "đúng lúc"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "交",
+     "jiāo",
+     "nộp"
+    ],
+    [
+     "季度",
+     "jìdù",
+     "quý"
+    ],
+    [
+     "报告",
+     "bàogào",
+     "báo cáo"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "负责",
+     "fùzé",
+     "phụ trách"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "部分",
+     "bùfen",
+     "phần"
+    ],
+    [
+     "怎么办",
+     "zěnme bàn",
+     "làm sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我打算走之前把数据都整理好，剩下的请张浩帮忙。他已经答应了。",
+   "py": "Wǒ dǎsuàn zǒu zhīqián bǎ shùjù dōu zhěnglǐ hǎo, shèngxia de qǐng Zhāng Hào bāng máng. Tā yǐjīng dāying le.",
+   "vi": "Em định trước khi đi sẽ sắp xếp xong hết số liệu, phần còn lại nhờ Trương Hạo giúp. Anh ấy đồng ý rồi.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "打算",
+     "dǎsuàn",
+     "định"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "之前",
+     "zhīqián",
+     "trước khi"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "数据",
+     "shùjù",
+     "số liệu"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "整理",
+     "zhěnglǐ",
+     "sắp xếp"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "，"
+    ],
+    [
+     "剩下",
+     "shèngxia",
+     "còn lại"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "请",
+     "qǐng",
+     "nhờ"
+    ],
+    [
+     "张浩",
+     "Zhāng Hào",
+     "Trương Hạo"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "忙",
+     "máng",
+     "việc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "anh ấy"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "答应",
+     "dāying",
+     "đồng ý"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你考虑得挺周到。那你在系统里提交一下请假申请，我马上批。",
+   "py": "Nǐ kǎolǜ de tǐng zhōudào. Nà nǐ zài xìtǒng li tíjiāo yíxià qǐngjià shēnqǐng, wǒ mǎshàng pī.",
+   "vi": "Em nghĩ khá chu đáo. Vậy em gửi đơn xin nghỉ trên hệ thống, chị duyệt ngay.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "考虑",
+     "kǎolǜ",
+     "suy nghĩ"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "挺",
+     "tǐng",
+     "khá"
+    ],
+    [
+     "周到",
+     "zhōudào",
+     "chu đáo"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "系统",
+     "xìtǒng",
+     "hệ thống"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "提交",
+     "tíjiāo",
+     "gửi"
+    ],
+    [
+     "一下",
+     "yíxià",
+     "một chút"
+    ],
+    [
+     "请假",
+     "qǐngjià",
+     "xin nghỉ"
+    ],
+    [
+     "申请",
+     "shēnqǐng",
+     "đơn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "chị"
+    ],
+    [
+     "马上",
+     "mǎshàng",
+     "ngay"
+    ],
+    [
+     "批",
+     "pī",
+     "duyệt"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢您！休假期间我会每天看邮件，有急事随时联系我。",
+   "py": "Xièxie nín! Xiūjià qījiān wǒ huì měi tiān kàn yóujiàn, yǒu jíshì suíshí liánxì wǒ.",
+   "vi": "Cảm ơn chị! Trong thời gian nghỉ em sẽ xem email mỗi ngày, có việc gấp chị cứ liên hệ em bất cứ lúc nào.",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "您",
+     "nín",
+     "chị"
+    ],
+    [
+     "！"
+    ],
+    [
+     "休假",
+     "xiūjià",
+     "nghỉ phép"
+    ],
+    [
+     "期间",
+     "qījiān",
+     "trong thời gian"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "每天",
+     "měi tiān",
+     "mỗi ngày"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "邮件",
+     "yóujiàn",
+     "email"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "急事",
+     "jíshì",
+     "việc gấp"
+    ],
+    [
+     "随时",
+     "suíshí",
+     "bất cứ lúc nào"
+    ],
+    [
+     "联系",
+     "liánxì",
+     "liên hệ"
+    ],
+    [
+     "我",
+     "wǒ",
+     "em"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不用，好不容易回一趟家，好好陪陪家人。替我祝你妹妹新婚快乐！",
+   "py": "Búyòng, hǎo bù róngyì huí yí tàng jiā, hǎohāo péipei jiārén. Tì wǒ zhù nǐ mèimei xīnhūn kuàilè!",
+   "vi": "Không cần đâu, khó lắm mới về nhà một chuyến, cứ ở bên gia đình cho thoả. Cho chị gửi lời chúc em gái em hạnh phúc nhé!",
+   "tokens": [
+    [
+     "不用",
+     "búyòng",
+     "không cần"
+    ],
+    [
+     "，"
+    ],
+    [
+     "好不容易",
+     "hǎo bù róngyì",
+     "khó khăn lắm mới"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "一趟",
+     "yí tàng",
+     "một chuyến"
+    ],
+    [
+     "家",
+     "jiā",
+     "nhà"
+    ],
+    [
+     "，"
+    ],
+    [
+     "好好",
+     "hǎohāo",
+     "cho thoả"
+    ],
+    [
+     "陪陪",
+     "péipei",
+     "ở bên"
+    ],
+    [
+     "家人",
+     "jiārén",
+     "gia đình"
+    ],
+    [
+     "。"
+    ],
+    [
+     "替",
+     "tì",
+     "thay"
+    ],
+    [
+     "我",
+     "wǒ",
+     "chị"
+    ],
+    [
+     "祝",
+     "zhù",
+     "chúc"
+    ],
+    [
+     "你",
+     "nǐ",
+     "em"
+    ],
+    [
+     "妹妹",
+     "mèimei",
+     "em gái"
+    ],
+    [
+     "新婚",
+     "xīnhūn",
+     "tân hôn"
+    ],
+    [
+     "快乐",
+     "kuàilè",
+     "vui vẻ"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh xin nghỉ?",
+   "choices": [
+    "Bị ốm",
+    "Đi du lịch",
+    "Về dự đám cưới em gái",
+    "Chuyển nhà"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Minh xin nghỉ mấy ngày làm việc?",
+   "choices": [
+    "Ba ngày",
+    "Bốn ngày",
+    "Năm ngày",
+    "Một tuần"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Phần việc của Minh sẽ thế nào?",
+   "choices": [
+    "Minh sắp xếp xong số liệu trước, Trương Hạo làm tiếp",
+    "Giám đốc tự làm",
+    "Để Minh về rồi làm",
+    "Nhờ một nhân viên mới"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Giám đốc Vương dặn Minh điều gì?",
+   "choices": [
+    "Mỗi ngày xem email",
+    "Về sớm",
+    "Mua quà cho công ty",
+    "Không cần lo việc, cứ ở bên gia đình"
+   ],
+   "answer": 3
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "我想跟您请几天假",
+   "vi": "Em muốn xin chị nghỉ vài ngày",
+   "line": 0
+  },
+  {
+   "zh": "……倒是没问题，就是……",
+   "vi": "… thì không vấn đề, chỉ là …",
+   "line": 5
+  },
+  {
+   "zh": "走之前把……都……好",
+   "vi": "Trước khi đi, làm xong hết …",
+   "line": 6
+  },
+  {
+   "zh": "好不容易……",
+   "vi": "Khó khăn lắm mới …",
+   "line": 9
+  }
+ ],
+ "retell": {
+  "zh": "阮明的妹妹下个月{结婚}，他想回越南参加{婚礼}，所以跟王经理{请假}。那几天正好要交季度{报告}，阮明打算走之前把数据{整理}好，剩下的请张浩帮忙。王经理觉得他考虑得很{周到}。",
+  "vi": "Em gái Minh tháng sau cưới, Minh muốn về Việt Nam dự đám cưới nên xin giám đốc Vương nghỉ phép. Mấy ngày đó đúng lúc phải nộp báo cáo quý; Minh định trước khi đi sắp xếp xong số liệu, phần còn lại nhờ Trương Hạo. Giám đốc Vương thấy Minh nghĩ rất chu đáo."
+ }
+}

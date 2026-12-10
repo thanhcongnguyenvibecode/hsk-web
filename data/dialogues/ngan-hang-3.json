@@ -1,0 +1,1213 @@
+{
+ "id": "ngan-hang-3",
+ "scene": "Minh đến Phòng quản lý xuất nhập cảnh để gia hạn giấy phép cư trú, mang theo một tập giấy tờ.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "工作人员",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我的居留许可下个月十号到期，想办延期。",
+   "py": "Nín hǎo, wǒ de jūliú xǔkě xià ge yuè shí hào dàoqī, xiǎng bàn yánqī.",
+   "vi": "Chào anh, giấy phép cư trú của tôi hết hạn ngày mười tháng sau, tôi muốn làm gia hạn.",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我的",
+     "wǒ de",
+     "của tôi"
+    ],
+    [
+     "居留许可",
+     "jūliú xǔkě",
+     "giấy phép cư trú"
+    ],
+    [
+     "下个月",
+     "xià ge yuè",
+     "tháng sau"
+    ],
+    [
+     "十号",
+     "shí hào",
+     "ngày mười"
+    ],
+    [
+     "到期",
+     "dàoqī",
+     "hết hạn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "延期",
+     "yánqī",
+     "gia hạn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "材料都带齐了吗？护照、照片、学校开的在读证明，还有住宿登记表。",
+   "py": "Cáiliào dōu dài qí le ma? Hùzhào, zhàopiàn, xuéxiào kāi de zàidú zhèngmíng, hái yǒu zhùsù dēngjìbiǎo.",
+   "vi": "Giấy tờ mang đủ chưa? Hộ chiếu, ảnh, giấy xác nhận đang học do trường cấp, và tờ đăng ký chỗ ở.",
+   "tokens": [
+    [
+     "材料",
+     "cáiliào",
+     "giấy tờ"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "齐",
+     "qí",
+     "đủ"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "、"
+    ],
+    [
+     "照片",
+     "zhàopiàn",
+     "ảnh"
+    ],
+    [
+     "、"
+    ],
+    [
+     "学校",
+     "xuéxiào",
+     "trường"
+    ],
+    [
+     "开",
+     "kāi",
+     "cấp"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "在读证明",
+     "zàidú zhèngmíng",
+     "giấy xác nhận đang học"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn có"
+    ],
+    [
+     "住宿",
+     "zhùsù",
+     "chỗ ở"
+    ],
+    [
+     "登记表",
+     "dēngjìbiǎo",
+     "tờ đăng ký"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "都在这儿。不过我上个月搬家了，登记表上还是原来的地址。",
+   "py": "Dōu zài zhèr. Búguò wǒ shàng ge yuè bānjiā le, dēngjìbiǎo shang háishi yuánlái de dìzhǐ.",
+   "vi": "Đều ở đây. Nhưng tháng trước tôi chuyển nhà, tờ đăng ký vẫn ghi địa chỉ cũ.",
+   "tokens": [
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "上个月",
+     "shàng ge yuè",
+     "tháng trước"
+    ],
+    [
+     "搬家",
+     "bānjiā",
+     "chuyển nhà"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "登记表",
+     "dēngjìbiǎo",
+     "tờ đăng ký"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "还是",
+     "háishi",
+     "vẫn là"
+    ],
+    [
+     "原来",
+     "yuánlái",
+     "lúc trước"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那可不行。搬家以后二十四小时之内必须到派出所重新登记，您没去吗？",
+   "py": "Nà kě bù xíng. Bānjiā yǐhòu èrshísì xiǎoshí zhīnèi bìxū dào pàichūsuǒ chóngxīn dēngjì, nín méi qù ma?",
+   "vi": "Vậy thì không được. Chuyển nhà xong, trong vòng 24 giờ phải đến đồn công an đăng ký lại, anh chưa đi à?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "可",
+     "kě",
+     "thì"
+    ],
+    [
+     "不行",
+     "bù xíng",
+     "không được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "搬家",
+     "bānjiā",
+     "chuyển nhà"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "二十四小时",
+     "èrshísì xiǎoshí",
+     "hai mươi bốn giờ"
+    ],
+    [
+     "之内",
+     "zhīnèi",
+     "trong vòng"
+    ],
+    [
+     "必须",
+     "bìxū",
+     "bắt buộc"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "派出所",
+     "pàichūsuǒ",
+     "đồn công an"
+    ],
+    [
+     "重新",
+     "chóngxīn",
+     "lại"
+    ],
+    [
+     "登记",
+     "dēngjì",
+     "đăng ký"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "没",
+     "méi",
+     "chưa"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "吗",
+     "ma",
+     "à"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "真不知道有这个规定。现在补还来得及吗？会不会被罚款？",
+   "py": "Zhēn bù zhīdào yǒu zhège guīdìng. Xiànzài bǔ hái láidejí ma? Huì bú huì bèi fákuǎn?",
+   "vi": "Tôi thật không biết có quy định này. Giờ bổ sung còn kịp không? Có bị phạt tiền không?",
+   "tokens": [
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "biết"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "规定",
+     "guīdìng",
+     "quy định"
+    ],
+    [
+     "。"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "补",
+     "bǔ",
+     "bổ sung"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "来得及",
+     "láidejí",
+     "kịp"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "会",
+     "huì",
+     "có"
+    ],
+    [
+     "不会",
+     "bú huì",
+     "không"
+    ],
+    [
+     "被",
+     "bèi",
+     "bị"
+    ],
+    [
+     "罚款",
+     "fákuǎn",
+     "phạt tiền"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "第一次一般是警告，不过您得尽快去补登记。新的登记表拿到以后，再来交申请。",
+   "py": "Dì-yī cì yìbān shì jǐnggào, búguò nín děi jǐnkuài qù bǔ dēngjì. Xīn de dēngjìbiǎo ná dào yǐhòu, zài lái jiāo shēnqǐng.",
+   "vi": "Lần đầu thường chỉ cảnh cáo, nhưng anh phải nhanh đi đăng ký bổ sung. Lấy được tờ đăng ký mới rồi hãy đến nộp đơn.",
+   "tokens": [
+    [
+     "第一次",
+     "dì-yī cì",
+     "lần đầu"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "警告",
+     "jǐnggào",
+     "cảnh cáo"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "尽快",
+     "jǐnkuài",
+     "nhanh chóng"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "补",
+     "bǔ",
+     "bổ sung"
+    ],
+    [
+     "登记",
+     "dēngjì",
+     "đăng ký"
+    ],
+    [
+     "。"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "登记表",
+     "dēngjìbiǎo",
+     "tờ đăng ký"
+    ],
+    [
+     "拿到",
+     "ná dào",
+     "lấy được"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi mới"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "交",
+     "jiāo",
+     "nộp"
+    ],
+    [
+     "申请",
+     "shēnqǐng",
+     "đơn"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "新地址归哪个派出所管，您知道吗？",
+   "py": "Xīn dìzhǐ guī nǎge pàichūsuǒ guǎn, nín zhīdào ma?",
+   "vi": "Địa chỉ mới thuộc đồn công an nào quản lý, anh có biết không?",
+   "tokens": [
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "地址",
+     "dìzhǐ",
+     "địa chỉ"
+    ],
+    [
+     "归",
+     "guī",
+     "thuộc"
+    ],
+    [
+     "哪个",
+     "nǎge",
+     "nào"
+    ],
+    [
+     "派出所",
+     "pàichūsuǒ",
+     "đồn công an"
+    ],
+    [
+     "管",
+     "guǎn",
+     "quản lý"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "biết"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个我说不好，您最好问问房东。房东也可以在网上帮您登记，比跑一趟方便多了。",
+   "py": "Zhège wǒ shuō bù hǎo, nín zuìhǎo wènwen fángdōng. Fángdōng yě kěyǐ zài wǎngshang bāng nín dēngjì, bǐ pǎo yí tàng fāngbiàn duō le.",
+   "vi": "Cái này tôi không chắc, anh nên hỏi chủ nhà. Chủ nhà cũng có thể đăng ký giúp anh trên mạng, tiện hơn chạy đi một chuyến nhiều.",
+   "tokens": [
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "不好",
+     "bù hǎo",
+     "không chắc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "问问",
+     "wènwen",
+     "hỏi thử"
+    ],
+    [
+     "房东",
+     "fángdōng",
+     "chủ nhà"
+    ],
+    [
+     "。"
+    ],
+    [
+     "房东",
+     "fángdōng",
+     "chủ nhà"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "网上",
+     "wǎngshang",
+     "trên mạng"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "登记",
+     "dēngjì",
+     "đăng ký"
+    ],
+    [
+     "，"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "跑",
+     "pǎo",
+     "chạy"
+    ],
+    [
+     "一趟",
+     "yí tàng",
+     "một chuyến"
+    ],
+    [
+     "方便",
+     "fāngbiàn",
+     "tiện"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好，我回去就联系他。那延期申请交了以后，多久能拿到？",
+   "py": "Hǎo, wǒ huíqu jiù liánxì tā. Nà yánqī shēnqǐng jiāo le yǐhòu, duōjiǔ néng ná dào?",
+   "vi": "Được, về là tôi liên hệ ông ấy. Vậy nộp đơn gia hạn rồi bao lâu thì nhận được?",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "回去",
+     "huíqu",
+     "về"
+    ],
+    [
+     "就",
+     "jiù",
+     "liền"
+    ],
+    [
+     "联系",
+     "liánxì",
+     "liên hệ"
+    ],
+    [
+     "他",
+     "tā",
+     "ông ấy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "延期",
+     "yánqī",
+     "gia hạn"
+    ],
+    [
+     "申请",
+     "shēnqǐng",
+     "đơn"
+    ],
+    [
+     "交",
+     "jiāo",
+     "nộp"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "多久",
+     "duōjiǔ",
+     "bao lâu"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "拿到",
+     "ná dào",
+     "nhận được"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "七个工作日。这期间护照要留在这儿，我们会给您一张回执。",
+   "py": "Qī ge gōngzuòrì. Zhè qījiān hùzhào yào liú zài zhèr, wǒmen huì gěi nín yì zhāng huízhí.",
+   "vi": "Bảy ngày làm việc. Trong thời gian đó hộ chiếu để lại đây, chúng tôi sẽ đưa anh một tờ biên nhận.",
+   "tokens": [
+    [
+     "七个",
+     "qī ge",
+     "bảy"
+    ],
+    [
+     "工作日",
+     "gōngzuòrì",
+     "ngày làm việc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这",
+     "zhè",
+     "này"
+    ],
+    [
+     "期间",
+     "qījiān",
+     "thời gian"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "留",
+     "liú",
+     "để lại"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "给",
+     "gěi",
+     "đưa"
+    ],
+    [
+     "您",
+     "nín",
+     "anh"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tờ"
+    ],
+    [
+     "回执",
+     "huízhí",
+     "giấy biên nhận"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "没有护照的话，我坐高铁怎么办？下个月我要去上海参加比赛。",
+   "py": "Méiyǒu hùzhào dehuà, wǒ zuò gāotiě zěnme bàn? Xià ge yuè wǒ yào qù Shànghǎi cānjiā bǐsài.",
+   "vi": "Không có hộ chiếu thì tôi đi tàu cao tốc thế nào? Tháng sau tôi phải đi Thượng Hải dự thi.",
+   "tokens": [
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "的话",
+     "dehuà",
+     "nếu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "高铁",
+     "gāotiě",
+     "tàu cao tốc"
+    ],
+    [
+     "怎么办",
+     "zěnme bàn",
+     "làm sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "下个月",
+     "xià ge yuè",
+     "tháng sau"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "上海",
+     "Shànghǎi",
+     "Thượng Hải"
+    ],
+    [
+     "参加",
+     "cānjiā",
+     "tham gia"
+    ],
+    [
+     "比赛",
+     "bǐsài",
+     "cuộc thi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "回执跟护照一样有效，买票、住酒店都能用。不过千万别弄丢了。",
+   "py": "Huízhí gēn hùzhào yíyàng yǒuxiào, mǎi piào, zhù jiǔdiàn dōu néng yòng. Búguò qiānwàn bié nòng diū le.",
+   "vi": "Giấy biên nhận có hiệu lực như hộ chiếu, mua vé hay ở khách sạn đều dùng được. Nhưng nhất định đừng làm mất.",
+   "tokens": [
+    [
+     "回执",
+     "huízhí",
+     "giấy biên nhận"
+    ],
+    [
+     "跟",
+     "gēn",
+     "cùng"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "như nhau"
+    ],
+    [
+     "有效",
+     "yǒuxiào",
+     "có hiệu lực"
+    ],
+    [
+     "，"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "、"
+    ],
+    [
+     "住",
+     "zhù",
+     "ở"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "千万",
+     "qiānwàn",
+     "nhất định"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "弄丢",
+     "nòng diū",
+     "làm mất"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Giấy phép cư trú của Minh hết hạn khi nào?",
+   "choices": [
+    "Cuối tháng này",
+    "Ngày mười tháng sau",
+    "Ngày mười tháng này",
+    "Năm sau"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hồ sơ của Minh có vấn đề gì?",
+   "choices": [
+    "Thiếu ảnh",
+    "Hộ chiếu hết hạn",
+    "Thiếu giấy xác nhận đang học",
+    "Tờ đăng ký vẫn ghi địa chỉ cũ"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Nhân viên khuyên Minh hỏi ai về đồn công an?",
+   "choices": [
+    "Chủ nhà",
+    "Nhà trường",
+    "Bạn cùng phòng",
+    "Đại sứ quán"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Trong thời gian chờ, Minh dùng gì thay hộ chiếu?",
+   "choices": [
+    "Thẻ sinh viên",
+    "Bản sao hộ chiếu",
+    "Giấy biên nhận",
+    "Ảnh chụp hộ chiếu"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……都带齐了吗？",
+   "vi": "… mang đủ cả chưa?",
+   "line": 1
+  },
+  {
+   "zh": "……之内必须……",
+   "vi": "Trong vòng … bắt buộc phải …",
+   "line": 3
+  },
+  {
+   "zh": "比……方便多了",
+   "vi": "Tiện hơn … nhiều",
+   "line": 7
+  },
+  {
+   "zh": "没有……的话，……",
+   "vi": "Nếu không có … thì …",
+   "line": 10
+  },
+  {
+   "zh": "千万别……了",
+   "vi": "Nhất định đừng …",
+   "line": 11
+  }
+ ],
+ "retell": {
+  "zh": "阮明的{居留许可}快到期了，他去办{延期}。可是他上个月{搬家}了，登记表上还是原来的地址，得先去{派出所}重新登记。申请交了以后，护照要留七个{工作日}，回执跟护照一样{有效}。",
+  "vi": "Giấy phép cư trú của Minh sắp hết hạn nên Minh đi làm gia hạn. Nhưng tháng trước Minh chuyển nhà, tờ đăng ký vẫn ghi địa chỉ cũ, nên phải đến đồn công an đăng ký lại trước. Nộp đơn xong, hộ chiếu để lại bảy ngày làm việc; giấy biên nhận có hiệu lực như hộ chiếu."
+ }
+}
