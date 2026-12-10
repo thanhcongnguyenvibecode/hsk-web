@@ -68,7 +68,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v44`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v45`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'5'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -117,7 +117,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 ## Trạng thái hiện tại (cập nhật 2026-12-10)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
-  - **Ngữ pháp HSK 5–6 (2026-12-10, đã deploy ở v44):** đủ 413 điểm của GF0025-2021 (cấp 5: 71, cấp 6: 66; cấp 6 không có id `6-47` trong nguồn). Claude tự soạn, không qua Codex. Nguồn cấp 5–6 không có `grammar_tags`/`pattern`, nên câu có âm thanh (`sid`) được chọn tay; `tools/build-grammar.mjs` bỏ kiểm tra tag cho cấp ≥ 5. Đáp án nhiễu của bài điền từ: thêm nhóm trong `markerGroups` (`js/grammar.js`). Ghi chép: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
+  - **Ngữ pháp HSK 5–6 (2026-12-10, đã deploy ở v45):** đủ 413 điểm của GF0025-2021 (cấp 5: 71, cấp 6: 66; cấp 6 không có id `6-47` trong nguồn). Claude tự soạn, không qua Codex. Nguồn cấp 5–6 không có `grammar_tags`/`pattern`, nên câu có âm thanh (`sid`) được chọn tay; `tools/build-grammar.mjs` bỏ kiểm tra tag cho cấp ≥ 5. Đáp án nhiễu của bài điền từ: thêm nhóm trong `markerGroups` (`js/grammar.js`). Ghi chép: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
     - **Cần rà soát lại (chưa làm):** nội dung cấp 5–6 chưa ai đọc lại. Ưu tiên các điểm khó giải thích gọn: 5-32 (tân ngữ là người làm hành động, câu tồn hiện), 5-70 (đại từ nhắc lại trong đoạn văn), 5-71 (lược bỏ thành phần), 6-38 (tân ngữ chỉ nơi chốn), 6-54 (câu ghép hai tầng). Sau đó đọc lướt phần còn lại, nhất là các mẫu khẩu ngữ (5-58..5-69, 6-56..6-67) và đáp án nhiễu của bài điền từ.
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
   - Tab Tổng quan (làm lại 2026-12-08, brief UI-15..18): thẻ đầu có ngày, chuỗi học, 7 ngày trong tuần, lời nhắc giữ chuỗi và kỷ lục; thẻ "Hôm nay" có nút bắt đầu theo mức ưu tiên và 5 hàng bấm được (thay cho 5 thẻ cũ); tiến độ mỗi cấp là thanh chia đoạn có trục 0→tổng và vạch hiện tại, ẩn cấp đã tắt, làm mờ cấp chưa tới. Đã bỏ thẻ 30 ngày và số đếm cạnh tên cấp.
