@@ -33,7 +33,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Brief yêu cầu Codex chỉ sửa trong phạm vi được giao và không tăng `CACHE_NAME`; Claude tăng cache, commit, và chỉ push khi chủ repo đồng ý.
 
 ## Bản đồ dự án (graphify)
-- `graphify-out/` chứa graph liên kết code ↔ tài liệu (634 node, 42 cụm, cập nhật 2026-12-07). Đọc `graphify-out/GRAPH_REPORT.md` để nắm nhanh các cụm; mở `graphify-out/graph.html` để xem trực quan.
+- `graphify-out/` chứa graph liên kết code ↔ tài liệu (903 node, 54 cụm, cập nhật 2026-12-10). Đọc `graphify-out/GRAPH_REPORT.md` để nắm nhanh các cụm; mở `graphify-out/graph.html` để xem trực quan.
 - Tra cứu: `graphify query "<câu hỏi>"`, `graphify path "A" "B"`, `graphify explain "<node>"`.
 - Đã loại khỏi graph: `data/`, `__/` (trang đăng nhập Firebase sao chép), `icons/` (cấu hình ở `graphify-out/.graphify_build.json`).
 - Sau khi sửa nhiều tệp, chạy `/graphify . --update` để cập nhật.
