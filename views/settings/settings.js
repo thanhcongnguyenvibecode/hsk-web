@@ -1,24 +1,9 @@
 import { applyTheme } from '../../js/theme.js';
 import { $ } from '../../js/ui.js';
-import { LEVELS, levelOf } from '../../js/data.js';
-import {
-  S, G, X, cfg, meta, grammarDay, grammarLimit, setGrammarLimit, markDirty,
-  mergeCards, mergeWordBook, mergeMeta, mergeGrammarDay, autoplayExamples, setAutoplayExamples
-} from '../../js/store.js';
-import { MODES, savedWords } from '../../js/srs.js';
+import { LEVELS } from '../../js/data.js';
+import { cfg, meta, grammarLimit, setGrammarLimit, markDirty, autoplayExamples, setAutoplayExamples } from '../../js/store.js';
+import { MODES } from '../../js/srs.js';
 import { speak } from '../../js/audio.js';
-
-const isMap = value => value && typeof value === 'object' && !Array.isArray(value);
-const isCard = card => Array.isArray(card) && card.length === 6 && card.every(Number.isFinite);
-const isCustom = id => /\p{Script=Han}/u.test(id) && !levelOf(id);
-
-function validBook(book) {
-  return isMap(book?.words) && isMap(book.cards)
-    && Object.entries(book.words).every(([id, word]) => isCustom(id) && isMap(word) && Number.isFinite(word.ts)
-      && (word.del === true || (word.del === undefined && typeof word.p === 'string'
-        && typeof word.v === 'string' && typeof word.src === 'string')))
-    && Object.entries(book.cards).every(([id, card]) => isCustom(id) && isCard(card));
-}
 
 export function renderSettings() {
   applyTheme(cfg.theme);
@@ -42,10 +27,8 @@ export function initSettings(onChange) {
     onChange();
   }
 
-  document.querySelector('.set-themes').addEventListener('change', event => {
-    const input = event.target.closest('input[name="hsk-theme"]');
-    if (!input) return;
-    cfg.theme = input.value;
+  $('#cTheme').addEventListener('change', event => {
+    cfg.theme = event.target.value;
     applyTheme(cfg.theme);
     meta.t = Date.now();
     markDirty('meta');
@@ -86,46 +69,6 @@ export function initSettings(onChange) {
     speak('你好，我们开始吧');
   };
   $('#cAutoplay').onchange = event => setAutoplayExamples(event.target.checked);
-
-  $('#bCopy').onclick = async () => {
-    const text = JSON.stringify({ S, G, X, cfg, meta, grammarDay, grammarNewPerDay: grammarLimit() });
-    try {
-      await navigator.clipboard.writeText(text);
-      const custom = savedWords().filter(({ w }) => X.cards[w]).length;
-      $('#impMsg').textContent = 'Đã chép ' + (Object.keys(S).length + Object.keys(G).length + custom) + ' thẻ vào bộ nhớ tạm.';
-    } catch {
-      $('#tImp').value = text;
-      $('#impMsg').textContent = 'Không chép tự động được — bản sao lưu đã nằm trong ô trên, bạn tự chép nhé.';
-    }
-  };
-  $('#bImp').onclick = () => {
-    try {
-      const backup = JSON.parse($('#tImp').value);
-      const words = Object.keys(backup.S || {});
-      const grammar = Object.entries(backup.G || {});
-      if (!isMap(backup.S) && !Object.hasOwn(backup, 'G') && !Object.hasOwn(backup, 'X')) throw new Error();
-      if (Object.hasOwn(backup, 'G') && (!isMap(backup.G)
-          || grammar.some(([id, card]) => !/^(?:[1-6]-\d+|x-[a-z]+)$/.test(id) || !isCard(card)))) throw new Error();
-      if (Object.hasOwn(backup, 'X') && !validBook(backup.X)) throw new Error();
-      mergeCards(backup.S);
-      const keys = new Set(words.map(levelOf).filter(Boolean).map(level => 'L' + level));
-      if (mergeCards(backup.G, G)) keys.add('G');
-      if (mergeWordBook(backup.X)) keys.add('X');
-      mergeGrammarDay(backup.grammarDay);
-      setGrammarLimit(backup.grammarNewPerDay);
-      if (backup.meta) {
-        mergeMeta({ meta: backup.meta, cfg: backup.cfg, t: Date.now() });
-        keys.add('meta');
-      }
-      markDirty(...keys);
-      renderSettings();
-      onChange();
-      const custom = Object.keys(backup.X?.cards || {}).filter(id => backup.X.words[id] && !backup.X.words[id].del).length;
-      $('#impMsg').textContent = 'Đã nhập ' + (words.length + grammar.length + custom) + ' thẻ.';
-    } catch {
-      $('#impMsg').textContent = 'Nội dung dán vào không đúng định dạng sao lưu.';
-    }
-  };
 
   const installButton = $('#install-button');
   const installHint = $('#install-hint');

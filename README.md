@@ -1,10 +1,10 @@
 # Easy Hanyu
 
-Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn, từ điển, sao lưu và khôi phục nhanh các từ còn nhớ. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
+Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn và từ điển. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
 
 Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc độ. Mục **Luyện câu** có các bài nghe chọn nghĩa, sắp xếp câu và điền từ. Âm thanh đã phát có thể dùng lại khi mất mạng nếu còn trong bộ nhớ đệm.
 
-Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 2.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn có trong bản sao lưu và được đồng bộ khi đăng nhập Google.
+Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 2.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn được đồng bộ khi đăng nhập Google.
 
 Mục **Ngữ pháp** có các điểm HSK 3.0 cấp 1–6 với giải thích tiếng Việt, câu ví dụ và ba dạng bài ôn. Mỗi cấp được tải khi cần. Có thể đánh dấu nhanh những điểm còn nhớ và đặt số điểm mới mỗi ngày trong **Cài đặt**. Hạn mức và số điểm mới đã ôn trong ngày lưu theo tài khoản trên thiết bị, còn lịch ôn ngữ pháp được đồng bộ qua tài khoản Google.
 

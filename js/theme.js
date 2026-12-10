@@ -16,7 +16,8 @@ export function applyTheme(value) {
   document.documentElement.dataset.themePreference = theme;
   document.documentElement.dataset.theme = resolved;
   document.querySelector('meta[name="theme-color"]').content = colors[resolved];
-  for (const input of document.querySelectorAll('input[name="hsk-theme"]')) input.checked = input.value === theme;
+  const select = document.getElementById('cTheme');
+  if (select) select.value = theme;
   try { localStorage.setItem('hsk-theme', theme); } catch {}
 }
 

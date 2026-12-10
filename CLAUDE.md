@@ -68,7 +68,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v46`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v47`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'5'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -122,6 +122,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
   - Tab Tổng quan (làm lại 2026-12-08, brief UI-15..18): thẻ đầu có ngày, chuỗi học, 7 ngày trong tuần, lời nhắc giữ chuỗi và kỷ lục; thẻ "Hôm nay" có nút bắt đầu theo mức ưu tiên và 5 hàng bấm được (thay cho 5 thẻ cũ); tiến độ mỗi cấp là thanh chia đoạn có trục 0→tổng và vạch hiện tại, ẩn cấp đã tắt, làm mờ cấp chưa tới. Đã bỏ thẻ 30 ngày và số đếm cạnh tên cấp.
   - Menu tài khoản (avatar và tên).
+  - Cài đặt (2026-12-10, v47): các thẻ "Giao diện và âm thanh" (theme là dropdown `#cTheme`), "Mục tiêu mỗi ngày" (từ mới, ngữ pháp, hội thoại, luyện câu; mỗi mục một hàng), "Học từ", cài app; "Nguồn dữ liệu và giấy phép" là `<details>` thu gọn (vẫn đủ nội dung theo CC BY-SA). Đã bỏ sao lưu/nhập tay vì đã có đồng bộ Google. `tools/check-themes.mjs` vẫn dùng radio cũ và view `khoi-phuc` đã bỏ, cần sửa nếu chạy lại.
   - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab. Hiệu ứng khúc xạ (`js/glass.js`) chỉ còn ở header và thanh tab, vì trên thẻ Tổng quan nó in bóng chữ phía trên.
   - Tên miền riêng.
 - **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.

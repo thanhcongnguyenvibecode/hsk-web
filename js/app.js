@@ -120,8 +120,6 @@ if (firebaseConfig) {
         if (!$('#v-practice').hidden) stopAudio();
         resetPractice();
         resetGrammar();
-        $('#tImp').value = '';
-        $('#impMsg').textContent = '';
         renderSettings();
         startSession();
       } else {
