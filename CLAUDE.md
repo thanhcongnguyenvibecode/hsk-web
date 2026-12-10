@@ -114,13 +114,13 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
-## Trạng thái hiện tại (cập nhật 2026-12-08)
+## Trạng thái hiện tại (cập nhật 2026-12-10)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
-  - Tab Tổng quan dạng thẻ.
+  - Tab Tổng quan (làm lại 2026-12-08, brief UI-15..18): thẻ đầu có ngày, chuỗi học, 7 ngày trong tuần, lời nhắc giữ chuỗi và kỷ lục; thẻ "Hôm nay" có nút bắt đầu theo mức ưu tiên và 5 hàng bấm được (thay cho 5 thẻ cũ); tiến độ mỗi cấp là thanh chia đoạn có trục 0→tổng và vạch hiện tại, ẩn cấp đã tắt, làm mờ cấp chưa tới. Đã bỏ thẻ 30 ngày và số đếm cạnh tên cấp.
   - Menu tài khoản (avatar và tên).
-  - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab.
+  - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab. Hiệu ứng khúc xạ (`js/glass.js`) chỉ còn ở header và thanh tab, vì trên thẻ Tổng quan nó in bóng chữ phía trên.
   - Tên miền riêng.
 - **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.
 - **Đã bỏ (2026-12-05):** tính năng "Đánh dấu từ/điểm đã biết" (view `restore`, chế độ đánh dấu nhanh ở Ngữ pháp). Chủ repo không cần. `restoreCards` trong `srs.js` vẫn giữ vì Luyện câu dùng.
@@ -130,12 +130,12 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Luyện câu: đáp án nhiễu trong `views/practice/distractors.js`; số đáp án "gần" theo cấp người học (≤HSK2: 1, HSK3: 2, ≥HSK4: 3).
   - Âm thanh có nguồn dự phòng (xem mục Công nghệ).
 - **Kết nối My Island (2026-12-07):** app đảo của chủ repo (Rust + WebView2, repo MyTask `windows/island`, nhánh `feature/my-island`). Easy Hanyu là một trang trên đảo (viên `学 N từ cần ôn`, trang "Ôn tiếng Trung", `Ctrl + Alt + H`); bấm Ôn ngay mới mở bảng WebView chứa `island.html` (nền đen theo đảo qua `[data-host=island]` trong tokens.css). Đăng nhập qua `island-auth.html` trên trình duyệt, token về đảo qua 127.0.0.1. Cài đặt đảo là cửa sổ Rust (bấm icon khay), không còn menu chuột phải, cài lần đầu không bắt đăng nhập. Chi tiết: [docs/island-integration.md](docs/island-integration.md).
-- **Phase 4 (hội thoại), đang làm (2026-12-08):**
+- **Phase 4 (hội thoại), phần chính đã xong và đã deploy (web thật `hsk-web-v40`, kiểm tra 2026-12-10):**
   - Chủ repo đã có bộ giáo trình 新HSK教程 1, 2, 3, 4A, 4B (HSK 3.0, FLTRP). PDF và chữ OCR để ngoài repo vì có bản quyền (máy nhà: `D:\Claude Workspace\Content\Tài liệu HSK\`); sách bài tập và audio ở baulchino.com/new-hsk-books-2026 (trang cá nhân, không phải NXB).
   - Đã đọc hết và ghi chép: [docs/hsk30-course/](docs/hsk30-course/README.md) có tóm tắt từng quyển và `vocab-hsk30-course.json` (1.726 từ, pinyin, nghĩa Việt). Chốt hướng: theo khung giáo trình (chủ đề, từ, ngữ pháp từng bài) nhưng **tự soạn lời thoại và nhân vật**, âm thanh `edge-tts`; không đưa câu chữ/audio của sách vào repo.
-  - **P4-2 bản thử (2026-12-08, chưa deploy):** tab Hội thoại (`#hoi-thoai`), Từ điển là nút kính lúp trên header.
-  - **P4-3 (2026-12-08, chưa deploy):** 18 bài trong `data/dialogues/` (6 chủ đề: Đi lại, Ăn uống, Mua sắm, Sức khoẻ, Chỗ ở, Xã giao × Dễ/Vừa/Khó). Mỗi bài có cấp HSK 3.0 (`hsk` trong `index.json`, theo quyển giáo trình bám theo: Q3 → 3, Q4A/Q4B → 4); danh sách gom theo cấp, chỉ mở sẵn cấp đang học như tab Ngữ pháp. Tiến độ và thẻ mẫu câu nằm trong store (`D`) và đồng bộ Firebase; hoàn thành bài thì mẫu câu vào SRS, ôn ở đầu tab Hội thoại; Tổng quan có thẻ Hội thoại. Thêm/sửa bài: xem [p4-2a-noi-dung.result.md](docs/briefs/p4-2a-noi-dung.result.md); kiểm tra bằng `node tools/check-dialogues.mjs`.
-  - **P4-4 (2026-12-08, xong, chưa deploy):** mỗi bài giáo trình một hội thoại tự soạn, làm từ 4B ngược về 1. Brief chung: [p4-4-hoi-thoai-theo-quyen.md](docs/briefs/p4-4-hoi-thoai-theo-quyen.md). Tệp `data/dialogues/q<quyển>-<bài>.json`, chủ đề "Giáo trình <quyển>" trong index; gộp index bằng `node tools/merge-dialogue-index.mjs` (đọc các `p4-4-*.result.md`). Đã xong cả 5 quyển (68 bài; tổng 86 bài hội thoại). Rà soát lời thoại (P4-5): Codex đọc lại 56 bài, Claude đọc 12. Sửa chữ Hán của một dòng thì chạy `node tools/stale-dialogue-audio.mjs` (xoá âm thanh các dòng khác HEAD) rồi `build-dialogue-audio.mjs`.
+  - **P4-2 (2026-12-08):** tab Hội thoại (`#hoi-thoai`), Từ điển là nút kính lúp trên header.
+  - **P4-3 (2026-12-08):** 18 bài trong `data/dialogues/` (6 chủ đề: Đi lại, Ăn uống, Mua sắm, Sức khoẻ, Chỗ ở, Xã giao × Dễ/Vừa/Khó). Mỗi bài có cấp HSK 3.0 (`hsk` trong `index.json`, theo quyển giáo trình bám theo: Q3 → 3, Q4A/Q4B → 4); danh sách gom theo cấp, chỉ mở sẵn cấp đang học như tab Ngữ pháp. Tiến độ và thẻ mẫu câu nằm trong store (`D`) và đồng bộ Firebase; hoàn thành bài thì mẫu câu vào SRS, ôn ở đầu tab Hội thoại; Tổng quan có thẻ Hội thoại. Thêm/sửa bài: xem [p4-2a-noi-dung.result.md](docs/briefs/p4-2a-noi-dung.result.md); kiểm tra bằng `node tools/check-dialogues.mjs`.
+  - **P4-4 + P4-5 (2026-12-08, đã deploy):** mỗi bài giáo trình một hội thoại tự soạn, làm từ 4B ngược về 1. Brief chung: [p4-4-hoi-thoai-theo-quyen.md](docs/briefs/p4-4-hoi-thoai-theo-quyen.md). Tệp `data/dialogues/q<quyển>-<bài>.json`, chủ đề "Giáo trình <quyển>" trong index; gộp index bằng `node tools/merge-dialogue-index.mjs` (đọc các `p4-4-*.result.md`). Đã xong cả 5 quyển (68 bài; tổng 86 bài hội thoại). Rà soát lời thoại (P4-5): Codex đọc lại 56 bài, Claude đọc 12. `check-dialogues.mjs` sạch, đủ âm thanh cho cả 86 bài. Danh sách bài dùng thẻ bo góc (UI-14), mỗi cấp HSK một thẻ, chủ đề là mục bên trong, thanh tiến độ 4 bước liền một dải. Sửa chữ Hán của một dòng thì chạy `node tools/stale-dialogue-audio.mjs` (xoá âm thanh các dòng khác HEAD) rồi `build-dialogue-audio.mjs`.
   - **Việc tiếp theo có thể làm:** thêm chủ đề (sân bay, ngân hàng, công sở…), cấp khó hơn (HSK 5), đưa câu kể lại thành bài nghe chép.
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
 - **Tạm gác:**

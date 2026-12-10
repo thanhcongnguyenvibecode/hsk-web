@@ -46,6 +46,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
    - Các tình huống: ga tàu, sân bay, khách sạn, mua sắm, nhà hàng, đi khám bệnh, trả hàng hay khiếu nại, xã giao.
    - Có chế độ nghe hiểu, nghe rồi nhắc lại (shadowing), và học thuộc các mẫu câu.
    - Nội dung bám khung giáo trình 新HSK教程 1–4B ([ghi chép](docs/hsk30-course/README.md)), lời thoại tự soạn. Bản thử: [P4-2](docs/briefs/p4-2-hoi-thoai-ban-thu.md).
+   - **Trạng thái (2026-12-10):** đã deploy 86 bài (18 bài theo 6 chủ đề đời sống + 68 bài theo từng bài giáo trình Q1–Q4B), có 4 bước Nghe hiểu → Lời thoại → Nhắc lại → Kể lại, mẫu câu vào SRS. Còn lại: chủ đề sân bay/ngân hàng/công sở, trả hàng–khiếu nại, cấp HSK 5, nghe chép từ câu kể lại.
 5. **Thi thử HSK 3.0** có bấm giờ, chấm điểm, cùng danh sách từ 9 cấp.
 
 ## Phân công
