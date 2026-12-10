@@ -1,0 +1,959 @@
+{
+ "id": "du-lich-4",
+ "scene": "Sắp đến kỳ nghỉ Quốc khánh, Minh và Trương Hạo bàn chuyến đi Tây An.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "B",
+   "zh": "国庆节放七天，你有什么打算？",
+   "py": "Guóqìng Jié fàng qī tiān, nǐ yǒu shénme dǎsuan?",
+   "vi": "Quốc khánh nghỉ bảy ngày, cậu có dự định gì không?",
+   "tokens": [
+    [
+     "国庆节",
+     "Guóqìng Jié",
+     "lễ Quốc khánh"
+    ],
+    [
+     "放",
+     "fàng",
+     "được nghỉ"
+    ],
+    [
+     "七天",
+     "qī tiān",
+     "bảy ngày"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "打算",
+     "dǎsuan",
+     "dự định"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我一直想去西安，看看兵马俑。你要不要一起去？",
+   "py": "Wǒ yìzhí xiǎng qù Xī'ān, kànkan Bīngmǎyǒng. Nǐ yào bu yào yìqǐ qù?",
+   "vi": "Tớ vẫn luôn muốn đi Tây An xem Binh mã dũng. Cậu có muốn đi cùng không?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "luôn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "西安",
+     "Xī'ān",
+     "Tây An"
+    ],
+    [
+     "，"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem"
+    ],
+    [
+     "兵马俑",
+     "Bīngmǎyǒng",
+     "Binh mã dũng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "要不要",
+     "yào bu yào",
+     "có muốn"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "cùng"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "好啊！不过国庆节到处都是人，火车票和酒店得早点儿订。",
+   "py": "Hǎo a! Búguò Guóqìng Jié dàochù dōu shì rén, huǒchēpiào hé jiǔdiàn děi zǎo diǎnr dìng.",
+   "vi": "Được đấy! Nhưng Quốc khánh chỗ nào cũng đông người, vé tàu và khách sạn phải đặt sớm.",
+   "tokens": [
+    [
+     "好啊",
+     "hǎo a",
+     "được đấy"
+    ],
+    [
+     "！"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "国庆节",
+     "Guóqìng Jié",
+     "Quốc khánh"
+    ],
+    [
+     "到处",
+     "dàochù",
+     "khắp nơi"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "，"
+    ],
+    [
+     "火车票",
+     "huǒchēpiào",
+     "vé tàu"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "早点儿",
+     "zǎo diǎnr",
+     "sớm"
+    ],
+    [
+     "订",
+     "dìng",
+     "đặt"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我查过了，坐高铁五个多小时。虽然比飞机慢，但是不用提前去机场，算下来差不多。",
+   "py": "Wǒ chá guo le, zuò gāotiě wǔ ge duō xiǎoshí. Suīrán bǐ fēijī màn, dànshì búyòng tíqián qù jīchǎng, suàn xiàlai chàbuduō.",
+   "vi": "Tớ tra rồi, đi tàu cao tốc hơn năm tiếng. Tuy chậm hơn máy bay nhưng không phải đến sân bay sớm, tính ra cũng gần như nhau.",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "查",
+     "chá",
+     "tra"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "高铁",
+     "gāotiě",
+     "tàu cao tốc"
+    ],
+    [
+     "五个多小时",
+     "wǔ ge duō xiǎoshí",
+     "hơn năm tiếng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "虽然",
+     "suīrán",
+     "tuy"
+    ],
+    [
+     "比",
+     "bǐ",
+     "so với"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "máy bay"
+    ],
+    [
+     "慢",
+     "màn",
+     "chậm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "nhưng"
+    ],
+    [
+     "不用",
+     "búyòng",
+     "không cần"
+    ],
+    [
+     "提前",
+     "tíqián",
+     "trước"
+    ],
+    [
+     "去",
+     "qù",
+     "đến"
+    ],
+    [
+     "机场",
+     "jīchǎng",
+     "sân bay"
+    ],
+    [
+     "，"
+    ],
+    [
+     "算",
+     "suàn",
+     "tính"
+    ],
+    [
+     "下来",
+     "xiàlai",
+     "ra"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "gần như nhau"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那就坐高铁。到了以后先去哪儿？兵马俑在市中心吗？",
+   "py": "Nà jiù zuò gāotiě. Dào le yǐhòu xiān qù nǎr? Bīngmǎyǒng zài shì zhōngxīn ma?",
+   "vi": "Vậy đi tàu cao tốc. Đến nơi thì đi đâu trước? Binh mã dũng ở trung tâm thành phố à?",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "高铁",
+     "gāotiě",
+     "tàu cao tốc"
+    ],
+    [
+     "。"
+    ],
+    [
+     "到了",
+     "dào le",
+     "đến rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "？"
+    ],
+    [
+     "兵马俑",
+     "Bīngmǎyǒng",
+     "Binh mã dũng"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "市中心",
+     "shì zhōngxīn",
+     "trung tâm thành phố"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "不在，离市中心一个多小时车，得安排一整天。我打算请一个导游，不然只能看热闹。",
+   "py": "Bú zài, lí shì zhōngxīn yí ge duō xiǎoshí chē, děi ānpái yì zhěng tiān. Wǒ dǎsuan qǐng yí ge dǎoyóu, bùrán zhǐ néng kàn rènao.",
+   "vi": "Không, cách trung tâm hơn một tiếng xe, phải dành cả một ngày. Tớ định thuê một hướng dẫn viên, không thì chỉ xem cho vui thôi.",
+   "tokens": [
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "，"
+    ],
+    [
+     "离",
+     "lí",
+     "cách"
+    ],
+    [
+     "市中心",
+     "shì zhōngxīn",
+     "trung tâm"
+    ],
+    [
+     "一个多小时",
+     "yí ge duō xiǎoshí",
+     "hơn một tiếng"
+    ],
+    [
+     "车",
+     "chē",
+     "xe"
+    ],
+    [
+     "，"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "安排",
+     "ānpái",
+     "dành"
+    ],
+    [
+     "一整天",
+     "yì zhěng tiān",
+     "cả một ngày"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "打算",
+     "dǎsuan",
+     "định"
+    ],
+    [
+     "请",
+     "qǐng",
+     "thuê"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "导游",
+     "dǎoyóu",
+     "hướng dẫn viên"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不然",
+     "bùrán",
+     "nếu không"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "热闹",
+     "rènao",
+     "cho vui"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有道理。我听说西安的城墙上可以骑自行车，一圈十几公里。",
+   "py": "Yǒu dàolǐ. Wǒ tīngshuō Xī'ān de chéngqiáng shang kěyǐ qí zìxíngchē, yì quān shí jǐ gōnglǐ.",
+   "vi": "Có lý. Tớ nghe nói trên tường thành Tây An có thể đạp xe, một vòng hơn mười cây số.",
+   "tokens": [
+    [
+     "有道理",
+     "yǒu dàolǐ",
+     "có lý"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "听说",
+     "tīngshuō",
+     "nghe nói"
+    ],
+    [
+     "西安",
+     "Xī'ān",
+     "Tây An"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "城墙",
+     "chéngqiáng",
+     "tường thành"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "骑",
+     "qí",
+     "đạp"
+    ],
+    [
+     "自行车",
+     "zìxíngchē",
+     "xe đạp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一圈",
+     "yì quān",
+     "một vòng"
+    ],
+    [
+     "十几公里",
+     "shí jǐ gōnglǐ",
+     "hơn mười cây số"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对，最好下午去，骑完正好看日落。晚上再去回民街吃小吃。",
+   "py": "Duì, zuìhǎo xiàwǔ qù, qí wán zhènghǎo kàn rìluò. Wǎnshang zài qù Huímín Jiē chī xiǎochī.",
+   "vi": "Đúng, tốt nhất đi buổi chiều, đạp xong vừa kịp ngắm hoàng hôn. Tối thì đi phố Hồi Dân ăn vặt.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "下午",
+     "xiàwǔ",
+     "chiều"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "骑",
+     "qí",
+     "đạp"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "正好",
+     "zhènghǎo",
+     "vừa đúng"
+    ],
+    [
+     "看",
+     "kàn",
+     "ngắm"
+    ],
+    [
+     "日落",
+     "rìluò",
+     "hoàng hôn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "晚上",
+     "wǎnshang",
+     "tối"
+    ],
+    [
+     "再",
+     "zài",
+     "rồi"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "回民街",
+     "Huímín Jiē",
+     "phố Hồi Dân"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "小吃",
+     "xiǎochī",
+     "đồ ăn vặt"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "听你这么一说，我已经饿了。那我负责订酒店，你负责买车票。",
+   "py": "Tīng nǐ zhème yì shuō, wǒ yǐjīng è le. Nà wǒ fùzé dìng jiǔdiàn, nǐ fùzé mǎi chēpiào.",
+   "vi": "Nghe cậu nói thế tớ đói rồi. Vậy tớ lo đặt khách sạn, cậu lo mua vé tàu.",
+   "tokens": [
+    [
+     "听",
+     "tīng",
+     "nghe"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như thế"
+    ],
+    [
+     "一",
+     "yì",
+     "(một)"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "已经",
+     "yǐjīng",
+     "đã"
+    ],
+    [
+     "饿",
+     "è",
+     "đói"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tớ"
+    ],
+    [
+     "负责",
+     "fùzé",
+     "phụ trách"
+    ],
+    [
+     "订",
+     "dìng",
+     "đặt"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "负责",
+     "fùzé",
+     "phụ trách"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "车票",
+     "chēpiào",
+     "vé tàu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "没问题。酒店最好订在地铁站附近，去哪儿都方便。",
+   "py": "Méi wèntí. Jiǔdiàn zuìhǎo dìng zài dìtiězhàn fùjìn, qù nǎr dōu fāngbiàn.",
+   "vi": "Không vấn đề. Khách sạn tốt nhất đặt gần ga tàu điện ngầm, đi đâu cũng tiện.",
+   "tokens": [
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "。"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "订",
+     "dìng",
+     "đặt"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "地铁站",
+     "dìtiězhàn",
+     "ga tàu điện ngầm"
+    ],
+    [
+     "附近",
+     "fùjìn",
+     "gần"
+    ],
+    [
+     "，"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "都",
+     "dōu",
+     "cũng"
+    ],
+    [
+     "方便",
+     "fāngbiàn",
+     "tiện"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hai người đi Tây An bằng gì?",
+   "choices": [
+    "Máy bay",
+    "Tàu cao tốc",
+    "Xe khách",
+    "Ô tô riêng"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao Minh muốn thuê hướng dẫn viên?",
+   "choices": [
+    "Vì không biết đường",
+    "Vì không biết tiếng Trung",
+    "Vì không thì chỉ xem cho vui",
+    "Vì vé rẻ hơn"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Ở Tây An có thể đạp xe ở đâu?",
+   "choices": [
+    "Quanh Binh mã dũng",
+    "Trên tường thành",
+    "Ở phố Hồi Dân",
+    "Ven sông"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trương Hạo lo việc gì?",
+   "choices": [
+    "Mua vé tàu",
+    "Đặt khách sạn",
+    "Thuê hướng dẫn viên",
+    "Tìm quán ăn"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "你要不要一起去？",
+   "vi": "Cậu có muốn đi cùng không?",
+   "line": 1
+  },
+  {
+   "zh": "虽然……，但是……",
+   "vi": "Tuy …, nhưng …",
+   "line": 3
+  },
+  {
+   "zh": "……，不然……",
+   "vi": "…, nếu không thì …",
+   "line": 5
+  },
+  {
+   "zh": "我负责……，你负责……",
+   "vi": "Tớ lo …, cậu lo …",
+   "line": 8
+  }
+ ],
+ "retell": {
+  "zh": "国庆节放七天，阮明和张浩打算去{西安}。他们坐{高铁}去，五个多小时。兵马俑离市中心比较远，阮明想请一个{导游}。他们还想在{城墙}上骑自行车，晚上去回民街吃小吃。张浩负责订酒店。",
+  "vi": "Quốc khánh được nghỉ bảy ngày, Minh và Trương Hạo định đi Tây An. Hai người đi tàu cao tốc, hơn năm tiếng. Binh mã dũng khá xa trung tâm, Minh muốn thuê một hướng dẫn viên. Hai người còn muốn đạp xe trên tường thành, buổi tối đi phố Hồi Dân ăn vặt. Trương Hạo lo đặt khách sạn."
+ }
+}

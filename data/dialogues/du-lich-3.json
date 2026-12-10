@@ -1,0 +1,896 @@
+{
+ "id": "du-lich-3",
+ "scene": "Buổi tối Minh đi dạo Bến Thượng Hải một mình, muốn nhờ người chụp một tấm ảnh có tháp Minh Châu Phương Đông phía sau.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "游客",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "不好意思，能帮我拍一张照片吗？",
+   "py": "Bù hǎoyìsi, néng bāng wǒ pāi yì zhāng zhàopiàn ma?",
+   "vi": "Xin lỗi, chị chụp giúp tôi một tấm ảnh được không?",
+   "tokens": [
+    [
+     "不好意思",
+     "bù hǎoyìsi",
+     "xin lỗi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "帮",
+     "bāng",
+     "giúp"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "照片",
+     "zhàopiàn",
+     "ảnh"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "当然可以。你想把东方明珠拍进去吧？",
+   "py": "Dāngrán kěyǐ. Nǐ xiǎng bǎ Dōngfāng Míngzhū pāi jìnqu ba?",
+   "vi": "Tất nhiên được. Anh muốn chụp cả tháp Minh Châu Phương Đông vào phải không?",
+   "tokens": [
+    [
+     "当然",
+     "dāngrán",
+     "tất nhiên"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "东方明珠",
+     "Dōngfāng Míngzhū",
+     "tháp Minh Châu Phương Đông"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "进去",
+     "jìnqu",
+     "vào"
+    ],
+    [
+     "吧",
+     "ba",
+     "phải không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "对，还有江对面那些高楼。",
+   "py": "Duì, hái yǒu jiāng duìmiàn nàxiē gāolóu.",
+   "vi": "Đúng, cả những toà nhà cao bên kia sông nữa.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn có"
+    ],
+    [
+     "江",
+     "jiāng",
+     "sông"
+    ],
+    [
+     "对面",
+     "duìmiàn",
+     "bên kia"
+    ],
+    [
+     "那些",
+     "nàxiē",
+     "những"
+    ],
+    [
+     "高楼",
+     "gāolóu",
+     "nhà cao tầng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你往左边站一点儿。好，别动，一、二、三！",
+   "py": "Nǐ wǎng zuǒbian zhàn yìdiǎnr. Hǎo, bié dòng, yī, èr, sān!",
+   "vi": "Anh đứng sang trái một chút. Được rồi, đừng động đậy, một, hai, ba!",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "往",
+     "wǎng",
+     "về"
+    ],
+    [
+     "左边",
+     "zuǒbian",
+     "bên trái"
+    ],
+    [
+     "站",
+     "zhàn",
+     "đứng"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "。"
+    ],
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "动",
+     "dòng",
+     "động đậy"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一",
+     "yī",
+     "một"
+    ],
+    [
+     "、"
+    ],
+    [
+     "二",
+     "èr",
+     "hai"
+    ],
+    [
+     "、"
+    ],
+    [
+     "三",
+     "sān",
+     "ba"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢！拍得真好看。这边的老房子也很漂亮，是什么时候的？",
+   "py": "Xièxie! Pāi de zhēn hǎokàn. Zhèbiān de lǎo fángzi yě hěn piàoliang, shì shénme shíhou de?",
+   "vi": "Cảm ơn! Chụp đẹp thật. Những ngôi nhà cũ bên này cũng đẹp quá, có từ hồi nào vậy?",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "！"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "好看",
+     "hǎokàn",
+     "đẹp"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这边",
+     "zhèbiān",
+     "bên này"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "老",
+     "lǎo",
+     "cũ"
+    ],
+    [
+     "房子",
+     "fángzi",
+     "nhà"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "漂亮",
+     "piàoliang",
+     "đẹp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "外滩的老房子差不多有一百年了，以前很多是银行。你看，这边是老上海，对面是新上海。",
+   "py": "Wàitān de lǎo fángzi chàbuduō yǒu yìbǎi nián le, yǐqián hěn duō shì yínháng. Nǐ kàn, zhèbiān shì lǎo Shànghǎi, duìmiàn shì xīn Shànghǎi.",
+   "vi": "Nhà cũ ở Bến Thượng Hải có khoảng một trăm năm rồi, trước đây nhiều nhà là ngân hàng. Anh xem, bên này là Thượng Hải cũ, bên kia là Thượng Hải mới.",
+   "tokens": [
+    [
+     "外滩",
+     "Wàitān",
+     "Bến Thượng Hải"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "老",
+     "lǎo",
+     "cũ"
+    ],
+    [
+     "房子",
+     "fángzi",
+     "nhà"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "khoảng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一百年",
+     "yìbǎi nián",
+     "một trăm năm"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "trước đây"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "nhiều"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "银行",
+     "yínháng",
+     "ngân hàng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这边",
+     "zhèbiān",
+     "bên này"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "老",
+     "lǎo",
+     "cũ"
+    ],
+    [
+     "上海",
+     "Shànghǎi",
+     "Thượng Hải"
+    ],
+    [
+     "，"
+    ],
+    [
+     "对面",
+     "duìmiàn",
+     "bên kia"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "上海",
+     "Shànghǎi",
+     "Thượng Hải"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "真有意思。我想去对面看看，坐地铁方便吗？",
+   "py": "Zhēn yǒu yìsi. Wǒ xiǎng qù duìmiàn kànkan, zuò dìtiě fāngbiàn ma?",
+   "vi": "Thú vị thật. Tôi muốn sang bên kia xem, đi tàu điện ngầm có tiện không?",
+   "tokens": [
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "有意思",
+     "yǒu yìsi",
+     "thú vị"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "对面",
+     "duìmiàn",
+     "bên kia"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "地铁",
+     "dìtiě",
+     "tàu điện ngầm"
+    ],
+    [
+     "方便",
+     "fāngbiàn",
+     "tiện"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "坐地铁可以，不过我觉得坐船更好玩儿。前面有个码头，只要两块钱，几分钟就到了。",
+   "py": "Zuò dìtiě kěyǐ, búguò wǒ juéde zuò chuán gèng hǎowánr. Qiánmiàn yǒu ge mǎtou, zhǐ yào liǎng kuài qián, jǐ fēnzhōng jiù dào le.",
+   "vi": "Đi tàu điện ngầm cũng được, nhưng tôi thấy đi thuyền vui hơn. Phía trước có bến, chỉ mất hai tệ, vài phút là tới.",
+   "tokens": [
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "地铁",
+     "dìtiě",
+     "tàu điện ngầm"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "thấy"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "船",
+     "chuán",
+     "thuyền"
+    ],
+    [
+     "更",
+     "gèng",
+     "càng"
+    ],
+    [
+     "好玩儿",
+     "hǎowánr",
+     "vui"
+    ],
+    [
+     "。"
+    ],
+    [
+     "前面",
+     "qiánmiàn",
+     "phía trước"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "个",
+     "ge",
+     "cái"
+    ],
+    [
+     "码头",
+     "mǎtou",
+     "bến thuyền"
+    ],
+    [
+     "，"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "两块钱",
+     "liǎng kuài qián",
+     "hai tệ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "几分钟",
+     "jǐ fēnzhōng",
+     "vài phút"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了！那边的灯会一直亮着吗？",
+   "py": "Tài hǎo le! Nàbiān de dēng huì yìzhí liàng zhe ma?",
+   "vi": "Tuyệt quá! Đèn bên kia có sáng mãi không?",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "那边",
+     "nàbiān",
+     "bên kia"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "灯",
+     "dēng",
+     "đèn"
+    ],
+    [
+     "会",
+     "huì",
+     "sẽ"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "mãi"
+    ],
+    [
+     "亮",
+     "liàng",
+     "sáng"
+    ],
+    [
+     "着",
+     "zhe",
+     "(trợ từ)"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "不会，听说十点左右就关了。你快去吧！",
+   "py": "Bú huì, tīngshuō shí diǎn zuǒyòu jiù guān le. Nǐ kuài qù ba!",
+   "vi": "Không đâu, nghe nói khoảng mười giờ là tắt. Anh đi nhanh lên!",
+   "tokens": [
+    [
+     "不会",
+     "bú huì",
+     "không"
+    ],
+    [
+     "，"
+    ],
+    [
+     "听说",
+     "tīngshuō",
+     "nghe nói"
+    ],
+    [
+     "十点",
+     "shí diǎn",
+     "mười giờ"
+    ],
+    [
+     "左右",
+     "zuǒyòu",
+     "khoảng"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "关",
+     "guān",
+     "tắt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "！"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh nhờ người khác làm gì?",
+   "choices": [
+    "Chỉ đường",
+    "Chụp ảnh",
+    "Mua vé",
+    "Gọi taxi"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Trước đây nhiều ngôi nhà cũ ở Bến Thượng Hải là gì?",
+   "choices": [
+    "Khách sạn",
+    "Trường học",
+    "Ngân hàng",
+    "Cửa hàng"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Người kia khuyên Minh sang bên kia sông bằng gì?",
+   "choices": [
+    "Tàu điện ngầm",
+    "Taxi",
+    "Thuyền",
+    "Đi bộ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Đèn bên kia sông tắt lúc nào?",
+   "choices": [
+    "Mười hai giờ đêm",
+    "Khoảng mười giờ",
+    "Chín giờ",
+    "Không bao giờ tắt"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "能帮我拍一张照片吗？",
+   "vi": "Có thể chụp giúp tôi một tấm ảnh không?",
+   "line": 0
+  },
+  {
+   "zh": "往……站一点儿",
+   "vi": "Đứng về phía … một chút",
+   "line": 3
+  },
+  {
+   "zh": "这边是……，对面是……",
+   "vi": "Bên này là …, bên kia là …",
+   "line": 5
+  },
+  {
+   "zh": "我觉得……更……",
+   "vi": "Tôi thấy … hơn",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明晚上去{外滩}玩儿，请一位游客帮他{拍}照片。游客告诉他，外滩的老房子差不多有一百年了，以前很多是{银行}。她说坐{船}去对面更好玩儿，只要两块钱。",
+  "vi": "Buổi tối Minh đi chơi Bến Thượng Hải, nhờ một du khách chụp ảnh giúp. Người đó kể nhà cũ ở Bến Thượng Hải có khoảng một trăm năm rồi, trước đây nhiều nhà là ngân hàng. Chị ấy nói đi thuyền sang bên kia vui hơn, chỉ mất hai tệ."
+ }
+}

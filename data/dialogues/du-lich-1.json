@@ -1,0 +1,905 @@
+{
+ "id": "du-lich-1",
+ "scene": "Cuối tuần Minh và Lý Na đến Cố Cung ở Bắc Kinh, định mua vé ngay ở cổng.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "工作人员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "你好，我们要买两张票，在哪儿买？",
+   "py": "Nǐ hǎo, wǒmen yào mǎi liǎng zhāng piào, zài nǎr mǎi?",
+   "vi": "Chào chị, chúng tôi muốn mua hai vé, mua ở đâu ạ?",
+   "tokens": [
+    [
+     "你好",
+     "nǐ hǎo",
+     "chào chị"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "两张",
+     "liǎng zhāng",
+     "hai tấm"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "故宫这儿不卖票，要提前在网上预约。你们约了吗？",
+   "py": "Gùgōng zhèr bú mài piào, yào tíqián zài wǎngshang yùyuē. Nǐmen yuē le ma?",
+   "vi": "Cố Cung không bán vé ở đây, phải đặt trước trên mạng. Hai bạn đặt chưa?",
+   "tokens": [
+    [
+     "故宫",
+     "Gùgōng",
+     "Cố Cung"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "ở đây"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "卖",
+     "mài",
+     "bán"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "提前",
+     "tíqián",
+     "trước"
+    ],
+    [
+     "在",
+     "zài",
+     "trên"
+    ],
+    [
+     "网上",
+     "wǎngshang",
+     "mạng"
+    ],
+    [
+     "预约",
+     "yùyuē",
+     "đặt trước"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các bạn"
+    ],
+    [
+     "约",
+     "yuē",
+     "đặt"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "吗",
+     "ma",
+     "chưa"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "没有。我们不知道要预约。今天还能约吗？",
+   "py": "Méiyǒu. Wǒmen bù zhīdào yào yùyuē. Jīntiān hái néng yuē ma?",
+   "vi": "Chưa ạ. Chúng tôi không biết phải đặt trước. Hôm nay còn đặt được không?",
+   "tokens": [
+    [
+     "没有",
+     "méiyǒu",
+     "chưa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "知道",
+     "zhīdào",
+     "biết"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "预约",
+     "yùyuē",
+     "đặt trước"
+    ],
+    [
+     "。"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "约",
+     "yuē",
+     "đặt"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "今天人不多，还有票。用手机扫这个二维码就能约。外国人要写护照号码。",
+   "py": "Jīntiān rén bù duō, hái yǒu piào. Yòng shǒujī sǎo zhège èrwéimǎ jiù néng yuē. Wàiguórén yào xiě hùzhào hàomǎ.",
+   "vi": "Hôm nay không đông, vẫn còn vé. Dùng điện thoại quét mã QR này là đặt được. Người nước ngoài phải ghi số hộ chiếu.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "扫",
+     "sǎo",
+     "quét"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "二维码",
+     "èrwéimǎ",
+     "mã QR"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "约",
+     "yuē",
+     "đặt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "外国人",
+     "wàiguórén",
+     "người nước ngoài"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "写",
+     "xiě",
+     "viết"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "号码",
+     "hàomǎ",
+     "số"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好的。一张票多少钱？",
+   "py": "Hǎo de. Yì zhāng piào duōshao qián?",
+   "vi": "Vâng. Một vé bao nhiêu tiền?",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "现在是旺季，一张六十块。进门的时候，把护照放在机器上就行了。",
+   "py": "Xiànzài shì wàngjì, yì zhāng liùshí kuài. Jìn mén de shíhou, bǎ hùzhào fàng zài jīqì shang jiù xíng le.",
+   "vi": "Bây giờ là mùa cao điểm, một vé sáu mươi tệ. Lúc vào cổng, đặt hộ chiếu lên máy là được.",
+   "tokens": [
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "旺季",
+     "wàngjì",
+     "mùa cao điểm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "六十块",
+     "liùshí kuài",
+     "sáu mươi tệ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "进门",
+     "jìn mén",
+     "vào cổng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "放在",
+     "fàng zài",
+     "đặt lên"
+    ],
+    [
+     "机器",
+     "jīqì",
+     "máy"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "就",
+     "jiù",
+     "là"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "约好了！对了，里面很大，我们先看哪儿？",
+   "py": "Yuē hǎo le! Duì le, lǐmiàn hěn dà, wǒmen xiān kàn nǎr?",
+   "vi": "Đặt xong rồi! À, bên trong rộng lắm, chúng tôi nên xem chỗ nào trước?",
+   "tokens": [
+    [
+     "约好",
+     "yuē hǎo",
+     "đặt xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "对了",
+     "duì le",
+     "à phải rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "大",
+     "dà",
+     "lớn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "从午门进去，一直往北走，先看太和殿。走完差不多要三个小时，最后从北门出来。",
+   "py": "Cóng Wǔmén jìnqu, yìzhí wǎng běi zǒu, xiān kàn Tàihé Diàn. Zǒu wán chàbuduō yào sān ge xiǎoshí, zuìhòu cóng běimén chūlai.",
+   "vi": "Vào từ Ngọ Môn, cứ đi thẳng về phía bắc, xem điện Thái Hoà trước. Đi hết mất khoảng ba tiếng, cuối cùng ra bằng cổng bắc.",
+   "tokens": [
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "午门",
+     "Wǔmén",
+     "Ngọ Môn"
+    ],
+    [
+     "进去",
+     "jìnqu",
+     "đi vào"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一直",
+     "yìzhí",
+     "thẳng"
+    ],
+    [
+     "往",
+     "wǎng",
+     "về phía"
+    ],
+    [
+     "北",
+     "běi",
+     "bắc"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "太和殿",
+     "Tàihé Diàn",
+     "điện Thái Hoà"
+    ],
+    [
+     "。"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "完",
+     "wán",
+     "hết"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "khoảng"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "三个小时",
+     "sān ge xiǎoshí",
+     "ba tiếng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最后",
+     "zuìhòu",
+     "cuối cùng"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "北门",
+     "běimén",
+     "cổng bắc"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "三个小时！那我们先买两瓶水吧。",
+   "py": "Sān ge xiǎoshí! Nà wǒmen xiān mǎi liǎng píng shuǐ ba.",
+   "vi": "Ba tiếng! Vậy mình mua hai chai nước trước đã.",
+   "tokens": [
+    [
+     "三个小时",
+     "sān ge xiǎoshí",
+     "ba tiếng"
+    ],
+    [
+     "！"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "两瓶",
+     "liǎng píng",
+     "hai chai"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "里面也有卖水的。还有，故宫星期一不开门，下次来别忘了。",
+   "py": "Lǐmiàn yě yǒu mài shuǐ de. Hái yǒu, Gùgōng xīngqīyī bù kāimén, xià cì lái bié wàng le.",
+   "vi": "Bên trong cũng có chỗ bán nước. Còn nữa, Cố Cung thứ hai đóng cửa, lần sau đến đừng quên nhé.",
+   "tokens": [
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "卖",
+     "mài",
+     "bán"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "故宫",
+     "Gùgōng",
+     "Cố Cung"
+    ],
+    [
+     "星期一",
+     "xīngqīyī",
+     "thứ hai"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "开门",
+     "kāimén",
+     "mở cửa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下次",
+     "xià cì",
+     "lần sau"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "忘了",
+     "wàng le",
+     "quên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Muốn vào Cố Cung phải làm gì?",
+   "choices": [
+    "Mua vé ở cổng",
+    "Đặt vé trước trên mạng",
+    "Gọi điện đặt vé",
+    "Đi theo tour"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Người nước ngoài đặt vé cần ghi gì?",
+   "choices": [
+    "Số điện thoại",
+    "Tên trường",
+    "Số hộ chiếu",
+    "Địa chỉ khách sạn"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Một vé bao nhiêu tiền?",
+   "choices": [
+    "40 tệ",
+    "60 tệ",
+    "30 tệ",
+    "120 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Cố Cung đóng cửa ngày nào?",
+   "choices": [
+    "Chủ nhật",
+    "Thứ hai",
+    "Thứ sáu",
+    "Không ngày nào"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "要提前在网上预约。",
+   "vi": "Phải đặt trước trên mạng.",
+   "line": 1
+  },
+  {
+   "zh": "用……扫……就能……",
+   "vi": "Dùng … quét … là có thể …",
+   "line": 3
+  },
+  {
+   "zh": "把……放在……上就行了。",
+   "vi": "Đặt … lên … là được.",
+   "line": 5
+  },
+  {
+   "zh": "一直往……走",
+   "vi": "Cứ đi thẳng về phía …",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明和李娜去故宫，可是那儿不卖票，要提前在网上{预约}。他们用手机扫{二维码}，写了{护照}号码，约好了票。工作人员说从午门进去，一直往北走，最后从北门出来。故宫{星期一}不开门。",
+  "vi": "Minh và Lý Na đi Cố Cung, nhưng ở đó không bán vé, phải đặt trước trên mạng. Hai người dùng điện thoại quét mã QR, ghi số hộ chiếu và đặt được vé. Nhân viên nói vào từ Ngọ Môn, cứ đi thẳng về phía bắc, cuối cùng ra bằng cổng bắc. Cố Cung đóng cửa vào thứ hai."
+ }
+}

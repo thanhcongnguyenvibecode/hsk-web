@@ -1,0 +1,1112 @@
+{
+ "id": "du-lich-6",
+ "scene": "Ở hố số 1 của khu Binh mã dũng (Tây An), Minh và Trương Hạo đi cùng một hướng dẫn viên.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "C": {
+   "name": "导游",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "C",
+   "zh": "我们现在在一号坑，这是最大的一个坑，里面大概有六千个兵马俑。",
+   "py": "Wǒmen xiànzài zài yī hào kēng, zhè shì zuì dà de yí ge kēng, lǐmiàn dàgài yǒu liùqiān ge Bīngmǎyǒng.",
+   "vi": "Chúng ta đang ở hố số 1, đây là hố lớn nhất, bên trong có khoảng sáu nghìn tượng binh mã.",
+   "tokens": [
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "一号坑",
+     "yī hào kēng",
+     "hố số 1"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这",
+     "zhè",
+     "đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "大",
+     "dà",
+     "lớn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "坑",
+     "kēng",
+     "hố"
+    ],
+    [
+     "，"
+    ],
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "大概",
+     "dàgài",
+     "khoảng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "六千个",
+     "liùqiān ge",
+     "sáu nghìn"
+    ],
+    [
+     "兵马俑",
+     "Bīngmǎyǒng",
+     "tượng binh mã"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "六千个！这么多，是谁发现的？",
+   "py": "Liùqiān ge! Zhème duō, shì shéi fāxiàn de?",
+   "vi": "Sáu nghìn! Nhiều thế, ai phát hiện ra vậy?",
+   "tokens": [
+    [
+     "六千个",
+     "liùqiān ge",
+     "sáu nghìn"
+    ],
+    [
+     "！"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như thế"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "，"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "谁",
+     "shéi",
+     "ai"
+    ],
+    [
+     "发现",
+     "fāxiàn",
+     "phát hiện"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "一九七四年，几个农民在地里打井，挖出来一些陶片。谁也没想到，下面竟然是两千多年前的军队。",
+   "py": "Yī jiǔ qī sì nián, jǐ ge nóngmín zài dì li dǎ jǐng, wā chulai yìxiē táopiàn. Shéi yě méi xiǎngdào, xiàmiàn jìngrán shì liǎngqiān duō nián qián de jūnduì.",
+   "vi": "Năm 1974, mấy người nông dân đào giếng ngoài ruộng, đào ra một ít mảnh gốm. Không ai ngờ bên dưới lại là cả một đội quân từ hơn hai nghìn năm trước.",
+   "tokens": [
+    [
+     "一九七四年",
+     "yī jiǔ qī sì nián",
+     "năm 1974"
+    ],
+    [
+     "，"
+    ],
+    [
+     "几个",
+     "jǐ ge",
+     "mấy"
+    ],
+    [
+     "农民",
+     "nóngmín",
+     "nông dân"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "地里",
+     "dì li",
+     "ngoài ruộng"
+    ],
+    [
+     "打井",
+     "dǎ jǐng",
+     "đào giếng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "挖",
+     "wā",
+     "đào"
+    ],
+    [
+     "出来",
+     "chulai",
+     "ra"
+    ],
+    [
+     "一些",
+     "yìxiē",
+     "một số"
+    ],
+    [
+     "陶片",
+     "táopiàn",
+     "mảnh gốm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "谁",
+     "shéi",
+     "ai"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "想到",
+     "xiǎngdào",
+     "ngờ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下面",
+     "xiàmiàn",
+     "bên dưới"
+    ],
+    [
+     "竟然",
+     "jìngrán",
+     "lại"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "两千多年",
+     "liǎngqiān duō nián",
+     "hơn hai nghìn năm"
+    ],
+    [
+     "前",
+     "qián",
+     "trước"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "军队",
+     "jūnduì",
+     "quân đội"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "是谁让人做的？为什么要做这么多？",
+   "py": "Shì shéi ràng rén zuò de? Wèi shénme yào zuò zhème duō?",
+   "vi": "Ai đã cho người làm những tượng này? Sao phải làm nhiều thế?",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "谁",
+     "shéi",
+     "ai"
+    ],
+    [
+     "让",
+     "ràng",
+     "bảo"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ],
+    [
+     "为什么",
+     "wèi shénme",
+     "tại sao"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như thế"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "是秦始皇。他是中国第一个皇帝，希望死了以后还有军队保护他。",
+   "py": "Shì Qín Shǐhuáng. Tā shì Zhōngguó dì yī ge huángdì, xīwàng sǐ le yǐhòu hái yǒu jūnduì bǎohù tā.",
+   "vi": "Là Tần Thuỷ Hoàng. Ông là hoàng đế đầu tiên của Trung Quốc, mong rằng sau khi chết vẫn có quân đội bảo vệ mình.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "秦始皇",
+     "Qín Shǐhuáng",
+     "Tần Thuỷ Hoàng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "他",
+     "tā",
+     "ông ấy"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "第一个",
+     "dì yī ge",
+     "đầu tiên"
+    ],
+    [
+     "皇帝",
+     "huángdì",
+     "hoàng đế"
+    ],
+    [
+     "，"
+    ],
+    [
+     "希望",
+     "xīwàng",
+     "hy vọng"
+    ],
+    [
+     "死",
+     "sǐ",
+     "chết"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "还",
+     "hái",
+     "vẫn"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "军队",
+     "jūnduì",
+     "quân đội"
+    ],
+    [
+     "保护",
+     "bǎohù",
+     "bảo vệ"
+    ],
+    [
+     "他",
+     "tā",
+     "ông ấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你仔细看，这些俑的脸好像都不一样。",
+   "py": "Nǐ zǐxì kàn, zhèxiē yǒng de liǎn hǎoxiàng dōu bù yíyàng.",
+   "vi": "Cậu nhìn kỹ xem, mặt những bức tượng này hình như đều không giống nhau.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "仔细",
+     "zǐxì",
+     "kỹ"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "这些",
+     "zhèxiē",
+     "những"
+    ],
+    [
+     "俑",
+     "yǒng",
+     "tượng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "脸",
+     "liǎn",
+     "mặt"
+    ],
+    [
+     "好像",
+     "hǎoxiàng",
+     "hình như"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "giống nhau"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "说得对。每个俑的表情、发型都不同，有人说是照着真的士兵做的。",
+   "py": "Shuō de duì. Měi ge yǒng de biǎoqíng, fàxíng dōu bùtóng, yǒu rén shuō shì zhàozhe zhēn de shìbīng zuò de.",
+   "vi": "Nói đúng đấy. Nét mặt, kiểu tóc của mỗi tượng đều khác nhau, có người nói là làm theo binh lính thật.",
+   "tokens": [
+    [
+     "说得对",
+     "shuō de duì",
+     "nói đúng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "每个",
+     "měi ge",
+     "mỗi"
+    ],
+    [
+     "俑",
+     "yǒng",
+     "tượng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "表情",
+     "biǎoqíng",
+     "nét mặt"
+    ],
+    [
+     "、"
+    ],
+    [
+     "发型",
+     "fàxíng",
+     "kiểu tóc"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "不同",
+     "bùtóng",
+     "khác nhau"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有人",
+     "yǒu rén",
+     "có người"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "照着",
+     "zhàozhe",
+     "theo"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "士兵",
+     "shìbīng",
+     "binh lính"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "可是它们都是灰色的，一开始就是这样吗？",
+   "py": "Kěshì tāmen dōu shì huīsè de, yì kāishǐ jiù shì zhèyàng ma?",
+   "vi": "Nhưng chúng đều màu xám, ngay từ đầu đã như vậy sao?",
+   "tokens": [
+    [
+     "可是",
+     "kěshì",
+     "nhưng"
+    ],
+    [
+     "它们",
+     "tāmen",
+     "chúng"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "灰色",
+     "huīsè",
+     "màu xám"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一开始",
+     "yì kāishǐ",
+     "lúc đầu"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "吗",
+     "ma",
+     "à"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "不是。原来都有颜色，可惜挖出来以后碰到空气，几分钟颜色就掉了。所以现在挖得很慢。",
+   "py": "Bú shì. Yuánlái dōu yǒu yánsè, kěxī wā chulai yǐhòu pèngdào kōngqì, jǐ fēnzhōng yánsè jiù diào le. Suǒyǐ xiànzài wā de hěn màn.",
+   "vi": "Không phải. Vốn dĩ đều có màu, tiếc là đào lên gặp không khí, vài phút là màu phai mất. Vì vậy bây giờ người ta đào rất chậm.",
+   "tokens": [
+    [
+     "不是",
+     "bú shì",
+     "không phải"
+    ],
+    [
+     "。"
+    ],
+    [
+     "原来",
+     "yuánlái",
+     "vốn dĩ"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "颜色",
+     "yánsè",
+     "màu sắc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可惜",
+     "kěxī",
+     "tiếc là"
+    ],
+    [
+     "挖",
+     "wā",
+     "đào"
+    ],
+    [
+     "出来",
+     "chulai",
+     "ra"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "碰到",
+     "pèngdào",
+     "gặp"
+    ],
+    [
+     "空气",
+     "kōngqì",
+     "không khí"
+    ],
+    [
+     "，"
+    ],
+    [
+     "几分钟",
+     "jǐ fēnzhōng",
+     "vài phút"
+    ],
+    [
+     "颜色",
+     "yánsè",
+     "màu"
+    ],
+    [
+     "就",
+     "jiù",
+     "liền"
+    ],
+    [
+     "掉",
+     "diào",
+     "phai"
+    ],
+    [
+     "了",
+     "le",
+     "mất"
+    ],
+    [
+     "。"
+    ],
+    [
+     "所以",
+     "suǒyǐ",
+     "vì vậy"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "挖",
+     "wā",
+     "đào"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "慢",
+     "màn",
+     "chậm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "太可惜了。我想跟它们拍张照，可以用闪光灯吗？",
+   "py": "Tài kěxī le. Wǒ xiǎng gēn tāmen pāi zhāng zhào, kěyǐ yòng shǎnguāngdēng ma?",
+   "vi": "Tiếc thật. Tôi muốn chụp một tấm với chúng, có được dùng đèn flash không?",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "可惜",
+     "kěxī",
+     "tiếc"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "跟",
+     "gēn",
+     "với"
+    ],
+    [
+     "它们",
+     "tāmen",
+     "chúng"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "张",
+     "zhāng",
+     "tấm"
+    ],
+    [
+     "照",
+     "zhào",
+     "ảnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "闪光灯",
+     "shǎnguāngdēng",
+     "đèn flash"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "拍照可以，但是请别用闪光灯，对文物不好。一会儿我们去看铜车马，那也是宝贝。",
+   "py": "Pāizhào kěyǐ, dànshì qǐng bié yòng shǎnguāngdēng, duì wénwù bù hǎo. Yíhuìr wǒmen qù kàn tóng chēmǎ, nà yě shì bǎobèi.",
+   "vi": "Chụp ảnh được, nhưng xin đừng dùng đèn flash, không tốt cho cổ vật. Lát nữa chúng ta đi xem xe ngựa bằng đồng, đó cũng là báu vật.",
+   "tokens": [
+    [
+     "拍照",
+     "pāizhào",
+     "chụp ảnh"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "nhưng"
+    ],
+    [
+     "请",
+     "qǐng",
+     "xin"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "闪光灯",
+     "shǎnguāngdēng",
+     "đèn flash"
+    ],
+    [
+     "，"
+    ],
+    [
+     "对",
+     "duì",
+     "đối với"
+    ],
+    [
+     "文物",
+     "wénwù",
+     "cổ vật"
+    ],
+    [
+     "不好",
+     "bù hǎo",
+     "không tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一会儿",
+     "yíhuìr",
+     "lát nữa"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "铜车马",
+     "tóng chēmǎ",
+     "xe ngựa đồng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "那",
+     "nà",
+     "đó"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "宝贝",
+     "bǎobèi",
+     "báu vật"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Hố số 1 có khoảng bao nhiêu tượng?",
+   "choices": [
+    "600",
+    "2.000",
+    "6.000",
+    "60.000"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Binh mã dũng được phát hiện thế nào?",
+   "choices": [
+    "Các nhà khảo cổ tìm thấy",
+    "Nông dân đào giếng",
+    "Mưa lớn làm lộ ra",
+    "Làm đường thì thấy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Vì sao các tượng bây giờ màu xám?",
+   "choices": [
+    "Vốn làm màu xám",
+    "Gặp không khí thì màu phai",
+    "Bị mưa làm phai",
+    "Người ta sơn lại"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hướng dẫn viên dặn gì khi chụp ảnh?",
+   "choices": [
+    "Không được chụp",
+    "Chỉ chụp ở ngoài",
+    "Không dùng đèn flash",
+    "Phải trả thêm tiền"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "谁也没想到……",
+   "vi": "Không ai ngờ …",
+   "line": 2
+  },
+  {
+   "zh": "希望……以后还……",
+   "vi": "Mong sau khi … vẫn …",
+   "line": 4
+  },
+  {
+   "zh": "每个……都不同",
+   "vi": "Mỗi … đều khác nhau",
+   "line": 6
+  },
+  {
+   "zh": "拍照可以，但是请别……",
+   "vi": "Chụp ảnh thì được, nhưng xin đừng …",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "一九七四年，几个{农民}打井的时候发现了兵马俑。这些俑是{秦始皇}让人做的，他希望死了以后还有{军队}保护他。每个俑的{表情}都不同。俑原来有颜色，可是碰到{空气}以后颜色就掉了。",
+  "vi": "Năm 1974, mấy người nông dân phát hiện ra Binh mã dũng khi đào giếng. Những tượng này do Tần Thuỷ Hoàng cho người làm, ông mong sau khi chết vẫn có quân đội bảo vệ. Nét mặt mỗi tượng đều khác nhau. Tượng vốn có màu, nhưng gặp không khí thì màu phai mất."
+ }
+}

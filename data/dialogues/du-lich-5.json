@@ -1,0 +1,1003 @@
+{
+ "id": "du-lich-5",
+ "scene": "Minh và Lý Na leo Vạn Lý Trường Thành ở Bát Đạt Lĩnh. Lên tới nơi, hai người ghé quầy bán đồ lưu niệm.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "店员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "长城这么高，我们坐缆车上去吧？",
+   "py": "Chángchéng zhème gāo, wǒmen zuò lǎnchē shàngqu ba?",
+   "vi": "Trường Thành cao thế này, mình đi cáp treo lên nhé?",
+   "tokens": [
+    [
+     "长城",
+     "Chángchéng",
+     "Trường Thành"
+    ],
+    [
+     "这么",
+     "zhème",
+     "như thế"
+    ],
+    [
+     "高",
+     "gāo",
+     "cao"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "缆车",
+     "lǎnchē",
+     "cáp treo"
+    ],
+    [
+     "上去",
+     "shàngqu",
+     "lên"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "那可不行。中国有句话：“不到长城非好汉”，一定要自己爬上去才算。",
+   "py": "Nà kě bù xíng. Zhōngguó yǒu jù huà: \"bú dào Chángchéng fēi hǎohàn\", yídìng yào zìjǐ pá shàngqu cái suàn.",
+   "vi": "Thế thì không được. Trung Quốc có câu: \"Chưa đến Trường Thành chưa phải hảo hán\", phải tự mình leo lên mới tính.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "可",
+     "kě",
+     "thì"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "行",
+     "xíng",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "句",
+     "jù",
+     "câu"
+    ],
+    [
+     "话",
+     "huà",
+     "nói"
+    ],
+    [
+     "："
+    ],
+    [
+     "“"
+    ],
+    [
+     "不到长城非好汉",
+     "bú dào Chángchéng fēi hǎohàn",
+     "chưa đến Trường Thành chưa phải hảo hán"
+    ],
+    [
+     "”"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一定",
+     "yídìng",
+     "nhất định"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "爬",
+     "pá",
+     "leo"
+    ],
+    [
+     "上去",
+     "shàngqu",
+     "lên"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "算",
+     "suàn",
+     "tính"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好吧，那我们走北线还是南线？",
+   "py": "Hǎo ba, nà wǒmen zǒu běixiàn háishi nánxiàn?",
+   "vi": "Thôi được, vậy mình đi tuyến bắc hay tuyến nam?",
+   "tokens": [
+    [
+     "好吧",
+     "hǎo ba",
+     "thôi được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "北线",
+     "běixiàn",
+     "tuyến bắc"
+    ],
+    [
+     "还是",
+     "háishi",
+     "hay là"
+    ],
+    [
+     "南线",
+     "nánxiàn",
+     "tuyến nam"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "北线比较陡，但是风景最好，最高的地方是北八楼。爬到那儿差不多要一个半小时。",
+   "py": "Běixiàn bǐjiào dǒu, dànshì fēngjǐng zuì hǎo, zuì gāo de dìfang shì Běi Bā Lóu. Pá dào nàr chàbuduō yào yí ge bàn xiǎoshí.",
+   "vi": "Tuyến bắc khá dốc nhưng phong cảnh đẹp nhất, chỗ cao nhất là tháp canh Bắc Bát. Leo đến đó mất khoảng một tiếng rưỡi.",
+   "tokens": [
+    [
+     "北线",
+     "běixiàn",
+     "tuyến bắc"
+    ],
+    [
+     "比较",
+     "bǐjiào",
+     "khá"
+    ],
+    [
+     "陡",
+     "dǒu",
+     "dốc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "但是",
+     "dànshì",
+     "nhưng"
+    ],
+    [
+     "风景",
+     "fēngjǐng",
+     "phong cảnh"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "好",
+     "hǎo",
+     "đẹp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最高",
+     "zuì gāo",
+     "cao nhất"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "chỗ"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "北八楼",
+     "Běi Bā Lóu",
+     "tháp canh Bắc Bát"
+    ],
+    [
+     "。"
+    ],
+    [
+     "爬",
+     "pá",
+     "leo"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "那儿",
+     "nàr",
+     "đó"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "khoảng"
+    ],
+    [
+     "要",
+     "yào",
+     "mất"
+    ],
+    [
+     "一个半小时",
+     "yí ge bàn xiǎoshí",
+     "một tiếng rưỡi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "终于到了！累死我了。不过从这儿往下看，长城像一条龙一样。",
+   "py": "Zhōngyú dào le! Lèisǐ wǒ le. Búguò cóng zhèr wǎng xià kàn, Chángchéng xiàng yì tiáo lóng yíyàng.",
+   "vi": "Cuối cùng cũng tới! Mệt chết đi được. Nhưng từ đây nhìn xuống, Trường Thành giống như một con rồng.",
+   "tokens": [
+    [
+     "终于",
+     "zhōngyú",
+     "cuối cùng"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ],
+    [
+     "累死",
+     "lèisǐ",
+     "mệt chết"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "从",
+     "cóng",
+     "từ"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "往",
+     "wǎng",
+     "về"
+    ],
+    [
+     "下",
+     "xià",
+     "dưới"
+    ],
+    [
+     "看",
+     "kàn",
+     "nhìn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "长城",
+     "Chángchéng",
+     "Trường Thành"
+    ],
+    [
+     "像",
+     "xiàng",
+     "giống"
+    ],
+    [
+     "一条",
+     "yì tiáo",
+     "một con"
+    ],
+    [
+     "龙",
+     "lóng",
+     "rồng"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "như"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "欢迎！爬上来了，要不要做一张“好汉证书”？可以印上你的名字和今天的日期。",
+   "py": "Huānyíng! Pá shàng lai le, yào bu yào zuò yì zhāng \"hǎohàn zhèngshū\"? Kěyǐ yìn shang nǐ de míngzi hé jīntiān de rìqī.",
+   "vi": "Chào mừng! Leo lên tới rồi, có muốn làm một tấm \"giấy chứng nhận hảo hán\" không? Có thể in tên anh và ngày hôm nay lên.",
+   "tokens": [
+    [
+     "欢迎",
+     "huānyíng",
+     "chào mừng"
+    ],
+    [
+     "！"
+    ],
+    [
+     "爬",
+     "pá",
+     "leo"
+    ],
+    [
+     "上",
+     "shàng",
+     "lên"
+    ],
+    [
+     "来",
+     "lai",
+     "(xu hướng)"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "要不要",
+     "yào bu yào",
+     "có muốn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "“"
+    ],
+    [
+     "好汉",
+     "hǎohàn",
+     "hảo hán"
+    ],
+    [
+     "证书",
+     "zhèngshū",
+     "giấy chứng nhận"
+    ],
+    [
+     "”"
+    ],
+    [
+     "？"
+    ],
+    [
+     "可以",
+     "kěyǐ",
+     "có thể"
+    ],
+    [
+     "印",
+     "yìn",
+     "in"
+    ],
+    [
+     "上",
+     "shang",
+     "lên"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "tên"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "日期",
+     "rìqī",
+     "ngày"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "多少钱？我想做两张，一张给我，一张给她。",
+   "py": "Duōshao qián? Wǒ xiǎng zuò liǎng zhāng, yì zhāng gěi wǒ, yì zhāng gěi tā.",
+   "vi": "Bao nhiêu tiền? Tôi muốn làm hai tấm, một tấm cho tôi, một tấm cho cô ấy.",
+   "tokens": [
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "两张",
+     "liǎng zhāng",
+     "hai tấm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "她",
+     "tā",
+     "cô ấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "一张二十，两张三十五。这些冰箱贴也很受欢迎，买五个送一个。",
+   "py": "Yì zhāng èrshí, liǎng zhāng sānshíwǔ. Zhèxiē bīngxiāngtiē yě hěn shòu huānyíng, mǎi wǔ ge sòng yí ge.",
+   "vi": "Một tấm hai mươi, hai tấm ba mươi lăm. Mấy cái nam châm tủ lạnh này cũng rất được ưa chuộng, mua năm tặng một.",
+   "tokens": [
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "二十",
+     "èrshí",
+     "hai mươi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "两张",
+     "liǎng zhāng",
+     "hai tấm"
+    ],
+    [
+     "三十五",
+     "sānshíwǔ",
+     "ba mươi lăm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这些",
+     "zhèxiē",
+     "những"
+    ],
+    [
+     "冰箱贴",
+     "bīngxiāngtiē",
+     "nam châm tủ lạnh"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "受欢迎",
+     "shòu huānyíng",
+     "được ưa chuộng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "五个",
+     "wǔ ge",
+     "năm cái"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một cái"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "山下的商店会不会更便宜？",
+   "py": "Shān xià de shāngdiàn huì bu huì gèng piányi?",
+   "vi": "Cửa hàng dưới chân núi liệu có rẻ hơn không?",
+   "tokens": [
+    [
+     "山下",
+     "shān xià",
+     "dưới chân núi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "商店",
+     "shāngdiàn",
+     "cửa hàng"
+    ],
+    [
+     "会不会",
+     "huì bu huì",
+     "liệu có"
+    ],
+    [
+     "更",
+     "gèng",
+     "hơn"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "价格都差不多。不过证书只有这儿能做，下去就没有了。",
+   "py": "Jiàgé dōu chàbuduō. Búguò zhèngshū zhǐyǒu zhèr néng zuò, xiàqu jiù méiyǒu le.",
+   "vi": "Giá đều gần như nhau. Nhưng giấy chứng nhận chỉ làm được ở đây, xuống dưới thì không có đâu.",
+   "tokens": [
+    [
+     "价格",
+     "jiàgé",
+     "giá"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "gần như nhau"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "证书",
+     "zhèngshū",
+     "giấy chứng nhận"
+    ],
+    [
+     "只有",
+     "zhǐyǒu",
+     "chỉ có"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "ở đây"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "下去",
+     "xiàqu",
+     "xuống"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "那就做两张证书，再买五个冰箱贴，回去送同事。",
+   "py": "Nà jiù zuò liǎng zhāng zhèngshū, zài mǎi wǔ ge bīngxiāngtiē, huíqu sòng tóngshì.",
+   "vi": "Vậy làm hai tấm giấy chứng nhận, mua thêm năm cái nam châm tủ lạnh, về tặng đồng nghiệp.",
+   "tokens": [
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "两张",
+     "liǎng zhāng",
+     "hai tấm"
+    ],
+    [
+     "证书",
+     "zhèngshū",
+     "giấy chứng nhận"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "thêm"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "五个",
+     "wǔ ge",
+     "năm cái"
+    ],
+    [
+     "冰箱贴",
+     "bīngxiāngtiē",
+     "nam châm tủ lạnh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "回去",
+     "huíqu",
+     "về"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng"
+    ],
+    [
+     "同事",
+     "tóngshì",
+     "đồng nghiệp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Lý Na không muốn đi cáp treo?",
+   "choices": [
+    "Vì vé đắt",
+    "Vì sợ độ cao",
+    "Vì phải tự leo mới là \"hảo hán\"",
+    "Vì cáp treo đóng cửa"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tuyến bắc thế nào?",
+   "choices": [
+    "Dễ đi, ít người",
+    "Dốc nhưng phong cảnh đẹp nhất",
+    "Ngắn nhất",
+    "Có cáp treo đến tận đỉnh"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Hai tấm giấy chứng nhận giá bao nhiêu?",
+   "choices": [
+    "40 tệ",
+    "35 tệ",
+    "20 tệ",
+    "30 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh mua nam châm tủ lạnh để làm gì?",
+   "choices": [
+    "Tặng Lý Na",
+    "Để ở nhà",
+    "Tặng đồng nghiệp",
+    "Gửi về Việt Nam"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "一定要……才算……",
+   "vi": "Phải … mới tính là …",
+   "line": 1
+  },
+  {
+   "zh": "……还是……？",
+   "vi": "… hay …?",
+   "line": 2
+  },
+  {
+   "zh": "……像……一样",
+   "vi": "… giống như …",
+   "line": 4
+  },
+  {
+   "zh": "买……送……",
+   "vi": "Mua … tặng …",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明和李娜去爬{长城}。李娜说“不到长城非好汉”，不让阮明坐{缆车}。他们走北线，爬了一个半小时。在上面，阮明做了两张好汉{证书}，还买了五个{冰箱贴}送同事。",
+  "vi": "Minh và Lý Na đi leo Trường Thành. Lý Na nói \"chưa đến Trường Thành chưa phải hảo hán\", không cho Minh đi cáp treo. Hai người đi tuyến bắc, leo một tiếng rưỡi. Ở trên, Minh làm hai tấm giấy chứng nhận hảo hán và mua năm cái nam châm tủ lạnh tặng đồng nghiệp."
+ }
+}

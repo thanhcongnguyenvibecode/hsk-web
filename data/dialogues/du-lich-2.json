@@ -1,0 +1,978 @@
+{
+ "id": "du-lich-2",
+ "scene": "Minh và Lý Na đi chơi Tây Hồ ở Hàng Châu, ghé một cửa hàng trà gần làng Long Tỉnh. Minh muốn mua trà làm quà cho bố.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  },
+  "C": {
+   "name": "老板",
+   "voice": "zh-CN-YunjianNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "C",
+   "zh": "欢迎！来杭州一定要尝尝我们的龙井茶。先坐，喝一杯。",
+   "py": "Huānyíng! Lái Hángzhōu yídìng yào chángchang wǒmen de Lóngjǐng chá. Xiān zuò, hē yì bēi.",
+   "vi": "Chào mừng! Đến Hàng Châu nhất định phải nếm trà Long Tỉnh của chúng tôi. Ngồi xuống uống một chén đã.",
+   "tokens": [
+    [
+     "欢迎",
+     "huānyíng",
+     "chào mừng"
+    ],
+    [
+     "！"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "杭州",
+     "Hángzhōu",
+     "Hàng Châu"
+    ],
+    [
+     "一定",
+     "yídìng",
+     "nhất định"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "尝尝",
+     "chángchang",
+     "nếm thử"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "龙井茶",
+     "Lóngjǐng chá",
+     "trà Long Tỉnh"
+    ],
+    [
+     "。"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "喝",
+     "hē",
+     "uống"
+    ],
+    [
+     "一杯",
+     "yì bēi",
+     "một chén"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "谢谢。真香！这个茶多少钱一斤？",
+   "py": "Xièxie. Zhēn xiāng! Zhège chá duōshao qián yì jīn?",
+   "vi": "Cảm ơn. Thơm thật! Trà này bao nhiêu tiền một cân?",
+   "tokens": [
+    [
+     "谢谢",
+     "xièxie",
+     "cảm ơn"
+    ],
+    [
+     "。"
+    ],
+    [
+     "真",
+     "zhēn",
+     "thật"
+    ],
+    [
+     "香",
+     "xiāng",
+     "thơm"
+    ],
+    [
+     "！"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "茶",
+     "chá",
+     "trà"
+    ],
+    [
+     "多少",
+     "duōshao",
+     "bao nhiêu"
+    ],
+    [
+     "钱",
+     "qián",
+     "tiền"
+    ],
+    [
+     "一斤",
+     "yì jīn",
+     "một cân"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "这是明前茶，清明以前摘的，最好，三千块一斤。",
+   "py": "Zhè shì míngqián chá, Qīngmíng yǐqián zhāi de, zuì hǎo, sānqiān kuài yì jīn.",
+   "vi": "Đây là trà minh tiền, hái trước tiết Thanh minh, ngon nhất, ba nghìn tệ một cân.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "明前茶",
+     "míngqián chá",
+     "trà minh tiền"
+    ],
+    [
+     "，"
+    ],
+    [
+     "清明",
+     "Qīngmíng",
+     "tiết Thanh minh"
+    ],
+    [
+     "以前",
+     "yǐqián",
+     "trước"
+    ],
+    [
+     "摘",
+     "zhāi",
+     "hái"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "好",
+     "hǎo",
+     "ngon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "三千块",
+     "sānqiān kuài",
+     "ba nghìn tệ"
+    ],
+    [
+     "一斤",
+     "yì jīn",
+     "một cân"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "三千？太贵了。有没有便宜一点儿的？",
+   "py": "Sānqiān? Tài guì le. Yǒu méiyǒu piányi yìdiǎnr de?",
+   "vi": "Ba nghìn? Đắt quá. Có loại nào rẻ hơn không?",
+   "tokens": [
+    [
+     "三千",
+     "sānqiān",
+     "ba nghìn"
+    ],
+    [
+     "？"
+    ],
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "贵",
+     "guì",
+     "đắt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "有。这个是雨前茶，晚半个月摘的，八百一斤。味道也不错，你们尝尝。",
+   "py": "Yǒu. Zhège shì yǔqián chá, wǎn bàn ge yuè zhāi de, bābǎi yì jīn. Wèidao yě búcuò, nǐmen chángchang.",
+   "vi": "Có. Đây là trà vũ tiền, hái muộn hơn nửa tháng, tám trăm một cân. Vị cũng khá ngon, hai bạn nếm thử xem.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "雨前茶",
+     "yǔqián chá",
+     "trà vũ tiền"
+    ],
+    [
+     "，"
+    ],
+    [
+     "晚",
+     "wǎn",
+     "muộn"
+    ],
+    [
+     "半个月",
+     "bàn ge yuè",
+     "nửa tháng"
+    ],
+    [
+     "摘",
+     "zhāi",
+     "hái"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "，"
+    ],
+    [
+     "八百",
+     "bābǎi",
+     "tám trăm"
+    ],
+    [
+     "一斤",
+     "yì jīn",
+     "một cân"
+    ],
+    [
+     "。"
+    ],
+    [
+     "味道",
+     "wèidao",
+     "vị"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "不错",
+     "búcuò",
+     "khá ngon"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các bạn"
+    ],
+    [
+     "尝尝",
+     "chángchang",
+     "nếm thử"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "嗯，我觉得差不多。我要半斤，送给我爸爸。能便宜点儿吗？",
+   "py": "Ǹg, wǒ juéde chàbuduō. Wǒ yào bàn jīn, sònggěi wǒ bàba. Néng piányi diǎnr ma?",
+   "vi": "Ừm, tôi thấy cũng gần như nhau. Tôi lấy nửa cân tặng bố. Bớt chút được không?",
+   "tokens": [
+    [
+     "嗯",
+     "ǹg",
+     "ừm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "觉得",
+     "juéde",
+     "thấy"
+    ],
+    [
+     "差不多",
+     "chàbuduō",
+     "gần như nhau"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "lấy"
+    ],
+    [
+     "半斤",
+     "bàn jīn",
+     "nửa cân"
+    ],
+    [
+     "，"
+    ],
+    [
+     "送给",
+     "sònggěi",
+     "tặng"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "爸爸",
+     "bàba",
+     "bố"
+    ],
+    [
+     "。"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "rẻ"
+    ],
+    [
+     "点儿",
+     "diǎnr",
+     "một chút"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "半斤四百，给你三百五吧。我再送你一个茶叶罐。",
+   "py": "Bàn jīn sìbǎi, gěi nǐ sānbǎi wǔ ba. Wǒ zài sòng nǐ yí ge cháyè guàn.",
+   "vi": "Nửa cân bốn trăm, lấy anh ba trăm năm nhé. Tôi tặng thêm anh một hộp đựng trà.",
+   "tokens": [
+    [
+     "半斤",
+     "bàn jīn",
+     "nửa cân"
+    ],
+    [
+     "四百",
+     "sìbǎi",
+     "bốn trăm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "给",
+     "gěi",
+     "lấy"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "三百五",
+     "sānbǎi wǔ",
+     "ba trăm năm mươi"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhé"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "再",
+     "zài",
+     "còn"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "茶叶",
+     "cháyè",
+     "lá trà"
+    ],
+    [
+     "罐",
+     "guàn",
+     "hộp"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "我要带回越南，坐飞机没问题吧？",
+   "py": "Wǒ yào dài huí Yuènán, zuò fēijī méi wèntí ba?",
+   "vi": "Tôi phải mang về Việt Nam, đi máy bay không vấn đề gì chứ?",
+   "tokens": [
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "飞机",
+     "fēijī",
+     "máy bay"
+    ],
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "吧",
+     "ba",
+     "chứ"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "没问题，我给你用真空包装。回去以后放在冰箱里，能放一年。",
+   "py": "Méi wèntí, wǒ gěi nǐ yòng zhēnkōng bāozhuāng. Huíqu yǐhòu fàng zài bīngxiāng li, néng fàng yì nián.",
+   "vi": "Không vấn đề, tôi đóng gói chân không cho anh. Về nhà để trong tủ lạnh, để được một năm.",
+   "tokens": [
+    [
+     "没问题",
+     "méi wèntí",
+     "không vấn đề"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "真空",
+     "zhēnkōng",
+     "chân không"
+    ],
+    [
+     "包装",
+     "bāozhuāng",
+     "đóng gói"
+    ],
+    [
+     "。"
+    ],
+    [
+     "回去",
+     "huíqu",
+     "về"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "放",
+     "fàng",
+     "để"
+    ],
+    [
+     "在",
+     "zài",
+     "trong"
+    ],
+    [
+     "冰箱",
+     "bīngxiāng",
+     "tủ lạnh"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "，"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "放",
+     "fàng",
+     "để"
+    ],
+    [
+     "一年",
+     "yì nián",
+     "một năm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "泡的时候要注意什么吗？",
+   "py": "Pào de shíhou yào zhùyì shénme ma?",
+   "vi": "Lúc pha cần chú ý gì không ạ?",
+   "tokens": [
+    [
+     "泡",
+     "pào",
+     "pha"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "注意",
+     "zhùyì",
+     "chú ý"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "别用刚开的水，八十度左右最好。用玻璃杯泡，还能看到茶叶在水里跳舞呢。",
+   "py": "Bié yòng gāng kāi de shuǐ, bāshí dù zuǒyòu zuì hǎo. Yòng bōlibēi pào, hái néng kàndào cháyè zài shuǐ li tiàowǔ ne.",
+   "vi": "Đừng dùng nước vừa sôi, khoảng tám mươi độ là tốt nhất. Pha bằng cốc thuỷ tinh còn thấy lá trà nhảy múa trong nước đấy.",
+   "tokens": [
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "刚",
+     "gāng",
+     "vừa"
+    ],
+    [
+     "开",
+     "kāi",
+     "sôi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
+     "，"
+    ],
+    [
+     "八十度",
+     "bāshí dù",
+     "tám mươi độ"
+    ],
+    [
+     "左右",
+     "zuǒyòu",
+     "khoảng"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "玻璃杯",
+     "bōlibēi",
+     "cốc thuỷ tinh"
+    ],
+    [
+     "泡",
+     "pào",
+     "pha"
+    ],
+    [
+     "，"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "看到",
+     "kàndào",
+     "thấy"
+    ],
+    [
+     "茶叶",
+     "cháyè",
+     "lá trà"
+    ],
+    [
+     "在",
+     "zài",
+     "trong"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "nước"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "跳舞",
+     "tiàowǔ",
+     "nhảy múa"
+    ],
+    [
+     "呢",
+     "ne",
+     "đấy"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao trà minh tiền đắt nhất?",
+   "choices": [
+    "Vì trồng trên núi cao",
+    "Vì hái trước tiết Thanh minh",
+    "Vì hộp đựng đẹp",
+    "Vì để được lâu"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh mua bao nhiêu trà, hết bao nhiêu tiền?",
+   "choices": [
+    "Một cân, 800 tệ",
+    "Nửa cân, 350 tệ",
+    "Nửa cân, 400 tệ",
+    "Nửa cân, 1.500 tệ"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Minh mua trà cho ai?",
+   "choices": [
+    "Mẹ",
+    "Thầy giáo",
+    "Bố",
+    "Lý Na"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Pha trà Long Tỉnh nên dùng nước thế nào?",
+   "choices": [
+    "Nước vừa sôi",
+    "Nước lạnh",
+    "Nước khoảng 80 độ",
+    "Nước để trong tủ lạnh"
+   ],
+   "answer": 2
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "来……一定要尝尝……",
+   "vi": "Đến … nhất định phải nếm …",
+   "line": 0
+  },
+  {
+   "zh": "有没有便宜一点儿的？",
+   "vi": "Có loại nào rẻ hơn không?",
+   "line": 3
+  },
+  {
+   "zh": "能便宜点儿吗？",
+   "vi": "Bớt chút được không?",
+   "line": 5
+  },
+  {
+   "zh": "别用……，……左右最好。",
+   "vi": "Đừng dùng …, khoảng … là tốt nhất.",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "阮明和李娜在杭州买{龙井茶}。{明前茶}最好，可是三千块一斤，太贵了。阮明买了半斤雨前茶，老板给他{便宜}了五十块，还用{真空}包装。老板说泡茶别用刚开的水，八十度左右最好。",
+  "vi": "Minh và Lý Na mua trà Long Tỉnh ở Hàng Châu. Trà minh tiền ngon nhất nhưng ba nghìn tệ một cân, đắt quá. Minh mua nửa cân trà vũ tiền, ông chủ bớt cho năm mươi tệ và đóng gói chân không. Ông chủ dặn pha trà đừng dùng nước vừa sôi, khoảng tám mươi độ là tốt nhất."
+ }
+}

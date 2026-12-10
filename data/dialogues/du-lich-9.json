@@ -1,0 +1,1641 @@
+{
+ "id": "du-lich-9",
+ "scene": "Đi chơi ở Tây An, tối về khách sạn Minh mới phát hiện mất hộ chiếu. Minh đến đồn công an gần đó để trình báo.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "民警",
+   "voice": "zh-CN-YunyangNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "您好，我的护照丢了。我是越南人，来西安旅游，后天就要回北京了。",
+   "py": "Nín hǎo, wǒ de hùzhào diū le. Wǒ shì Yuènán rén, lái Xī'ān lǚyóu, hòutiān jiù yào huí Běijīng le.",
+   "vi": "Chào anh, tôi bị mất hộ chiếu. Tôi là người Việt Nam, đến Tây An du lịch, ngày kia đã phải về Bắc Kinh rồi.",
+   "tokens": [
+    [
+     "您好",
+     "nín hǎo",
+     "chào anh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "丢",
+     "diū",
+     "mất"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "，"
+    ],
+    [
+     "来",
+     "lái",
+     "đến"
+    ],
+    [
+     "西安",
+     "Xī'ān",
+     "Tây An"
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     "du lịch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "后天",
+     "hòutiān",
+     "ngày kia"
+    ],
+    [
+     "就",
+     "jiù",
+     "đã"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "先别着急，坐下慢慢说。你最后一次看到护照是什么时候？",
+   "py": "Xiān bié zháojí, zuò xia mànmàn shuō. Nǐ zuìhòu yí cì kàndào hùzhào shì shénme shíhou?",
+   "vi": "Đừng sốt ruột, ngồi xuống từ từ nói. Lần cuối anh thấy hộ chiếu là lúc nào?",
+   "tokens": [
+    [
+     "先",
+     "xiān",
+     "trước hết"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "着急",
+     "zháojí",
+     "sốt ruột"
+    ],
+    [
+     "，"
+    ],
+    [
+     "坐",
+     "zuò",
+     "ngồi"
+    ],
+    [
+     "下",
+     "xia",
+     "xuống"
+    ],
+    [
+     "慢慢",
+     "mànmàn",
+     "từ từ"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "最后",
+     "zuìhòu",
+     "lần cuối"
+    ],
+    [
+     "一次",
+     "yí cì",
+     "một lần"
+    ],
+    [
+     "看到",
+     "kàndào",
+     "thấy"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "今天上午在博物馆门口，我用它换了门票。后来去了好几个地方，回到酒店才发现包里没有了。",
+   "py": "Jīntiān shàngwǔ zài bówùguǎn ménkǒu, wǒ yòng tā huàn le ménpiào. Hòulái qù le hǎo jǐ ge dìfang, huídào jiǔdiàn cái fāxiàn bāo li méiyǒu le.",
+   "vi": "Sáng nay ở cửa bảo tàng, tôi dùng nó để đổi vé vào cửa. Sau đó đi mấy nơi, về đến khách sạn mới phát hiện trong túi không còn.",
+   "tokens": [
+    [
+     "今天",
+     "jīntiān",
+     "hôm nay"
+    ],
+    [
+     "上午",
+     "shàngwǔ",
+     "buổi sáng"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "博物馆",
+     "bówùguǎn",
+     "bảo tàng"
+    ],
+    [
+     "门口",
+     "ménkǒu",
+     "cửa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "换",
+     "huàn",
+     "đổi"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "门票",
+     "ménpiào",
+     "vé vào cửa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "后来",
+     "hòulái",
+     "sau đó"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "好几个",
+     "hǎo jǐ ge",
+     "mấy"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "nơi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "回到",
+     "huídào",
+     "về đến"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "发现",
+     "fāxiàn",
+     "phát hiện"
+    ],
+    [
+     "包",
+     "bāo",
+     "túi"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你给博物馆和去过的地方打过电话吗？很多时候是落在哪儿了，不一定是被偷了。",
+   "py": "Nǐ gěi bówùguǎn hé qùguo de dìfang dǎ guo diànhuà ma? Hěn duō shíhou shì là zài nǎr le, bù yídìng shì bèi tōu le.",
+   "vi": "Anh đã gọi điện cho bảo tàng và những nơi từng đến chưa? Nhiều khi là bỏ quên ở đâu đó, chưa chắc đã bị trộm.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "博物馆",
+     "bówùguǎn",
+     "bảo tàng"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "去过",
+     "qùguo",
+     "từng đến"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "地方",
+     "dìfang",
+     "nơi"
+    ],
+    [
+     "打",
+     "dǎ",
+     "gọi"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "电话",
+     "diànhuà",
+     "điện thoại"
+    ],
+    [
+     "吗",
+     "ma",
+     "chưa"
+    ],
+    [
+     "？"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "nhiều"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "落",
+     "là",
+     "bỏ quên"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "哪儿",
+     "nǎr",
+     "đâu đó"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不一定",
+     "bù yídìng",
+     "chưa chắc"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "被",
+     "bèi",
+     "bị"
+    ],
+    [
+     "偷",
+     "tōu",
+     "lấy trộm"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "都打过了，他们说没看到。我现在最担心的是回不了北京，没有护照，连高铁都坐不了。",
+   "py": "Dōu dǎ guo le, tāmen shuō méi kàndào. Wǒ xiànzài zuì dānxīn de shì huí bu liǎo Běijīng, méiyǒu hùzhào, lián gāotiě dōu zuò bu liǎo.",
+   "vi": "Gọi cả rồi, họ nói không thấy. Bây giờ tôi lo nhất là không về được Bắc Kinh, không có hộ chiếu thì ngay cả tàu cao tốc cũng không đi được.",
+   "tokens": [
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "打",
+     "dǎ",
+     "gọi"
+    ],
+    [
+     "过",
+     "guo",
+     "qua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "他们",
+     "tāmen",
+     "họ"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "看到",
+     "kàndào",
+     "thấy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "现在",
+     "xiànzài",
+     "bây giờ"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "担心",
+     "dānxīn",
+     "lo"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "不了",
+     "bu liǎo",
+     "không được"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "没有",
+     "méiyǒu",
+     "không có"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "，"
+    ],
+    [
+     "连",
+     "lián",
+     "ngay cả"
+    ],
+    [
+     "高铁",
+     "gāotiě",
+     "tàu cao tốc"
+    ],
+    [
+     "都",
+     "dōu",
+     "cũng"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "不了",
+     "bu liǎo",
+     "không được"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这个你放心。我先给你做个登记，开一张报案回执。你拿着它去出入境管理处，办一份护照报失证明。有了这份证明，就能买票坐火车了。",
+   "py": "Zhège nǐ fàngxīn. Wǒ xiān gěi nǐ zuò ge dēngjì, kāi yì zhāng bào'àn huízhí. Nǐ názhe tā qù chūrùjìng guǎnlǐchù, bàn yí fèn hùzhào bàoshī zhèngmíng. Yǒu le zhè fèn zhèngmíng, jiù néng mǎi piào zuò huǒchē le.",
+   "vi": "Việc này anh yên tâm. Tôi đăng ký trước cho anh, cấp một tờ biên nhận trình báo. Anh cầm nó đến phòng quản lý xuất nhập cảnh làm giấy xác nhận mất hộ chiếu. Có giấy này là mua vé đi tàu được.",
+   "tokens": [
+    [
+     "这个",
+     "zhège",
+     "việc này"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "放心",
+     "fàngxīn",
+     "yên tâm"
+    ],
+    [
+     "。"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "给",
+     "gěi",
+     "cho"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "个",
+     "ge",
+     "cái"
+    ],
+    [
+     "登记",
+     "dēngjì",
+     "đăng ký"
+    ],
+    [
+     "，"
+    ],
+    [
+     "开",
+     "kāi",
+     "cấp"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tờ"
+    ],
+    [
+     "报案",
+     "bào'àn",
+     "trình báo"
+    ],
+    [
+     "回执",
+     "huízhí",
+     "giấy biên nhận"
+    ],
+    [
+     "。"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "拿着",
+     "názhe",
+     "cầm"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "去",
+     "qù",
+     "đến"
+    ],
+    [
+     "出入境",
+     "chūrùjìng",
+     "xuất nhập cảnh"
+    ],
+    [
+     "管理处",
+     "guǎnlǐchù",
+     "phòng quản lý"
+    ],
+    [
+     "，"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "一份",
+     "yí fèn",
+     "một bản"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "报失",
+     "bàoshī",
+     "báo mất"
+    ],
+    [
+     "证明",
+     "zhèngmíng",
+     "giấy xác nhận"
+    ],
+    [
+     "。"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "这份",
+     "zhè fèn",
+     "bản này"
+    ],
+    [
+     "证明",
+     "zhèngmíng",
+     "giấy xác nhận"
+    ],
+    [
+     "，"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "坐",
+     "zuò",
+     "đi"
+    ],
+    [
+     "火车",
+     "huǒchē",
+     "tàu"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "太好了。办这个证明需要带什么？我手机里有护照的照片，有用吗？",
+   "py": "Tài hǎo le. Bàn zhège zhèngmíng xūyào dài shénme? Wǒ shǒujī li yǒu hùzhào de zhàopiàn, yǒuyòng ma?",
+   "vi": "Tốt quá. Làm giấy này cần mang gì? Trong điện thoại tôi có ảnh chụp hộ chiếu, có ích không?",
+   "tokens": [
+    [
+     "太",
+     "tài",
+     "quá"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "这个",
+     "zhège",
+     "cái này"
+    ],
+    [
+     "证明",
+     "zhèngmíng",
+     "giấy xác nhận"
+    ],
+    [
+     "需要",
+     "xūyào",
+     "cần"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "照片",
+     "zhàopiàn",
+     "ảnh chụp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "有用",
+     "yǒuyòng",
+     "có ích"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "非常有用。再带上回执、两张证件照和酒店的住宿登记。另外，回北京以后要尽快联系越南大使馆，补办护照。",
+   "py": "Fēicháng yǒuyòng. Zài dài shang huízhí, liǎng zhāng zhèngjiànzhào hé jiǔdiàn de zhùsù dēngjì. Lìngwài, huí Běijīng yǐhòu yào jǐnkuài liánxì Yuènán dàshǐguǎn, bǔbàn hùzhào.",
+   "vi": "Rất có ích. Mang thêm giấy biên nhận, hai tấm ảnh thẻ và giấy đăng ký lưu trú của khách sạn. Ngoài ra, về Bắc Kinh phải sớm liên hệ Đại sứ quán Việt Nam để làm lại hộ chiếu.",
+   "tokens": [
+    [
+     "非常",
+     "fēicháng",
+     "rất"
+    ],
+    [
+     "有用",
+     "yǒuyòng",
+     "có ích"
+    ],
+    [
+     "。"
+    ],
+    [
+     "再",
+     "zài",
+     "thêm"
+    ],
+    [
+     "带",
+     "dài",
+     "mang"
+    ],
+    [
+     "上",
+     "shang",
+     "theo"
+    ],
+    [
+     "回执",
+     "huízhí",
+     "giấy biên nhận"
+    ],
+    [
+     "、"
+    ],
+    [
+     "两张",
+     "liǎng zhāng",
+     "hai tấm"
+    ],
+    [
+     "证件照",
+     "zhèngjiànzhào",
+     "ảnh thẻ"
+    ],
+    [
+     "和",
+     "hé",
+     "và"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "住宿",
+     "zhùsù",
+     "lưu trú"
+    ],
+    [
+     "登记",
+     "dēngjì",
+     "đăng ký"
+    ],
+    [
+     "。"
+    ],
+    [
+     "另外",
+     "lìngwài",
+     "ngoài ra"
+    ],
+    [
+     "，"
+    ],
+    [
+     "回",
+     "huí",
+     "về"
+    ],
+    [
+     "北京",
+     "Běijīng",
+     "Bắc Kinh"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "尽快",
+     "jǐnkuài",
+     "càng sớm càng tốt"
+    ],
+    [
+     "联系",
+     "liánxì",
+     "liên hệ"
+    ],
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "大使馆",
+     "dàshǐguǎn",
+     "đại sứ quán"
+    ],
+    [
+     "，"
+    ],
+    [
+     "补办",
+     "bǔbàn",
+     "làm lại"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "新护照办好了，我的签证怎么办？签证在旧护照上。",
+   "py": "Xīn hùzhào bàn hǎo le, wǒ de qiānzhèng zěnme bàn? Qiānzhèng zài jiù hùzhào shang.",
+   "vi": "Làm xong hộ chiếu mới thì thị thực của tôi sao? Thị thực nằm trong hộ chiếu cũ.",
+   "tokens": [
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "办",
+     "bàn",
+     "làm"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "签证",
+     "qiānzhèng",
+     "thị thực"
+    ],
+    [
+     "怎么办",
+     "zěnme bàn",
+     "làm sao"
+    ],
+    [
+     "？"
+    ],
+    [
+     "签证",
+     "qiānzhèng",
+     "thị thực"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "旧",
+     "jiù",
+     "cũ"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "拿到新护照以后，再去出入境管理处重新办理签证。整个过程可能要几个星期，你得有心理准备。",
+   "py": "Nádào xīn hùzhào yǐhòu, zài qù chūrùjìng guǎnlǐchù chóngxīn bànlǐ qiānzhèng. Zhěnggè guòchéng kěnéng yào jǐ ge xīngqī, nǐ děi yǒu xīnlǐ zhǔnbèi.",
+   "vi": "Nhận hộ chiếu mới rồi lại đến phòng quản lý xuất nhập cảnh làm lại thị thực. Cả quá trình có thể mất vài tuần, anh phải chuẩn bị tâm lý.",
+   "tokens": [
+    [
+     "拿到",
+     "nádào",
+     "nhận được"
+    ],
+    [
+     "新",
+     "xīn",
+     "mới"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau khi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "去",
+     "qù",
+     "đến"
+    ],
+    [
+     "出入境",
+     "chūrùjìng",
+     "xuất nhập cảnh"
+    ],
+    [
+     "管理处",
+     "guǎnlǐchù",
+     "phòng quản lý"
+    ],
+    [
+     "重新",
+     "chóngxīn",
+     "lại"
+    ],
+    [
+     "办理",
+     "bànlǐ",
+     "làm"
+    ],
+    [
+     "签证",
+     "qiānzhèng",
+     "thị thực"
+    ],
+    [
+     "。"
+    ],
+    [
+     "整个",
+     "zhěnggè",
+     "cả"
+    ],
+    [
+     "过程",
+     "guòchéng",
+     "quá trình"
+    ],
+    [
+     "可能",
+     "kěnéng",
+     "có thể"
+    ],
+    [
+     "要",
+     "yào",
+     "mất"
+    ],
+    [
+     "几个",
+     "jǐ ge",
+     "vài"
+    ],
+    [
+     "星期",
+     "xīngqī",
+     "tuần"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "心理准备",
+     "xīnlǐ zhǔnbèi",
+     "chuẩn bị tâm lý"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。早知道就把护照放在酒店的保险箱里了。",
+   "py": "Míngbai le. Zǎo zhīdào jiù bǎ hùzhào fàng zài jiǔdiàn de bǎoxiǎnxiāng li le.",
+   "vi": "Hiểu rồi. Biết thế đã để hộ chiếu trong két sắt khách sạn.",
+   "tokens": [
+    [
+     "明白",
+     "míngbai",
+     "hiểu"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "早知道",
+     "zǎo zhīdào",
+     "biết thế"
+    ],
+    [
+     "就",
+     "jiù",
+     "thì"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "hộ chiếu"
+    ],
+    [
+     "放",
+     "fàng",
+     "để"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "酒店",
+     "jiǔdiàn",
+     "khách sạn"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "保险箱",
+     "bǎoxiǎnxiāng",
+     "két sắt"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "是啊。出门旅游，重要的证件最好都拍照存在手机里，你这次就做得很好。要是有人捡到，我们马上通知你。",
+   "py": "Shì a. Chūmén lǚyóu, zhòngyào de zhèngjiàn zuìhǎo dōu pāi zhào cún zài shǒujī li, nǐ zhè cì jiù zuò de hěn hǎo. Yàoshi yǒu rén jiǎndào, wǒmen mǎshàng tōngzhī nǐ.",
+   "vi": "Đúng vậy. Ra ngoài du lịch, giấy tờ quan trọng tốt nhất nên chụp ảnh lưu trong điện thoại, lần này anh làm thế là rất tốt. Nếu có người nhặt được, chúng tôi sẽ báo anh ngay.",
+   "tokens": [
+    [
+     "是",
+     "shì",
+     "đúng"
+    ],
+    [
+     "啊",
+     "a",
+     "vậy"
+    ],
+    [
+     "。"
+    ],
+    [
+     "出门",
+     "chūmén",
+     "ra ngoài"
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     "du lịch"
+    ],
+    [
+     "，"
+    ],
+    [
+     "重要",
+     "zhòngyào",
+     "quan trọng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "证件",
+     "zhèngjiàn",
+     "giấy tờ"
+    ],
+    [
+     "最好",
+     "zuìhǎo",
+     "tốt nhất"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "拍",
+     "pāi",
+     "chụp"
+    ],
+    [
+     "照",
+     "zhào",
+     "ảnh"
+    ],
+    [
+     "存",
+     "cún",
+     "lưu"
+    ],
+    [
+     "在",
+     "zài",
+     "trong"
+    ],
+    [
+     "手机",
+     "shǒujī",
+     "điện thoại"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "，"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "这次",
+     "zhè cì",
+     "lần này"
+    ],
+    [
+     "就",
+     "jiù",
+     "chính là"
+    ],
+    [
+     "做",
+     "zuò",
+     "làm"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "很",
+     "hěn",
+     "rất"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "。"
+    ],
+    [
+     "要是",
+     "yàoshi",
+     "nếu"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "捡到",
+     "jiǎndào",
+     "nhặt được"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "马上",
+     "mǎshàng",
+     "ngay"
+    ],
+    [
+     "通知",
+     "tōngzhī",
+     "báo"
+    ],
+    [
+     "你",
+     "nǐ",
+     "anh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Minh dùng hộ chiếu lần cuối ở đâu?",
+   "choices": [
+    "Khách sạn",
+    "Ga tàu",
+    "Cửa bảo tàng",
+    "Phố ăn vặt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Giấy nào giúp Minh mua vé tàu về Bắc Kinh?",
+   "choices": [
+    "Giấy biên nhận của đồn",
+    "Giấy xác nhận mất hộ chiếu",
+    "Ảnh hộ chiếu trong điện thoại",
+    "Thị thực mới"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Về Bắc Kinh, Minh phải liên hệ đâu để làm lại hộ chiếu?",
+   "choices": [
+    "Trường học",
+    "Phòng quản lý xuất nhập cảnh",
+    "Đại sứ quán Việt Nam",
+    "Khách sạn"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Cảnh sát khen Minh điều gì?",
+   "choices": [
+    "Trình báo rất nhanh",
+    "Chụp ảnh giấy tờ lưu trong điện thoại",
+    "Mang đủ ảnh thẻ",
+    "Để hộ chiếu trong két sắt"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "很多时候……，不一定……",
+   "vi": "Nhiều khi …, chưa chắc …",
+   "line": 3
+  },
+  {
+   "zh": "连……都……",
+   "vi": "Ngay cả … cũng …",
+   "line": 4
+  },
+  {
+   "zh": "另外，……要尽快……",
+   "vi": "Ngoài ra, phải sớm …",
+   "line": 7
+  },
+  {
+   "zh": "早知道就……了",
+   "vi": "Biết thế đã …",
+   "line": 10
+  }
+ ],
+ "retell": {
+  "zh": "阮明在西安旅游的时候把{护照}丢了。民警给他开了报案{回执}，让他去出入境管理处办护照{报失}证明，有了证明就能坐火车回北京。回北京以后，他要联系越南{大使馆}补办护照，再重新办理{签证}。",
+  "vi": "Minh làm mất hộ chiếu khi đi du lịch Tây An. Cảnh sát cấp cho Minh giấy biên nhận trình báo, bảo Minh đến phòng quản lý xuất nhập cảnh làm giấy xác nhận mất hộ chiếu; có giấy này là đi tàu về Bắc Kinh được. Về Bắc Kinh, Minh phải liên hệ Đại sứ quán Việt Nam làm lại hộ chiếu, rồi làm lại thị thực."
+ }
+}

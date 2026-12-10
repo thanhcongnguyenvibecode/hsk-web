@@ -284,6 +284,75 @@
   ]
  },
  {
+  "id": "du-lich",
+  "title": "Du lịch và danh thắng",
+  "lessons": [
+   {
+    "id": "du-lich-1",
+    "hsk": 3,
+    "level": "de",
+    "title": "Mua vé vào Cố Cung",
+    "basedOn": "Q3-6, Q2-15"
+   },
+   {
+    "id": "du-lich-2",
+    "hsk": 3,
+    "level": "vua",
+    "title": "Mua trà Long Tỉnh ở Tây Hồ",
+    "basedOn": "Q3-7, Q2-8"
+   },
+   {
+    "id": "du-lich-3",
+    "hsk": 3,
+    "level": "de",
+    "title": "Nhờ chụp ảnh ở Bến Thượng Hải",
+    "basedOn": "Q3-5, Q3-6"
+   },
+   {
+    "id": "du-lich-4",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Lên kế hoạch đi Tây An",
+    "basedOn": "Q4B-20, Q3-4"
+   },
+   {
+    "id": "du-lich-5",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Leo Vạn Lý Trường Thành, mua quà lưu niệm",
+    "basedOn": "Q4A-9, Q3-7"
+   },
+   {
+    "id": "du-lich-6",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Nghe hướng dẫn viên kể về Binh mã dũng",
+    "basedOn": "Q4B-13, Q4A-1"
+   },
+   {
+    "id": "du-lich-7",
+    "hsk": 4,
+    "level": "kho",
+    "title": "Thăm chùa Linh Ẩn, hỏi phong tục",
+    "basedOn": "Q4B-13, Q3-15"
+   },
+   {
+    "id": "du-lich-8",
+    "hsk": 4,
+    "level": "vua",
+    "title": "Ăn vặt ở phố Hồi Dân, Tây An",
+    "basedOn": "Q3-2, Q4A-5"
+   },
+   {
+    "id": "du-lich-9",
+    "hsk": 5,
+    "level": "kho",
+    "title": "Mất hộ chiếu khi đi du lịch",
+    "basedOn": "Q4B-20, Q4A-6"
+   }
+  ]
+ },
+ {
   "id": "q1",
   "title": "Giáo trình 1",
   "lessons": [

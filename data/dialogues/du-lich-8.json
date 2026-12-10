@@ -1,0 +1,1073 @@
+{
+ "id": "du-lich-8",
+ "scene": "Buổi tối ở Tây An, Minh và Trương Hạo đi phố Hồi Dân ăn vặt, rồi vào một quán bánh chan canh thịt dê.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "张浩",
+   "voice": "zh-CN-YunjianNeural"
+  },
+  "C": {
+   "name": "老板",
+   "voice": "zh-CN-YunyangNeural"
+  },
+  "D": {
+   "name": "服务员",
+   "voice": "zh-CN-XiaoyiNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "C",
+   "zh": "肉夹馍！刚出锅的肉夹馍！来一个吧？",
+   "py": "Ròujiāmó! Gāng chū guō de ròujiāmó! Lái yí ge ba?",
+   "vi": "Bánh kẹp thịt đây! Bánh kẹp thịt vừa ra lò! Lấy một cái nhé?",
+   "tokens": [
+    [
+     "肉夹馍",
+     "ròujiāmó",
+     "bánh kẹp thịt"
+    ],
+    [
+     "！"
+    ],
+    [
+     "刚",
+     "gāng",
+     "vừa"
+    ],
+    [
+     "出锅",
+     "chū guō",
+     "ra lò"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "肉夹馍",
+     "ròujiāmó",
+     "bánh kẹp thịt"
+    ],
+    [
+     "！"
+    ],
+    [
+     "来",
+     "lái",
+     "lấy"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một cái"
+    ],
+    [
+     "吧",
+     "ba",
+     "đi"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "肉夹馍是中国的汉堡吧？里面是什么肉？",
+   "py": "Ròujiāmó shì Zhōngguó de hànbǎo ba? Lǐmiàn shì shénme ròu?",
+   "vi": "Bánh kẹp thịt là hamburger của Trung Quốc nhỉ? Bên trong là thịt gì vậy?",
+   "tokens": [
+    [
+     "肉夹馍",
+     "ròujiāmó",
+     "bánh kẹp thịt"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "中国",
+     "Zhōngguó",
+     "Trung Quốc"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "汉堡",
+     "hànbǎo",
+     "hamburger"
+    ],
+    [
+     "吧",
+     "ba",
+     "nhỉ"
+    ],
+    [
+     "？"
+    ],
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "肉",
+     "ròu",
+     "thịt"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "这儿是回民街，我们是回族，不吃猪肉，所以夹的是牛肉。一个十八块。",
+   "py": "Zhèr shì Huímín Jiē, wǒmen shì Huízú, bù chī zhūròu, suǒyǐ jiā de shì niúròu. Yí ge shíbā kuài.",
+   "vi": "Đây là phố Hồi Dân, chúng tôi là người Hồi, không ăn thịt lợn, nên kẹp thịt bò. Một cái mười tám tệ.",
+   "tokens": [
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "回民街",
+     "Huímín Jiē",
+     "phố Hồi Dân"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "回族",
+     "Huízú",
+     "người Hồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "猪肉",
+     "zhūròu",
+     "thịt lợn"
+    ],
+    [
+     "，"
+    ],
+    [
+     "所以",
+     "suǒyǐ",
+     "vì vậy"
+    ],
+    [
+     "夹",
+     "jiā",
+     "kẹp"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "牛肉",
+     "niúròu",
+     "thịt bò"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một cái"
+    ],
+    [
+     "十八块",
+     "shíbā kuài",
+     "mười tám tệ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "来两个。对了，我们还想吃羊肉泡馍，哪家好吃？",
+   "py": "Lái liǎng ge. Duì le, wǒmen hái xiǎng chī yángròu pàomó, nǎ jiā hǎochī?",
+   "vi": "Lấy hai cái. À, chúng tôi còn muốn ăn bánh chan canh thịt dê, quán nào ngon?",
+   "tokens": [
+    [
+     "来",
+     "lái",
+     "lấy"
+    ],
+    [
+     "两个",
+     "liǎng ge",
+     "hai cái"
+    ],
+    [
+     "。"
+    ],
+    [
+     "对了",
+     "duì le",
+     "à phải rồi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "羊肉泡馍",
+     "yángròu pàomó",
+     "bánh chan canh thịt dê"
+    ],
+    [
+     "，"
+    ],
+    [
+     "哪家",
+     "nǎ jiā",
+     "quán nào"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "ngon"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "C",
+   "zh": "往前走一百米，左边排队的人最多的那家就是。",
+   "py": "Wǎng qián zǒu yìbǎi mǐ, zuǒbian páiduì de rén zuì duō de nà jiā jiù shì.",
+   "vi": "Đi thẳng một trăm mét, quán bên trái có nhiều người xếp hàng nhất chính là nó.",
+   "tokens": [
+    [
+     "往",
+     "wǎng",
+     "về"
+    ],
+    [
+     "前",
+     "qián",
+     "trước"
+    ],
+    [
+     "走",
+     "zǒu",
+     "đi"
+    ],
+    [
+     "一百米",
+     "yìbǎi mǐ",
+     "một trăm mét"
+    ],
+    [
+     "，"
+    ],
+    [
+     "左边",
+     "zuǒbian",
+     "bên trái"
+    ],
+    [
+     "排队",
+     "páiduì",
+     "xếp hàng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "多",
+     "duō",
+     "nhiều"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "那家",
+     "nà jiā",
+     "quán đó"
+    ],
+    [
+     "就",
+     "jiù",
+     "chính"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "你看，服务员先给我们两个馍，我们得自己把馍掰成小块。",
+   "py": "Nǐ kàn, fúwùyuán xiān gěi wǒmen liǎng ge mó, wǒmen děi zìjǐ bǎ mó bāi chéng xiǎo kuài.",
+   "vi": "Cậu xem, nhân viên đưa trước cho mình hai cái bánh, mình phải tự bẻ bánh thành miếng nhỏ.",
+   "tokens": [
+    [
+     "你",
+     "nǐ",
+     "cậu"
+    ],
+    [
+     "看",
+     "kàn",
+     "xem"
+    ],
+    [
+     "，"
+    ],
+    [
+     "服务员",
+     "fúwùyuán",
+     "nhân viên"
+    ],
+    [
+     "先",
+     "xiān",
+     "trước"
+    ],
+    [
+     "给",
+     "gěi",
+     "đưa"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "两个",
+     "liǎng ge",
+     "hai cái"
+    ],
+    [
+     "馍",
+     "mó",
+     "bánh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "得",
+     "děi",
+     "phải"
+    ],
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "把",
+     "bǎ",
+     "đem"
+    ],
+    [
+     "馍",
+     "mó",
+     "bánh"
+    ],
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "成",
+     "chéng",
+     "thành"
+    ],
+    [
+     "小块",
+     "xiǎo kuài",
+     "miếng nhỏ"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "自己掰？用刀切不是更快吗？",
+   "py": "Zìjǐ bāi? Yòng dāo qiē bú shì gèng kuài ma?",
+   "vi": "Tự bẻ à? Dùng dao cắt chẳng phải nhanh hơn sao?",
+   "tokens": [
+    [
+     "自己",
+     "zìjǐ",
+     "tự mình"
+    ],
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "？"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "刀",
+     "dāo",
+     "dao"
+    ],
+    [
+     "切",
+     "qiē",
+     "cắt"
+    ],
+    [
+     "不是",
+     "bú shì",
+     "chẳng phải"
+    ],
+    [
+     "更",
+     "gèng",
+     "càng"
+    ],
+    [
+     "快",
+     "kuài",
+     "nhanh"
+    ],
+    [
+     "吗",
+     "ma",
+     "sao"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "这就是这儿的文化。一边掰一边聊天儿，越小越好，大概像黄豆那么大。这样汤才能进去。",
+   "py": "Zhè jiù shì zhèr de wénhuà. Yìbiān bāi yìbiān liáotiānr, yuè xiǎo yuè hǎo, dàgài xiàng huángdòu nàme dà. Zhèyàng tāng cái néng jìnqu.",
+   "vi": "Đây chính là văn hoá ở đây. Vừa bẻ vừa nói chuyện, càng nhỏ càng tốt, khoảng bằng hạt đậu nành. Như vậy nước canh mới thấm vào được.",
+   "tokens": [
+    [
+     "这",
+     "zhè",
+     "đây"
+    ],
+    [
+     "就是",
+     "jiù shì",
+     "chính là"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "ở đây"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "文化",
+     "wénhuà",
+     "văn hoá"
+    ],
+    [
+     "。"
+    ],
+    [
+     "一边",
+     "yìbiān",
+     "vừa"
+    ],
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "一边",
+     "yìbiān",
+     "vừa"
+    ],
+    [
+     "聊天儿",
+     "liáotiānr",
+     "nói chuyện"
+    ],
+    [
+     "，"
+    ],
+    [
+     "越",
+     "yuè",
+     "càng"
+    ],
+    [
+     "小",
+     "xiǎo",
+     "nhỏ"
+    ],
+    [
+     "越",
+     "yuè",
+     "càng"
+    ],
+    [
+     "好",
+     "hǎo",
+     "tốt"
+    ],
+    [
+     "，"
+    ],
+    [
+     "大概",
+     "dàgài",
+     "khoảng"
+    ],
+    [
+     "像",
+     "xiàng",
+     "như"
+    ],
+    [
+     "黄豆",
+     "huángdòu",
+     "hạt đậu nành"
+    ],
+    [
+     "那么",
+     "nàme",
+     "như thế"
+    ],
+    [
+     "大",
+     "dà",
+     "to"
+    ],
+    [
+     "。"
+    ],
+    [
+     "这样",
+     "zhèyàng",
+     "như vậy"
+    ],
+    [
+     "汤",
+     "tāng",
+     "canh"
+    ],
+    [
+     "才",
+     "cái",
+     "mới"
+    ],
+    [
+     "能",
+     "néng",
+     "có thể"
+    ],
+    [
+     "进去",
+     "jìnqu",
+     "thấm vào"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "掰了二十分钟，手都酸了。服务员，我们掰好了！",
+   "py": "Bāi le èrshí fēnzhōng, shǒu dōu suān le. Fúwùyuán, wǒmen bāi hǎo le!",
+   "vi": "Bẻ hai mươi phút, tay mỏi nhừ rồi. Phục vụ ơi, chúng tôi bẻ xong rồi!",
+   "tokens": [
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "二十分钟",
+     "èrshí fēnzhōng",
+     "hai mươi phút"
+    ],
+    [
+     "，"
+    ],
+    [
+     "手",
+     "shǒu",
+     "tay"
+    ],
+    [
+     "都",
+     "dōu",
+     "cũng"
+    ],
+    [
+     "酸",
+     "suān",
+     "mỏi"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "服务员",
+     "fúwùyuán",
+     "phục vụ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "好",
+     "hǎo",
+     "xong"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "！"
+    ]
+   ]
+  },
+  {
+   "s": "D",
+   "zh": "好的。嗯，掰得不错！你们要辣的吗？我们这儿配糖蒜，吃一口馍吃一口蒜，最香。",
+   "py": "Hǎo de. Ǹg, bāi de búcuò! Nǐmen yào là de ma? Wǒmen zhèr pèi tángsuàn, chī yì kǒu mó chī yì kǒu suàn, zuì xiāng.",
+   "vi": "Vâng. Ừm, bẻ khá đấy! Các anh có muốn cay không? Ở đây ăn kèm tỏi ngâm đường, ăn một miếng bánh một miếng tỏi là thơm nhất.",
+   "tokens": [
+    [
+     "好的",
+     "hǎo de",
+     "vâng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "嗯",
+     "ǹg",
+     "ừm"
+    ],
+    [
+     "，"
+    ],
+    [
+     "掰",
+     "bāi",
+     "bẻ"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "不错",
+     "búcuò",
+     "khá tốt"
+    ],
+    [
+     "！"
+    ],
+    [
+     "你们",
+     "nǐmen",
+     "các anh"
+    ],
+    [
+     "要",
+     "yào",
+     "muốn"
+    ],
+    [
+     "辣",
+     "là",
+     "cay"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng tôi"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "ở đây"
+    ],
+    [
+     "配",
+     "pèi",
+     "ăn kèm"
+    ],
+    [
+     "糖蒜",
+     "tángsuàn",
+     "tỏi ngâm đường"
+    ],
+    [
+     "，"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "一口",
+     "yì kǒu",
+     "một miếng"
+    ],
+    [
+     "馍",
+     "mó",
+     "bánh"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "一口",
+     "yì kǒu",
+     "một miếng"
+    ],
+    [
+     "蒜",
+     "suàn",
+     "tỏi"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "香",
+     "xiāng",
+     "thơm"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "要一点儿辣。阮明，吃完我们再去买一杯酸梅汤，解辣。",
+   "py": "Yào yìdiǎnr là. Ruǎn Míng, chī wán wǒmen zài qù mǎi yì bēi suānméitāng, jiě là.",
+   "vi": "Cho một chút cay. Minh, ăn xong mình đi mua cốc nước ô mai giải cay.",
+   "tokens": [
+    [
+     "要",
+     "yào",
+     "có"
+    ],
+    [
+     "一点儿",
+     "yìdiǎnr",
+     "một chút"
+    ],
+    [
+     "辣",
+     "là",
+     "cay"
+    ],
+    [
+     "。"
+    ],
+    [
+     "阮明",
+     "Ruǎn Míng",
+     "Minh"
+    ],
+    [
+     "，"
+    ],
+    [
+     "吃",
+     "chī",
+     "ăn"
+    ],
+    [
+     "完",
+     "wán",
+     "xong"
+    ],
+    [
+     "我们",
+     "wǒmen",
+     "chúng ta"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "一杯",
+     "yì bēi",
+     "một cốc"
+    ],
+    [
+     "酸梅汤",
+     "suānméitāng",
+     "nước ô mai"
+    ],
+    [
+     "，"
+    ],
+    [
+     "解",
+     "jiě",
+     "giải"
+    ],
+    [
+     "辣",
+     "là",
+     "cay"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao bánh kẹp thịt ở phố Hồi Dân kẹp thịt bò?",
+   "choices": [
+    "Vì thịt bò rẻ",
+    "Vì người Hồi không ăn thịt lợn",
+    "Vì khách thích thịt bò",
+    "Vì là món mới"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Ăn bánh chan canh thịt dê, khách phải tự làm gì?",
+   "choices": [
+    "Tự nấu canh",
+    "Tự bẻ bánh thành miếng nhỏ",
+    "Tự múc canh",
+    "Tự cắt bánh bằng dao"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Bánh nên bẻ to cỡ nào?",
+   "choices": [
+    "Bằng bàn tay",
+    "Bằng quả trứng",
+    "Bằng hạt đậu nành",
+    "Không cần bẻ"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Món này ăn kèm với gì?",
+   "choices": [
+    "Dưa chuột",
+    "Tỏi ngâm đường",
+    "Kim chi",
+    "Rau thơm"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……，所以……",
+   "vi": "…, vì vậy …",
+   "line": 2
+  },
+  {
+   "zh": "把……掰成……",
+   "vi": "Bẻ … thành …",
+   "line": 5
+  },
+  {
+   "zh": "一边……一边……",
+   "vi": "Vừa … vừa …",
+   "line": 7
+  },
+  {
+   "zh": "越……越……",
+   "vi": "Càng … càng …",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "阮明和张浩去{回民街}吃小吃。回族人不吃猪肉，所以{肉夹馍}里夹的是牛肉。吃羊肉泡馍要自己把馍{掰}成小块，越小越好。他们掰了二十分钟，服务员说掰得不错，还给他们配了{糖蒜}。",
+  "vi": "Minh và Trương Hạo đi phố Hồi Dân ăn vặt. Người Hồi không ăn thịt lợn nên bánh kẹp thịt ở đây kẹp thịt bò. Ăn bánh chan canh thịt dê phải tự bẻ bánh thành miếng nhỏ, càng nhỏ càng tốt. Hai người bẻ hai mươi phút, nhân viên khen bẻ khá, còn mang cho họ tỏi ngâm đường."
+ }
+}

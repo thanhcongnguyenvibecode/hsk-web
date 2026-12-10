@@ -1,0 +1,1171 @@
+{
+ "id": "du-lich-7",
+ "scene": "Lý Na dẫn Minh đi chùa Linh Ẩn ở Hàng Châu. Lần đầu vào chùa ở Trung Quốc, Minh hỏi nhiều điều về phong tục.",
+ "speakers": {
+  "A": {
+   "name": "阮明",
+   "voice": "zh-CN-YunxiNeural"
+  },
+  "B": {
+   "name": "李娜",
+   "voice": "zh-CN-XiaoxiaoNeural"
+  }
+ },
+ "lines": [
+  {
+   "s": "A",
+   "zh": "门口买了票，怎么到这儿还要再买一张？",
+   "py": "Ménkǒu mǎi le piào, zěnme dào zhèr hái yào zài mǎi yì zhāng?",
+   "vi": "Mua vé ở cổng rồi, sao đến đây còn phải mua thêm một vé nữa?",
+   "tokens": [
+    [
+     "门口",
+     "ménkǒu",
+     "cổng"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "sao"
+    ],
+    [
+     "到",
+     "dào",
+     "đến"
+    ],
+    [
+     "这儿",
+     "zhèr",
+     "đây"
+    ],
+    [
+     "还要",
+     "hái yào",
+     "còn phải"
+    ],
+    [
+     "再",
+     "zài",
+     "lại"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "一张",
+     "yì zhāng",
+     "một tấm"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "门口那张是飞来峰景区的票，进灵隐寺要另外买。买了票，寺里还免费送三支香。",
+   "py": "Ménkǒu nà zhāng shì Fēilái Fēng jǐngqū de piào, jìn Língyǐn Sì yào lìngwài mǎi. Mǎi le piào, sì li hái miǎnfèi sòng sān zhī xiāng.",
+   "vi": "Vé ở cổng là vé khu thắng cảnh núi Phi Lai, vào chùa Linh Ẩn phải mua riêng. Mua vé rồi, trong chùa còn tặng miễn phí ba nén hương.",
+   "tokens": [
+    [
+     "门口",
+     "ménkǒu",
+     "cổng"
+    ],
+    [
+     "那张",
+     "nà zhāng",
+     "tấm đó"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "飞来峰",
+     "Fēilái Fēng",
+     "núi Phi Lai"
+    ],
+    [
+     "景区",
+     "jǐngqū",
+     "khu thắng cảnh"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "进",
+     "jìn",
+     "vào"
+    ],
+    [
+     "灵隐寺",
+     "Língyǐn Sì",
+     "chùa Linh Ẩn"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "另外",
+     "lìngwài",
+     "riêng"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "。"
+    ],
+    [
+     "买",
+     "mǎi",
+     "mua"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "票",
+     "piào",
+     "vé"
+    ],
+    [
+     "，"
+    ],
+    [
+     "寺里",
+     "sì li",
+     "trong chùa"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "免费",
+     "miǎnfèi",
+     "miễn phí"
+    ],
+    [
+     "送",
+     "sòng",
+     "tặng"
+    ],
+    [
+     "三支",
+     "sān zhī",
+     "ba nén"
+    ],
+    [
+     "香",
+     "xiāng",
+     "hương"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "越南的寺庙也有人烧香，不过一般不要门票。进去以后有什么要注意的吗？",
+   "py": "Yuènán de sìmiào yě yǒu rén shāoxiāng, búguò yìbān bú yào ménpiào. Jìnqu yǐhòu yǒu shénme yào zhùyì de ma?",
+   "vi": "Chùa ở Việt Nam cũng có người thắp hương, nhưng thường không cần vé vào cửa. Vào trong có gì phải chú ý không?",
+   "tokens": [
+    [
+     "越南",
+     "Yuènán",
+     "Việt Nam"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "寺庙",
+     "sìmiào",
+     "chùa chiền"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "烧香",
+     "shāoxiāng",
+     "thắp hương"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "一般",
+     "yìbān",
+     "thường"
+    ],
+    [
+     "不",
+     "bú",
+     "không"
+    ],
+    [
+     "要",
+     "yào",
+     "cần"
+    ],
+    [
+     "门票",
+     "ménpiào",
+     "vé vào cửa"
+    ],
+    [
+     "。"
+    ],
+    [
+     "进去",
+     "jìnqu",
+     "vào"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "什么",
+     "shénme",
+     "gì"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "注意",
+     "zhùyì",
+     "chú ý"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "吗",
+     "ma",
+     "không"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "有。第一，进殿的时候别踩门槛，要跨过去。第二，殿里面不能拍照。",
+   "py": "Yǒu. Dì yī, jìn diàn de shíhou bié cǎi ménkǎn, yào kuà guoqu. Dì èr, diàn lǐmiàn bù néng pāizhào.",
+   "vi": "Có. Thứ nhất, lúc vào điện đừng giẫm lên ngưỡng cửa, phải bước qua. Thứ hai, bên trong điện không được chụp ảnh.",
+   "tokens": [
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "。"
+    ],
+    [
+     "第一",
+     "dì yī",
+     "thứ nhất"
+    ],
+    [
+     "，"
+    ],
+    [
+     "进",
+     "jìn",
+     "vào"
+    ],
+    [
+     "殿",
+     "diàn",
+     "điện"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "时候",
+     "shíhou",
+     "lúc"
+    ],
+    [
+     "别",
+     "bié",
+     "đừng"
+    ],
+    [
+     "踩",
+     "cǎi",
+     "giẫm"
+    ],
+    [
+     "门槛",
+     "ménkǎn",
+     "ngưỡng cửa"
+    ],
+    [
+     "，"
+    ],
+    [
+     "要",
+     "yào",
+     "phải"
+    ],
+    [
+     "跨",
+     "kuà",
+     "bước"
+    ],
+    [
+     "过去",
+     "guoqu",
+     "qua"
+    ],
+    [
+     "。"
+    ],
+    [
+     "第二",
+     "dì èr",
+     "thứ hai"
+    ],
+    [
+     "，"
+    ],
+    [
+     "殿",
+     "diàn",
+     "điện"
+    ],
+    [
+     "里面",
+     "lǐmiàn",
+     "bên trong"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "能",
+     "néng",
+     "được"
+    ],
+    [
+     "拍照",
+     "pāizhào",
+     "chụp ảnh"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "为什么不能踩门槛？是怕踩坏吗？",
+   "py": "Wèi shénme bù néng cǎi ménkǎn? Shì pà cǎi huài ma?",
+   "vi": "Tại sao không được giẫm lên ngưỡng cửa? Sợ giẫm hỏng à?",
+   "tokens": [
+    [
+     "为什么",
+     "wèi shénme",
+     "tại sao"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "能",
+     "néng",
+     "được"
+    ],
+    [
+     "踩",
+     "cǎi",
+     "giẫm"
+    ],
+    [
+     "门槛",
+     "ménkǎn",
+     "ngưỡng cửa"
+    ],
+    [
+     "？"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "怕",
+     "pà",
+     "sợ"
+    ],
+    [
+     "踩",
+     "cǎi",
+     "giẫm"
+    ],
+    [
+     "坏",
+     "huài",
+     "hỏng"
+    ],
+    [
+     "吗",
+     "ma",
+     "à"
+    ],
+    [
+     "？"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "哈哈，不是。老人说门槛代表寺庙的脸面，踩它是不尊重。还有，用手指指佛像也不礼貌。",
+   "py": "Hāhā, bú shì. Lǎorén shuō ménkǎn dàibiǎo sìmiào de liǎnmiàn, cǎi tā shì bù zūnzhòng. Hái yǒu, yòng shǒuzhǐ zhǐ fóxiàng yě bù lǐmào.",
+   "vi": "Haha, không phải. Người già nói ngưỡng cửa tượng trưng cho thể diện của chùa, giẫm lên là không tôn trọng. Còn nữa, lấy ngón tay chỉ vào tượng Phật cũng không lịch sự.",
+   "tokens": [
+    [
+     "哈哈",
+     "hāhā",
+     "haha"
+    ],
+    [
+     "，"
+    ],
+    [
+     "不是",
+     "bú shì",
+     "không phải"
+    ],
+    [
+     "。"
+    ],
+    [
+     "老人",
+     "lǎorén",
+     "người già"
+    ],
+    [
+     "说",
+     "shuō",
+     "nói"
+    ],
+    [
+     "门槛",
+     "ménkǎn",
+     "ngưỡng cửa"
+    ],
+    [
+     "代表",
+     "dàibiǎo",
+     "tượng trưng"
+    ],
+    [
+     "寺庙",
+     "sìmiào",
+     "chùa"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "脸面",
+     "liǎnmiàn",
+     "thể diện"
+    ],
+    [
+     "，"
+    ],
+    [
+     "踩",
+     "cǎi",
+     "giẫm"
+    ],
+    [
+     "它",
+     "tā",
+     "nó"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "尊重",
+     "zūnzhòng",
+     "tôn trọng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "还有",
+     "hái yǒu",
+     "còn có"
+    ],
+    [
+     "，"
+    ],
+    [
+     "用",
+     "yòng",
+     "dùng"
+    ],
+    [
+     "手指",
+     "shǒuzhǐ",
+     "ngón tay"
+    ],
+    [
+     "指",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "佛像",
+     "fóxiàng",
+     "tượng Phật"
+    ],
+    [
+     "也",
+     "yě",
+     "cũng"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "礼貌",
+     "lǐmào",
+     "lịch sự"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "明白了。那香应该怎么烧？我看有人拜了四个方向。",
+   "py": "Míngbai le. Nà xiāng yīnggāi zěnme shāo? Wǒ kàn yǒu rén bài le sì ge fāngxiàng.",
+   "vi": "Hiểu rồi. Vậy thắp hương nên thế nào? Tôi thấy có người vái cả bốn hướng.",
+   "tokens": [
+    [
+     "明白",
+     "míngbai",
+     "hiểu"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ],
+    [
+     "那",
+     "nà",
+     "vậy"
+    ],
+    [
+     "香",
+     "xiāng",
+     "hương"
+    ],
+    [
+     "应该",
+     "yīnggāi",
+     "nên"
+    ],
+    [
+     "怎么",
+     "zěnme",
+     "thế nào"
+    ],
+    [
+     "烧",
+     "shāo",
+     "thắp"
+    ],
+    [
+     "？"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "看",
+     "kàn",
+     "thấy"
+    ],
+    [
+     "有人",
+     "yǒu rén",
+     "có người"
+    ],
+    [
+     "拜",
+     "bài",
+     "vái"
+    ],
+    [
+     "了",
+     "le",
+     "(trợ từ)"
+    ],
+    [
+     "四个",
+     "sì ge",
+     "bốn"
+    ],
+    [
+     "方向",
+     "fāngxiàng",
+     "hướng"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "每个人的习惯不太一样，心诚最重要。不过记住，只能在外面的香炉烧，殿里不能点火。",
+   "py": "Měi ge rén de xíguàn bú tài yíyàng, xīn chéng zuì zhòngyào. Búguò jìzhu, zhǐ néng zài wàimiàn de xiānglú shāo, diàn li bù néng diǎnhuǒ.",
+   "vi": "Thói quen mỗi người không giống nhau lắm, lòng thành là quan trọng nhất. Nhưng nhớ là chỉ được thắp ở lư hương bên ngoài, trong điện không được đốt lửa.",
+   "tokens": [
+    [
+     "每个人",
+     "měi ge rén",
+     "mỗi người"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "习惯",
+     "xíguàn",
+     "thói quen"
+    ],
+    [
+     "不太",
+     "bú tài",
+     "không mấy"
+    ],
+    [
+     "一样",
+     "yíyàng",
+     "giống nhau"
+    ],
+    [
+     "，"
+    ],
+    [
+     "心",
+     "xīn",
+     "lòng"
+    ],
+    [
+     "诚",
+     "chéng",
+     "thành"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "重要",
+     "zhòngyào",
+     "quan trọng"
+    ],
+    [
+     "。"
+    ],
+    [
+     "不过",
+     "búguò",
+     "nhưng"
+    ],
+    [
+     "记住",
+     "jìzhu",
+     "nhớ"
+    ],
+    [
+     "，"
+    ],
+    [
+     "只",
+     "zhǐ",
+     "chỉ"
+    ],
+    [
+     "能",
+     "néng",
+     "được"
+    ],
+    [
+     "在",
+     "zài",
+     "ở"
+    ],
+    [
+     "外面",
+     "wàimiàn",
+     "bên ngoài"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "香炉",
+     "xiānglú",
+     "lư hương"
+    ],
+    [
+     "烧",
+     "shāo",
+     "thắp"
+    ],
+    [
+     "，"
+    ],
+    [
+     "殿",
+     "diàn",
+     "điện"
+    ],
+    [
+     "里",
+     "li",
+     "trong"
+    ],
+    [
+     "不",
+     "bù",
+     "không"
+    ],
+    [
+     "能",
+     "néng",
+     "được"
+    ],
+    [
+     "点火",
+     "diǎnhuǒ",
+     "đốt lửa"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "A",
+   "zh": "好。出来以后我还想去看看飞来峰上的石像，听说有一千多年了。",
+   "py": "Hǎo. Chūlai yǐhòu wǒ hái xiǎng qù kànkan Fēilái Fēng shang de shíxiàng, tīngshuō yǒu yìqiān duō nián le.",
+   "vi": "Được. Ra ngoài tôi còn muốn xem tượng đá trên núi Phi Lai, nghe nói có hơn một nghìn năm rồi.",
+   "tokens": [
+    [
+     "好",
+     "hǎo",
+     "được"
+    ],
+    [
+     "。"
+    ],
+    [
+     "出来",
+     "chūlai",
+     "ra"
+    ],
+    [
+     "以后",
+     "yǐhòu",
+     "sau"
+    ],
+    [
+     "我",
+     "wǒ",
+     "tôi"
+    ],
+    [
+     "还",
+     "hái",
+     "còn"
+    ],
+    [
+     "想",
+     "xiǎng",
+     "muốn"
+    ],
+    [
+     "去",
+     "qù",
+     "đi"
+    ],
+    [
+     "看看",
+     "kànkan",
+     "xem"
+    ],
+    [
+     "飞来峰",
+     "Fēilái Fēng",
+     "núi Phi Lai"
+    ],
+    [
+     "上",
+     "shang",
+     "trên"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "石像",
+     "shíxiàng",
+     "tượng đá"
+    ],
+    [
+     "，"
+    ],
+    [
+     "听说",
+     "tīngshuō",
+     "nghe nói"
+    ],
+    [
+     "有",
+     "yǒu",
+     "có"
+    ],
+    [
+     "一千多年",
+     "yìqiān duō nián",
+     "hơn một nghìn năm"
+    ],
+    [
+     "了",
+     "le",
+     "rồi"
+    ],
+    [
+     "。"
+    ]
+   ]
+  },
+  {
+   "s": "B",
+   "zh": "对，最有名的是一个大肚子的弥勒佛，笑得特别开心。很多人都跟他合影，外面拍照没关系。",
+   "py": "Duì, zuì yǒumíng de shì yí ge dà dùzi de Mílè Fó, xiào de tèbié kāixīn. Hěn duō rén dōu gēn tā héyǐng, wàimiàn pāizhào méi guānxi.",
+   "vi": "Đúng, nổi tiếng nhất là tượng Phật Di Lặc bụng to, cười rất vui vẻ. Nhiều người chụp ảnh chung với tượng, chụp ảnh bên ngoài thì không sao.",
+   "tokens": [
+    [
+     "对",
+     "duì",
+     "đúng"
+    ],
+    [
+     "，"
+    ],
+    [
+     "最",
+     "zuì",
+     "nhất"
+    ],
+    [
+     "有名",
+     "yǒumíng",
+     "nổi tiếng"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "是",
+     "shì",
+     "là"
+    ],
+    [
+     "一个",
+     "yí ge",
+     "một"
+    ],
+    [
+     "大肚子",
+     "dà dùzi",
+     "bụng to"
+    ],
+    [
+     "的",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "弥勒佛",
+     "Mílè Fó",
+     "Phật Di Lặc"
+    ],
+    [
+     "，"
+    ],
+    [
+     "笑",
+     "xiào",
+     "cười"
+    ],
+    [
+     "得",
+     "de",
+     "(trợ từ)"
+    ],
+    [
+     "特别",
+     "tèbié",
+     "đặc biệt"
+    ],
+    [
+     "开心",
+     "kāixīn",
+     "vui vẻ"
+    ],
+    [
+     "。"
+    ],
+    [
+     "很多",
+     "hěn duō",
+     "nhiều"
+    ],
+    [
+     "人",
+     "rén",
+     "người"
+    ],
+    [
+     "都",
+     "dōu",
+     "đều"
+    ],
+    [
+     "跟",
+     "gēn",
+     "cùng"
+    ],
+    [
+     "他",
+     "tā",
+     "ngài"
+    ],
+    [
+     "合影",
+     "héyǐng",
+     "chụp ảnh chung"
+    ],
+    [
+     "，"
+    ],
+    [
+     "外面",
+     "wàimiàn",
+     "bên ngoài"
+    ],
+    [
+     "拍照",
+     "pāizhào",
+     "chụp ảnh"
+    ],
+    [
+     "没",
+     "méi",
+     "không"
+    ],
+    [
+     "关系",
+     "guānxi",
+     "sao"
+    ],
+    [
+     "。"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Vì sao Minh phải mua thêm một vé?",
+   "choices": [
+    "Vé cũ hết hạn",
+    "Vì mua nhầm vé",
+    "Vé ở cổng là vé khu thắng cảnh, vào chùa mua riêng",
+    "Vì có triển lãm đặc biệt"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Vào điện phải chú ý điều gì?",
+   "choices": [
+    "Phải cởi giày",
+    "Không giẫm lên ngưỡng cửa",
+    "Phải đi cửa giữa",
+    "Phải mặc áo dài"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Theo Lý Na, khi thắp hương điều gì quan trọng nhất?",
+   "choices": [
+    "Vái đủ bốn hướng",
+    "Thắp thật nhiều hương",
+    "Lòng thành",
+    "Thắp trong điện"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Tượng nổi tiếng nhất trên núi Phi Lai là tượng gì?",
+   "choices": [
+    "Tượng Quan Âm",
+    "Tượng Phật Di Lặc bụng to",
+    "Tượng sư tử đá",
+    "Tượng rồng"
+   ],
+   "answer": 1
+  }
+ ],
+ "patterns": [
+  {
+   "zh": "……要另外买",
+   "vi": "… phải mua riêng",
+   "line": 1
+  },
+  {
+   "zh": "第一，……。第二，……",
+   "vi": "Thứ nhất, …. Thứ hai, …",
+   "line": 3
+  },
+  {
+   "zh": "用……指……也不礼貌",
+   "vi": "Lấy … chỉ vào … cũng không lịch sự",
+   "line": 5
+  },
+  {
+   "zh": "……最重要",
+   "vi": "… là quan trọng nhất",
+   "line": 7
+  }
+ ],
+ "retell": {
+  "zh": "李娜带阮明去杭州的{灵隐寺}。进寺里要另外买票，还免费送三支{香}。李娜告诉阮明，进殿的时候别踩{门槛}，殿里不能{拍照}，也不能用手指指佛像。她说烧香心诚最重要。",
+  "vi": "Lý Na dẫn Minh đi chùa Linh Ẩn ở Hàng Châu. Vào chùa phải mua vé riêng, còn được tặng ba nén hương. Lý Na dặn Minh lúc vào điện đừng giẫm lên ngưỡng cửa, trong điện không được chụp ảnh, cũng không được lấy ngón tay chỉ vào tượng Phật. Chị nói thắp hương thì lòng thành là quan trọng nhất."
+ }
+}
