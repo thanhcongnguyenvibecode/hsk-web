@@ -29,6 +29,7 @@ export function renderSettings() {
   $('#cNew').value = String(cfg.newPerDay);
   $('#cGrammarNew').value = String(grammarLimit());
   $('#cDialogueNew').value = String(cfg.dialogueNewPerDay);
+  $('#cPracticeDay').value = String(cfg.practicePerDay ?? 1);
   $('#cRate').value = String(cfg.rate);
   $('#cAutoplay').checked = autoplayExamples();
 }
@@ -69,6 +70,10 @@ export function initSettings(onChange) {
   };
   $('#cDialogueNew').onchange = event => {
     cfg.dialogueNewPerDay = +event.target.value;
+    cfgChanged();
+  };
+  $('#cPracticeDay').onchange = event => {
+    cfg.practicePerDay = +event.target.value;
     cfgChanged();
   };
   $('#cGrammarNew').onchange = event => {

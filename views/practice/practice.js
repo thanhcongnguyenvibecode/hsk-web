@@ -71,13 +71,33 @@ function makeSession(words, levels) {
   return { items: shuffle(items), pos: 0, missed: [], queued: false };
 }
 
+// A finished 10-sentence session counts towards the daily goal (cfg.practicePerDay).
+export function practiceCounts() {
+  const goal = cfg.practicePerDay ?? 1;
+  const done = meta.days[today()]?.ps || 0;
+  return { goal, done, left: Math.max(0, goal - done) };
+}
+
 export function resetPractice() {
   request++;
   session = null;
-  view.innerHTML = '<h2>Luyện câu</h2><button class="btn pri" data-action="start">Bắt đầu 10 câu</button>';
+  view.innerHTML = '<h2>Luyện câu</h2><p class="meta practice-goal"></p><button class="btn pri" data-action="start">Bắt đầu 10 câu</button>';
+  renderGoal();
 }
 
+// The start screen is built before local data loads, so the goal line refreshes whenever the tab is shown.
+function renderGoal() {
+  const line = view.querySelector('.practice-goal');
+  if (!line) return;
+  const { goal, done } = practiceCounts();
+  line.hidden = !goal;
+  line.textContent = `Hôm nay: ${done} / ${goal} bài · mỗi bài 10 câu`;
+}
+
+export const startPractice = () => start();
+
 export function resumePractice() {
+  renderGoal();
   const item = session?.items[session.pos];
   if (item?.type === 'listen' && item.correct == null) playSentence(item.sentence.id);
 }
@@ -108,7 +128,16 @@ function render(advance = false) {
   const { items, pos, missed, queued } = session;
   const item = items[pos];
   if (!item) {
+    if (!session.counted) {
+      session.counted = true;
+      const day = meta.days[today()] || (meta.days[today()] = { r: 0, n: 0, ok: 0 });
+      day.ps = (day.ps || 0) + 1;
+      meta.t = Date.now();
+      markDirty('meta');
+    }
+    const { goal, done } = practiceCounts();
     view.innerHTML = `<h2>Kết quả</h2><p>Đúng ${items.length - missed.length}/${items.length} câu.</p>
+      ${goal ? `<p class="meta">Hôm nay: ${done} / ${goal} bài${done >= goal ? ' · đã đạt mục tiêu' : ''}</p>` : ''}
       ${missed.length ? `<h3>Các câu trả lời sai</h3><div class="sentence-examples">${missed.map(({ sentence, word }) =>
         `<div class="sentence-example">${sentenceDetails(sentence, word)}${audioButtons(sentence.id)}</div>`).join('')}</div>` : ''}
       <div class="actions">

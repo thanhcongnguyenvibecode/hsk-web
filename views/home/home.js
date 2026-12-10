@@ -6,6 +6,7 @@ import { counts, streak, today, savedWord } from '../../js/srs.js';
 import { loadGrammarIndex, grammarDue, grammarNew, grammarState } from '../../js/grammar.js';
 import { renderStats } from '../learn/learn.js';
 import { dialogueCounts } from '../dialogue/dialogue.js';
+import { practiceCounts } from '../practice/practice.js';
 
 const view = $('#v-home');
 const DAY_MS = 86400000;
@@ -166,10 +167,11 @@ export function renderHome() {
   const wordDue = words.due - bookDue;
   const grammar = grammarCounts();
   const dialogue = dialogueCounts();
+  const practice = practiceCounts();
 
   const wordWork = wordDue + words.newLeft;
   const grammarWork = grammar.due + (grammar.fresh ?? 0);
-  const todayWork = wordWork + bookDue + grammarWork + dialogue.due + dialogue.newLeft;
+  const todayWork = wordWork + bookDue + grammarWork + dialogue.due + dialogue.newLeft + practice.left;
   const allDone = todayWork === 0 && grammar.fresh !== null;
   const bookSize = Object.values(X.words).filter(word => !word.del).length;
 
@@ -182,7 +184,8 @@ export function renderHome() {
     [dialogue.due, 'dialogue-review', `Ôn ${dialogue.due} mẫu câu`],
     [words.newLeft, 'learn', `Học ${words.newLeft} từ mới`],
     [grammar.fresh, 'grammar-review', `Học ${grammar.fresh} điểm ngữ pháp`],
-    [dialogue.newLeft, 'dialogue-new', `Học ${dialogue.newLeft} bài hội thoại`]
+    [dialogue.newLeft, 'dialogue-new', `Học ${dialogue.newLeft} bài hội thoại`],
+    [practice.left, 'practice-start', `Luyện ${practice.left} bài câu`]
   ].find(([work]) => work > 0) || [0, 'practice', 'Luyện 10 câu'];
   $('#home-today-go').dataset.go = go;
   $('#home-today-go').textContent = label;
@@ -208,7 +211,9 @@ export function renderHome() {
         ...(dialogue.due > 0 || dialogue.goal > 0 ? [dialogueProgress] : [])]
     },
     {
-      icon: '听', name: 'Luyện câu', go: 'practice', main: `${meta.days[d]?.p || 0} câu hôm nay`
+      icon: '听', name: 'Luyện câu', go: practice.left > 0 ? 'practice-start' : 'practice', hot: practice.left > 0,
+      main: practice.left > 0 ? `${practice.left} bài cần luyện` : practice.goal > 0 ? 'Xong hôm nay' : `${meta.days[d]?.p || 0} câu hôm nay`,
+      secondary: practice.goal > 0 ? [`${meta.days[d]?.p || 0} câu hôm nay`] : []
     },
     {
       icon: '本', name: 'Sổ từ', go: 'wordbook', hot: bookDue > 0,

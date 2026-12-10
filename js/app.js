@@ -6,7 +6,7 @@ import { loadLocal } from './store.js';
 import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js';
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
-import { resetPractice, resumePractice } from '../views/practice/practice.js';
+import { resetPractice, resumePractice, startPractice } from '../views/practice/practice.js';
 import { refreshDialogue, resumeDialogue, startDialogueReview, startNextDialogue, stopDialogue } from '../views/dialogue/dialogue.js';
 import { initGrammar, refreshGrammar, resetGrammar } from '../views/grammar/grammar.js';
 import { closeWord } from './word-popover.js';
@@ -77,6 +77,9 @@ initHome(target => {
   } else if (target === 'dialogue-new') {
     showTab('dialogue');
     startNextDialogue();
+  } else if (target === 'practice-start') {
+    showTab('practice');
+    startPractice();
   } else if (target === 'grammar-review') {
     showTab('grammar');
     $('#grammar-start').click();

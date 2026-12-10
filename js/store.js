@@ -9,6 +9,7 @@ const defaults = () => ({
   levels: [1, 2, 3, 4],
   newPerDay: 15,
   dialogueNewPerDay: 1,
+  practicePerDay: 1,
   modes: { see: true, write: true, listen: true, mean: true },
   rate: 0.9
 });
@@ -210,9 +211,10 @@ export function mergeMeta(remote) {
   }
   for (const [day, value] of Object.entries(remote.meta?.days || {})) {
     const local = meta.days[day];
-    const practice = Math.max(local?.p || 0, value.p || 0);
+    // Practice counters (p: sentences, ps: finished sessions) only grow, so keep the larger on each side.
+    const practice = ['p', 'ps'].map(key => [key, Math.max(local?.[key] || 0, value[key] || 0)]);
     if (!local || dayTotal(value) > dayTotal(local)) meta.days[day] = { ...value };
-    if (practice) meta.days[day].p = practice;
+    for (const [key, n] of practice) if (n) meta.days[day][key] = n;
   }
   return cfgChanged;
 }
@@ -221,6 +223,6 @@ export function hasNewerMeta(remote) {
   if ((meta.t || 0) > (remote?.t || 0)) return true;
   return Object.entries(meta.days).some(([day, value]) => {
     const other = remote?.meta?.days?.[day];
-    return !other || dayTotal(value) > dayTotal(other) || (value.p || 0) > (other.p || 0);
+    return !other || dayTotal(value) > dayTotal(other) || (value.p || 0) > (other.p || 0) || (value.ps || 0) > (other.ps || 0);
   });
 }
