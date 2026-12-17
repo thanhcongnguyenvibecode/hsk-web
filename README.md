@@ -17,12 +17,6 @@ Mở thư mục dự án trong terminal và chạy một trong hai lệnh sau.
 
 Mở [ứng dụng trên localhost](http://localhost:5173/). Ứng dụng dùng HTML, CSS và JavaScript thuần, chạy trực tiếp qua HTTP hoặc HTTPS. Trong mục **Cài đặt**, dùng **Cài vào màn hình chính** để mở ứng dụng như một PWA. Khi mất mạng, vẫn có thể dùng các cấp đã tải trên thiết bị đó.
 
-Để tạo lại dữ liệu theo cấp từ một tệp gốc, chạy lệnh sau. Công cụ giữ nguyên nội dung và thứ tự các từ trong từng cấp.
-
-    node tools/split-words.mjs đường-dẫn-tới/words.json
-
-Tệp gốc nằm trong lịch sử Git tại đường dẫn cũ `_from-artifact/words.json`.
-
 Chạy `node tools/build-sentences.mjs` để tạo lại dữ liệu câu từ `tools/.cache/sentences-v1.2.2.json` và các bản dịch trong `data/sentences/vi-src/`. Khi cập nhật dữ liệu từ hoặc câu đã phát hành, tăng `DATA_VERSION` trong [js/cache.js](js/cache.js).
 
 Chạy `node tools/build-grammar.mjs` để đối chiếu dữ liệu ngữ pháp, chỉ mục và dữ liệu bài tập với các tệp nguồn trong `tools/.cache/`. Thêm `--sample` để in sáu điểm ngẫu nhiên. Tăng `DATA_VERSION` khi phát hành dữ liệu ngữ pháp mới.
