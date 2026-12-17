@@ -57,6 +57,14 @@ export async function moveDroppedWords() {
     X.words[word] = { del: true, ts: Math.max(Date.now(), saved.ts + 1) };
     keys.add('X');
   }
+  // Words saved to the book under HSK 2.0 that HSK 3.0 now lists (鸟巢): one card per word, kept in the HSK level.
+  // Grading always writes the level card, so a book copy would otherwise stay due forever.
+  for (const [word, saved] of Object.entries(X.words)) {
+    if (saved.del || !levelOf(word)) continue;
+    adopt(word, X.cards[word]);
+    X.words[word] = { del: true, ts: Math.max(Date.now(), (saved.ts || 0) + 1) };
+    keys.add('X');
+  }
   if (keys.size) markDirty(...keys);
   return keys.size > 0;
 }
@@ -165,13 +173,15 @@ export function buildSession(words, extraNew) {
 }
 
 export const wordCard = ({ w, l }) => l ? S[w] : X.cards[w];
+// A word that now has an HSK level is studied through its level card, never as a book word
+// (moveDroppedWords folds old book copies into the level card).
 export function savedWord(word) {
   const saved = X.words[word];
-  return saved?.del ? undefined : saved;
+  return saved?.del || levelOf(word) ? undefined : saved;
 }
 
 export function savedWords() {
-  return Object.entries(X.words).filter(([, word]) => !word.del)
+  return Object.entries(X.words).filter(([w, word]) => !word.del && !levelOf(w))
     .map(([w, { p, v, src }]) => ({ w, p, v, src }));
 }
 
