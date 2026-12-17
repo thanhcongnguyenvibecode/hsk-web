@@ -23,7 +23,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
 - **Web tĩnh:** HTML, CSS và JavaScript (ES modules) viết tay, không cần bước build. Đưa thẳng lên GitHub Pages.
 - **Cài như app (PWA):** có manifest và service worker để thêm vào màn hình điện thoại và dùng được khi không có mạng.
 - **Dữ liệu tĩnh, chia theo cấp:**
-  - Từ vựng: `data/hsk3/1.json` … `7.json` (HSK 3.0, cấp 7 là 7–9); `data/hsk2/` chỉ còn làm nguồn dữ liệu.
+  - Từ vựng: `data/hsk3/1.json` … `7.json` (HSK 3.0, cấp 7 là 7–9); danh sách HSK 2.0 đã xoá (v52).
   - Câu ví dụ, điểm ngữ pháp, bài hội thoại: mỗi loại một file theo cấp hoặc theo chủ đề.
   - App chỉ tải phần đang dùng.
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase. Đăng nhập bằng Google (Firebase Auth), dữ liệu nằm trong Firestore tại `users/{uid}/...`. Quy tắc bảo mật: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
@@ -78,7 +78,7 @@ Cần xem lại trước khi mở web cho người khác dùng.
 | Nguồn | Dùng cho | Giấy phép |
 |---|---|---|
 | complete-hsk-vocabulary | Danh sách từ | MIT |
-| [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT) | Nghĩa tiếng Việt trong danh sách từ và cho từ ngoài HSK 2.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT) | Nghĩa tiếng Việt trong danh sách từ và cho từ ngoài HSK 3.0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [hsk-sentences-audio](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2) | Câu ví dụ, âm thanh và bản dịch tiếng Việt phái sinh | CC BY-SA 4.0 |
 | [ivankra/hsk30](https://github.com/ivankra/hsk30) | Pinyin, từ loại, cấp HSK 3.0 trong ghi chép giáo trình | MIT |
 | 新HSK教程 1–4B (FLTRP) | Chỉ ghi chép tóm tắt để định hướng nội dung; không dùng câu chữ, ảnh, audio | Có bản quyền |

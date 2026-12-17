@@ -52,14 +52,14 @@ export async function renderDict() {
   $('#fl').hidden = $('#fs').hidden = bookActive;
   if (bookActive) return renderBook(saved, entered, query);
 
-  if (!levels.every(level => hasLevel(level, cfg.program))) {
+  if (!levels.every(level => hasLevel(level))) {
     $('#dcount').textContent = 'Đang tải danh sách từ…';
     $('#dbody').replaceChildren();
   }
 
   let words;
   try {
-    words = await loadLevels(levels, cfg.program);
+    words = await loadLevels(levels);
   } catch {
     if (current === request) {
       $('#dcount').textContent = 'Không tải được danh sách từ. Thử tải lại trang.';

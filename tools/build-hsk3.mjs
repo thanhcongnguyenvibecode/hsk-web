@@ -2,7 +2,9 @@
 // ordered by frequency; js/word-levels.js (hanzi per level, loaded before any data); and data/hsk3/dropped.json,
 // the HSK 2.0 words that HSK 3.0 left out ([hanzi, pinyin, Vietnamese, Hán Việt]), so their progress can move to the word book.
 // Needs tools/.cache/hsk30.csv (ivankra/hsk30, MIT), complete-hsk.json (drkameleon/complete-hsk-vocabulary, MIT)
-// and CVDICT.u8 (CC BY-SA 4.0). Meanings and Hán Việt of words already in data/hsk2 are kept.
+// and CVDICT.u8 (CC BY-SA 4.0). Pinyin, meaning, Hán Việt and order from the previous build (data/hsk3 and dropped.json)
+// are kept, so a rebuild only fills in new words. The first build (2026-12-17) took these from the HSK 2.0 lists
+// in data/hsk2/, since removed (still in git history).
 // Usage: node tools/build-hsk3.mjs
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
@@ -49,11 +51,17 @@ for (const row of csv) {
   });
 }
 
-// --- Old HSK 2.0 data: reuse pinyin, meaning and Hán Việt, and learn per-character Hán Việt readings.
+// --- Previous build: reuse pinyin, meaning, Hán Việt and position, and learn per-character Hán Việt readings.
+const PLACEHOLDER = '(chưa có nghĩa tiếng Việt)';
 const old = new Map();
-for (let level = 1; level <= 6; level++) {
-  for (const [w, p, , v, h] of await json(`data/hsk2/${level}.json`)) old.set(w, { p, v, h });
+const order = new Map();
+for (let level = 1; level <= 7; level++) {
+  (await json(`data/hsk3/${level}.json`)).forEach(([w, p, , v, h], i) => {
+    old.set(w, { p, v: v === PLACEHOLDER ? null : v, h });
+    order.set(w, level * 1e5 + i);
+  });
 }
+for (const [w, p, v, h] of await json('data/hsk3/dropped.json')) if (!old.has(w)) old.set(w, { p, v, h });
 const charVotes = new Map();
 for (const [w, { h }] of old) {
   const chars = [...w], parts = (h || '').trim().split(/\s+/);
@@ -118,21 +126,21 @@ for (const [w, level] of levelOf) {
   const entry = complete.get(w);
   const listed = listedPinyin.get(w);
   const p = before?.p ?? entry?.forms?.[0]?.transcriptions?.pinyin?.toLowerCase() ?? listed.replace(/r5/g, 'r');
-  const v = before?.v ?? cvdict(w, p) ?? extra.meanings[w] ?? course.get(w) ?? null;
+  const v = before?.v || (cvdict(w, p) ?? extra.meanings[w] ?? course.get(w) ?? null);
   const chars = [...w];
   const h = before?.h || (chars.every(c => charHv.has(c)) ? chars.map(c => charHv.get(c)).join(' ') : '');
   if (!v) missing.meaning.push(w);
   if (!h) missing.hanviet.push(w);
-  levels[level - 1].push({ row: [w, p, level, v ?? '(chưa có nghĩa tiếng Việt)', h], rank: entry?.frequency ?? Infinity, old: before ? 0 : 1 });
+  levels[level - 1].push({ row: [w, p, level, v ?? PLACEHOLDER, h], rank: entry?.frequency ?? Infinity, at: order.get(w) ?? 1e9, old: before ? 0 : 1 });
 }
 
 await mkdir(new URL('data/hsk3/', root), { recursive: true });
 const hanziByLevel = [];
 for (let i = 0; i < 7; i++) {
-  const rows = levels[i].sort((a, b) => a.rank - b.rank || a.old - b.old).map(item => item.row);
+  const rows = levels[i].sort((a, b) => a.rank - b.rank || a.at - b.at).map(item => item.row);
   hanziByLevel.push(rows.map(([w]) => w));
   await writeFile(new URL(`data/hsk3/${i + 1}.json`, root), JSON.stringify(rows) + '\n');
-  console.log(`HSK ${i < 6 ? i + 1 : '7–9'}: ${rows.length} từ, ${levels[i].filter(item => !item.old).length} có sẵn từ HSK 2.0`);
+  console.log(`HSK ${i < 6 ? i + 1 : '7–9'}: ${rows.length} từ, ${levels[i].filter(item => !item.old).length} có sẵn từ lần tạo trước`);
 }
 await writeFile(new URL('js/word-levels.js', root),
   '// Tạo bằng tools/build-hsk3.mjs: chữ Hán của từng cấp HSK 3.0 (phần tử 7 là cấp 7–9).\nexport const hanziByLevel = [\n'

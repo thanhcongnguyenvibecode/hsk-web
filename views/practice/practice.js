@@ -129,13 +129,13 @@ export function resumePractice() {
 
 async function start() {
   const current = ++request;
-  const { levels, program } = cfg;
+  const { levels } = cfg;
   session = null;
   stopAudio();
   view.textContent = 'Đang tải câu luyện tập…';
   try {
     const [words, datasets] = await Promise.all([
-      loadLevels(levels, program), Promise.all(levels.map(loadSentences))
+      loadLevels(levels), Promise.all(levels.map(loadSentences))
     ]);
     if (current !== request) return;
     session = makeSession(words, new Map(levels.map((level, i) => [level, datasets[i]])));

@@ -1,10 +1,10 @@
 # Easy Hanyu
 
-Ứng dụng tiếng Việt để ôn 4.991 từ HSK 2.0 theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn và từ điển. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
+Ứng dụng tiếng Việt để ôn 10.950 từ HSK 3.0 (cấp 1–9) theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn và từ điển. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
 
 Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc độ. Mục **Luyện câu** có các bài nghe chọn nghĩa, sắp xếp câu và điền từ. Âm thanh đã phát có thể dùng lại khi mất mạng nếu còn trong bộ nhớ đệm.
 
-Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 2.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn được đồng bộ khi đăng nhập Google.
+Chạm vào một từ trong câu đã hiện đầy đủ để xem nghĩa, nghe cách đọc và đưa từ vào lượt ôn. Từ ngoài danh sách HSK 3.0 xuất hiện trong **Sổ từ của tôi** ở mục **Từ điển**. Sổ từ và lịch ôn được đồng bộ khi đăng nhập Google.
 
 Mục **Ngữ pháp** có các điểm HSK 3.0 cấp 1–6 với giải thích tiếng Việt, câu ví dụ và ba dạng bài ôn. Mỗi cấp được tải khi cần. Có thể đánh dấu nhanh những điểm còn nhớ và đặt số điểm mới mỗi ngày trong **Cài đặt**. Hạn mức và số điểm mới đã ôn trong ngày lưu theo tài khoản trên thiết bị, còn lịch ôn ngữ pháp được đồng bộ qua tài khoản Google.
 
@@ -17,7 +17,7 @@ Mở thư mục dự án trong terminal và chạy một trong hai lệnh sau.
 
 Mở [ứng dụng trên localhost](http://localhost:5173/). Ứng dụng dùng HTML, CSS và JavaScript thuần, chạy trực tiếp qua HTTP hoặc HTTPS. Trong mục **Cài đặt**, dùng **Cài vào màn hình chính** để mở ứng dụng như một PWA. Khi mất mạng, vẫn có thể dùng các cấp đã tải trên thiết bị đó.
 
-Chạy `node tools/build-hsk3.mjs` để tạo danh sách từ HSK 3.0 (`data/hsk3/`, `js/word-levels.js`) từ `tools/.cache/hsk30.csv`, `tools/.cache/complete-hsk.json`, `tools/.cache/CVDICT.u8`, dữ liệu cũ trong `data/hsk2/` và `tools/hsk3-extra.json`.
+Chạy `node tools/build-hsk3.mjs` để tạo danh sách từ HSK 3.0 (`data/hsk3/`, `js/word-levels.js`) từ `tools/.cache/hsk30.csv`, `tools/.cache/complete-hsk.json`, `tools/.cache/CVDICT.u8`, lần tạo trước (`data/hsk3/`, giữ nguyên nghĩa đã có) và `tools/hsk3-extra.json`.
 
 Chạy `node tools/build-sentences.mjs` để tạo lại dữ liệu câu từ `tools/.cache/sentences-v1.2.2.json` và các bản dịch trong `data/sentences/vi-src/`. Khi cập nhật dữ liệu từ hoặc câu đã phát hành, tăng `DATA_VERSION` trong [js/cache.js](js/cache.js).
 

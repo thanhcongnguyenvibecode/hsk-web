@@ -14,7 +14,6 @@ hanziByLevel.forEach((words, i) => {
 
 export const levelOf = word => index.get(word);
 export const levelSize = level => hanziByLevel[level - 1].length;
-// The program argument is kept for callers that still pass cfg.program; only HSK 3.0 data is published.
 export const loadedLevel = level => loaded.get(PROGRAM + '/' + level);
 export const hasLevel = level => loaded.has(PROGRAM + '/' + level);
 export const strip = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/đ/g, 'd');

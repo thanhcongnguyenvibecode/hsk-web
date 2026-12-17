@@ -4,7 +4,6 @@ const LOCAL_KEY = 'hsk-srs-v1';
 const ACCOUNT_KEY = LOCAL_KEY + ':account';
 
 const defaults = () => ({
-  program: 'hsk3',
   theme: readTheme(),
   levels: [1, 2, 3, 4],
   newPerDay: 15,
