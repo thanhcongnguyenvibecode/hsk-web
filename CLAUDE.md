@@ -23,6 +23,10 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
 ## Cách làm việc với chủ repo
 - **Ngôn ngữ:** trả lời bằng **tiếng Việt**. Mọi chữ trên giao diện đều là tiếng Việt.
 - **Kiểm tra trước:** sửa xong phải xem thử trên trình duyệt (bản localhost). Lưu bằng commit, rồi **hỏi trước khi deploy**, tức là trước khi `git push`. Khi chủ repo nói "deploy" thì push, đợi web thật cập nhật và kiểm tra lại trên https://easyhanyu.io.vn.
+- **Luôn cập nhật tài liệu, không đợi nhắc:** sau mỗi lần sửa code, deploy, hoặc khi chốt một kế hoạch hay phát hiện việc còn tồn, cập nhật trong cùng commit (hoặc commit ngay sau):
+  - CLAUDE.md: `CACHE_NAME`/`DATA_VERSION`, mục "Trạng thái hiện tại" (ghi ngày và bản deploy), mục "Việc còn tồn".
+  - PLAN.md: trạng thái của giai đoạn liên quan.
+  - `docs/briefs/<tên>.result.md` nếu việc đó có brief.
 - **Đăng nhập và tài khoản:** chủ repo tự đăng nhập Google, GitHub và Firebase. Claude không nhập mật khẩu, thông tin thanh toán hay giấy tờ cá nhân.
 - **Quy trình Claude + Codex (mặc định từ 2026-12-05):**
   - Claude điều phối: rà soát yêu cầu, chia việc, viết brief vào `docs/briefs/<tên>.md`, rồi duyệt kết quả. Claude là người kiểm tra chính (localhost, khung Mobile 375×812, thêm máy tính nếu cần).
@@ -68,7 +72,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v48`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v49`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'5'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -114,9 +118,10 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
-## Trạng thái hiện tại (cập nhật 2026-12-10)
+## Trạng thái hiện tại (cập nhật 2026-12-17)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
+  - **Luyện câu xoay vòng (2026-12-17, đã deploy ở v49):** trước đây mỗi lượt luôn lấy 10 từ có ease thấp nhất và không ghi lại gì, nên lặp mãi khoảng 20 câu. Giờ mỗi câu trả lời được ghi `meta.seen[<id câu>] = thời điểm` (đồng bộ cùng `meta`; gộp hai máy lấy thời điểm mới hơn; `pruneMeta` bỏ mục quá 120 ngày). Một lượt (`makeSession` trong `views/practice/practice.js`): tối đa 3 từ khó (`WEAK_SLOTS`, chọn ngẫu nhiên trong 15 từ yếu nhất: ease thấp hoặc vừa quên trong 14 ngày), rồi các từ đã học có câu chưa gặp/lâu chưa gặp nhất; bỏ qua 30 câu gần nhất (`RECENT`) khi còn câu khác; hết mới lấy câu gần đây hoặc từ chưa học. Kho câu: 6.678 câu (HSK 1–4: 2.020); HSK 4/5/6 có 4/29/335 từ không có câu ví dụ nên không vào Luyện câu.
   - **Ngữ pháp HSK 5–6 (2026-12-10, đã deploy ở v45):** đủ 413 điểm của GF0025-2021 (cấp 5: 71, cấp 6: 66; cấp 6 không có id `6-47` trong nguồn). Claude tự soạn, không qua Codex. Nguồn cấp 5–6 không có `grammar_tags`/`pattern`, nên câu có âm thanh (`sid`) được chọn tay; `tools/build-grammar.mjs` bỏ kiểm tra tag cho cấp ≥ 5. Đáp án nhiễu của bài điền từ: thêm nhóm trong `markerGroups` (`js/grammar.js`). Ghi chép: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
     - **Cần rà soát lại (chưa làm):** nội dung cấp 5–6 chưa ai đọc lại. Ưu tiên các điểm khó giải thích gọn: 5-32 (tân ngữ là người làm hành động, câu tồn hiện), 5-70 (đại từ nhắc lại trong đoạn văn), 5-71 (lược bỏ thành phần), 6-38 (tân ngữ chỉ nơi chốn), 6-54 (câu ghép hai tầng). Sau đó đọc lướt phần còn lại, nhất là các mẫu khẩu ngữ (5-58..5-69, 6-56..6-67) và đáp án nhiễu của bài điền từ.
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
@@ -125,7 +130,6 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Cài đặt (2026-12-10, đã deploy ở v48): các thẻ "Giao diện và âm thanh" (các ô chọn dùng menu kính tự vẽ trong settings.js vì menu gốc của hệ điều hành không theo theme; `<select>` ẩn vẫn giữ giá trị và sự kiện change), "Mục tiêu mỗi ngày" (từ mới, ngữ pháp, hội thoại, luyện câu; mỗi mục một hàng), "Học từ", cài app; "Nguồn dữ liệu và giấy phép" là `<details>` thu gọn (vẫn đủ nội dung theo CC BY-SA). Đã bỏ sao lưu/nhập tay vì đã có đồng bộ Google. `tools/check-themes.mjs` vẫn dùng radio cũ và view `khoi-phuc` đã bỏ, cần sửa nếu chạy lại.
   - Tách view, liquid glass, 5 theme, viên kính trượt trên thanh tab. Hiệu ứng khúc xạ (`js/glass.js`) chỉ còn ở header và thanh tab, vì trên thẻ Tổng quan nó in bóng chữ phía trên.
   - Tên miền riêng.
-- **Chưa thử:** trên điện thoại thật, gồm thanh tab dưới đáy, hiệu ứng viên kính và đăng nhập kiểu chuyển trang.
 - **Đã bỏ (2026-12-05):** tính năng "Đánh dấu từ/điểm đã biết" (view `restore`, chế độ đánh dấu nhanh ở Ngữ pháp). Chủ repo không cần. `restoreCards` trong `srs.js` vẫn giữ vì Luyện câu dùng.
 - **Tối ưu trước Phase 4 (2026-12-07, brief UI-11..13):**
   - Tổng quan: mỗi thẻ một số chính (việc cần làm ngay) + dòng phụ; ô số đổi màu theo theme (`--stat-*` trong tokens.css, `.hot` chỉ khi có việc đến hạn).
@@ -133,7 +137,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Luyện câu: đáp án nhiễu trong `views/practice/distractors.js`; số đáp án "gần" theo cấp người học (≤HSK2: 1, HSK3: 2, ≥HSK4: 3).
   - Âm thanh có nguồn dự phòng (xem mục Công nghệ).
 - **Kết nối My Island (2026-12-07):** app đảo của chủ repo (Rust + WebView2, repo MyTask `windows/island`, nhánh `feature/my-island`). Easy Hanyu là một trang trên đảo (viên `学 N từ cần ôn`, trang "Ôn tiếng Trung", `Ctrl + Alt + H`); bấm Ôn ngay mới mở bảng WebView chứa `island.html` (nền đen theo đảo qua `[data-host=island]` trong tokens.css). Đăng nhập qua `island-auth.html` trên trình duyệt, token về đảo qua 127.0.0.1. Cài đặt đảo là cửa sổ Rust (bấm icon khay), không còn menu chuột phải, cài lần đầu không bắt đăng nhập. Chi tiết: [docs/island-integration.md](docs/island-integration.md).
-- **Phase 4 (hội thoại), phần chính đã xong và đã deploy (web thật `hsk-web-v40`, kiểm tra 2026-12-10):**
+- **Phase 4 (hội thoại), phần chính đã xong và đã deploy:**
   - Chủ repo đã có bộ giáo trình 新HSK教程 1, 2, 3, 4A, 4B (HSK 3.0, FLTRP). PDF và chữ OCR để ngoài repo vì có bản quyền (máy nhà: `D:\Claude Workspace\Content\Tài liệu HSK\`); sách bài tập và audio ở baulchino.com/new-hsk-books-2026 (trang cá nhân, không phải NXB).
   - Đã đọc hết và ghi chép: [docs/hsk30-course/](docs/hsk30-course/README.md) có tóm tắt từng quyển và `vocab-hsk30-course.json` (1.726 từ, pinyin, nghĩa Việt). Chốt hướng: theo khung giáo trình (chủ đề, từ, ngữ pháp từng bài) nhưng **tự soạn lời thoại và nhân vật**, âm thanh `edge-tts`; không đưa câu chữ/audio của sách vào repo.
   - **P4-2 (2026-12-08):** tab Hội thoại (`#hoi-thoai`), Từ điển là nút kính lúp trên header.
@@ -143,8 +147,14 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **P4-7 (2026-12-10, đã deploy ở v43):** chủ đề "Du lịch và danh thắng", 9 bài HSK 3–5 do Claude soạn, đặt ở địa danh thật: Cố Cung, trà Long Tỉnh ở Tây Hồ, Bến Thượng Hải, lên kế hoạch đi Tây An, Trường Thành Bát Đạt Lĩnh, Binh mã dũng, chùa Linh Ẩn, phố Hồi Dân, mất hộ chiếu. Tổng **109 bài** (HSK 1: 15, 2: 15, 3: 34, 4: 41, 5: 4). Kết quả: [p4-7-du-lich.result.md](docs/briefs/p4-7-du-lich.result.md).
   - **Mục tiêu luyện câu mỗi ngày (2026-12-10, đã deploy ở v48):** `cfg.practicePerDay` (mặc định 1, chọn 0–5 trong Cài đặt). Một bài là một lượt 10 câu làm hết; số bài xong trong ngày lưu ở `meta.days[d].ps` (đồng bộ cùng `meta`, gộp giữa hai máy lấy số lớn hơn như `p`). Tổng quan tính bài còn lại vào "Hôm nay: N việc", hàng Luyện câu nổi bật khi chưa đạt, bấm vào bắt đầu luôn (`practice-start`); tab Luyện câu hiện "Hôm nay: x / y bài".
   - **Mục tiêu hội thoại mỗi ngày (2026-12-10, đã deploy ở v43):** `cfg.dialogueNewPerDay` (mặc định 1, chọn 0–5 trong Cài đặt, 0 là tắt, đồng bộ cùng `cfg`). Một bài tính khi xong cả 4 bước; đếm theo `ts` của bài có `step 4` rơi vào hôm nay (bài đã xong không cập nhật `ts` nữa khi học lại). Tổng quan thêm "N bài mới" vào hàng Hội thoại và nút bắt đầu; bấm vào mở thẳng bài tiếp theo (bài đang dở, rồi bài chưa học đầu tiên ở cấp thấp nhất). Tab Hội thoại hiện "Hôm nay: x / y bài mới".
-  - **Việc tiếp theo có thể làm:** thêm bài HSK 5 (hiện mới 4 bài), đưa câu kể lại thành bài nghe chép.
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
+- **Việc còn tồn (rà 2026-12-17; làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
+  - **Rà ngữ pháp HSK 5–6:** chưa ai đọc lại (chi tiết ở mục Ngữ pháp HSK 5–6 phía trên).
+  - **Script kiểm tra lỗi thời:** `tools/check-themes.mjs` vẫn chọn theme bằng radio (Cài đặt giờ là menu kính); `tools/check-liquid-glass.mjs` và `tools/check-split-views.mjs` vẫn mở view `khoi-phuc` đã bỏ.
+  - **Chưa thử trên điện thoại thật:** thanh tab dưới đáy, hiệu ứng viên kính, đăng nhập kiểu chuyển trang, bàn phím ảo, cảm ứng và câu dài ở Luyện câu, Safari/WebKit.
+  - **Hội thoại:** thêm bài HSK 5 (hiện 4 bài); đưa câu kể lại thành bài nghe chép.
+  - **Từ thiếu câu ví dụ:** HSK 4/5/6 có 4/29/335 từ, chỉ cần khi bật cấp 5–6.
+  - **Giáo trình:** chưa đối chiếu số track trong sách với tên tệp audio trên baulchino.com.
 - **Tạm gác:**
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) (ngữ pháp cấp 5–6 đã xong); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
   - Nút "Cập nhật hồ sơ" trong menu tài khoản, hiện đang gắn nhãn "Sắp có".

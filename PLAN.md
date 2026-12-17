@@ -46,8 +46,11 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
    - Các tình huống: ga tàu, sân bay, khách sạn, mua sắm, nhà hàng, đi khám bệnh, trả hàng hay khiếu nại, xã giao.
    - Có chế độ nghe hiểu, nghe rồi nhắc lại (shadowing), và học thuộc các mẫu câu.
    - Nội dung bám khung giáo trình 新HSK教程 1–4B ([ghi chép](docs/hsk30-course/README.md)), lời thoại tự soạn. Bản thử: [P4-2](docs/briefs/p4-2-hoi-thoai-ban-thu.md).
-   - **Trạng thái (2026-12-10):** đã deploy 86 bài (18 bài theo 6 chủ đề đời sống + 68 bài theo từng bài giáo trình Q1–Q4B), có 4 bước Nghe hiểu → Lời thoại → Nhắc lại → Kể lại, mẫu câu vào SRS. Còn lại: chủ đề sân bay/ngân hàng/công sở, trả hàng–khiếu nại, cấp HSK 5, nghe chép từ câu kể lại.
+   - **Trạng thái (2026-12-17):** đã deploy 109 bài: 18 bài theo 6 chủ đề đời sống, 68 bài theo từng bài giáo trình Q1–Q4B, 14 bài sân bay/ngân hàng/công sở/dịch vụ–khiếu nại, 9 bài du lịch và danh thắng (HSK 1: 15, 2: 15, 3: 34, 4: 41, 5: 4). Mỗi bài có 4 bước Nghe hiểu → Lời thoại → Nhắc lại → Kể lại, mẫu câu vào SRS, có mục tiêu số bài mới mỗi ngày. Còn lại: thêm bài HSK 5, nghe chép từ câu kể lại.
 5. **Thi thử HSK 3.0** có bấm giờ, chấm điểm, cùng danh sách từ 9 cấp.
+   - **Trạng thái (2026-12-17):** tạm gác vì không có đề mẫu dùng hợp pháp được. Đã xong: ngữ pháp cấp 5–6 (đủ 413 điểm, đang chờ rà lại nội dung). Còn lại: 5a danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi".
+
+**Trạng thái các giai đoạn 1–3 (2026-12-17):** đã xong và đã deploy. Giai đoạn 1 đã bỏ chế độ "khôi phục nhanh" (2026-12-05) vì không cần. Giai đoạn 2: Luyện câu có mục tiêu mỗi ngày và xoay vòng câu theo lịch sử luyện (v49). Giai đoạn 3: đủ 413 điểm ngữ pháp cấp 1–6.
 
 ## Phân công
 - **Codex:** viết code cho từng phần, theo brief riêng của phần đó.
