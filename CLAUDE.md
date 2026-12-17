@@ -125,6 +125,13 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
+## Bàn giao cho phiên sau (cập nhật 2026-12-17)
+- **Bản đang chạy:** `hsk-web-v59`, `DATA_VERSION` `'12'`, nhánh `main` đã push, web thật đã kiểm tra.
+- **Phiên 2026-12-17 đã làm** (chi tiết ở mục Trạng thái bên dưới): Luyện câu xoay vòng câu (v49); xoá script Playwright cũ; chuyển hẳn từ vựng sang HSK 3.0 cấp 1–9, giữ tiến độ (v50–52, xoá dữ liệu HSK 2.0); rà 137 điểm ngữ pháp HSK 5–6 và đáp án nhiễu bài điền từ (v53); sửa 81 cách đọc sai theo danh sách HSK 3.0 (v54); câu ví dụ có âm thanh và bản dịch cho mọi từ cấp 1–9 trừ 〇 và 自杀 (v55, v57, v58, tổng khoảng 3.800 câu Claude dịch); khớp 10 từ đổi dạng 儿 (v56); sửa lỗi đảo hỏi lặp một từ (v59).
+- **Gợi ý việc tiếp theo** (chủ repo chọn): nghe chép từ câu kể lại của hội thoại; thêm bài hội thoại HSK 5 (hiện 4 bài); đề tự sinh phần đọc/viết cấp 3–4 (Phase 5b); thử kỹ trên điện thoại thật.
+- **Nên làm khi rảnh:** chạy `/graphify . --update` vì graph còn từ 2026-12-10 (chưa có HSK 3.0, `build-hsk3.mjs`, các thay đổi trong `srs.js`).
+- **Lưu ý khi thử trên localhost:** service worker và bộ nhớ đệm trình duyệt hay giữ bản JS cũ. Gỡ SW, xoá caches, `fetch(<tệp>, {cache:'reload'})` các tệp vừa sửa rồi mới tải lại; nếu vẫn cũ thì kiểm tra hàm bằng `await import('/js/<tệp>.js?t=' + Date.now())`.
+
 ## Trạng thái hiện tại (cập nhật 2026-12-17)
 - **Đã xong:**
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
@@ -173,5 +180,5 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **Hội thoại:** thêm bài HSK 5 (hiện 4 bài); đưa câu kể lại thành bài nghe chép.
   - **Giáo trình:** chưa đối chiếu số track trong sách với tên tệp audio trên baulchino.com.
 - **Tạm gác:**
-  - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) (ngữ pháp cấp 5–6 đã xong); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
+  - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Đã xong: 5a từ vựng HSK 3.0 (v50) và ngữ pháp cấp 5–6. Còn lại: 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
   - Nút "Cập nhật hồ sơ" trong menu tài khoản, hiện đang gắn nhãn "Sắp có".
