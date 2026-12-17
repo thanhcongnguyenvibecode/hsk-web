@@ -163,11 +163,12 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **Tổng quan (đã deploy ở v51–52):** bỏ chữ "· HSK 3.0" ở tiêu đề tiến độ Từ vựng và Ngữ pháp vì cả hai đã cùng chương trình.
   - **Đã xoá dữ liệu HSK 2.0 (2026-12-17, đã deploy ở v52):** `data/hsk2/`, `data/sentences/hsk2/`, `data/gloss/hsk2/` (khoảng 3,7 MB; vẫn còn trong lịch sử git). Bỏ luôn `cfg.program` và tham số `program` của `loadLevels`. `check-dialogues.mjs` giờ đối chiếu với danh sách HSK 3.0. Máy còn mở bản cũ sẽ lỗi tải từ/câu cho tới khi mở lại app để lên bản mới.
   - **Giai đoạn chuyển tiếp:** máy còn chạy bản cũ mà nhận `cfg.levels` có 7 sẽ lỗi tải từ cho tới khi tự cập nhật bản mới; bản cũ ghi đè shard theo cách chia cũ, bản mới tự ghi lại ở lần kéo sau (không mất thẻ).
-- **Việc còn tồn (rà 2026-12-17; làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
+- **Việc làm tiếp theo (chốt 2026-12-17, theo thứ tự):**
+  1. **Câu ví dụ cho từ còn thiếu:** chọn câu có sẵn âm thanh trong kho no7z (`tools/.cache/sentences-v1.2.2.json`) cho từ chưa có câu, dịch sang tiếng Việt vào `data/sentences/vi-src/`, rồi chạy lại `build-sentences.mjs` và `build-gloss.mjs`. Làm cấp 1–4 trước (235 từ, khoảng 317 câu cần dịch; chỉ 上边, 〇, 能不能, 泪水, 微信 là kho không có câu), rồi cấp 5–6 (627 từ, khoảng 777 câu).
+  2. **Khớp từ đổi dạng:** từ HSK 2.0 mà HSK 3.0 ghi dạng khác (玩 → 玩儿, 第一 → 第…) thì chuyển thẻ sang từ HSK 3.0 tương ứng thay vì đưa vào Sổ từ (`moveDroppedWords` trong srs.js, kèm bảng ánh xạ trong `data/hsk3/`).
+ làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
   - **Chưa thử trên điện thoại thật:** thanh tab dưới đáy, hiệu ứng viên kính, đăng nhập kiểu chuyển trang, bàn phím ảo, cảm ứng và câu dài ở Luyện câu, Safari/WebKit.
   - **Hội thoại:** thêm bài HSK 5 (hiện 4 bài); đưa câu kể lại thành bài nghe chép.
-  - **Từ thiếu câu ví dụ (HSK 3.0):** cấp 1: 22, 2: 56, 3: 56, 4: 101, 5: 183, 6: 444, 7–9: 2.576 từ. Muốn thêm thì cần dịch thêm câu của no7z sang tiếng Việt (`data/sentences/vi-src/`).
-  - **Một số từ quen bị tính là "bị bỏ"** vì HSK 3.0 ghi dạng khác (ví dụ 玩 → 玩儿, 第一 → 第): chúng sang Sổ từ thay vì khớp với dạng mới.
   - **Giáo trình:** chưa đối chiếu số track trong sách với tên tệp audio trên baulchino.com.
 - **Tạm gác:**
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) (ngữ pháp cấp 5–6 đã xong); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).
