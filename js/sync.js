@@ -85,6 +85,8 @@ function firestoreAdapter(sdk, app, uid) {
 function pruneMeta() {
   const cutoff = today() - 120;
   meta.days = Object.fromEntries(Object.entries(meta.days).filter(([day]) => +day > cutoff));
+  // Sentences not practised for 120 days count as unseen again.
+  if (meta.seen) meta.seen = Object.fromEntries(Object.entries(meta.seen).filter(([, ts]) => ts > cutoff * 86400000));
   return meta;
 }
 

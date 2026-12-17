@@ -8,6 +8,7 @@ import { makeOrder, orderMatches, orderChips, moveChip } from '../../js/order.js
 import { learnerLevel, nearCount, listenOptions, fillDecoys } from './distractors.js';
 
 const TYPES = { listen: 'Nghe chọn nghĩa', order: 'Sắp xếp câu', fill: 'Điền từ' };
+const WEAK_SLOTS = 3, WEAK_POOL = 15, RECENT = 30;
 const view = $('#practice-card');
 let session, request = 0;
 
@@ -36,38 +37,62 @@ function makeSession(words, levels) {
     const data = levels.get(word.l);
     if (Object.hasOwn(data.words, word.w)) examples.set(word.w, data.words[word.w]);
   }
-  // Card timestamps record the last change, so recency is approximate for cards with lapses.
+  // meta.seen: sentence id → time it was last answered here. Unseen sentences come first, then the oldest,
+  // and the last RECENT sentences are skipped while anything else is left, so sessions rotate through the pool.
+  const seen = meta.seen || {};
+  const lastSeen = id => seen[id] || 0;
+  const recent = new Set(Object.keys(seen).sort((a, b) => seen[b] - seen[a]).slice(0, RECENT));
   const now = Date.now();
-  const priority = card => {
-    if (!card) return Infinity;
+  // Weak words: low ease, or a lapse within 14 days (card timestamps record the last change, so this is approximate).
+  const weakness = card => {
     const recency = card[4] ? Math.max(0, 1 - (now - card[5]) / (14 * 86400000)) : 0;
     return card[2] - 20 * recency;
   };
-  const candidates = shuffle(words.filter(word => examples.has(word.w)));
-  candidates.sort((a, b) => priority(S[a.w]) - priority(S[b.w]));
+  const usable = words.filter(word => examples.has(word.w));
+  const studied = usable.filter(word => S[word.w]);
+  const weak = shuffle(studied.filter(word => weakness(S[word.w]) < 250))
+    .sort((a, b) => weakness(S[a.w]) - weakness(S[b.w])).slice(0, WEAK_POOL);
+  const freshness = new Map(usable.map(word => [word.w, Math.min(...examples.get(word.w).map(lastSeen))]));
+  const byFreshness = list => shuffle(list).sort((a, b) => freshness.get(a.w) - freshness.get(b.w));
+
   const items = [];
   const used = new Set();
+  const taken = new Set();
   const counts = { listen: 0, order: 0, fill: 0 };
-  for (const word of candidates) {
+  function add(word, allowRecent) {
+    if (taken.has(word.w)) return false;
+    const ids = shuffle([...examples.get(word.w)]).sort((a, b) => lastSeen(a) - lastSeen(b))
+      .filter(id => allowRecent || !recent.has(id));
     const typeOrder = shuffle(Object.keys(TYPES)).sort((a, b) => counts[a] - counts[b]);
-    let item;
     for (const type of typeOrder) {
-      for (const id of shuffle([...examples.get(word.w)])) {
+      for (const id of ids) {
         const sentence = pool.get(id);
         const plain = sentence.tokens.map(([token]) => token).join('');
         if (used.has(plain)) continue;
-        item = makeItem(type, word, sentence, sentences, words, near);
+        const item = makeItem(type, word, sentence, sentences, words, near);
         if (item) {
           used.add(plain);
+          taken.add(word.w);
           counts[type]++;
           items.push(item);
-          break;
+          return true;
         }
       }
-      if (item) break;
     }
-    if (items.length === 10) break;
+    return false;
   }
+  function fill(list, limit, allowRecent) {
+    for (const word of list) {
+      if (items.length >= limit) return;
+      add(word, allowRecent);
+    }
+  }
+  // A few weak words first, then studied words whose sentences were practised longest ago,
+  // then (only if that runs out) recent sentences and words not studied yet.
+  fill(shuffle(weak), WEAK_SLOTS, false);
+  fill(byFreshness(studied), 10, false);
+  fill(byFreshness(usable), 10, false);
+  fill(byFreshness(usable), 10, true);
   return { items: shuffle(items), pos: 0, missed: [], queued: false };
 }
 
@@ -198,6 +223,7 @@ function check(item) {
   const d = today();
   const day = meta.days[d] || (meta.days[d] = { r: 0, n: 0, ok: 0 });
   day.p = (day.p || 0) + 1;
+  (meta.seen ||= {})[item.sentence.id] = Date.now();
   meta.t = Date.now();
   markDirty('meta');
   render();

@@ -216,11 +216,17 @@ export function mergeMeta(remote) {
     if (!local || dayTotal(value) > dayTotal(local)) meta.days[day] = { ...value };
     for (const [key, n] of practice) if (n) meta.days[day][key] = n;
   }
+  // Practice history: sentence id → time it was last answered; keep the later time on each side.
+  for (const [id, ts] of Object.entries(remote.meta?.seen || {})) {
+    if (Number.isFinite(ts) && ts > (meta.seen?.[id] || 0)) (meta.seen ||= {})[id] = ts;
+  }
   return cfgChanged;
 }
 
 export function hasNewerMeta(remote) {
   if ((meta.t || 0) > (remote?.t || 0)) return true;
+  const seen = remote?.meta?.seen || {};
+  if (Object.entries(meta.seen || {}).some(([id, ts]) => ts > (seen[id] || 0))) return true;
   return Object.entries(meta.days).some(([day, value]) => {
     const other = remote?.meta?.days?.[day];
     return !other || dayTotal(value) > dayTotal(other) || (value.p || 0) > (other.p || 0) || (value.ps || 0) > (other.ps || 0);
