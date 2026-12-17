@@ -72,7 +72,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v50`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v51`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
   - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'6'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
@@ -158,6 +158,8 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 - **Phase 5a, từ vựng HSK 3.0 (2026-12-17, đã deploy ở v50, kiểm tra trên web thật):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0 cấp 1–9 (10.950 từ; cấp 7–9 gộp thành cấp 7, hiện "7–9" qua `levelName` trong `js/data.js`). Chi tiết ở mục 5a trong [PLAN.md](PLAN.md).
   - **Dữ liệu:** `node tools/build-hsk3.mjs` tạo `data/hsk3/1..7.json`, `js/word-levels.js` và `data/hsk3/dropped.json` (502 từ HSK 2.0 bị bỏ). Cần `tools/.cache/hsk30.csv` (ivankra/hsk30) và `complete-hsk.json` (complete-hsk-vocabulary, để lấy pinyin có dấu cách và thứ tự tần suất); nghĩa và Hán Việt của từ cũ lấy lại từ `data/hsk2/` (giữ thư mục này làm nguồn). Nghĩa 27 cụm từ và Hán Việt ~400 chữ CVDICT/dữ liệu cũ không có do Claude viết trong `tools/hsk3-extra.json`. Câu ví dụ: `build-sentences.mjs` và `build-gloss.mjs` giờ ghi vào `data/sentences/hsk3/`, `data/gloss/hsk3/`, chỉ dùng câu đã có bản dịch tiếng Việt (cấp 1–4: ~92% từ có câu; cấp 6: 60%; cấp 7–9: 54%).
   - **Giữ tiến độ:** thẻ khoá theo chữ Hán nên từ đã học vẫn là đã học dù đổi cấp. `reviewLevels()` (srs.js) = cấp đang bật + mọi cấp có từ đã học: từ đã học luôn được ôn, từ mới chỉ lấy ở cấp đang bật. `moveDroppedWords()` chuyển thẻ của từ bị bỏ sang Sổ từ (chạy lúc mở app, sau mỗi lần kéo dữ liệu, và ở đảo). Đồng bộ tự ghi lại shard theo cấp mới (vòng lặp "shard thiếu thẻ" trong `pull`), thêm `L7`.
+  - **Đảo My Island:** không cần sửa phía Rust. `island.html` tải từ web nên tự lên bản mới; `js/island.js` dùng `reviewLevels`, `moveDroppedWords`, nhãn "7–9"; tin nhắn gửi đảo giữ nguyên (đã thử trên localhost 2026-12-17).
+  - **Tổng quan (v51):** bỏ chữ "· HSK 3.0" ở tiêu đề tiến độ Từ vựng và Ngữ pháp vì cả hai đã cùng chương trình.
   - **Giai đoạn chuyển tiếp:** máy còn chạy bản cũ mà nhận `cfg.levels` có 7 sẽ lỗi tải từ cho tới khi tự cập nhật bản mới; bản cũ ghi đè shard theo cách chia cũ, bản mới tự ghi lại ở lần kéo sau (không mất thẻ).
 - **Việc còn tồn (rà 2026-12-17; làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
   - **Rà ngữ pháp HSK 5–6:** chưa ai đọc lại (chi tiết ở mục Ngữ pháp HSK 5–6 phía trên).

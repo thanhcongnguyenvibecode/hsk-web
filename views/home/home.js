@@ -222,8 +222,8 @@ export function renderHome() {
   ].map(homeRow).join('');
 
 
-  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 3.0', wordLevels()) +
-    (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', grammar.levels) : '');
+  $('#home-progress-summary').innerHTML = levelBar('Từ vựng', wordLevels()) +
+    (grammar.levels.length ? levelBar('Ngữ pháp', grammar.levels) : '');
 
   $('#home-grammar-progress').innerHTML = grammar.levels.map(({ level, learned, size }) =>
     `<div class="lv"><span>HSK ${esc(level)}</span><div class="track"><i class="m" style="width:${learned / size * 100}%"></i></div><span>${learned} / ${size}</span></div>`
