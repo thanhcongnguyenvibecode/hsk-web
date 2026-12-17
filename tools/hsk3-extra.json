@@ -1,5 +1,5 @@
 {
-  "_note": "Claude soạn (2026-12-17) cho tools/build-hsk3.mjs: nghĩa tiếng Việt của các cụm từ CVDICT không có, và âm Hán Việt của các chữ chưa có trong dữ liệu HSK 2.0.",
+  "_note": "Claude soạn (2026-12-17) cho tools/build-hsk3.mjs: nghĩa tiếng Việt của các cụm từ CVDICT không có, pinyin tách âm tiết của vài từ nguồn viết liền, và âm Hán Việt của các chữ chưa có trong dữ liệu HSK 2.0.",
   "meanings": {
     "车上": "trên xe",
     "这时候": "lúc này; vào lúc đó",
@@ -28,6 +28,12 @@
     "难以想象": "khó mà tưởng tượng",
     "说起来": "nói ra thì; kể ra thì",
     "着眼于": "chú trọng vào; nhắm vào"
+  },
+  "pinyin": {
+    "出血": "chū xiě",
+    "定为": "dìng wéi",
+    "献血": "xiàn xiě",
+    "泄露": "xiè lòu"
   },
   "hanviet": "〇linh 琴cầm 肠tràng 剑kiếm 肝can 薯thự 茄gia 梅mai 罗la 勒lặc 尿niệu 邦bang 瞬thuấn 轿kiệu 勋huân 玫mai 瑰khôi 贱tiện 肾thận 拯chửng 邪tà 芯tâm 涯nhai 桩thung 爹đa 祈kì 祷đảo 裸khỏa 佑hựu 姜khương 戳trạc 撼hám 鹰ưng 镑bảng 鹿lộc 兹tư 虾hà 凤phượng 凰hoàng 槽tào 馨hinh 乃nãi 纱sa 爵tước 泣khấp 瞄miêu 捅thống 艾ngải 阱tỉnh 丫a 赐tứ 卦quái 炬cự 祭tế 炖đốn 豹báo 窒trất 契khế 垮khoa 芝chi 靴ngoa 腕oản 鹅nga 橘quất 炫huyễn 啃khẳng 铝lữ 萝la 卜bặc 阁các 龟quy 钙cái 蘑ma 菇cô 屠đồ 坠trụy 囚tù 坪bình 穆mục 斯tư 募mộ 盏trản 唤hoán 鲨sa 铲sản 逆nghịch 粪phẩn 弓cung 翁ông 崛quật 苍thương 蝇dăng 畸cơ 揪thu 锡tích 肇triệu 蹭thặng 蛙oa 葱thông 亩mẫu 撬khiêu 寝tẩm 膨bành 胀trướng 糙tháo 掺sam 蚊văn 鳄ngạc 痰đàm 潇tiêu 卵noãn 诀quyết 棺quan 绯phi 酥tô 玄huyền 稽kê 萎nuy 踹sủy 苛hà 锯cứ 儒nho 君quân 拎linh 驭ngự 绷banh 扳ban 棘cức 虔kiền 驯tuần 撇phiết 绵miên 缸cang 跤giao 呛thương 赎thục 菊cúc 捂ngộ 敛liễm 掰bai 筝tranh 蒜toán 槛hạm 痴si 婿tế 匿nặc 绽trán 揽lãm 爪trảo 溯tố 颊giáp 剃thế 芭ba 蕾lôi 堡bảo 垒lũy 缉tập 绰xước 矣hĩ 妖yêu 绞giảo 矫kiểu 淌thảng 凳đắng 茅mao 囊nang 溢dật 巅điên 髓tủy 灸cứu 胚phôi 唬hổ 拴thuyên 拱củng 缕lũ 仲trọng 躯khu 腺tuyến 呐nột 闸áp 寡quả 焊hãn 蘸trám 焚phần 峙trì 煲bảo 孵phu 曙thự 煽phiến 逸dật 朦mông 胧lung 媚mị 窑diêu 僚liêu 黏niêm 抨phanh 瞅thu 涮xuyến 揣sủy 廷đình 猩tinh 撰soạn 稼giá 嗜thị 抠khu 颓đồi 窥khuy 囱song 曰viết 弛thỉ 厄ách 捶chùy 饵nhĩ 栓xuyên 陨vẫn 俄nga 缅miến 懈giải 萧tiêu 倔quật 毙tễ 祀tự 椰da 歼tiêm 婉uyển 阀phiệt 凿tạc 帕phạ 媲bễ 刨bào 遛lựu 卉hủy 菩bồ 萨tát 瘟ôn 魁khôi 酵diếu 渊uyên 赫hách 窍khiếu 燕yến 伊y 兰lan 喧huyên 侃khản 巫vu 挟hiệp 莽mãng 倚ỷ 牡mẫu 丹đan 闺khuê 澜lan 抡luân 楷khải 莲liên 韵vận 柄bính 迪địch 屯đồn 僧tăng 膳thiện 寨trại 浆tương 枢xu 顷khoảnh 芬phân 芳phương 荆kinh 匠tượng 窘quẫn 逞sính 屹ngật 仆phó 豁khoát 藻tảo 焕hoán 靶bá 馁nỗi 鼎đỉnh 潭đàm 尼ni 笛địch 刁điêu 敦đôn 巢sào 窟quật 窿lung 逾du 浩hạo 缤tân 哗hoa 竣thuân 棱lăng 贮trữ 漾dạng 碟điệp 枣tảo 礁tiêu 贞trinh 徐từ 秽uế 骏tuấn 灼chước 缆lãm 冗nhũng 吭hàng 凯khải 竿can 粽tống 赡thiệm 孪loan 钳kiềm 殷ân 慑nhiếp 阎diêm 柳liễu 舵đà 驮đà 骇hãi 莹oánh 脊tích 栖thê 彬bân 荫âm 斧phủ 侍thị 翠thúy 寥liêu 佐tá 熙hi 攘nhương 簇thốc 棚bằng 贾giả 奸gian 垦khẩn 砂sa 函hàm 旭húc 呜ô 汪uông 吏lại 涤địch 臊tao 秧ương 弘hoằng 夷di 俏tiếu 磊lỗi 钧quân 砌thế 嬉hi 鹤hạc 咧liệt 荷hà 涡qua 甸điện 柏bách 沏thế 嫦thường 娥nga 岭lĩnh 醇thuần 赃tang 轴trục 徽huy 讹ngoa 秉bỉnh 戈qua 禾hòa 絮nhứ 杨dương 弈dịch 鸦nha 雀tước 酣hàm 瑞thụy 雁nhạn 潦lạo 乔kiều 萍bình 恤tuất 咏vịnh 桂quế 卒tốt 怡di 炊xuy 涝lạo 卤lỗ 耿cảnh 藤đằng 矢thỉ 沽cô 腊lạp 朱chu 暮mộ 禅thiền 橱trù 迭điệt 槐hòe 冶dã 冈cương 弧hồ 遂toại 鹏bằng 盹độn 汛tấn"
 }

@@ -37,6 +37,7 @@ const [header, ...csv] = parseCsv(await text('tools/.cache/hsk30.csv'));
 const col = Object.fromEntries(header.map((name, i) => [name, i]));
 const levelOf = new Map();
 const listedPinyin = new Map();
+const officialReadings = new Map(); // every reading the list gives a spelling, at any level ("hái/huán" counts as two)
 for (const row of csv) {
   if (row.length < header.length) continue;
   const level = row[col.Level] === '7-9' ? 7 : Number(row[col.Level]);
@@ -44,6 +45,8 @@ for (const row of csv) {
   const readings = row[col.Pinyin].replace(/（[^）]*）|\([^)]*\)/g, '').split('|').map(s => s.trim());
   forms.forEach((form, i) => {
     if (!/^\p{Script=Han}+$/u.test(form)) return;
+    const all = officialReadings.get(form) || officialReadings.set(form, []).get(form);
+    for (const reading of (readings[i] || readings[0]).split('/')) if (reading.trim()) all.push(reading.trim());
     if (!levelOf.has(form) || level < levelOf.get(form)) {
       levelOf.set(form, level);
       listedPinyin.set(form, readings[i] || readings[0]);
@@ -101,7 +104,7 @@ for (const line of (await text('tools/.cache/CVDICT.u8')).split(/\r?\n/)) {
   const real = senses.filter(sense => !notesOnly.test(sense));
   if (!dictionary.has(word)) dictionary.set(word, []);
   // Proper-noun readings (capitalised, like 以 Yi3 "Israel") only count when nothing else matches.
-  dictionary.get(word).push({ reading: numbered(reading), senses: real.length ? real : senses, real: real.length > 0, proper: /^[A-Z]/.test(reading) });
+  dictionary.get(word).push({ raw: reading, reading: numbered(reading), senses: real.length ? real : senses, real: real.length > 0, proper: /^[A-Z]/.test(reading) });
 }
 function cvdict(word, pinyin) {
   const options = dictionary.get(word);
@@ -116,6 +119,50 @@ function cvdict(word, pinyin) {
   const senses = [...new Set(chosen.flatMap(option => option.senses))].slice(0, 6);
   return senses.join('; ') || null;
 }
+// --- Readings: the HSK 3.0 list is the reference (sources sometimes picked a rare reading, like 说 shuì or 令 líng).
+const toneless = p => p.toLowerCase().replace(/u:|v/g, 'ü').normalize('NFD').replace(/[\u0300-\u0304\u030c]/g, '')
+  .normalize('NFC').replace(/r5\b/g, 'r').replace(/[^a-zü]/g, '');
+const tones = p => [...p.normalize('NFD')].map(c => tone[c]).filter(Boolean).join('');
+// Same reading: same letters and tones. A neutral-tone difference (学生 xué sheng / xuéshēng) or the tone change
+// of 一 and 不 (一番 yì fān / yīfān) still counts as the same.
+function sameReading(word, a, b) {
+  if (toneless(a) !== toneless(b)) return false;
+  const ta = tones(a), tb = tones(b);
+  return ta === tb || ta.length !== tb.length || /[一不]/.test(word);
+}
+const MARKS = { 1: '\u0304', 2: '\u0301', 3: '\u030c', 4: '\u0300' };
+// "jiao4 xue2" → "jiào xué": CVDICT readings are numbered; the app shows spaced syllables with tone marks.
+function marked(raw) {
+  const out = [];
+  for (const part of raw.toLowerCase().replace(/u:/g, 'ü').split(/\s+/)) {
+    const m = /^([a-zü]+?)([1-5])?$/.exec(part);
+    if (!m) { out.push(part); continue; }
+    const [, base, t] = m;
+    if (base === 'r' && out.length) { out[out.length - 1] += 'r'; continue; }
+    if (!t || t === '5') { out.push(base); continue; }
+    const at = /[ae]/.test(base) ? base.search(/[ae]/) : base.includes('ou') ? base.indexOf('o')
+      : Math.max(...[...'iouü'].map(vowel => base.lastIndexOf(vowel)));
+    out.push((base.slice(0, at + 1) + MARKS[t] + base.slice(at + 1)).normalize('NFC'));
+  }
+  return out.join(' ');
+}
+function officialPinyin(word, reading) {
+  // The list writes readings without spaces (jiàoxué), so compare letters and tone marks, not numbered syllables.
+  const same = candidate => toneless(candidate) === toneless(reading) && tones(candidate) === tones(reading);
+  const fromDict = (dictionary.get(word) || []).find(option => !option.proper && same(marked(option.raw)));
+  if (fromDict) return marked(fromDict.raw);
+  const form = complete.get(word)?.forms?.find(f => same(f.transcriptions.pinyin));
+  if (form) return form.transcriptions.pinyin.toLowerCase();
+  // Same letters with other tones (下载 xia4 zai3 for xiàzài): borrow its syllable breaks, keep the list's tones.
+  const letters = (dictionary.get(word) || []).map(option => marked(option.raw))
+    .find(candidate => toneless(candidate) === toneless(reading));
+  if (!letters) return reading;
+  const sizes = letters.split(' ').map(syllable => toneless(syllable).length);
+  const chars = [...reading.normalize('NFC')];
+  return sizes.map(size => chars.splice(0, size).join('')).join(' ');
+}
+const fixed = [];
+
 const course = new Map((await json('docs/hsk30-course/vocab-hsk30-course.json')).map(entry => [entry.hanzi, entry.vi]));
 
 // --- Build the levels.
@@ -125,8 +172,15 @@ for (const [w, level] of levelOf) {
   const before = old.get(w);
   const entry = complete.get(w);
   const listed = listedPinyin.get(w);
-  const p = before?.p ?? entry?.forms?.[0]?.transcriptions?.pinyin?.toLowerCase() ?? listed.replace(/r5/g, 'r');
-  const v = before?.v || (cvdict(w, p) ?? extra.meanings[w] ?? course.get(w) ?? null);
+  const official = officialReadings.get(w) || [listed];
+  const guess = (before?.p ?? entry?.forms?.[0]?.transcriptions?.pinyin?.toLowerCase() ?? listed.replace(/r5\b/g, 'r'))
+    .replace(/u:/g, 'ü').replace(/˙/g, '');
+  // Keep a reading that matches the list ("hái / huán" is fine if one part matches); otherwise take the list's
+  // first reading and choose the meaning again for it.
+  const ok = guess.split(' / ').some(part => official.some(reading => sameReading(w, part, reading)));
+  const p = extra.pinyin[w] ?? (ok ? guess : officialPinyin(w, official[0].replace(/r5\b/g, 'r')));
+  if (!ok) fixed.push(`${w} ${guess} → ${p}`);
+  const v = (ok && before?.v) || (cvdict(w, p) ?? extra.meanings[w] ?? course.get(w) ?? before?.v ?? null);
   const chars = [...w];
   const h = before?.h || (chars.every(c => charHv.has(c)) ? chars.map(c => charHv.get(c)).join(' ') : '');
   if (!v) missing.meaning.push(w);
@@ -148,6 +202,7 @@ await writeFile(new URL('js/word-levels.js', root),
 
 const dropped = [...old].filter(([w]) => !levelOf.has(w)).map(([w, { p, v, h }]) => [w, p, v, h]);
 await writeFile(new URL('data/hsk3/dropped.json', root), JSON.stringify(dropped) + '\n');
+if (fixed.length) console.log(`Sửa cách đọc theo danh sách HSK 3.0 (${fixed.length}):\n${fixed.join('\n')}`);
 console.log(`Tổng ${levelOf.size} từ. HSK 2.0 bị bỏ: ${dropped.length}. Thiếu nghĩa: ${missing.meaning.length}`
   + (missing.meaning.length ? ` (${missing.meaning.slice(0, 20).join(' ')})` : '')
   + `. Thiếu Hán Việt: ${missing.hanviet.length} (${missing.hanviet.slice(0, 20).join(' ')})`);

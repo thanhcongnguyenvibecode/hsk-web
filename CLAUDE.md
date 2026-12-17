@@ -72,9 +72,9 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v53`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v54`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
-  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'7'`).
+  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'8'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
   - Firestore lưu ở `users/{uid}/srs/{meta, L1..L7, G, X, D}` (`L<cấp>` = thẻ từ theo cấp HSK 3.0, `L7` = cấp 7–9) (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
@@ -157,6 +157,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
 - **Phase 5a, từ vựng HSK 3.0 (2026-12-17, đã deploy ở v50, kiểm tra trên web thật):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0 cấp 1–9 (10.950 từ; cấp 7–9 gộp thành cấp 7, hiện "7–9" qua `levelName` trong `js/data.js`). Chi tiết ở mục 5a trong [PLAN.md](PLAN.md).
   - **Dữ liệu:** `node tools/build-hsk3.mjs` tạo `data/hsk3/1..7.json`, `js/word-levels.js` và `data/hsk3/dropped.json` (502 từ HSK 2.0 bị bỏ). Cần `tools/.cache/hsk30.csv` (ivankra/hsk30) và `complete-hsk.json` (complete-hsk-vocabulary, để lấy pinyin có dấu cách và thứ tự tần suất); chạy lại thì giữ nguyên pinyin, nghĩa, Hán Việt và thứ tự của lần tạo trước (đọc chính `data/hsk3/` và `dropped.json`), chỉ điền từ mới. Lần tạo đầu lấy nghĩa và Hán Việt từ dữ liệu HSK 2.0 cũ. Nghĩa 27 cụm từ và Hán Việt ~400 chữ CVDICT/dữ liệu cũ không có do Claude viết trong `tools/hsk3-extra.json`. Câu ví dụ: `build-sentences.mjs` và `build-gloss.mjs` giờ ghi vào `data/sentences/hsk3/`, `data/gloss/hsk3/`, chỉ dùng câu đã có bản dịch tiếng Việt (cấp 1–4: ~92% từ có câu; cấp 6: 60%; cấp 7–9: 54%).
+  - **Sửa cách đọc (2026-12-17, v54):** nguồn đôi khi chọn cách đọc hiếm (说 shuì, 跑 páo, 令 líng, 查 zhā…), kéo theo nghĩa sai; một số lỗi có từ dữ liệu HSK 2.0 cũ. `build-hsk3.mjs` giờ đối chiếu với cách đọc trong `hsk30.csv` (bỏ qua khác biệt thanh nhẹ và biến điệu 一/不): lệch thì lấy cách đọc của danh sách, tách âm tiết theo CVDICT và chọn lại nghĩa theo cách đọc đó. Đã sửa 81 từ; `tools/hsk3-extra.json` có thêm mục `pinyin` cho vài từ phải tách âm tiết bằng tay. Đổi `lu:è` thành `lüè`.
   - **Giữ tiến độ:** thẻ khoá theo chữ Hán nên từ đã học vẫn là đã học dù đổi cấp. `reviewLevels()` (srs.js) = cấp đang bật + mọi cấp có từ đã học: từ đã học luôn được ôn, từ mới chỉ lấy ở cấp đang bật. `moveDroppedWords()` chuyển thẻ của từ bị bỏ sang Sổ từ (chạy lúc mở app, sau mỗi lần kéo dữ liệu, và ở đảo). Đồng bộ tự ghi lại shard theo cấp mới (vòng lặp "shard thiếu thẻ" trong `pull`), thêm `L7`.
   - **Đảo My Island:** không cần sửa phía Rust. `island.html` tải từ web nên tự lên bản mới; `js/island.js` dùng `reviewLevels`, `moveDroppedWords`, nhãn "7–9"; tin nhắn gửi đảo giữ nguyên (đã thử trên localhost 2026-12-17).
   - **Tổng quan (đã deploy ở v51–52):** bỏ chữ "· HSK 3.0" ở tiêu đề tiến độ Từ vựng và Ngữ pháp vì cả hai đã cùng chương trình.
