@@ -72,9 +72,9 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v52`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v53`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
-  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'6'`).
+  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'7'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
   - Firestore lưu ở `users/{uid}/srs/{meta, L1..L7, G, X, D}` (`L<cấp>` = thẻ từ theo cấp HSK 3.0, `L7` = cấp 7–9) (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
@@ -130,7 +130,7 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - Phase 1–3: SRS từ vựng; câu ví dụ có âm thanh và 3 dạng luyện câu; ngữ pháp.
   - **Luyện câu xoay vòng (2026-12-17, đã deploy ở v49):** trước đây mỗi lượt luôn lấy 10 từ có ease thấp nhất và không ghi lại gì, nên lặp mãi khoảng 20 câu. Giờ mỗi câu trả lời được ghi `meta.seen[<id câu>] = thời điểm` (đồng bộ cùng `meta`; gộp hai máy lấy thời điểm mới hơn; `pruneMeta` bỏ mục quá 120 ngày). Một lượt (`makeSession` trong `views/practice/practice.js`): tối đa 3 từ khó (`WEAK_SLOTS`, chọn ngẫu nhiên trong 15 từ yếu nhất: ease thấp hoặc vừa quên trong 14 ngày), rồi các từ đã học có câu chưa gặp/lâu chưa gặp nhất; bỏ qua 30 câu gần nhất (`RECENT`) khi còn câu khác; hết mới lấy câu gần đây hoặc từ chưa học. Kho câu: 6.678 câu (HSK 1–4: 2.020); HSK 4/5/6 có 4/29/335 từ không có câu ví dụ nên không vào Luyện câu.
   - **Ngữ pháp HSK 5–6 (2026-12-10, đã deploy ở v45):** đủ 413 điểm của GF0025-2021 (cấp 5: 71, cấp 6: 66; cấp 6 không có id `6-47` trong nguồn). Claude tự soạn, không qua Codex. Nguồn cấp 5–6 không có `grammar_tags`/`pattern`, nên câu có âm thanh (`sid`) được chọn tay; `tools/build-grammar.mjs` bỏ kiểm tra tag cho cấp ≥ 5. Đáp án nhiễu của bài điền từ: thêm nhóm trong `markerGroups` (`js/grammar.js`). Ghi chép: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
-    - **Cần rà soát lại (chưa làm):** nội dung cấp 5–6 chưa ai đọc lại. Ưu tiên các điểm khó giải thích gọn: 5-32 (tân ngữ là người làm hành động, câu tồn hiện), 5-70 (đại từ nhắc lại trong đoạn văn), 5-71 (lược bỏ thành phần), 6-38 (tân ngữ chỉ nơi chốn), 6-54 (câu ghép hai tầng). Sau đó đọc lướt phần còn lại, nhất là các mẫu khẩu ngữ (5-58..5-69, 6-56..6-67) và đáp án nhiễu của bài điền từ.
+    - **Đã rà soát (2026-12-17, v53):** Claude đọc lại cả 137 điểm. Sửa pinyin 大都 (dàdōu), giải thích 5-32, 5-58, 6-38, 6-54 (thay ví dụ đầu bằng hai câu ghép nối bằng dấu chấm phẩy), bản dịch 5-15, 5-57, 5-58, 6-52. Bài điền từ: `markerGroups` (`js/grammar.js`) giờ gộp mọi nhóm chứa chữ đánh dấu, thêm các cặp loại trừ để đáp án nhiễu không điền vừa câu (ví dụ 将 cho 偷偷, 就 cho 因而, 啊/喂 cho 算了); vẫn đủ 185 câu điền từ dùng được. Chi tiết: [p5a-ngu-phap-5-6.result.md](docs/briefs/p5a-ngu-phap-5-6.result.md).
   - Chạm vào một từ trong câu để xem và lưu vào sổ từ.
   - Tab Tổng quan (làm lại 2026-12-08, brief UI-15..18): thẻ đầu có ngày, chuỗi học, 7 ngày trong tuần, lời nhắc giữ chuỗi và kỷ lục; thẻ "Hôm nay" có nút bắt đầu theo mức ưu tiên và 5 hàng bấm được (thay cho 5 thẻ cũ); tiến độ mỗi cấp là thanh chia đoạn có trục 0→tổng và vạch hiện tại, ẩn cấp đã tắt, làm mờ cấp chưa tới. Đã bỏ thẻ 30 ngày và số đếm cạnh tên cấp.
   - Menu tài khoản (avatar và tên).
@@ -163,7 +163,6 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **Đã xoá dữ liệu HSK 2.0 (2026-12-17, đã deploy ở v52):** `data/hsk2/`, `data/sentences/hsk2/`, `data/gloss/hsk2/` (khoảng 3,7 MB; vẫn còn trong lịch sử git). Bỏ luôn `cfg.program` và tham số `program` của `loadLevels`. `check-dialogues.mjs` giờ đối chiếu với danh sách HSK 3.0. Máy còn mở bản cũ sẽ lỗi tải từ/câu cho tới khi mở lại app để lên bản mới.
   - **Giai đoạn chuyển tiếp:** máy còn chạy bản cũ mà nhận `cfg.levels` có 7 sẽ lỗi tải từ cho tới khi tự cập nhật bản mới; bản cũ ghi đè shard theo cách chia cũ, bản mới tự ghi lại ở lần kéo sau (không mất thẻ).
 - **Việc còn tồn (rà 2026-12-17; làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
-  - **Rà ngữ pháp HSK 5–6:** chưa ai đọc lại (chi tiết ở mục Ngữ pháp HSK 5–6 phía trên).
   - **Chưa thử trên điện thoại thật:** thanh tab dưới đáy, hiệu ứng viên kính, đăng nhập kiểu chuyển trang, bàn phím ảo, cảm ứng và câu dài ở Luyện câu, Safari/WebKit.
   - **Hội thoại:** thêm bài HSK 5 (hiện 4 bài); đưa câu kể lại thành bài nghe chép.
   - **Từ thiếu câu ví dụ (HSK 3.0):** cấp 1: 22, 2: 56, 3: 56, 4: 101, 5: 183, 6: 444, 7–9: 2.576 từ. Muốn thêm thì cần dịch thêm câu của no7z sang tiếng Việt (`data/sentences/vi-src/`).

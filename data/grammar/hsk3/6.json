@@ -1084,7 +1084,7 @@
     "cat": "Thành phần câu",
     "title": "Tân ngữ chỉ nơi chốn",
     "formula": "Động từ + nơi chốn (không cần 到/在)",
-    "explain": "Trong khẩu ngữ, một số động từ đi thẳng với nơi chốn làm tân ngữ: 进教室 (vào lớp), 放桌子上 (để lên bàn), không cần thêm 到 hay 在.",
+    "explain": "Nơi chốn có thể làm tân ngữ đứng ngay sau động từ: 进教室 (vào lớp), 回家 (về nhà), 去北京 (đi Bắc Kinh). Trong khẩu ngữ còn hay bỏ 在/到 giữa động từ và nơi chốn: 放桌子上 (= 放在桌子上, để lên bàn).",
     "forms": "宾语的语义类型2",
     "examples": [
       {
@@ -1462,7 +1462,7 @@
       {
         "zh": "就算成绩最好的同学也回答不了这个问题。",
         "py": "Jiùsuàn chéngjì zuì hǎo de tóngxué yě huídá bu liǎo zhège wèntí.",
-        "vi": "Cho dù học sinh giỏi nhất cũng không trả lời được câu này.",
+        "vi": "Ngay cả học sinh giỏi nhất cũng không trả lời được câu này.",
         "hl": [
           "就算",
           "也"
@@ -1523,18 +1523,18 @@
     "cat": "Loại câu",
     "title": "Câu ghép hai tầng: câu ghép + câu ghép",
     "formula": "Câu ghép 1，(liên từ) câu ghép 2",
-    "explain": "Hai câu ghép nối với nhau thành một câu dài, mỗi phần có cặp liên từ riêng. Khi đọc, tách theo liên từ lớn nhất trước (ví dụ 所以), rồi mới hiểu từng phần.",
+    "explain": "Hai câu ghép nối với nhau thành một câu dài, mỗi phần có cặp liên từ riêng. Khi đọc, tách ở dấu chấm phẩy hoặc liên từ lớn nhất trước, rồi mới hiểu từng phần.",
     "forms": "二重复句2：复句+复句",
     "examples": [
       {
-        "zh": "因为他每天都练习，虽然很累，但是从不放弃，所以进步很快。",
-        "py": "Yīnwèi tā měi tiān dōu liànxí, suīrán hěn lèi, dànshì cóng bù fàngqì, suǒyǐ jìnbù hěn kuài.",
-        "vi": "Vì ngày nào anh ấy cũng luyện tập, tuy mệt nhưng không bao giờ bỏ cuộc, nên tiến bộ rất nhanh.",
+        "zh": "虽然这次失败了，但是我们学到了很多；只要继续努力，下次就一定能成功。",
+        "py": "Suīrán zhè cì shībài le, dànshì wǒmen xué dào le hěn duō; zhǐyào jìxù nǔlì, xià cì jiù yídìng néng chénggōng.",
+        "vi": "Tuy lần này thất bại nhưng chúng ta học được nhiều điều; chỉ cần tiếp tục cố gắng thì lần sau nhất định sẽ thành công.",
         "hl": [
-          "因为",
           "虽然",
           "但是",
-          "所以"
+          "只要",
+          "就"
         ]
       },
       {

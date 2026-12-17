@@ -1,2 +1,2 @@
-export const CACHE_NAME = 'hsk-web-v52';
-export const DATA_VERSION = '6';
+export const CACHE_NAME = 'hsk-web-v53';
+export const DATA_VERSION = '7';

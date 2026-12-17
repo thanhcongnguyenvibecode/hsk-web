@@ -14,7 +14,19 @@ Claude tự làm, không giao Codex (2026-12-10).
 - `node tools/build-grammar.mjs` (cần `tools/.cache/grammar_points.json` và `sentences-v1.2.2.json` của no7z v1.2.2).
 - Pinyin tự ghi được so với CVDICT bằng một script tạm (không đưa vào repo); 305 câu, không còn lỗi thật.
 
-## Cần rà soát lại (chưa làm)
-Nội dung cấp 5–6 do Claude soạn một lượt, chưa ai đọc lại.
-- Các điểm khẩu ngữ khó giải thích ngắn: 5-32 (tân ngữ là người làm hành động), 5-70/5-71 và 6-54 (cấp độ đoạn văn, câu ghép hai tầng), 6-38 (tân ngữ chỉ nơi chốn).
-- Sau đó đọc lướt phần còn lại, nhất là các mẫu khẩu ngữ (5-58..5-69, 6-56..6-67), và chạy thử bài điền từ của 29 điểm có `marker` để xem đáp án nhiễu.
+## Rà soát lại (2026-12-17, đã làm)
+Claude đọc lại cả 137 điểm cấp 5–6 (giải thích, công thức, câu ví dụ, pinyin, bản dịch).
+
+**Nội dung đã sửa**
+- 5-04: pinyin 大都 nghĩa “phần lớn” là dàdōu (trước ghi dàdū, cách đọc của “thủ đô”).
+- 5-32: giải thích rõ câu bắt đầu bằng nơi chốn/thời gian, sau động từ là người/vật chưa xác định (一个, 一位), tiếng Việt thường nói “có … đến/đứng”.
+- 5-58: 你可来了 dịch lại là “cuối cùng bạn cũng đến” (trước: “bạn đến rồi đấy à”), sửa giải thích theo.
+- 6-38: giải thích tân ngữ nơi chốn nói chung (进教室, 回家, 去北京) rồi mới nói khẩu ngữ bỏ 在/到 (放桌子上).
+- 6-54: thay ví dụ đầu (thực chất là câu ba tầng) bằng 虽然……但是……；只要……就…… để thấy rõ hai câu ghép; giải thích thêm “tách ở dấu chấm phẩy trước”.
+- Bản dịch: 5-15 (从而 = nhờ đó), 5-57 (再也没 = từ đó không bao giờ … nữa), 6-52 (就算 + danh từ = ngay cả).
+- Các điểm khác (gồm 5-70, 5-71 và các mẫu khẩu ngữ 5-58..5-69, 6-56..6-67) đọc lại thấy ổn, không sửa.
+
+**Bài điền từ (đáp án nhiễu)**
+- Đã chạy thử mọi câu có chữ đánh dấu của cấp 5–6, mỗi câu nhiều lượt, đọc từng đáp án nhiễu xem có điền vừa câu không.
+- Tìm thấy các đáp án nhiễu cũng đúng, ví dụ: 我将送给他一件礼物 (thay 偷偷), 他很累，就没来 (thay 因而), 啊，别生气了 (thay 算了), 我将喝咖啡 / 他反而在乎 (thay 不怎么), 这件事还是你负责 (thay 由), 参加的看上去是女生 (thay 大都).
+- Sửa trong `js/grammar.js`: `related` giờ là hợp của mọi nhóm chứa chữ đánh dấu (trước chỉ lấy nhóm đầu tiên); thêm 将, 反而, 仿佛 vào nhóm phó từ; thêm các nhóm cặp riêng cho từng trường hợp trên. Số câu điền từ dùng được (≥ 3 đáp án nhiễu) vẫn là 185/185.

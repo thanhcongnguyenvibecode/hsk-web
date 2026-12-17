@@ -112,13 +112,13 @@
     "examples": [
       {
         "zh": "参加划船比赛的大都是女生。",
-        "py": "Cānjiā huáchuán bǐsài de dàdū shì nǚshēng.",
+        "py": "Cānjiā huáchuán bǐsài de dàdōu shì nǚshēng.",
         "vi": "Những người tham gia đua thuyền phần lớn là nữ.",
         "hl": "大都"
       },
       {
         "zh": "我们班的学生大都很爱学习。",
-        "py": "Wǒmen bān de xuésheng dàdū hěn ài xuéxí.",
+        "py": "Wǒmen bān de xuésheng dàdōu hěn ài xuéxí.",
         "vi": "Học sinh lớp tôi phần lớn đều rất chăm học.",
         "hl": "大都"
       }
@@ -446,7 +446,7 @@
       {
         "zh": "努力工作，从而获得成功。",
         "py": "nǔ lì gōng zuò cóng ér huò dé chéng gōng",
-        "vi": "Làm việc chăm chỉ để đạt được thành công.",
+        "vi": "Làm việc chăm chỉ, nhờ đó mà thành công.",
         "hl": "从而",
         "sid": "hsk5-0268"
       },
@@ -897,7 +897,7 @@
     "cat": "Thành phần câu",
     "title": "Tân ngữ là người làm hành động (câu tồn hiện)",
     "formula": "Nơi chốn + động từ + 了/着 + người/vật",
-    "explain": "Ở loại câu này, người hay vật đứng sau động từ lại chính là chủ thể làm hành động: 来了一位客人 là “có một vị khách đến”. Câu dùng để báo có ai, có cái gì xuất hiện hoặc tồn tại ở đâu.",
+    "explain": "Câu bắt đầu bằng nơi chốn (hoặc thời gian), sau động từ là người hay vật chưa xác định, thường có 一个, 一位. Người hay vật đứng sau động từ lại chính là chủ thể làm hành động: 家里来了一位客人 là “nhà có một vị khách đến”. Câu dùng để báo có ai, có cái gì xuất hiện, biến mất hoặc tồn tại ở đâu; tiếng Việt thường nói “có … (đến, đứng, đi tới)”.",
     "forms": "宾语的语义类型1",
     "examples": [
       {
@@ -1646,7 +1646,7 @@
       {
         "zh": "他再也没跟我联系过。",
         "py": "Tā zài yě méi gēn wǒ liánxì guo.",
-        "vi": "Anh ấy không liên lạc với tôi nữa.",
+        "vi": "Từ đó anh ấy không bao giờ liên lạc với tôi nữa.",
         "hl": "再也没"
       }
     ]
@@ -1657,13 +1657,13 @@
     "cat": "Cách nhấn mạnh",
     "title": "Nhấn mạnh bằng 可",
     "formula": "可 + động từ/tính từ (+ 了/呢)",
-    "explain": "可 đặt trước vị ngữ để nhấn mạnh cảm xúc: 你可来了 (bạn đến rồi đấy à), 可不简单 (đâu có đơn giản). Hay dùng trong khẩu ngữ.",
+    "explain": "可 đặt trước vị ngữ để nhấn mạnh cảm xúc của người nói: 你可来了 (cuối cùng bạn cũng đến rồi), 可得注意 (phải chú ý đấy), 可不简单 (đâu có đơn giản). Hay dùng trong khẩu ngữ.",
     "forms": "用副词“可”表示强调",
     "examples": [
       {
         "zh": "你可来了，急死我了！",
         "py": "Nǐ kě lái le, jí sǐ wǒ le!",
-        "vi": "Bạn đến rồi đấy à, làm tôi sốt ruột chết đi được!",
+        "vi": "Cuối cùng bạn cũng đến, làm tôi sốt ruột chết đi được!",
         "hl": "可"
       },
       {

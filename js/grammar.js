@@ -72,19 +72,27 @@ const markerGroups = [
   ['吗', '呢', '吧', '似的', '啊'], ['了', '着', '过'], ['的', '得', '地'], ['和', '还是', '或者'],
   ['比', '离', '从', '给', '往', '向', '为', '对', '把', '被', '自从', '为了', '关于', '根据', '作为',
     '将', '由', '凭', '依据', '依照', '随着', '于', '至于'],
-  ['才', '就', '也', '都', '还', '一起', '马上', '正在', '别', '太', '便', '大都', '偷偷', '用不着', '不怎么', '所', '是'],
+  ['才', '就', '也', '都', '还', '一起', '马上', '正在', '别', '太', '便', '大都', '偷偷', '用不着', '不怎么', '所', '是',
+    // Adverbs listed elsewhere that also fit before a verb.
+    '将', '反而', '仿佛'],
   ['因此', '于是', '否则', '却', '而是', '可见', '甚至', '然而', '另一方面', '然后', '其次', '因而', '反而'],
   ['只要', '只有', '哪怕', '既然', '万一', '不管', '无论', '假如', '要是', '尽管', '即使', '一旦', '除非', '凡是'],
   ['仿佛', '看上去', '似的', '越来越'], ['也好', '就是了', '算了'],
-  // A marker uses the first group that holds it; members already in a group above keep that one.
-  ['以便', '为的是', '为了', '就', '才', '便'], ['有着', '是', '有的是']
+  ['以便', '为的是', '为了', '就', '才', '便'], ['有着', '是', '有的是'],
+  // Pairs found by trying every HSK 5–6 example (2026-12-17): the second word would also fit the blank.
+  ['大都', '看上去', '一般来说'], ['由', '就是', '还是', '尽管'], ['凭', '只要', '要是'], ['不得了', '的', '啊'], ['用不着', '还是', '就是'],
+  ['也好', '算了', '就是了', '吗', '呢', '吧', '啊', '喂'],
+  ['尽管', '即使', '一旦', '除非', '凡是', '随着', '一般来说', '另一方面', '就是', '连'],
+  ['因而', '就', '才', '便', '将'], ['为的是', '以便', '就是'], ['便', '还是', '就是'],
+  ['仿佛', '是', '也', '就', '和', '都'], ['至于', '连'], ['不怎么', '还是', '就是', '只要', '要是', '一起']
 ];
 
 export function grammarFill(point, example, points) {
   const { marker } = point;
   if (!marker || example.zh.split(marker).length !== 2
       || ![example.hl].flat().some(text => text.includes(marker))) return null;
-  const related = markerGroups.find(group => group.includes(marker)) || [];
+  // Every group holding the marker counts, so a word can sit in a general group and in specific pairs.
+  const related = markerGroups.filter(group => group.includes(marker)).flat();
   const candidates = new Set(points.filter(other => other.level <= point.level && other.marker)
     .map(other => other.marker).filter(text => text !== marker && !related.includes(text)
       && !example.zh.includes(text) && !marker.includes(text) && !text.includes(marker)));
