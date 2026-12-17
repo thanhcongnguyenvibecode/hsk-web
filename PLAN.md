@@ -58,7 +58,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
        3. App: `cfg.program = 'hsk3'`, danh sách cấp 1–6 và 7–9 ở Cài đặt, Tổng quan, Học từ, Luyện câu, Từ điển, đảo; chuyển `cfg.levels` cũ; tăng `DATA_VERSION` và `CACHE_NAME`.
        4. Đồng bộ: chuyển thẻ giữa các shard, thử gộp hai máy (một máy bản cũ, một máy bản mới) trước khi deploy.
 
-**Việc làm tiếp theo (chốt 2026-12-17, lần 2):** câu ví dụ có âm thanh và bản dịch tiếng Việt cho từ cấp 7–9 còn thiếu (khoảng 2.600 câu), làm nhiều đợt, deploy một lần khi đủ. Đã xong trước đó: câu ví dụ cấp 1–6 (v55–57), khớp từ đổi dạng (v56). Để sau: nghe chép hội thoại, thêm hội thoại HSK 5, đề tự sinh đọc/viết (5b).
+**Câu ví dụ (2026-12-17, đã deploy ở v55–58):** mọi từ HSK 3.0 cấp 1–9 đều có câu ví dụ có âm thanh và bản dịch tiếng Việt (trừ 〇 và 自杀); đã khớp từ đổi dạng (v56). Để sau: nghe chép hội thoại, thêm hội thoại HSK 5, đề tự sinh đọc/viết (5b).
 
 **Trạng thái các giai đoạn 1–3 (2026-12-17):** đã xong và đã deploy. Giai đoạn 1 đã bỏ chế độ "khôi phục nhanh" (2026-12-05) vì không cần. Giai đoạn 2: Luyện câu có mục tiêu mỗi ngày và xoay vòng câu theo lịch sử luyện (v49). Giai đoạn 3: đủ 413 điểm ngữ pháp cấp 1–6.
 
