@@ -55,11 +55,17 @@ for (let level = 1; level <= 7; level++) {
   const rows = await read('data/hsk3/' + level + '.json');
   const words = Object.create(null);
   const sentences = Object.create(null);
+  // Sentences already published for a word stay first, so adding translations only fills words that lack examples
+  // (and practice history, keyed by sentence id, keeps meaning).
+  let previous = {};
+  try { previous = (await read('data/sentences/hsk3/' + level + '.json')).words; } catch {}
+  const byId = new Map(records.map(record => [record.id, record]));
   for (const [word] of rows) {
+    const kept = (previous[word] || []).map(id => byId.get(id)).filter(record => record && translations.has(record.id));
     const matches = (tokenIndex.get(word) || records.filter(record => record.chinese.includes(word)))
-      .filter(record => translations.has(record.id));
+      .filter(record => translations.has(record.id) && !kept.includes(record));
     const distinct = new Set();
-    for (const record of [...matches].sort(compare)) {
+    for (const record of [...kept, ...[...matches].sort(compare)]) {
       const { id, chinese, pinyin, tokens, translation, hsk_level } = record;
       const plain = tokens.map(token => token.word).join('');
       if (distinct.has(plain)) continue;
