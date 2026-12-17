@@ -49,6 +49,14 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
    - **Trạng thái (2026-12-17):** đã deploy 109 bài: 18 bài theo 6 chủ đề đời sống, 68 bài theo từng bài giáo trình Q1–Q4B, 14 bài sân bay/ngân hàng/công sở/dịch vụ–khiếu nại, 9 bài du lịch và danh thắng (HSK 1: 15, 2: 15, 3: 34, 4: 41, 5: 4). Mỗi bài có 4 bước Nghe hiểu → Lời thoại → Nhắc lại → Kể lại, mẫu câu vào SRS, có mục tiêu số bài mới mỗi ngày. Còn lại: thêm bài HSK 5, nghe chép từ câu kể lại.
 5. **Thi thử HSK 3.0** có bấm giờ, chấm điểm, cùng danh sách từ 9 cấp.
    - **Trạng thái (2026-12-17):** tạm gác vì không có đề mẫu dùng hợp pháp được. Đã xong: ngữ pháp cấp 5–6 (đủ 413 điểm, đang chờ rà lại nội dung). Còn lại: 5a danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi".
+   - **5a. Từ vựng HSK 3.0 (chốt 2026-12-17, việc làm tiếp theo):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0, đủ cấp 1–9.
+     - **Số liệu** (`tools/.cache/hsk30.csv` của ivankra/hsk30): cấp 1: 500, 2: 772, 3: 973, 4: 1.000, 5: 1.071, 6: 1.140, 7–9: 5.636; tổng 11.002 từ khác nhau. 4.482 từ trùng với HSK 2.0 (đã có nghĩa Việt, Hán Việt, câu ví dụ); 6.520 từ mới cần nghĩa từ CVDICT. 509 từ của HSK 2.0 không còn trong HSK 3.0.
+     - **Giữ tiến độ, không học lại:** thẻ SRS khoá theo chữ Hán, nên từ đã học ở bản cũ vẫn là đã học dù đổi cấp (ví dụ từ HSK 2.0 cấp 3 sang HSK 3.0 cấp 2). Từ mới mỗi ngày chỉ lấy từ chưa có thẻ. Đồng bộ Firebase chia thẻ theo cấp (`L1..L6`) nên phải chuyển thẻ sang shard theo cấp mới, thêm shard cho cấp 7–9, và giữ thẻ của 509 từ bị bỏ trong một shard riêng để không mất.
+     - **Các bước:**
+       1. Dữ liệu: tạo `data/hsk3/1..6.json` và `7.json` (cấp 7–9), cùng định dạng `[chữ, pinyin, cấp, nghĩa Việt, Hán Việt]`; nghĩa lấy từ dữ liệu cũ nếu trùng, còn lại từ CVDICT; ghi lại từ chưa có nghĩa.
+       2. Câu ví dụ: gắn lại câu có sẵn (6.678 câu, có âm thanh) cho từ HSK 3.0 theo token; đếm từ chưa có câu.
+       3. App: `cfg.program = 'hsk3'`, danh sách cấp 1–6 và 7–9 ở Cài đặt, Tổng quan, Học từ, Luyện câu, Từ điển, đảo; chuyển `cfg.levels` cũ; tăng `DATA_VERSION` và `CACHE_NAME`.
+       4. Đồng bộ: chuyển thẻ giữa các shard, thử gộp hai máy (một máy bản cũ, một máy bản mới) trước khi deploy.
 
 **Trạng thái các giai đoạn 1–3 (2026-12-17):** đã xong và đã deploy. Giai đoạn 1 đã bỏ chế độ "khôi phục nhanh" (2026-12-05) vì không cần. Giai đoạn 2: Luyện câu có mục tiêu mỗi ngày và xoay vòng câu theo lịch sử luyện (v49). Giai đoạn 3: đủ 413 điểm ngữ pháp cấp 1–6.
 
