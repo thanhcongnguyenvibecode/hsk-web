@@ -41,7 +41,9 @@ const officialReadings = new Map(); // every reading the list gives a spelling, 
 for (const row of csv) {
   if (row.length < header.length) continue;
   const level = row[col.Level] === '7-9' ? 7 : Number(row[col.Level]);
-  const forms = row[col.Simplified].replace(/（[^）]*）|\([^)]*\)/g, '').split('|').map(s => s.trim()).filter(Boolean);
+  // "称1"/"面2" number homographs and "…极了"/"…分之…" mark patterns: keep the hanzi only.
+  const forms = row[col.Simplified].replace(/（[^）]*）|\([^)]*\)/g, '').split('|')
+    .map(s => s.trim().replace(/^…+|…+$/g, '').replace(/\d+$/, '')).filter(Boolean);
   const readings = row[col.Pinyin].replace(/（[^）]*）|\([^)]*\)/g, '').split('|').map(s => s.trim());
   forms.forEach((form, i) => {
     if (!/^\p{Script=Han}+$/u.test(form)) return;
@@ -65,6 +67,9 @@ for (let level = 1; level <= 7; level++) {
   });
 }
 for (const [w, p, v, h] of await json('data/hsk3/dropped.json')) if (!old.has(w)) old.set(w, { p, v, h });
+try {
+  for (const [w, [, p, v, h]] of Object.entries(await json('data/hsk3/renamed.json'))) if (!old.has(w)) old.set(w, { p, v, h });
+} catch {}
 const charVotes = new Map();
 for (const [w, { h }] of old) {
   const chars = [...w], parts = (h || '').trim().split(/\s+/);
@@ -200,8 +205,15 @@ await writeFile(new URL('js/word-levels.js', root),
   '// Tạo bằng tools/build-hsk3.mjs: chữ Hán của từng cấp HSK 3.0 (phần tử 7 là cấp 7–9).\nexport const hanziByLevel = [\n'
   + hanziByLevel.map(words => '  ' + JSON.stringify(words)).join(',\n') + '\n];\n');
 
-const dropped = [...old].filter(([w]) => !levelOf.has(w)).map(([w, { p, v, h }]) => [w, p, v, h]);
+// HSK 2.0 words that HSK 3.0 only writes with or without 儿 (玩 → 玩儿, 使劲儿 → 使劲) are the same word: their
+// progress moves to the new spelling (renamed.json: old → [new, old pinyin, meaning, Hán Việt]). The rest are dropped.
+const renameTo = w => levelOf.has(w + '儿') ? w + '儿' : w.endsWith('儿') && levelOf.has(w.slice(0, -1)) ? w.slice(0, -1) : null;
+const gone = [...old].filter(([w]) => !levelOf.has(w));
+const renamed = Object.fromEntries(gone.filter(([w]) => renameTo(w)).map(([w, { p, v, h }]) => [w, [renameTo(w), p, v, h]]));
+const dropped = gone.filter(([w]) => !renameTo(w)).map(([w, { p, v, h }]) => [w, p, v, h]);
 await writeFile(new URL('data/hsk3/dropped.json', root), JSON.stringify(dropped) + '\n');
+await writeFile(new URL('data/hsk3/renamed.json', root), JSON.stringify(renamed) + '\n');
+console.log(`Đổi dạng (${Object.keys(renamed).length}): ${Object.entries(renamed).map(([w, [to]]) => w + '→' + to).join(' ')}`);
 if (fixed.length) console.log(`Sửa cách đọc theo danh sách HSK 3.0 (${fixed.length}):\n${fixed.join('\n')}`);
 console.log(`Tổng ${levelOf.size} từ. HSK 2.0 bị bỏ: ${dropped.length}. Thiếu nghĩa: ${missing.meaning.length}`
   + (missing.meaning.length ? ` (${missing.meaning.slice(0, 20).join(' ')})` : '')

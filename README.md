@@ -1,6 +1,6 @@
 # Easy Hanyu
 
-Ứng dụng tiếng Việt để ôn 10.950 từ HSK 3.0 (cấp 1–9) theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn và từ điển. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
+Ứng dụng tiếng Việt để ôn 10.954 từ HSK 3.0 (cấp 1–9) theo phương pháp lặp lại ngắt quãng (SRS). Có bốn dạng bài ôn và từ điển. Tiến độ lưu trên thiết bị trước và có thể đồng bộ qua tài khoản Google.
 
 Thẻ học và từ điển có câu ví dụ với âm thanh ở hai tốc độ. Mục **Luyện câu** có các bài nghe chọn nghĩa, sắp xếp câu và điền từ. Âm thanh đã phát có thể dùng lại khi mất mạng nếu còn trong bộ nhớ đệm.
 

@@ -13,26 +13,52 @@ export function reviewLevels() {
   return [...levels].sort((a, b) => a - b);
 }
 
-// Words learned under HSK 2.0 that HSK 3.0 dropped have no level any more; their cards move to the word book
-// (Sổ từ) so they keep being reviewed. Runs after loading and after every pull, since a device still on the old
-// version can sync them back into S. A word deleted from the book later than its card's last change stays deleted.
+// Words learned under HSK 2.0 that HSK 3.0 dropped have no level any more. Runs after loading and after every
+// pull, since a device still on the old version can sync them back into S.
+// - Same word, other spelling (renamed.json: 玩 → 玩儿): the card moves to the HSK 3.0 word, keeping the newer card.
+//   A copy that an earlier version put in the word book moves too, and leaves the book.
+// - Otherwise the card moves to the word book (Sổ từ) so it keeps being reviewed. A word deleted from the book later
+//   than its card's last change stays deleted.
 export async function moveDroppedWords() {
   const orphans = Object.keys(S).filter(word => !levelOf(word));
-  if (!orphans.length) return false;
-  const rows = new Map((await fetchData('hsk3/dropped.json')).map(row => [row[0], row]));
-  let moved = false;
+  const [dropped, renamed] = await Promise.all([
+    orphans.length ? fetchData('hsk3/dropped.json') : [],
+    fetchData('hsk3/renamed.json').catch(() => ({}))
+  ]);
+  const rows = new Map(dropped.map(row => [row[0], row]));
+  const keys = new Set();
+  const adopt = (target, card) => {
+    if (!card || !levelOf(target) || !newerCard(card, S[target])) return;
+    S[target] = card;
+    keys.add('L' + levelOf(target));
+  };
   for (const word of orphans) {
-    const row = rows.get(word);
     const card = S[word];
-    if (!row || !card) continue;
+    if (!card) continue;
+    if (Object.hasOwn(renamed, word)) {
+      const target = renamed[word][0];
+      adopt(target, card);
+      delete S[word];
+      if (levelOf(target)) keys.add('L' + levelOf(target)); // saves the removal even when the target card was newer
+      continue;
+    }
+    const row = rows.get(word);
+    if (!row) continue;
     delete S[word];
-    moved = true;
+    keys.add('X');
     const saved = X.words[word];
     if (!saved || (saved.del && saved.ts < card[5])) X.words[word] = { p: row[1], v: row[2], ts: Math.max(card[5] || 0, (saved?.ts || 0) + 1) };
     if (!X.words[word].del && newerCard(card, X.cards[word])) X.cards[word] = card;
   }
-  if (moved) markDirty('X');
-  return moved;
+  for (const [word, [target]] of Object.entries(renamed)) {
+    const saved = X.words[word];
+    if (!saved || saved.del) continue;
+    adopt(target, X.cards[word]);
+    X.words[word] = { del: true, ts: Math.max(Date.now(), saved.ts + 1) };
+    keys.add('X');
+  }
+  if (keys.size) markDirty(...keys);
+  return keys.size > 0;
 }
 
 export const MODES = {
