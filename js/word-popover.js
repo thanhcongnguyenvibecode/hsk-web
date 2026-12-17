@@ -1,5 +1,5 @@
 import { $, esc } from './ui.js';
-import { levelOf, loadLevels } from './data.js';
+import { levelOf, levelName, loadLevels } from './data.js';
 import { cfg, S, countWordTap } from './store.js';
 import { today, reviewToday, savedWord, saveWord } from './srs.js';
 import { speak } from './audio.js';
@@ -35,7 +35,7 @@ async function openWord(button) {
   const fallback = meaning || 'Chưa có nghĩa.';
   $('#word-title').textContent = word;
   $('#word-pinyin').textContent = pinyin;
-  $('#word-level').textContent = level ? 'HSK ' + level : 'Ngoài HSK 2.0';
+  $('#word-level').textContent = level ? 'HSK ' + levelName(level) : 'Ngoài HSK 3.0';
   details.textContent = level ? 'Đang tải nghĩa…' : fallback;
   renderAction(word, level);
   action.onclick = () => {
@@ -50,7 +50,7 @@ async function openWord(button) {
   if (countWordTap() >= 3) document.querySelectorAll('.word-tap-hint').forEach(hint => { hint.hidden = true; });
   if (!level) return;
   try {
-    const words = await loadLevels([level], cfg.program);
+    const words = await loadLevels([level]);
     if (anchor !== button) return;
     const entry = words.find(entry => entry.w === word);
     if (!entry) throw new Error();

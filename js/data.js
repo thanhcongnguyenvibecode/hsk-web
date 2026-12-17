@@ -1,7 +1,10 @@
 import { CACHE_NAME, DATA_VERSION } from './cache.js';
 import { hanziByLevel } from './word-levels.js';
 
-export const LEVELS = [1, 2, 3, 4, 5, 6];
+// HSK 3.0 word lists (data/hsk3/): levels 1–6, and 7 for the combined levels 7–9.
+export const PROGRAM = 'hsk3';
+export const LEVELS = [1, 2, 3, 4, 5, 6, 7];
+export const levelName = level => level === 7 ? '7–9' : String(level);
 const index = new Map();
 const loaded = new Map();
 const pending = new Map();
@@ -11,8 +14,9 @@ hanziByLevel.forEach((words, i) => {
 
 export const levelOf = word => index.get(word);
 export const levelSize = level => hanziByLevel[level - 1].length;
-export const loadedLevel = (level, program) => loaded.get(program + '/' + level);
-export const hasLevel = (level, program) => loaded.has(program + '/' + level);
+// The program argument is kept for callers that still pass cfg.program; only HSK 3.0 data is published.
+export const loadedLevel = level => loaded.get(PROGRAM + '/' + level);
+export const hasLevel = level => loaded.has(PROGRAM + '/' + level);
 export const strip = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/đ/g, 'd');
 
 export async function fetchData(path) {
@@ -42,8 +46,8 @@ async function fetchLevel(key) {
   }));
 }
 
-function loadLevel(level, program) {
-  const key = program + '/' + level;
+function loadLevel(level) {
+  const key = PROGRAM + '/' + level;
   if (loaded.has(key)) return loaded.get(key);
   if (!pending.has(key)) {
     const task = fetchLevel(key).then(words => {
@@ -55,7 +59,7 @@ function loadLevel(level, program) {
   return pending.get(key);
 }
 
-export async function loadLevels(levels, program) {
+export async function loadLevels(levels) {
   const ordered = [...levels].sort((a, b) => a - b);
-  return (await Promise.all(ordered.map(level => loadLevel(level, program)))).flat();
+  return (await Promise.all(ordered.map(level => loadLevel(level)))).flat();
 }

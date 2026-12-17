@@ -57,7 +57,7 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   js/main.js            tải HTML của các view rồi import app.js
   js/app.js             chuyển tab, hash (#tong-quan, #hoc, #ngu-phap, #luyen-cau, #hoi-thoai, #tu-dien, #cai-dat)
   js/*.js               dùng chung: srs, store, sync (Firebase), audio, data, theme, glass, tab-indicator, account-menu…
-  data/                 dữ liệu tĩnh: hsk2/1..6.json, câu ví dụ, ngữ pháp, gloss
+  data/                 dữ liệu tĩnh: hsk3/1..7.json (từ HSK 3.0, 7 = cấp 7–9), câu ví dụ, ngữ pháp, gloss
   __/auth/              bản sao trang đăng nhập của Firebase (xem mục Đăng nhập Google)
   tools/                script tạo dữ liệu và script kiểm tra (Node)
   ```
@@ -72,12 +72,12 @@ Tệp này chép lại những gì Claude ghi nhớ trong các phiên trước, 
   - Phong cách liquid glass.
   - 5 theme: `son` (mặc định), `toi`, `hong`, `bac-ha`, `tu-dong`. Theme lưu ở `localStorage['hsk-theme']` và đồng bộ trong `cfg.theme`.
   - Trên thanh tab có viên kính trượt theo tab đang chọn (`js/tab-indicator.js`).
-- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v49`. Nếu không, service worker sẽ giữ bản cũ.
+- **Phát hành:** **mỗi lần sửa tệp app phải tăng `CACHE_NAME` trong `js/cache.js`**, hiện là `hsk-web-v50`. Nếu không, service worker sẽ giữ bản cũ.
   - Thêm tệp mới thì phải thêm vào danh sách shell trong `sw.js`.
-  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'5'`).
+  - Sửa dữ liệu trong `data/` thì tăng `DATA_VERSION` (hiện là `'6'`).
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase.
   - Project `hsk-web-99383`, gói Spark miễn phí.
-  - Firestore lưu ở `users/{uid}/srs/{meta, L1..L6, G, X, D}` (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
+  - Firestore lưu ở `users/{uid}/srs/{meta, L1..L7, G, X, D}` (`L<cấp>` = thẻ từ theo cấp HSK 3.0, `L7` = cấp 7–9) (`D` = tiến độ Hội thoại `lessons` + thẻ mẫu câu `cards`, khoá thẻ `<bài>#<chỉ số mẫu>`). Quy tắc trong `firestore.rules`: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
   - Mỗi thẻ SRS là `[due, ivl, ease, reps, lap, ts]`. Khi gộp dữ liệu giữa hai máy, bản có `ts` mới hơn được giữ.
 - **Âm thanh câu:** `no7z/hsk-sentences-audio` bản v1.2.2. jsDelivr từ chối gói này vì quá 50MB (403 "Package size exceeded") với file chưa nằm sẵn trong cache của nó, nên `playSentence` (js/audio.js) thử lần lượt: jsDelivr → `raw.githubusercontent.com/no7z/hsk-sentences-audio/v1.2.2/` → tốc độ còn lại (thường/chậm) → giọng đọc của máy. `sw.js` cache âm thanh từ cả hai nguồn.
 - **Âm từ vựng:** chỉ có giọng đọc của máy (speechSynthesis). Máy không có giọng tiếng Trung thì lật thẻ phát câu ví dụ đầu tiên thay thế (`sayWord` trong learn.js); `speak()` báo toast thay vì im lặng.
@@ -120,7 +120,8 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
 ## Dữ liệu nguồn (chỉ cần khi tạo lại dữ liệu)
 - **Thư mục cache:** `tools/.cache/` được gitignore nên không có trên máy mới. Các script `tools/build-*.mjs` cần:
   - `CVDICT.u8`, từ điển Trung–Việt của Phong Phan: https://github.com/ph0ngp/CVDICT, giấy phép CC BY-SA 4.0;
-  - `sentences-v1.2.2.json` và `grammar_points.json` từ https://github.com/no7z/hsk-sentences-audio (bản v1.2.2), CC BY-SA 4.0.
+  - `sentences-v1.2.2.json` và `grammar_points.json` từ https://github.com/no7z/hsk-sentences-audio (bản v1.2.2), CC BY-SA 4.0;
+  - `hsk30.csv` từ https://github.com/ivankra/hsk30 (MIT) và `complete-hsk.json` (tệp `complete.json`) từ https://github.com/drkameleon/complete-hsk-vocabulary (MIT), cho `build-hsk3.mjs`.
 - **Sửa giao diện hoặc tính năng:** không cần các tệp này.
 - **Giấy phép:** phần "Nguồn dữ liệu và giấy phép" trong Cài đặt phải giữ đủ. Đó là điều kiện của giấy phép CC BY-SA.
 
@@ -154,12 +155,17 @@ Mở http://localhost:5173/. Web dùng đường dẫn tương đối nên chạ
   - **Mục tiêu luyện câu mỗi ngày (2026-12-10, đã deploy ở v48):** `cfg.practicePerDay` (mặc định 1, chọn 0–5 trong Cài đặt). Một bài là một lượt 10 câu làm hết; số bài xong trong ngày lưu ở `meta.days[d].ps` (đồng bộ cùng `meta`, gộp giữa hai máy lấy số lớn hơn như `p`). Tổng quan tính bài còn lại vào "Hôm nay: N việc", hàng Luyện câu nổi bật khi chưa đạt, bấm vào bắt đầu luôn (`practice-start`); tab Luyện câu hiện "Hôm nay: x / y bài".
   - **Mục tiêu hội thoại mỗi ngày (2026-12-10, đã deploy ở v43):** `cfg.dialogueNewPerDay` (mặc định 1, chọn 0–5 trong Cài đặt, 0 là tắt, đồng bộ cùng `cfg`). Một bài tính khi xong cả 4 bước; đếm theo `ts` của bài có `step 4` rơi vào hôm nay (bài đã xong không cập nhật `ts` nữa khi học lại). Tổng quan thêm "N bài mới" vào hàng Hội thoại và nút bắt đầu; bấm vào mở thẳng bài tiếp theo (bài đang dở, rồi bài chưa học đầu tiên ở cấp thấp nhất). Tab Hội thoại hiện "Hôm nay: x / y bài mới".
   - Codex trên máy nhà báo hết hạn giấy phép (`403 license_expired`, 2026-12-08); máy khác có thể dùng tài khoản Codex khác, kiểm tra `codex exec` chạy được trước khi giao. Khi giao Codex đọc tài liệu lớn: chia nhỏ (khoảng 5 bài một lượt), tối đa 2 lượt song song, yêu cầu ghi tệp UTF-8.
-- **Việc đang làm tiếp theo (chốt 2026-12-17):** Phase 5a, thay từ vựng HSK 2.0 bằng HSK 3.0 cấp 1–9, giữ tiến độ đã học. Kế hoạch chi tiết ở mục 5a trong [PLAN.md](PLAN.md).
+- **Phase 5a, từ vựng HSK 3.0 (2026-12-17, đã commit ở v50, chưa deploy):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0 cấp 1–9 (10.950 từ; cấp 7–9 gộp thành cấp 7, hiện "7–9" qua `levelName` trong `js/data.js`). Chi tiết ở mục 5a trong [PLAN.md](PLAN.md).
+  - **Dữ liệu:** `node tools/build-hsk3.mjs` tạo `data/hsk3/1..7.json`, `js/word-levels.js` và `data/hsk3/dropped.json` (502 từ HSK 2.0 bị bỏ). Cần `tools/.cache/hsk30.csv` (ivankra/hsk30) và `complete-hsk.json` (complete-hsk-vocabulary, để lấy pinyin có dấu cách và thứ tự tần suất); nghĩa và Hán Việt của từ cũ lấy lại từ `data/hsk2/` (giữ thư mục này làm nguồn). Nghĩa 27 cụm từ và Hán Việt ~400 chữ CVDICT/dữ liệu cũ không có do Claude viết trong `tools/hsk3-extra.json`. Câu ví dụ: `build-sentences.mjs` và `build-gloss.mjs` giờ ghi vào `data/sentences/hsk3/`, `data/gloss/hsk3/`, chỉ dùng câu đã có bản dịch tiếng Việt (cấp 1–4: ~92% từ có câu; cấp 6: 60%; cấp 7–9: 54%).
+  - **Giữ tiến độ:** thẻ khoá theo chữ Hán nên từ đã học vẫn là đã học dù đổi cấp. `reviewLevels()` (srs.js) = cấp đang bật + mọi cấp có từ đã học: từ đã học luôn được ôn, từ mới chỉ lấy ở cấp đang bật. `moveDroppedWords()` chuyển thẻ của từ bị bỏ sang Sổ từ (chạy lúc mở app, sau mỗi lần kéo dữ liệu, và ở đảo). Đồng bộ tự ghi lại shard theo cấp mới (vòng lặp "shard thiếu thẻ" trong `pull`), thêm `L7`.
+  - **Giai đoạn chuyển tiếp:** máy còn chạy bản cũ mà nhận `cfg.levels` có 7 sẽ lỗi tải từ cho tới khi tự cập nhật bản mới; bản cũ ghi đè shard theo cách chia cũ, bản mới tự ghi lại ở lần kéo sau (không mất thẻ).
 - **Việc còn tồn (rà 2026-12-17; làm xong việc nào thì xoá dòng đó và ghi vào "Đã xong"):**
   - **Rà ngữ pháp HSK 5–6:** chưa ai đọc lại (chi tiết ở mục Ngữ pháp HSK 5–6 phía trên).
   - **Chưa thử trên điện thoại thật:** thanh tab dưới đáy, hiệu ứng viên kính, đăng nhập kiểu chuyển trang, bàn phím ảo, cảm ứng và câu dài ở Luyện câu, Safari/WebKit.
   - **Hội thoại:** thêm bài HSK 5 (hiện 4 bài); đưa câu kể lại thành bài nghe chép.
-  - **Từ thiếu câu ví dụ:** HSK 4/5/6 có 4/29/335 từ, chỉ cần khi bật cấp 5–6.
+  - **Từ thiếu câu ví dụ (HSK 3.0):** cấp 1: 22, 2: 56, 3: 56, 4: 101, 5: 183, 6: 444, 7–9: 2.576 từ. Muốn thêm thì cần dịch thêm câu của no7z sang tiếng Việt (`data/sentences/vi-src/`).
+  - **Dọn dữ liệu HSK 2.0:** `data/sentences/hsk2/` và `data/gloss/hsk2/` (3,3 MB) giữ lại một bản phát hành cho máy chạy bản cũ; xoá ở lần phát hành sau. `data/hsk2/*.json` giữ làm nguồn cho `build-hsk3.mjs`. `tools/check-dialogues.mjs` vẫn đối chiếu với danh sách HSK 2.0.
+  - **Một số từ quen bị tính là "bị bỏ"** vì HSK 3.0 ghi dạng khác (ví dụ 玩 → 玩儿, 第一 → 第): chúng sang Sổ từ thay vì khớp với dạng mới.
   - **Giáo trình:** chưa đối chiếu số track trong sách với tên tệp audio trên baulchino.com.
 - **Tạm gác:**
   - Phase 5 (thi thử HSK 3.0, thi chính thức từ 13/12/2026): không có đề mẫu nào dùng hợp pháp được (đề CTI/HSK Mock và đề thương mại có bản quyền; lưu ở Firebase thay vì git cũng không đổi được điều đó). Phương án đã đề xuất: 5a thêm danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT) (ngữ pháp cấp 5–6 đã xong); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi" (người dùng tự nhập đề riêng, lưu trong `users/{uid}`).

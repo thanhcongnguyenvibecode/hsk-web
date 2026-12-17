@@ -2,8 +2,8 @@
 import { $, esc, shortVi, shuffle, fmt } from './ui.js';
 import { applyTheme } from './theme.js';
 import { S, X, cfg, loadLocal } from './store.js';
-import { loadLevels, levelOf } from './data.js';
-import { today, grade, counts, wordCard, savedWords } from './srs.js';
+import { loadLevels, levelOf, levelName } from './data.js';
+import { today, grade, counts, wordCard, savedWords, reviewLevels, moveDroppedWords } from './srs.js';
 import { initAudio, canSpeak, speak, SPK } from './audio.js';
 import { firebaseConfig } from './firebase-config.js';
 
@@ -84,7 +84,7 @@ function pick() {
     return { x, n: false, mode: reps >= 2 && Math.random() < 0.6 ? 'mean' : 'see' };
   }
   if (counts().newLeft > 0) {
-    const x = words.find(w => !S[w.w]);
+    const x = words.find(w => !S[w.w] && cfg.levels.includes(w.l));
     if (x) return { x, n: true, mode: 'see' };
   }
   return null;
@@ -135,7 +135,7 @@ function render() {
   }
   const { x, n, mode } = card;
   const level = levelOf(x.w);
-  let h = `<div class="island-meta">${n ? '<b>Từ mới</b>' : '<b>Ôn tập</b>'} · ${level ? 'HSK ' + level : 'Sổ từ'}</div>
+  let h = `<div class="island-meta">${n ? '<b>Từ mới</b>' : '<b>Ôn tập</b>'} · ${level ? 'HSK ' + levelName(level) : 'Sổ từ'}</div>
     <div class="island-word"><span class="island-hanzi hz" lang="zh-CN">${esc(x.w)}</span>${card.flipped || card.done || mode === 'mean' ? say(x) : ''}</div>`;
 
   if (card.done) {
@@ -172,9 +172,11 @@ function finish(g) {
 }
 
 async function refresh(newCard = false) {
-  const key = cfg.program + ':' + cfg.levels.join(',');
+  await moveDroppedWords().catch(() => {});
+  const levels = reviewLevels();
+  const key = levels.join(',');
   if (key !== reloadLevels) {
-    words = await loadLevels(cfg.levels, cfg.program);
+    words = await loadLevels(levels);
     reloadLevels = key;
   }
   if (newCard || !card) card = pick();

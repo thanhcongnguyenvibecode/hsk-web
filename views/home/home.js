@@ -1,7 +1,7 @@
 import { $, esc } from '../../js/ui.js';
 import { firebaseConfig } from '../../js/firebase-config.js';
 import { G, S, X, cfg, meta } from '../../js/store.js';
-import { LEVELS, levelOf, levelSize } from '../../js/data.js';
+import { LEVELS, levelName, levelOf, levelSize } from '../../js/data.js';
 import { counts, streak, today, savedWord } from '../../js/srs.js';
 import { loadGrammarIndex, grammarDue, grammarNew, grammarState } from '../../js/grammar.js';
 import { renderStats } from '../learn/learn.js';
@@ -105,7 +105,7 @@ function levelBar(title, segments) {
   return `<section class="home-levelbar-group" style="--pos:${pos * 100}%;--segments:${segments.length};--fill:var(--seg-${fill})"><div class="home-levelbar-head"><h3>${title}</h3></div>
     <div class="home-bar" role="img" aria-label="${esc(label)}">
       ${segments.map((s, index) => `<span class="home-seg${pos > (index + .5) / segments.length ? ' done' : ''}${index > segments.indexOf(current) && s.learned < s.size ? ' upcoming' : ''}"
-        aria-hidden="true" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">HSK ${esc(s.level)}</span>`).join('')}</div>
+        aria-hidden="true" title="HSK ${esc(s.level)}: ${s.learned} / ${s.size}">${segments.length > 6 ? '' : 'HSK '}${esc(s.level)}</span>`).join('')}</div>
     <div class="home-axis" aria-hidden="true" style="--marker-width:${String(learned).length}ch">
       <span class="home-axis-edge home-axis-start"><span>0</span></span>
       <b class="home-axis-marker">${learned}</b>
@@ -114,14 +114,14 @@ function levelBar(title, segments) {
 }
 
 function wordLevels() {
-  const levels = LEVELS.map(level => ({ level, learned: 0, mature: 0, size: levelSize(level) }));
+  const levels = LEVELS.map(level => ({ level: levelName(level), learned: 0, mature: 0, size: levelSize(level) }));
   for (const [word, card] of Object.entries(S)) {
     const level = levelOf(word);
     if (!level) continue;
     levels[level - 1].learned++;
     if (card[1] >= 21) levels[level - 1].mature++;
   }
-  return levels.filter(({ level }) => cfg.levels.includes(level));
+  return levels.filter((_, i) => cfg.levels.includes(LEVELS[i]));
 }
 
 function homeRow({ icon, name, go, main, secondary = [], hot = false }) {
@@ -222,7 +222,7 @@ export function renderHome() {
   ].map(homeRow).join('');
 
 
-  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 2.0', wordLevels()) +
+  $('#home-progress-summary').innerHTML = levelBar('Từ vựng · HSK 3.0', wordLevels()) +
     (grammar.levels.length ? levelBar('Ngữ pháp · HSK 3.0', grammar.levels) : '');
 
   $('#home-grammar-progress').innerHTML = grammar.levels.map(({ level, learned, size }) =>

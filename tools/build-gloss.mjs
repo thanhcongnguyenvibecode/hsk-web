@@ -6,11 +6,11 @@ import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
 const read = async path => JSON.parse(await readFile(new URL(path, root), 'utf8'));
-const output = new URL('data/gloss/hsk2/', root);
-const sentenceDir = 'data/sentences/hsk2/';
+const output = new URL('data/gloss/hsk3/', root);
+const sentenceDir = 'data/sentences/hsk3/';
 const levelFiles = (await readdir(new URL(sentenceDir, root))).filter(name => /^\d+\.json$/.test(name)).sort();
 const records = new Map((await read('tools/.cache/sentences-v1.2.2.json')).map(row => [row.id, row]));
-const hsk = new Set((await Promise.all(levelFiles.map(name => read('data/hsk2/' + name))))
+const hsk = new Set((await Promise.all(levelFiles.map(name => read('data/hsk3/' + name))))
   .flat().map(([word]) => word));
 const dictionary = new Map();
 const tone = { '\u0304': 1, '\u0301': 2, '\u030c': 3, '\u0300': 4 };

@@ -1,7 +1,7 @@
 import { $, esc, fmt, shortVi, shuffle } from '../../js/ui.js';
-import { LEVELS, levelSize, levelOf, loadedLevel, loadLevels, hasLevel } from '../../js/data.js';
+import { LEVELS, levelName, levelSize, levelOf, loadedLevel, loadLevels, hasLevel } from '../../js/data.js';
 import { S, cfg, autoplayExamples } from '../../js/store.js';
-import { MODES, buildSession, counts, grade, streak, savedWord, savedWords, wordCard } from '../../js/srs.js';
+import { MODES, buildSession, reviewLevels, counts, grade, streak, savedWord, savedWords, wordCard } from '../../js/srs.js';
 import { SPK, canSpeak, speak, playSentence, stopAudio } from '../../js/audio.js';
 import { showExamples } from '../../js/sentences.js';
 
@@ -10,16 +10,16 @@ const exampleKeys = 'E để nghe câu · Shift+E để nghe chậm';
 
 export async function startSession(extraNew = 0) {
   const request = ++sessionRequest;
-  const { levels, program } = cfg;
+  const levels = reviewLevels();
   sess = null;
   cur = null;
   renderStats();
-  if (!levels.every(level => hasLevel(level, program))) {
+  if (!levels.every(level => hasLevel(level))) {
     $('#pbar').style.width = '0%';
     $('#card').innerHTML = '<p class="sub">Đang tải ngân hàng từ HSK…</p>';
   }
   try {
-    const words = await loadLevels(levels, program);
+    const words = await loadLevels(levels);
     if (request !== sessionRequest) return;
     sess = buildSession(words, extraNew);
     next();
@@ -47,7 +47,7 @@ export function renderStats() {
     const { mature, learning } = progress[level - 1];
     const total = levelSize(level);
     const disabled = cfg.levels.includes(level) ? '' : ' <small style="color:var(--mut)">(tắt)</small>';
-    return '<div class="lv"><span>HSK ' + level + disabled + '</span><div class="track">' +
+    return '<div class="lv"><span>HSK ' + levelName(level) + disabled + '</span><div class="track">' +
       '<i class="m" style="width:' + (mature / total * 100) + '%"></i>' +
       '<i class="s" style="width:' + (learning / total * 100) + '%"></i></div><span>' +
       (mature + learning) + ' / ' + total + ' từ</span></div>';
@@ -59,7 +59,7 @@ export function refreshLearn(cardsChanged) {
   if (!cardsChanged || !sess) return;
   if (!cur) return startSession();
 
-  const words = cfg.levels.flatMap(level => loadedLevel(level, cfg.program) ?? []);
+  const words = reviewLevels().flatMap(level => loadedLevel(level) ?? []);
   const due = buildSession(words, 0).q.filter(it => !it.n);
   const dueWords = new Set(due.map(it => it.x.w));
   const pending = sess.q.slice(sess.pos + 1).filter(it => it.n ? !S[it.x.w] : dueWords.has(it.x.w));
@@ -82,12 +82,12 @@ function answer(x,actions){return `<div class="learn-answer"><div class="learn-p
  <section class="learn-study" aria-labelledby="learn-study-title"><h3 id="learn-study-title">Câu ví dụ</h3>
  <div class="learn-links"><a href="https://hanzii.net/search/word/${encodeURIComponent(x.w)}?hl=vi" target="_blank" rel="noopener">Tra thêm ví dụ trên Hanzii</a></div>
  <div id="learn-examples" class="sentence-examples"></div></section></div>`}
-function metaLine(it,mode){const s=wordCard(it.x);return `<div class="meta"><span class="tag ${it.n?'':'j'}">${it.n?'Từ mới':'Ôn tập'}</span><span>${it.x.l?'HSK '+it.x.l:'Sổ từ'}</span><span>· ${esc(MODES[mode]||'Làm quen từ mới')}</span>${s&&s[4]>=3?'<span>· hay quên</span>':''}</div>`}
+function metaLine(it,mode){const s=wordCard(it.x);return `<div class="meta"><span class="tag ${it.n?'':'j'}">${it.n?'Từ mới':'Ôn tập'}</span><span>${it.x.l?'HSK '+levelName(it.x.l):'Sổ từ'}</span><span>· ${esc(MODES[mode]||'Làm quen từ mới')}</span>${s&&s[4]>=3?'<span>· hay quên</span>':''}</div>`}
 function distract(x, key, n = 3) {
   const value = key === 'v' && !x.l ? word => shortVi(word.v) : word => word[key];
   const sameLength = word => [...word.w].length === [...x.w].length;
-  const pool = x.l ? loadedLevel(x.l, cfg.program).filter(sameLength)
-    : [...savedWords(), ...cfg.levels.flatMap(level => loadedLevel(level, cfg.program) ?? [])];
+  const pool = x.l ? loadedLevel(x.l).filter(sameLength)
+    : [...savedWords(), ...cfg.levels.flatMap(level => loadedLevel(level) ?? [])];
   shuffle(pool);
   if (!x.l) pool.sort((a, b) => Number(sameLength(b)) - Number(sameLength(a)));
   const seen = new Set([value(x)]);

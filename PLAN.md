@@ -23,7 +23,7 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
 - **Web tĩnh:** HTML, CSS và JavaScript (ES modules) viết tay, không cần bước build. Đưa thẳng lên GitHub Pages.
 - **Cài như app (PWA):** có manifest và service worker để thêm vào màn hình điện thoại và dùng được khi không có mạng.
 - **Dữ liệu tĩnh, chia theo cấp:**
-  - Từ vựng: `data/hsk2/1.json` … `6.json`, sau này thêm `data/hsk3/...`.
+  - Từ vựng: `data/hsk3/1.json` … `7.json` (HSK 3.0, cấp 7 là 7–9); `data/hsk2/` chỉ còn làm nguồn dữ liệu.
   - Câu ví dụ, điểm ngữ pháp, bài hội thoại: mỗi loại một file theo cấp hoặc theo chủ đề.
   - App chỉ tải phần đang dùng.
 - **Lưu tiến độ:** lưu trên máy trước, rồi đồng bộ lên Firebase. Đăng nhập bằng Google (Firebase Auth), dữ liệu nằm trong Firestore tại `users/{uid}/...`. Quy tắc bảo mật: mỗi người chỉ đọc và ghi được dữ liệu của chính mình.
@@ -49,9 +49,9 @@ Học từ trong câu thay vì học từ đứng riêng lẻ. Mỗi từ nên g
    - **Trạng thái (2026-12-17):** đã deploy 109 bài: 18 bài theo 6 chủ đề đời sống, 68 bài theo từng bài giáo trình Q1–Q4B, 14 bài sân bay/ngân hàng/công sở/dịch vụ–khiếu nại, 9 bài du lịch và danh thắng (HSK 1: 15, 2: 15, 3: 34, 4: 41, 5: 4). Mỗi bài có 4 bước Nghe hiểu → Lời thoại → Nhắc lại → Kể lại, mẫu câu vào SRS, có mục tiêu số bài mới mỗi ngày. Còn lại: thêm bài HSK 5, nghe chép từ câu kể lại.
 5. **Thi thử HSK 3.0** có bấm giờ, chấm điểm, cùng danh sách từ 9 cấp.
    - **Trạng thái (2026-12-17):** tạm gác vì không có đề mẫu dùng hợp pháp được. Đã xong: ngữ pháp cấp 5–6 (đủ 413 điểm, đang chờ rà lại nội dung). Còn lại: 5a danh sách từ HSK 3.0 ([ivankra/hsk30](https://github.com/ivankra/hsk30), MIT); 5b đề tự sinh phần đọc/viết cấp 3–4; 5c nghe; 5d viết câu/nói; có thể thêm "Đề của tôi".
-   - **5a. Từ vựng HSK 3.0 (chốt 2026-12-17, việc làm tiếp theo):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0, đủ cấp 1–9.
+   - **5a. Từ vựng HSK 3.0 (chốt và làm xong 2026-12-17, đã commit ở v50, chưa deploy):** thay hẳn danh sách HSK 2.0 bằng HSK 3.0, đủ cấp 1–9.
      - **Số liệu** (`tools/.cache/hsk30.csv` của ivankra/hsk30): cấp 1: 500, 2: 772, 3: 973, 4: 1.000, 5: 1.071, 6: 1.140, 7–9: 5.636; tổng 11.002 từ khác nhau. 4.482 từ trùng với HSK 2.0 (đã có nghĩa Việt, Hán Việt, câu ví dụ); 6.520 từ mới cần nghĩa từ CVDICT. 509 từ của HSK 2.0 không còn trong HSK 3.0.
-     - **Giữ tiến độ, không học lại:** thẻ SRS khoá theo chữ Hán, nên từ đã học ở bản cũ vẫn là đã học dù đổi cấp (ví dụ từ HSK 2.0 cấp 3 sang HSK 3.0 cấp 2). Từ mới mỗi ngày chỉ lấy từ chưa có thẻ. Đồng bộ Firebase chia thẻ theo cấp (`L1..L6`) nên phải chuyển thẻ sang shard theo cấp mới, thêm shard cho cấp 7–9, và giữ thẻ của 509 từ bị bỏ trong một shard riêng để không mất.
+     - **Giữ tiến độ, không học lại:** thẻ SRS khoá theo chữ Hán, nên từ đã học ở bản cũ vẫn là đã học dù đổi cấp (ví dụ từ HSK 2.0 cấp 3 sang HSK 3.0 cấp 2). Từ mới mỗi ngày chỉ lấy từ chưa có thẻ. Đồng bộ Firebase chia thẻ theo cấp (`L1..L6`) nên phải chuyển thẻ sang shard theo cấp mới, thêm shard cho cấp 7–9, và chuyển thẻ của các từ bị bỏ sang Sổ từ để không mất (đã làm: `reviewLevels`, `moveDroppedWords` trong srs.js; kết quả xem mục Phase 5a trong CLAUDE.md).
      - **Các bước:**
        1. Dữ liệu: tạo `data/hsk3/1..6.json` và `7.json` (cấp 7–9), cùng định dạng `[chữ, pinyin, cấp, nghĩa Việt, Hán Việt]`; nghĩa lấy từ dữ liệu cũ nếu trùng, còn lại từ CVDICT; ghi lại từ chưa có nghĩa.
        2. Câu ví dụ: gắn lại câu có sẵn (6.678 câu, có âm thanh) cho từ HSK 3.0 theo token; đếm từ chưa có câu.

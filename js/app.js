@@ -3,6 +3,7 @@ import { $ } from './ui.js';
 import { initAudio, stopAudio } from './audio.js';
 import { firebaseConfig } from './firebase-config.js';
 import { loadLocal } from './store.js';
+import { moveDroppedWords } from './srs.js';
 import { refreshLearn, renderStats, startSession } from '../views/learn/learn.js';
 import { renderDict, refreshWordBook } from '../views/dict/dict.js';
 import { initSettings, renderSettings } from '../views/settings/settings.js';
@@ -112,6 +113,15 @@ renderSettings();
 startSession();
 showTab(tabFromHash(), { push: false });
 
+// HSK 2.0 words that HSK 3.0 dropped move to the word book; see moveDroppedWords in srs.js.
+function afterDroppedMove(moved) {
+  if (!moved) return;
+  refreshLearn(true);
+  refreshWordBook();
+  renderHome();
+}
+moveDroppedWords().then(afterDroppedMove).catch(() => {});
+
 if (firebaseConfig) {
   import('./sync.js').then(({ initSync }) => {
     initSync(firebaseConfig, ({ accountChanged, cfgChanged, cardsChanged, grammarChanged, dialogueChanged }) => {
@@ -126,6 +136,7 @@ if (firebaseConfig) {
         refreshLearn(cardsChanged);
         if (grammarChanged) refreshGrammar();
       }
+      if (accountChanged || cardsChanged) moveDroppedWords().then(afterDroppedMove).catch(() => {});
       if (accountChanged || dialogueChanged) refreshDialogue({ accountChanged });
       if (!$('#v-dict').hidden) renderDict();
       renderHome();

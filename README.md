@@ -17,11 +17,13 @@ Mở thư mục dự án trong terminal và chạy một trong hai lệnh sau.
 
 Mở [ứng dụng trên localhost](http://localhost:5173/). Ứng dụng dùng HTML, CSS và JavaScript thuần, chạy trực tiếp qua HTTP hoặc HTTPS. Trong mục **Cài đặt**, dùng **Cài vào màn hình chính** để mở ứng dụng như một PWA. Khi mất mạng, vẫn có thể dùng các cấp đã tải trên thiết bị đó.
 
+Chạy `node tools/build-hsk3.mjs` để tạo danh sách từ HSK 3.0 (`data/hsk3/`, `js/word-levels.js`) từ `tools/.cache/hsk30.csv`, `tools/.cache/complete-hsk.json`, `tools/.cache/CVDICT.u8`, dữ liệu cũ trong `data/hsk2/` và `tools/hsk3-extra.json`.
+
 Chạy `node tools/build-sentences.mjs` để tạo lại dữ liệu câu từ `tools/.cache/sentences-v1.2.2.json` và các bản dịch trong `data/sentences/vi-src/`. Khi cập nhật dữ liệu từ hoặc câu đã phát hành, tăng `DATA_VERSION` trong [js/cache.js](js/cache.js).
 
 Chạy `node tools/build-grammar.mjs` để đối chiếu dữ liệu ngữ pháp, chỉ mục và dữ liệu bài tập với các tệp nguồn trong `tools/.cache/`. Thêm `--sample` để in sáu điểm ngẫu nhiên. Tăng `DATA_VERSION` khi phát hành dữ liệu ngữ pháp mới.
 
-Chạy `node tools/build-gloss.mjs` để tạo lại `data/gloss/hsk2/` từ các câu ví dụ, `tools/.cache/CVDICT.u8` và `tools/.cache/sentences-v1.2.2.json`. Tăng `DATA_VERSION` khi cập nhật các tệp tra nghĩa đã phát hành.
+Chạy `node tools/build-gloss.mjs` để tạo lại `data/gloss/hsk3/` từ các câu ví dụ, `tools/.cache/CVDICT.u8` và `tools/.cache/sentences-v1.2.2.json`. Tăng `DATA_VERSION` khi cập nhật các tệp tra nghĩa đã phát hành.
 
 ## Bật đồng bộ Firebase
 
@@ -39,9 +41,9 @@ Sau khi đưa các tệp Phase 1 lên nhánh phát hành, mở **Settings → Pa
 
 ## Nguồn và giấy phép dữ liệu
 
-- Danh sách từ HSK 2.0 theo [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), giấy phép [MIT](https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE).
+- Danh sách từ HSK 3.0 theo [ivankra/hsk30](https://github.com/ivankra/hsk30) (MIT); pinyin và thứ tự tần suất theo [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary), giấy phép [MIT](https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE).
 - Nghĩa tiếng Việt theo [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT), chuyển dịch từ CC-CEDICT và phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Phần nghĩa trong các tệp chia theo cấp giữ giấy phép này.
-- Nghĩa của từ ngoài HSK 2.0 trong `data/gloss/hsk2/` được trích, chọn và rút gọn từ [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT). Nghĩa tiếng Anh dự phòng lấy từ hsk-sentences-audio v1.2.2. Các tệp tra nghĩa giữ giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Âm Hán Việt lấy từ từ điển Hán Việt mở. Bản gốc chỉ ghi tên nguồn chung, chưa ghi dự án hay giấy phép cụ thể.
+- Nghĩa của từ ngoài HSK 3.0 trong `data/gloss/hsk3/` được trích, chọn và rút gọn từ [CVDICT của Phong Phan](https://github.com/ph0ngp/CVDICT). Nghĩa tiếng Anh dự phòng lấy từ hsk-sentences-audio v1.2.2. Các tệp tra nghĩa giữ giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Âm Hán Việt lấy từ từ điển Hán Việt mở. Bản gốc chỉ ghi tên nguồn chung, chưa ghi dự án hay giấy phép cụ thể. Âm của khoảng 400 chữ HSK 3.0 còn thiếu và nghĩa của 27 cụm từ do Claude bổ sung (`tools/hsk3-extra.json`).
 - Câu ví dụ và âm thanh từ [hsk-sentences-audio v1.2.2](https://github.com/no7z/hsk-sentences-audio/tree/v1.2.2), phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Âm thanh dùng giọng đọc tổng hợp CosyVoice2. Dữ liệu câu đã chọn và bản dịch tiếng Việt phái sinh giữ giấy phép CC BY-SA 4.0.
 - Danh mục điểm ngữ pháp HSK 3.0 theo tiêu chuẩn GF0025-2021, được số hóa trong `data/grammar_points.json` của hsk-sentences-audio. Tài liệu ghi công của nguồn ghi giấy phép CC BY-SA 4.0 cho bộ dữ liệu phát hành và không nêu giấy phép riêng cho tệp danh mục. Dữ liệu ngữ pháp phái sinh trong `data/grammar/hsk3/`, gồm tiêu đề, giải thích, pinyin tự ghi và bản dịch tiếng Việt, phát hành theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Nguồn hsk-sentences-audio](https://github.com/no7z/hsk-sentences-audio).

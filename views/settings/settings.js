@@ -1,6 +1,6 @@
 import { applyTheme } from '../../js/theme.js';
 import { $ } from '../../js/ui.js';
-import { LEVELS } from '../../js/data.js';
+import { LEVELS, levelName } from '../../js/data.js';
 import { cfg, meta, grammarLimit, setGrammarLimit, markDirty, autoplayExamples, setAutoplayExamples } from '../../js/store.js';
 import { MODES } from '../../js/srs.js';
 import { speak } from '../../js/audio.js';
@@ -8,7 +8,7 @@ import { speak } from '../../js/audio.js';
 export function renderSettings() {
   applyTheme(cfg.theme);
   $('#cLv').innerHTML = LEVELS.map(level =>
-    `<label><input type="checkbox" value="${level}" ${cfg.levels.includes(level) ? 'checked' : ''}>HSK ${level}</label>`).join('');
+    `<label><input type="checkbox" value="${level}" ${cfg.levels.includes(level) ? 'checked' : ''}>HSK ${levelName(level)}</label>`).join('');
   $('#cMode').innerHTML = Object.entries(MODES).map(([key, label]) =>
     `<label><input type="checkbox" value="${key}" ${cfg.modes[key] ? 'checked' : ''}>${label}</label>`).join('');
   $('#cNew').value = String(cfg.newPerDay);

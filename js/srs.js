@@ -1,5 +1,39 @@
-import { levelOf } from './data.js';
-import { S, X, cfg, meta, markDirty } from './store.js';
+import { fetchData, levelOf } from './data.js';
+import { S, X, cfg, meta, markDirty, newerCard } from './store.js';
+
+// Levels whose words are reviewed: the enabled ones plus any level holding a learned word, so a word learned
+// before the HSK 3.0 switch (which moved many words to other levels) keeps its reviews. New words come
+// only from the enabled levels (cfg.levels).
+export function reviewLevels() {
+  const levels = new Set(cfg.levels);
+  for (const word of Object.keys(S)) {
+    const level = levelOf(word);
+    if (level) levels.add(level);
+  }
+  return [...levels].sort((a, b) => a - b);
+}
+
+// Words learned under HSK 2.0 that HSK 3.0 dropped have no level any more; their cards move to the word book
+// (Sổ từ) so they keep being reviewed. Runs after loading and after every pull, since a device still on the old
+// version can sync them back into S. A word deleted from the book later than its card's last change stays deleted.
+export async function moveDroppedWords() {
+  const orphans = Object.keys(S).filter(word => !levelOf(word));
+  if (!orphans.length) return false;
+  const rows = new Map((await fetchData('hsk3/dropped.json')).map(row => [row[0], row]));
+  let moved = false;
+  for (const word of orphans) {
+    const row = rows.get(word);
+    const card = S[word];
+    if (!row || !card) continue;
+    delete S[word];
+    moved = true;
+    const saved = X.words[word];
+    if (!saved || (saved.del && saved.ts < card[5])) X.words[word] = { p: row[1], v: row[2], ts: Math.max(card[5] || 0, (saved?.ts || 0) + 1) };
+    if (!X.words[word].del && newerCard(card, X.cards[word])) X.cards[word] = card;
+  }
+  if (moved) markDirty('X');
+  return moved;
+}
 
 export const MODES = {
   see: 'Nhìn chữ, nhớ nghĩa',
@@ -59,7 +93,7 @@ export function gradedCard(card, g, isNew = !card) {
 }
 
 export function counts(d = today()) {
-  const enabled = new Set(cfg.levels);
+  const enabled = new Set(reviewLevels());
   let due = 0;
   for (const [word, card] of Object.entries(S)) {
     if (enabled.has(levelOf(word)) && card[0] <= d) due++;
@@ -83,9 +117,10 @@ export function buildSession(words, extraNew) {
   const d = today();
   const due = [];
   const fresh = [];
+  const enabled = new Set(cfg.levels);
   for (const x of words) {
     const card = S[x.w];
-    if (!card) fresh.push(x);
+    if (!card) { if (enabled.has(x.l)) fresh.push(x); }
     else if (card[0] <= d) due.push(x);
   }
   for (const word of savedWords()) {

@@ -1,5 +1,5 @@
 import { $, esc, fmt, shortVi } from '../../js/ui.js';
-import { LEVELS, hasLevel, loadLevels, strip } from '../../js/data.js';
+import { LEVELS, hasLevel, levelName, loadLevels, strip } from '../../js/data.js';
 import { S, cfg } from '../../js/store.js';
 import { today, stateOf, savedWords, deleteWord } from '../../js/srs.js';
 import { canSpeak, speak } from '../../js/audio.js';
@@ -81,7 +81,7 @@ export async function renderDict() {
     if (card) label += ' · ' + (card[4] ? 'quên ' + card[4] + ' lần' : 'ôn sau ' + fmt(Math.max(0, card[0] - day)));
     return `<tr class="dict-row" data-w="${esc(x.w)}" data-level="${x.l}">
       <td class="dict-word-cell"><button type="button" class="word-link hz" lang="zh-CN" aria-expanded="false">${esc(x.w)}</button></td><td>${esc(x.p)}</td><td>${esc(x.h)}</td>
-      <td>${esc(shortVi(x.v, 3))}</td><td>${x.l}</td><td><span class="dict-status ${state}">${esc(label)}</span></td>
+      <td>${esc(shortVi(x.v, 3))}</td><td>${levelName(x.l)}</td><td><span class="dict-status ${state}">${esc(label)}</span></td>
     </tr>`;
   }).join('');
 }

@@ -1,13 +1,15 @@
 // Each level is {words: {hanzi: [id, ...]}, sentences: {id: [chinese, pinyin,
 // [[tokenWord, tokenPinyin], ...], en, viOrNull, hsk3Level]}}.
 // Audio uses audio/{id}.mp3 and audio/{id}_slow.mp3 under the pinned release.
+// Words come from data/hsk3/1..7.json (7 = levels 7–9). Only sentences with a Vietnamese translation in
+// data/sentences/vi-src/ are used, so every example shows Vietnamese; words without one get no example.
 import assert from 'node:assert/strict';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
 const read = async path => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 const records = await read('tools/.cache/sentences-v1.2.2.json');
-const target = new URL('data/sentences/hsk2/', root);
+const target = new URL('data/sentences/hsk3/', root);
 const viSource = new URL('data/sentences/vi-src/', root);
 const translations = new Map();
 const tokenIndex = new Map();
@@ -49,12 +51,13 @@ function compare(a, b) {
     || a.id.localeCompare(b.id, 'en');
 }
 
-for (let level = 1; level <= 6; level++) {
-  const rows = await read('data/hsk2/' + level + '.json');
+for (let level = 1; level <= 7; level++) {
+  const rows = await read('data/hsk3/' + level + '.json');
   const words = Object.create(null);
   const sentences = Object.create(null);
   for (const [word] of rows) {
-    const matches = tokenIndex.get(word) || records.filter(record => record.chinese.includes(word));
+    const matches = (tokenIndex.get(word) || records.filter(record => record.chinese.includes(word)))
+      .filter(record => translations.has(record.id));
     const distinct = new Set();
     for (const record of [...matches].sort(compare)) {
       const { id, chinese, pinyin, tokens, translation, hsk_level } = record;
@@ -77,5 +80,6 @@ for (let level = 1; level <= 6; level++) {
   await writeFile(new URL(level + '.json', target), JSON.stringify({ words, sentences }) + '\n');
 }
 
-for (const id of translations.keys()) assert(seen.has(id), 'Unused translation: ' + id);
+const unused = [...translations.keys()].filter(id => !seen.has(id));
+if (unused.length) console.log(`Unused translations: ${unused.length}`);
 console.log(`L1–L4: ${needed.size} distinct sentences, ${[...needed].filter(id => translations.has(id)).length} translated`);

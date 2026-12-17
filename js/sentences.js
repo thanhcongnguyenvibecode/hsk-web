@@ -1,10 +1,10 @@
-import { fetchData } from './data.js';
+import { PROGRAM, fetchData } from './data.js';
 import { esc } from './ui.js';
 
 const levels = new Map();
 let grammarSentences, sourceLevels;
 
-const loadGloss = name => fetchData('gloss/hsk2/' + name + '.json');
+const loadGloss = name => fetchData('gloss/' + PROGRAM + '/' + name + '.json');
 
 function unpack(rows, gloss) {
   return new Map(Object.entries(rows).map(([id, row]) => {
@@ -15,7 +15,7 @@ function unpack(rows, gloss) {
 
 export function loadSentences(level) {
   if (!levels.has(level)) {
-    levels.set(level, Promise.all([fetchData('sentences/hsk2/' + level + '.json'), loadGloss(level).catch(() => null)])
+    levels.set(level, Promise.all([fetchData('sentences/' + PROGRAM + '/' + level + '.json'), loadGloss(level).catch(() => null)])
       .then(([data, gloss]) => {
         if (!gloss) levels.delete(level);
         return { words: data.words, sentences: unpack(data.sentences, gloss) };
